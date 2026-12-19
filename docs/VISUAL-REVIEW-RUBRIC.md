@@ -27,3 +27,9 @@ A **0** is an observed absence of that property in an otherwise eligible result.
 ## Gallery contract
 
 The optional `acac/assessment.json` publishes accepted ballots' sanitized aggregate by stable catalogue ID. Missing records render as **Unreviewed**. Only `ACAC-VISUAL-1` and valid finite scores count; a **Provisional** label never becomes a final rank. The public gallery is not the blind judge's input, and its default artwork order is not a ranking.
+
+## First calibration: ACAC-005 Terra reference
+
+Before rating, four fixed cells were selected from the completed native-verified Terra reference cohort: 1024×1024, 64×128, 256×256, and 256×512. Within each cell, the eligible ID with the lowest SHA-256 of `ACAC-VISUAL-1-calibration-2026-12-19-v1|<catalogue ID>` was chosen. This deliberately covers unfamiliar canvas sizes and aspect ratios; it is not a representative estimate of Terra or a comparison with any other model.
+
+Two independent model reviewers saw only the anonymous native PNGs and the original subject. Both graded all four. Across 24 paired dimension ratings, no disagreement reached the two-point adjudication threshold. The assessed examples and visual witnesses can be explored in [Batchview](https://techrote.github.io/acac/batchview.html). Remaining art stays explicitly unreviewed until scored; this pilot is for calibrating the rubric and demonstrating the UI.
