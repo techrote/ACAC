@@ -1,0 +1,9 @@
+# ACAC-005: full gallery blind review, 2026-12-19
+
+The review snapshot contained 144 published artwork assets (139 main-cohort and five large-canvas outputs). Fourteen already had two-reviewer grades. The remaining 130 were shuffled with a fixed seed, stripped of routing metadata, and split into six balanced-by-count adjoining lanes. Six reviewers each scored two lanes; each asset received two independent six-axis ballots with a visible witness. A seventh reviewer, unaware of earlier scores, adjudicated the three images with a two-point disagreement on at least one axis. All other pairs use per-axis means; adjudications use the per-axis median of three.
+
+## Representation limit
+
+Reviewers saw the actual pinned [public gallery snapshot](https://github.com/techrote/techrote.github.io/tree/3104c2a9b261829e06688bdfa179156473731f9e/acac/media) at common display size with center crop at native pixel scale, with access to exact source pixels. Of the 130 newly reviewed renders, 117 contain only pixel levels 0 and 255; 13 are fully white. This is an occupancy-image review: detail and coherence are about what survives in the published pixels, not design intent or material colour. Do not treat blank masks as proof of an empty or solid-colour native authoring result. A future verified material render warrants a separately labelled ballot, not silently importing these scores. Transport and native failures are still unscored. This pass provides full coverage of published artwork, not full coverage of assigned attempts or an aggregate provider ranking.
+
+[Batchview](https://techrote.github.io/acac/batchview.html) · [Published scorecard revision](https://github.com/techrote/techrote.github.io/blob/873fce5899853934cfe0278c45c37a1accac3fa7/acac/assessment.json) · [Rubric](../../docs/VISUAL-REVIEW-RUBRIC.md)
