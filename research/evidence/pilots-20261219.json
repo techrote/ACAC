@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "visibility": "aggregate only; artifacts retained at source; no downloadable raw material in this repo",
+  "trials": {
+    "ACAC-001": {
+      "designation": "exploratory_single_subject",
+      "calls": 37,
+      "native_pass": 35,
+      "screen": [
+        22,
+        24
+      ],
+      "confirm": [
+        8,
+        8
+      ],
+      "transfer_1024": [
+        5,
+        5
+      ],
+      "truncated": 0,
+      "output_token_observed": [
+        1008,
+        2363
+      ],
+      "provider_usage_telemetry": {
+        "input": 12202,
+        "output": 66627
+      },
+      "artifact": {
+        "name": "CyberSand-Terra-Prompt-Handbook-Evidence.zip",
+        "bytes": 709829,
+        "sha256": "b51038636f82d5e268c74b0c2d76bae7e4009caa0450f3fa97b2cedf51aa0378"
+      }
+    },
+    "ACAC-002": {
+      "designation": "single_frozen_base_negative_model_outcome",
+      "base_canvas_sha256": "4beaa4994b4495a2c3596242e53e95910bf41ec1834f3264748b0b750ba32308",
+      "token_cap": 640,
+      "placement": "cpu inference; visible Workbench",
+      "agents": [
+        {
+          "model": "LFM3-1.7B Q4_K_M",
+          "turns": 5,
+          "complete": 1,
+          "truncated": 4,
+          "complete_failed_footprint": 1,
+          "applied": 0
+        },
+        {
+          "model": "LFM2.5-8B-A1B Q4_0",
+          "turns": 5,
+          "complete": 5,
+          "truncated": 0,
+          "complete_failed_footprint": 5,
+          "applied": 0
+        }
+      ],
+      "control": {
+        "changed_cells": 437,
+        "attached_changed_cells": 437,
+        "outside_changed": 0
+      },
+      "artifact": {
+        "name": "CyberSand-Direct-Art-LFM-20261219.zip",
+        "bytes": 73519,
+        "sha256": "ebdc445558fd5714674b9912dcfc429d99f073c887f5b55446be6b2b740bbe72"
+      }
+    }
+  }
+}

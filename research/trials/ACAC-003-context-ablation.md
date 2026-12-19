@@ -1,0 +1,10 @@
+# ACAC-003 · Does Terra's authored JSON help localized editors?
+
+**Planned, not run.** Freeze this primary comparison before dispatch. Publish any deviation beside results.
+
+- **Paired arms:** A = crop text map plus fixed local origin and wrist anchor, B = the same plus original Terra authored JSON. Hold both the compact operation format and local coordinate frame identical. Both arms edit an already-applied canvas; neither asks for a rewrite or gets a rendered image.
+- **Frozen inputs:** use the same canonical base and protected mask per fixture. Start with the robot claw and at least two independent held-out fixtures with matched edit difficulty. For each model/fixture, start fresh isolated sessions for both arms; counterbalance order. Match quant/runtime, actual placement, sampling settings, feedback logic, common output ceiling and up to five turns. Treat differences in context token consumption as part of the intervention. Do not reuse a previous run as a primary paired observation.
+- **Endpoint:** first fully valid accepted edit within budget. Stop a successful arm at first valid edit; keep assigned arms in the denominator. Secondary: accepted-turn index, attempts, truncation/parse/footprint/geometry failures, protected pixels changed, quality among accepted edits, tokens, build latency, and time to first valid edit.
+- **Controls:** exact pre/post authoritative native plane; no-op, detached, blob and overstroke refusals; known-good edit. Hold on unverified placement, changed base/mask, missing native receipt, or material outside scope. Render accepted results and optionally quarantined failures with conspicuous separate status.
+- **Analysis:** show paired win/tie/loss plus per-model and per-fixture outcomes, not just a pooled mean. Describe sensitivity and uncertainty; if the robot is the only fixture executed, label it a replication/pilot and hold generalization.
+- **Separate follow-up:** vary output grammar or increase cap only after the primary comparison. Do not change context and grammar/cap together, then credit context.
