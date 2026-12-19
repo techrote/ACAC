@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "id": "acac-007-tune-as-you-draw",
   "state": "design_only",
   "workspace": "ACAC",
@@ -27,7 +27,7 @@
       "checkpoint_hash",
       "region",
       "native_text_preview",
-      "tune_patch",
+      "note_hash",
       "provider_policy"
     ],
     "score": [
@@ -38,126 +38,154 @@
     ]
   },
   "nodes": [
-    {
-      "id": "freeze",
-      "type": "pin_block",
-      "out": [
-        "draft"
-      ]
-    },
-    {
-      "id": "draft",
-      "type": "author",
-      "route": "terra_free",
-      "out": [
-        "validate"
-      ]
-    },
-    {
-      "id": "validate",
-      "type": "offline_exact_schema_and_footprint",
-      "out": [
-        "replay"
-      ],
-      "onReject": "repair"
-    },
-    {
-      "id": "replay",
-      "type": "scratch_native_replay",
-      "out": [
-        "review"
-      ],
-      "onRefusal": "repair"
-    },
-    {
-      "id": "repair",
-      "type": "single_exact_reason_correction",
-      "out": [
-        "validate"
-      ],
-      "onExhausted": "archive"
-    },
-    {
-      "id": "review",
-      "type": "formative_blind_review",
-      "out": [
-        "tune"
-      ]
-    },
-    {
-      "id": "tune",
-      "type": "propose_one_allowlisted_design_change",
-      "controls": [
-        "focal_region",
-        "motif_density",
-        "stroke_size",
-        "negative_space",
-        "primitive_choice"
-      ],
-      "out": [
-        "revise"
-      ]
-    },
-    {
-      "id": "revise",
-      "type": "isolated_checkpoint_revision",
-      "routes": [
-        "terra_free",
-        "nvidia_hosted_qwen_if_released"
-      ],
-      "out": [
-        "validate"
-      ],
-      "onAmbiguous": "hold"
-    },
-    {
-      "id": "decide",
-      "type": "deterministic_checkpoint_policy",
-      "out": [
-        "review",
-        "archive"
-      ],
-      "maxRevisionRounds": 2
-    },
-    {
-      "id": "archive",
-      "type": "sealed_final_blind_review_and_reporting",
-      "out": []
-    },
-    {
-      "id": "hold",
-      "type": "manual_inspection_no_automatic_retry",
-      "out": []
-    }
+    "freeze",
+    "draft",
+    "validate",
+    "replay",
+    "review",
+    "neutral",
+    "tune",
+    "revise",
+    "repair",
+    "decide",
+    "score",
+    "archive",
+    "hold"
   ],
-  "routing": [
+  "transitions": [
     {
-      "after": "replay",
-      "when": "verified revision",
+      "from": "freeze",
+      "event": "eligible",
+      "to": "draft"
+    },
+    {
+      "from": "freeze",
+      "event": "route_held",
+      "to": "hold"
+    },
+    {
+      "from": "draft",
+      "event": "reply_received",
+      "to": "validate"
+    },
+    {
+      "from": "draft",
+      "event": "transport_ambiguous",
+      "to": "hold"
+    },
+    {
+      "from": "validate",
+      "event": "valid",
+      "to": "replay"
+    },
+    {
+      "from": "validate",
+      "event": "invalid_with_repair_left",
+      "to": "repair"
+    },
+    {
+      "from": "validate",
+      "event": "invalid_exhausted",
+      "to": "archive"
+    },
+    {
+      "from": "replay",
+      "event": "base_verified",
+      "to": "review"
+    },
+    {
+      "from": "replay",
+      "event": "revision_verified",
       "to": "decide"
     },
     {
-      "after": "replay",
-      "when": "verified base",
+      "from": "replay",
+      "event": "refused_with_repair_left",
+      "to": "repair"
+    },
+    {
+      "from": "replay",
+      "event": "refused_exhausted",
+      "to": "archive"
+    },
+    {
+      "from": "review",
+      "event": "neutral_A",
+      "to": "neutral"
+    },
+    {
+      "from": "review",
+      "event": "adaptive_BC",
+      "to": "tune"
+    },
+    {
+      "from": "neutral",
+      "event": "sham_note_sealed",
+      "to": "revise"
+    },
+    {
+      "from": "tune",
+      "event": "shared_or_sealed_note",
+      "to": "revise"
+    },
+    {
+      "from": "revise",
+      "event": "reply_received",
+      "to": "validate"
+    },
+    {
+      "from": "revise",
+      "event": "transport_ambiguous",
+      "to": "hold"
+    },
+    {
+      "from": "revise",
+      "event": "route_held_before_send",
+      "to": "hold"
+    },
+    {
+      "from": "repair",
+      "event": "reply_received",
+      "to": "validate"
+    },
+    {
+      "from": "repair",
+      "event": "transport_ambiguous",
+      "to": "hold"
+    },
+    {
+      "from": "repair",
+      "event": "route_held_before_send",
+      "to": "hold"
+    },
+    {
+      "from": "decide",
+      "event": "continue_with_round_left",
       "to": "review"
     },
     {
-      "after": "decide",
-      "when": "remaining revision and no stop condition",
-      "to": "review"
+      "from": "decide",
+      "event": "seal_latest",
+      "to": "score"
     },
     {
-      "after": "decide",
-      "when": "limit reached or no qualified change",
+      "from": "score",
+      "event": "scores_sealed",
       "to": "archive"
     }
   ],
-  "invariants": [
-    "Preserve exact pixels outside ROI",
-    "Freeze the unedited parent and keep every checkpoint append-only",
-    "No native validity means no visual grade",
-    "Never rewrite held outcomes or send an ambiguous request again",
-    "No pilot result changes a holdout block",
-    "No route launch or budget change is authorized by this specification"
-  ]
+  "rules": [
+    "Only the event table creates edges; exactly one transition per receipt.",
+    "A bypasses tuner and receives format-matched sham; B and C share identical immutable first adaptive note per parent; later notes use the same formative policy on actual checkpoint.",
+    "A repaired base or revision retains its original phase and remaining counters; verified revision passes decide once.",
+    "If an invalid reply exhausts repair, archive the failed attempt and keep the preceding verified checkpoint separate.",
+    "Journal send intent with a unique node, block and attempt key before dispatch. Resume terminal or held attempts without resend. Treat interruption after send intent as uncertain unless authoritative receipt proves it was never sent.",
+    "Distribution and caps controlled upstream; no use of raw text as instructions to runner.",
+    "Preserve exact pixels outside ROI; freeze parent; append-only checkpoints; no native validity means no visual grade.",
+    "No launch, router changes, or extra model calls authorized by this specification."
+  ],
+  "dryValidation": {
+    "checked": "static unique edges; deterministic neutral and adaptive/repair paths to archive; held/ambiguous to Hold",
+    "unrun": "real runner effects; resume no-repeat simulation and route capability before any dispatch"
+  }
 }
