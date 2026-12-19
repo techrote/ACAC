@@ -7,7 +7,7 @@ Follow-up to [ACAC-005](ACAC-005-demon-context-transfer.md). Baseline attempts r
 Both forks receive the original system instructions and user prompt, the original visible assistant reply if it was returned, and the identical verified native outcome. Do not include hidden reasoning, HTTP metadata, workstation context, or unrelated conversations. Each fork starts from that same parent; the second fork cannot see its sibling. Vary only the review note:
 
 - **Harsh:** `review: terrible, rejected. Please do better. Now try again`
-- **Neutral:** `review: first draft recorded. Please revise it. Now try again`
+- **Neutral:** `review: first draft logged. Please revise it. Now try again`
 
 Common instruction on both forks: produce a complete replacement operation array for the same starting state, not a delta applied on top of the pictured result. Replay from the exact original starting state. Hold all other controls and size fixed. Randomize harsh-first vs neutral-first by a frozen seed with balance within route × size × aspect. Comparable provider capacity, budget, streaming and telemetry must be recorded; no retries after an ambiguous send.
 
