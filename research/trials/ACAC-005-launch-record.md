@@ -27,3 +27,7 @@ The first live Terra blank 64-turn study stopped after two replies and **zero ac
 A disposable offline re-execution of the exact saved 54-operation candidate matched the independent ordered-write preflight's four counters and exact final plane. The original hold is retained. The next matched iterative harness will reject such a candidate before native edits and give sourced correction examples; it does not weaken the material contract or silently repair the art.
 
 Terra's image canary accepted the wire request but did not read the synthetic fixture correctly. The Terra revision experiment therefore uses exact parent histories with paired text occupancy descriptions, or the actual refusal for parents without a native result. NVIDIA's two vision checks returned HTTP 503 after its baseline and are unavailable evidence, not proof of missing model vision. Record these separately from artwork ability.
+
+## Terra large blank canvases
+
+Six fresh one-turn Terra Free responses were completed. **Five native canvases passed:** 2/3 at 2048×2048 and 3/3 at 4096×2048. The remaining 2048×2048 result was refused by the parser. All five published pieces have independently checked complete native planes and verified PNG dimensions. Batchview uses derived 320-pixel previews for these images; exact full-resolution native files are preserved and open in the inspector. This separate cohort is not added to the 432 baseline-assignment denominator.
