@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "id": "acac-007-tune-as-you-draw",
+  "state": "design_only",
+  "workspace": "ACAC",
+  "execution": "external_plan_only",
+  "limits": {
+    "providerCost": "complimentary_only",
+    "maxRevisionRounds": 2,
+    "maxRepairPerArm": 1,
+    "lockPromptAndCapsPerBlock": true,
+    "ambiguousTransport": "hold_no_resend",
+    "allowLocalModelCalls": false,
+    "allowArbitraryCommands": false
+  },
+  "artifacts": {
+    "block": [
+      "brief_hash",
+      "canvas",
+      "parent_native_hash",
+      "roi",
+      "rubric_id",
+      "method_slot"
+    ],
+    "packet": [
+      "parent_native_hash",
+      "checkpoint_hash",
+      "region",
+      "native_text_preview",
+      "tune_patch",
+      "provider_policy"
+    ],
+    "score": [
+      "checkpoint_hash",
+      "native_receipt_hash",
+      "blinded_axes",
+      "reviewer_count"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "freeze",
+      "type": "pin_block",
+      "out": [
+        "draft"
+      ]
+    },
+    {
+      "id": "draft",
+      "type": "author",
+      "route": "terra_free",
+      "out": [
+        "validate"
+      ]
+    },
+    {
+      "id": "validate",
+      "type": "offline_exact_schema_and_footprint",
+      "out": [
+        "replay"
+      ],
+      "onReject": "repair"
+    },
+    {
+      "id": "replay",
+      "type": "scratch_native_replay",
+      "out": [
+        "review"
+      ],
+      "onRefusal": "repair"
+    },
+    {
+      "id": "repair",
+      "type": "single_exact_reason_correction",
+      "out": [
+        "validate"
+      ],
+      "onExhausted": "archive"
+    },
+    {
+      "id": "review",
+      "type": "formative_blind_review",
+      "out": [
+        "tune"
+      ]
+    },
+    {
+      "id": "tune",
+      "type": "propose_one_allowlisted_design_change",
+      "controls": [
+        "focal_region",
+        "motif_density",
+        "stroke_size",
+        "negative_space",
+        "primitive_choice"
+      ],
+      "out": [
+        "revise"
+      ]
+    },
+    {
+      "id": "revise",
+      "type": "isolated_checkpoint_revision",
+      "routes": [
+        "terra_free",
+        "nvidia_hosted_qwen_if_released"
+      ],
+      "out": [
+        "validate"
+      ],
+      "onAmbiguous": "hold"
+    },
+    {
+      "id": "decide",
+      "type": "deterministic_checkpoint_policy",
+      "out": [
+        "review",
+        "archive"
+      ],
+      "maxRevisionRounds": 2
+    },
+    {
+      "id": "archive",
+      "type": "sealed_final_blind_review_and_reporting",
+      "out": []
+    },
+    {
+      "id": "hold",
+      "type": "manual_inspection_no_automatic_retry",
+      "out": []
+    }
+  ],
+  "routing": [
+    {
+      "after": "replay",
+      "when": "verified revision",
+      "to": "decide"
+    },
+    {
+      "after": "replay",
+      "when": "verified base",
+      "to": "review"
+    },
+    {
+      "after": "decide",
+      "when": "remaining revision and no stop condition",
+      "to": "review"
+    },
+    {
+      "after": "decide",
+      "when": "limit reached or no qualified change",
+      "to": "archive"
+    }
+  ],
+  "invariants": [
+    "Preserve exact pixels outside ROI",
+    "Freeze the unedited parent and keep every checkpoint append-only",
+    "No native validity means no visual grade",
+    "Never rewrite held outcomes or send an ambiguous request again",
+    "No pilot result changes a holdout block",
+    "No route launch or budget change is authorized by this specification"
+  ]
+}
