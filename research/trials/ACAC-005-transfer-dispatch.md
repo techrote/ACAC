@@ -24,3 +24,11 @@ Append the exact Workbench grammar, dimensions and selected material, then the f
 - Run a small held-out prompt variation with the same grammar and frozen lessons before claiming transferable competence. On both tasks report native admission, blind grades, pairwise win/tie/loss, and all denominators. A benefit only for hand-picked transfers is exploratory; an identity-blind improvement on matched tests is stronger evidence.
 
 Treat the blind review as visual evidence and the native receipt as execution evidence. Neither establishes the other.
+
+## Initial matched screen and straight-round launch
+
+The technical baseline is terminal. For the first exemplar screen, two independent blinded reviewers assessed one seed-pinned native drawing from each of the five routes with verified work in each of two dimensions: 512×512 and 512×1024. This is ten artworks, not an estimate of average model taste. Both routes could be considered at both sizes; 512×1024 is the first authoring target, **not** a proven globally optimal resolution.
+
+The shared arm supplies five exact native occupancy grids in text plus reviewer annotations: integrated prompt/character, readable mechanical articulation, circuit-like framing, striking silhouette, and one explicit counterexample whose geometry did not form a recognizable subject. Raster coverage is a text representation, not a claim that the model saw an image. The control and shared arm use the same goal, exact 512×1024 Workbench bounds, material palette, maximum output and provider settings. Order is counterbalanced; an initial pilot requests two fresh matched pairs per participating route. Source fixture hashes and prompt hashes are recorded in the local experiment packet.
+
+NVIDIA Qwen and Nemotron Super were dispatched through their established Free text routes; Terra Free's identical packet is queued behind its preceding same-route work. SubQ and rate-limited OpenCode routes remain held and are not replaced by paid service. No straight-round results, context-swap results, or claims of emergent improvement are made at dispatch.
