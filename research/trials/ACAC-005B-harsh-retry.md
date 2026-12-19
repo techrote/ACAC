@@ -19,3 +19,9 @@ Common instruction on both forks: produce a complete replacement operation array
 - For a revised draw, keep objective native validity, scope, exact grammar adherence, tokens and time separate from blinded aesthetics. Use blind before/after grades and matched win/tie/loss, always exposing both unchanged/regressed attempts and true improvements. A claim about tone needs harsh vs neutral; a better result than the parent alone may just be a second draw or useful visual feedback.
 
 Gallery presentation: parent/harsh/neutral comparison per pair, visually blind by default and reveal the conditions on request. The research record includes the assignment and native-verified denominators by route and modality. Only generated art and sanitized outcomes are public.
+
+## Live-readiness checks
+
+- A dependency-free paired composer has passed offline tests for original transcript identity, identical image pixels across both conditions, valid L8 PNG filtering, metadata stripping, exact wording, and hostile or corrupt input refusal.
+- The dispatcher separately verified two real native preview image pairs without sending them. It checks the prior prompt and artwork against the native parent record again, binds both sides to the same model route, and refuses any difference outside the feedback sentence.
+- The dispatcher also refused altered histories, unapproved routes, and corrupted PNGs; a matched text-only pair passed. Original model transport and vision proof remain separate admission gates. This is not evidence that either tone improves an image.
