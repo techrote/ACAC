@@ -31,3 +31,25 @@ Terra's image canary accepted the wire request but did not read the synthetic fi
 ## Terra large blank canvases
 
 Six fresh one-turn Terra Free responses were completed. **Five native canvases passed:** 2/3 at 2048×2048 and 3/3 at 4096×2048. The remaining 2048×2048 result was refused by the parser. All five published pieces have independently checked complete native planes and verified PNG dimensions. Batchview uses derived 320-pixel previews for these images; exact full-resolution native files are preserved and open in the inspector. This separate cohort is not added to the 432 baseline-assignment denominator.
+
+## Complete technical baseline
+
+All 432 assigned positions have a terminal technical outcome. **247 were attempted, 201 completed a model response, and 139 produced scope-verified native art.** Unrun assignments stay in the denominator; technical acceptance is not visual quality.
+
+| Route/model | Assigned | Completed responses | Native verified |
+|---|---:|---:|---:|
+| Terra Free | 48 | 48 | 46 |
+| NVIDIA Qwen4 | 48 | 45 | 28 |
+| NVIDIA Nemotron 3.5 Super VL | 48 | 46 | 34 |
+| NVIDIA Nemotron 3.5 Lightning | 48 | 48 | 21 |
+| NVIDIA MiniMax M3.1 Flash | 48 | 0 | 0 |
+| OpenCode Nemotron 3.5 Super VL | 48 | 12 | 10 |
+| OpenCode MiMo V2.6 Flash | 48 | 2 | 0 |
+| OpenCode DeepSeek v4.1 Flash 1214 | 48 | 0 | 0 |
+| OpenCode SubQ Savant 1.4 | 48 | 0 | 0 |
+
+NVIDIA MiniMax was held after two uncertain requests. The OpenCode routes for DeepSeek, Nemotron and SubQ recorded explicit provider rate limits; MiMo had a separate route-safety hold. Do not interpret a held or timed-out run as evidence that the model cannot draw. The SubQ larger and architecture lanes have **not run** because this exact route hit a provider hold. No fallback or retry around the hold was used.
+
+NVIDIA native replay initially rejected summaries with missing metadata on unissued receipts. A separate offline replay of 127 exact completed responses plus the 12 disjoint preview receipts supplied its closure. The independent stroke audit caught one OpenCode MiMo image whose rounded thick-stroke footprint exceeded the requested rectangle; re-running only that saved response in the guarded native verifier made it a scope refusal. The historical receipt was preserved, and the image is not public.
+
+The gallery update includes 139 baseline originals plus the five separate Terra large-canvas originals. Neither release pools rates across distinct provider routes, and neither constitutes a visual leaderboard. A blinded cross-route screen and matched feedback replays are separate remaining analyses.
