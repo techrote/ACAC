@@ -1,6 +1,8 @@
 # ACAC
 **Agentic Canvas Authoring Characterisation**
 
+# [GALLERY](https://techrote.github.io/acac/batchview.html)
+
 ACAC studies what models can reliably **draw, revise and explain** through CyberSand Workbench. Art quality, a successful native replay, and preserving the parts the author did not ask to edit are separate outcomes.
 
 ## Start here
