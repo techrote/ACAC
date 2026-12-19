@@ -1,0 +1,7 @@
+## ACAC-007B: legal location hints under unchanged canvas guards
+
+Registration: 2026-12-19 UTC, before any of this tangent's provider results. 48 assigned first edits as 24 paired blocks; 12 blocks per resolution (256×256 and 512×1024). Same immutable previously validated Terra parent, edit region, original creative intent, material, output constraints and budget within each block; use separate predefined regions on repeated parents and report parent-level clustering. A asks freely within the region. B sees 4–8 geometric examples of legal start locations, not a template for its final drawing. Both must still author their own local detail. Retain exact complete native footprint/outside-plane guard and no automatic repairs. Counterbalance arm order, independent fresh request identity, no retry of ambiguous transport.
+
+Measure true visual edit over assigned, refused by category, exact native valid, no-op, and modified pixel distribution. For jointly valid art, blind detail first, composition/coherence next (other dimensions retained); report by size, one matched side when significant, and per unique parent as sensitivity. No claims of multiple independent replicates if two zones share one parent. No undisclosed continuation, local modeling or paid fallback.
+
+The preceding ACAC-007 Terra wave had nine genuine edits among 24 assignments and only three blind-reviewable complete pairs. This tangent changes instruction affordance, not the renderer or grading threshold. A suggested center does not authorize an over-wide stroke, repaint or guard bypass.
