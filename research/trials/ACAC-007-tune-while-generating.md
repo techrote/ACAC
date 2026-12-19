@@ -16,7 +16,7 @@ A tuned edit from a known-good checkpoint will add *readable structural detail* 
 4. Qwen joins only after the official, already-configured complimentary route independently demonstrates reliable exact inference again, with the right request/response shape and no outstanding ambiguity. First freeze a small known-valid guard canary and a predeclared few genuine held-out edits. If the route remains held, run Terra-only comparisons when authorized, preserving Qwen as explicitly unrun rather than replacing it.
 
 ## Stage B: compare interventions, not a pile of winners
-Start with six same-parent blocks per resolution (12 blocks; 36 arms; up to 72 editor revisions before the optional one-per-arm repair). Counterbalance arm order, fresh state between arms, same regions, operation envelope, model-specific cap and revision count. Presentation state is common text-based native readback until actual image delivery is verified independently. Split formative review (used to revise) from blind final judges (never given branch, provider, costs or stage).
+Start with six same-parent blocks per resolution (12 blocks; 36 arms; up to 72 editor revisions before the optional one-per-arm repair). With 12 fresh base drafts and at most 36 repairs, that is at most **120 authoring calls** before judging and canaries (84 if held Qwen remains unrun). Counterbalance arm order, fresh state between arms, same regions, operation envelope, model-specific cap and revision count. Presentation state is common text-based native readback until actual image delivery is verified independently. Split formative review (used to revise) from blind final judges (never given branch, provider, costs or stage).
 
 | Arm | Author/editor | What changes |
 |---|---|---|
