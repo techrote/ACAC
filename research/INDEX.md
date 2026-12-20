@@ -9,5 +9,6 @@
 | ACAC-004 | Running / not yet adjudicated | Do concrete surface and negative-space cues transfer across subjects? | [Launch design](trials/ACAC-004-cue-transfer.md) |
 | ACAC-005 | Baseline running; early native previews available | Which model routes and canvas geometries work best, and can reviewed context transfer authoring skill? | [Protocol](trials/ACAC-005-demon-context-transfer.md) · [Launch and controls](trials/ACAC-005-launch-record.md) · [Transfer protocol](trials/ACAC-005-transfer-dispatch.md) · [Gallery](https://techrote.github.io/acac/) |
 | ACAC-005B | Registered; transport qualification pending | Does a scathing review elicit a better revision than a neutral review of the same render? | [Paired feedback protocol](trials/ACAC-005B-harsh-retry.md) |
+| GEN–ACAC suspended city | Native prototype passed; route generalisation proposed | How can native architecture, playable joins and reusable material-plane assets work together? | [Fieldwork and roadmap](trials/GEN-suspended-city-asset-application.md) |
 
 [Machine-readable pilot totals and bundle identities](evidence/pilots-20261219.json). See [protocol](../docs/PROTOCOL.md) for the distinction between accepted, unproven, and unscored.
