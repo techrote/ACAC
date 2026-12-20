@@ -64,3 +64,7 @@ All three selected Stage 02 saves reproduced the full native material plane afte
 - **Railyard:** All 721 basin cells, the surveyed bridge region, and both relief captures were unchanged after 121 native simulation ticks. The Acrobat moved under the same normal input path but stopped at x480.3, short of the target at x631. The next revision repairs the raised western approach rather than replacing the actor or erasing the basin.
 
 The earlier no-motion reports on the two ground routes were confounded by the headless input harness. On an unchanged flat calibration, the built-in tape through the normal Workbench action path moved the Acrobat about 100 cells, versus less than one with the earlier method. Full visible player input and ergonomics are still a separate gate.
+
+## Stage 03: railyard level approach
+
+[Full-canvas draft](railyard-03-level-deck.png). The 427-cell edit extends the dry deck to the entry and exit, so the raised western ramp is now only an abutment below the walking surface. The start and marker centerline move up to y497; the basin and relief stay byte-identical before simulation. Material SHA-256 974be5a8b71c168101456b3c5acab170ea03f69398824842afb251885106179c. The unchanged Stage 02 layout with a stock 4LY Trainer also reached a nearby air-route target in a separate trial. Keep it as a fallback without replacing the intended Acrobat route until the level deck is tested.
