@@ -38,3 +38,7 @@ Both selected unpainted GEN saves also reopened in independent fresh Workbench p
 ## Stage 01 native gate
 
 All three drafted Workbench saves now pass normal named load, exact full native material parity, normal re-save with the same material digest, actor spawn at the authored location, and a settled native simulation step. The art did not change, so these checks reuse the three Stage 01 renders above. In the exact workshop draft a fresh isolated pilot test also advanced both simulation clocks, moved the ship under normal inputs, froze while paused and restored the exact spawn. A sustained-thrust route attempt reached only y=952 of the y=808 target; the workshop ascent needs a better flight lane or guided piloting. None of these checks substitutes for a visible start-to-goal playthrough.
+
+## Stage 01 motion tests: what the save gate missed
+
+The independent headless tests entered the standard pilot route and submitted ordinary movement actions. The workshop ship responded, but sustained thrust drifted into the stepped section and failed to reach its goal. Rail repeated its result at two input efforts: Acrobat jumped about 8.5 cells but did not move forward in either attempt. Cloister's Acrobat also stayed close to spawn despite advancing both simulation clocks and accepting movement actions. These outcomes do not identify a bad map floor or controller bug by themselves. The next pass starts with a separate flat calibration before changing either horizontal layout. No render changed during these tests.
