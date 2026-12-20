@@ -28,3 +28,9 @@ The in-game architectural generator produced four separately seeded 1024×1024 c
 ## Stage 01: railyard rough route
 
 [Full-canvas draft](railyard-01-truss-crossing.png). Local dry grating crosses a shallow pocket of water while respecting the rest of the station. Two route markers bookend the short crossing. Three raptor silhouettes were extracted with the native art-plan interpreter from the earlier SubQ railyard study, then set into a sealed relief below the crossing. A few source colors were deliberately translated to sturdier material IDs; the study's fully filled background was not transplanted. Material-plane clearance was checked; actor traversal and water containment during play were not yet verified.
+
+## Stage 01: cloister rough route
+
+[Full-canvas draft](cloister-01-roost-passage.png). A 300-pixel low passage links adjacent bays. The edit bridges 29 floor cells and sets a verified native gargoyle stamp near the destination. Its silhouette is intact; loose stamp materials were repacked as reinforced concrete and basalt for stability. Static clearance passed at all six waypoints. It is not yet a verified live walk. Keep upper vaults open and use restrained light accents so the gargoyle reads against the brighter arches.
+
+Both selected unpainted GEN saves also reopened in independent fresh Workbench processes through ordinary Load start and GEN Verify/Install. The installed material planes and all PNG bytes matched both original renders exactly. Unpainted foundation tests are not tests of the edited routes.
