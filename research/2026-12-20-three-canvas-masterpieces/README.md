@@ -70,3 +70,9 @@ The earlier no-motion reports on the two ground routes were confounded by the he
 [Full-canvas draft](railyard-03-level-deck.png). The 427-cell edit extends the dry deck to the entry and exit, so the raised western ramp is now only an abutment below the walking surface. The start and marker centerline move up to y497; the basin and relief stay byte-identical before simulation. Material SHA-256 974be5a8b71c168101456b3c5acab170ea03f69398824842afb251885106179c. The unchanged Stage 02 layout with a stock 4LY Trainer also reached a nearby air-route target in a separate trial. Keep it as a fallback without replacing the intended Acrobat route until the level deck is tested.
 
 The level-deck version subsequently passed ordinary named load, exact native material re-save and the live route test. Holding D after settle, the Acrobat entered the goal radius at (617.48, 503.53) at native/Rapier tick 174, then paused and restored to (450,497). This selects the intended grounded route for the next visible playtest. The level-deck render above is unchanged.
+
+### Stage 03 basin qualification
+
+An independent 121-tick run loaded the exact level-deck save. The surveyed region contained all 721 basin water cells after the run, and no water was observed outside the basin within that region. The complete surveyed region and both sampled raptor relief patches matched their pre-run material digests. This confirms that extending the deck did not strand, drain or replace the authored water in this test. The Stage 03 render above is unchanged.
+
+For controls, **Afterimage** is the display name of the Acrobat model used on both ground routes. Its D action moves right under ordinary pilot controls. The three marked destinations are visual landmarks, not scripted objectives.
