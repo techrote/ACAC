@@ -54,3 +54,13 @@ The independent headless tests entered the standard pilot route and submitted or
 Independent composition review favored the cloister's glass and eye as a single focal group rather than repeating them across every vault. The railyard's water looks like a stripe in the still, and the broken trusses and relief give it most of its visual identity. All renders are full 1024×1024 native-size canvases; these are polish checkpoints, not final playthrough results.
 
 The [intermediate workshop variant](workshop-02-open-lift.png) was rejected after a complete palette diff found 355 newly painted powder-Rust cells still present in the compressor. The latest variant has no added Rust powder anywhere; exact inherited material behavior is unchanged outside the edits.
+
+### Stage 02 runtime follow-up
+
+All three selected Stage 02 saves reproduced the full native material plane after ordinary named load, re-saved without mismatch, spawned their intended actor, and took a healthy native step. This reused the same renders above. The isolated launcher also prepared a fresh, checksum-verified profile for each map; visible launching has not yet been tested.
+
+- **Workshop:** Vector Rush reached the shaft's marked goal box under continuous ordinary upward input, at (846, 818.20) on actor tick 120. Starting pose restored exactly. This proves ascent into the box, not a stop or dock at the console.
+- **Cloister:** The normal controller's input tape brought the Acrobat from (417, 557) to (678.72, 566.52), entering the marked goal radius by actor tick 251. Pause and restore worked. The art and walk route stayed unchanged.
+- **Railyard:** All 721 basin cells, the surveyed bridge region, and both relief captures were unchanged after 121 native simulation ticks. The Acrobat moved under the same normal input path but stopped at x480.3, short of the target at x631. The next revision repairs the raised western approach rather than replacing the actor or erasing the basin.
+
+The earlier no-motion reports on the two ground routes were confounded by the headless input harness. On an unchanged flat calibration, the built-in tape through the normal Workbench action path moved the Acrobat about 100 cells, versus less than one with the earlier method. Full visible player input and ergonomics are still a separate gate.
