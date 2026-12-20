@@ -5,8 +5,8 @@ Work in progress. Art evidence is not proof of playable delivery; the actual sav
 | Scene | Foundation | Current evidence |
 | --- | --- | --- |
 | Gremlin Lift Workshop | Exact material-plane copy of Astra turn 44 (1024×1024) | [Unmodified baseline](workshop-00-astra-baseline.png). Composition review: preserve the lower-right gremlin, conveyor, and right-wall valve; prototype a narrow maintenance ascent through the empty bay between them. No motion test yet. |
-| Flooded Raptor Railyard | Original native GEN layout | Candidate generation underway. |
-| Gargoyle Cloister | Different original native GEN layout | Candidate generation underway. |
+| Flooded Raptor Railyard | Original native GEN layout | Native layout selected; see below. |
+| Gargoyle Cloister | Different original native GEN layout | Native layout selected; see below. |
 
 ## Stage 00: workshop input custody
 
@@ -17,3 +17,14 @@ On 20 December 2026, the aligned original plane and canvas-only PNG were copied 
 [Full-canvas draft](workshop-01-maintenance-ascent.png), SHA-256 347b278f28a3d534043e3e0599765490012ae8ca7ba403916874d43461e4a1ae. An isolated native material edit changes 2,191 cells: an entry pad, aligned openings through four floor bands, staggered maintenance treads, and start/goal markers. The original gremlin, conveyor, and valve pixel regions remain unchanged. The art is deliberately spare here so geometry and readability can be checked before decoration.
 
 Native proof now recorded for the **unmodified baseline**: the ordinary Workbench named load and re-save reproduced all 1,048,576 material cells (64 capture tiles; converted 16-bit plane SHA-256 6481addaf52c3d3bbbbdbf533f5944dabdc1cf3487185ecad03002a299ffe48a), then a native step settled with no backend refusal. This is not yet actor traversal proof for the rough route. Check treads under normal controls before committing to an acrobat or a flight route.
+
+## Stage 00: two original native GEN layouts
+
+The in-game architectural generator produced four separately seeded 1024×1024 candidates from advanced GEN Zone Types. Each generated packet passed the built-in attestation; native capture after installation matched every packet cell. These are independent sources, not Astra copies.
+
+- Railyard: [Megatruss Station](railyard-00-megatruss-station.png), preset index 85 (zero-based), seed 202612201, material SHA-256 8f5b24e372e626f5563f9d251f507612521fc277c0536f6c6f3c451777660260. The long rusty spans and open service bay read as rail infrastructure. Interlaced Viaduct was generated as an alternate.
+- Cloister: [Cathedral Megaframe](cloister-00-cathedral-megaframe.png), preset index 86, seed 202612203, material SHA-256 cb5d272b14fe3514d752d78bf49d4323766e8a0bd828ab9c1e4a8c5b41c148d8. Tall cream and brass vaults make a distinct silhouette and give a protected place to stage a small gargoyle. Rosework Gatehouse was generated as an alternate.
+
+## Stage 01: railyard rough route
+
+[Full-canvas draft](railyard-01-truss-crossing.png). Local dry grating crosses a shallow pocket of water while respecting the rest of the station. Two route markers bookend the short crossing. Three raptor silhouettes were extracted with the native art-plan interpreter from the earlier SubQ railyard study, then set into a sealed relief below the crossing. A few source colors were deliberately translated to sturdier material IDs; the study's fully filled background was not transplanted. Material-plane clearance was checked; actor traversal and water containment during play were not yet verified.
