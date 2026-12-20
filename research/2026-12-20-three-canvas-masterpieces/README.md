@@ -100,3 +100,5 @@ The first release proved the canvases loaded and could be traversed, but asked l
 | [Gargoyle Cloister](cloister-06-route.png) | The rose window and redraw of the shrine guardian establish the focal point. The [stage 05 blockout](cloister-05-guardian-blockout.png) mistakenly put a sign in the movement path; [stage 06](cloister-06-spillway-and-shrine.png) makes the arrows floor inlays. | Plain walking stalled at the spillway. Two timed jumps and ordinary movement reached the shrine at tick 259, and Restore returned the exact start. The optional upper ledge was not qualified. |
 
 All three launchers were tested on the pinned Windows evaluator: native named-load, pilot selection and initial framing, with a separate captured NVIDIA compatibility render of each route. The full traversal tests were automated in the actual native simulator, not human playthroughs. The marked finishes are not scripted victory screens. Public material here is limited to authored renders and this process record; playable saves are delivered privately.
+
+[Reforged Expedition: expanded routes and the three tunnel-cut-free GEN bases](expedition/README.md).
