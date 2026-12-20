@@ -42,3 +42,13 @@ All three drafted Workbench saves now pass normal named load, exact full native 
 ## Stage 01 motion tests: what the save gate missed
 
 The independent headless tests entered the standard pilot route and submitted ordinary movement actions. The workshop ship responded, but sustained thrust drifted into the stepped section and failed to reach its goal. Rail repeated its result at two input efforts: Acrobat jumped about 8.5 cells but did not move forward in either attempt. Cloister's Acrobat also stayed close to spawn despite advancing both simulation clocks and accepting movement actions. These outcomes do not identify a bad map floor or controller bug by themselves. The next pass starts with a separate flat calibration before changing either horizontal layout. No render changed during these tests.
+
+## Stage 02: taller lift, clearer signals, quieter cloister
+
+| Scene | Render | What changed |
+| --- | --- | --- |
+| Gremlin Lift Workshop | [Stable open lift](workshop-02-open-lift.png) | The stepped treads became an 82-pixel-wide flight shaft. Paired guide rails and a side console explain the space without blocking it. A first draft painted new accents in the powder Rust; it was superseded by stable Rusted Steel. The original gremlin, conveyor and valve rectangles are unchanged. Material SHA-256 97d9f67184dde740f07fcad76c67d08d8c0c10cbdc2088194bfb9c26e8090ce3. |
+| Flooded Raptor Railyard | [Signal cabinets](railyard-02-signal-cabinets.png) | Amber parcel-side and cyan exit cabinets, darker framed relief and stable steel in place of 25 loose Stone pixels. All 721 original basin water cells and the guarded overhead area are unchanged. This verifies authored geometry, not water retention after running. Material SHA-256 dff192f63adc7c84f94241c62fc2f2162fd966717370d6558b30208d12bef2f0. |
+| Gargoyle Cloister | [Verdigris roost](cloister-02-verdigris-roost.png) | Three leaded insets, dark mortar, path stitching and a single bright eye on the guardian. All 2,362 changed cells were already solid. The occupancy and hard-material masks remained unchanged, so the finish does not narrow the route. Material SHA-256 54dc45ad54f37b434a0f0a09e7fa3f675bbb9990928233cde14768d361182ec1. |
+
+Independent composition review favored the cloister's glass and eye as a single focal group rather than repeating them across every vault. The railyard's water looks like a stripe in the still, and the broken trusses and relief give it most of its visual identity. All renders are full 1024×1024 native-size canvases; these are polish checkpoints, not final playthrough results.
