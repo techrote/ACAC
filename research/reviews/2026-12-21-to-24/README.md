@@ -36,3 +36,5 @@ No raw model replies, provider identifiers, prompts, private profile paths, scre
 - [Astra Placement A/B: 94 Workbench reviews and source planes](placement-ab-astra/README.md).
 
 - [ACAC059 Astra: 83 previously unrated Workbench candidates](acac059-astra-candidate-completion/README.md).
+
+- [ACAC052 Astra: 71 previously unrated Workbench candidates](acac052-astra-candidate-completion/README.md).
