@@ -1,0 +1,579 @@
+{
+  "source": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "OpenGL Compatibility, GTX 1650 SUPER, isolated desktop",
+  "ticks": [
+    0,
+    16,
+    64,
+    180
+  ],
+  "checked_frames": 32,
+  "exact_whole_plane_reset": true,
+  "headless_graphical_material_crop_parity": true,
+  "observations": [
+    "At tick 64 both Copper and Chemical Glass show acid pouring through the original gate; sparse copper-colored and dark glass-colored remnants are visible.",
+    "At tick 64 Wall still retains the acid above an intact barrier. The bare dry trials isolate loss from ordinary gravity.",
+    "These are sampled occupied cells in the native Workbench, not actual chemistry, resource mass, resistance at other exposures, or behavior in an ObjectShard body."
+  ],
+  "captures": [
+    {
+      "name": "ChemicalGlassAcid-t00.png",
+      "sha256": "440b74a07cd22d4d4b5b92889ce1284b56eab4aa6127fffcfe1de28959310b00"
+    },
+    {
+      "name": "ChemicalGlassAcid-t16.png",
+      "sha256": "f59c26058ce050e6e725396b4125f60d79eb9a8b12db65d0b599f88e8310fcaa"
+    },
+    {
+      "name": "ChemicalGlassAcid-t180.png",
+      "sha256": "011da294360f3499cff0e5fd6f7840a951e3e29b72846658be24848dfb8300ab"
+    },
+    {
+      "name": "ChemicalGlassAcid-t64.png",
+      "sha256": "e3c3576f9b6d9c81557771468db613202a37d36f34eee21b24d8be359c0d1644"
+    },
+    {
+      "name": "ChemicalGlassDry-t00.png",
+      "sha256": "16a2bc98ee3f047d2dfe3f4e1a807eb9c0b64917505152d58ae40e953513d319"
+    },
+    {
+      "name": "ChemicalGlassDry-t16.png",
+      "sha256": "c064110637e0e1d11106c3a898eb913e7490b8ae2a25a7e9e1af24b5a6665d52"
+    },
+    {
+      "name": "ChemicalGlassDry-t180.png",
+      "sha256": "19494f0498e6955559fb94a6c089e4139d1f5f94deaf9cbc04fc612ef6195a24"
+    },
+    {
+      "name": "ChemicalGlassDry-t64.png",
+      "sha256": "cb06cd36cca55ab0ce15b5bbe74f7e59e575d1b867f5a58836ea493ee17608f7"
+    },
+    {
+      "name": "CopperAcid-t00.png",
+      "sha256": "3b57585f47cf3f85197f05ec743875b25e9c97647b96cce2d42484f86982085d"
+    },
+    {
+      "name": "CopperAcid-t16.png",
+      "sha256": "55d44734a739d9ce7401233a1099b014cbfe0865c5b0600851b42c51c3a0acbc"
+    },
+    {
+      "name": "CopperAcid-t180.png",
+      "sha256": "81516ddb3ab058c7ec93a013e11d5ecf43dd1919ad4d0d44a91ab3240fb205cb"
+    },
+    {
+      "name": "CopperAcid-t64.png",
+      "sha256": "f01a84346e64d19029165064d4715adfcba1303555a763fc843949048e62f248"
+    },
+    {
+      "name": "CopperDry-t00.png",
+      "sha256": "43571d0c6f517dde50d3dba13befdc25da9a730d2f7dc919dbc95fc5a7b44045"
+    },
+    {
+      "name": "CopperDry-t16.png",
+      "sha256": "ea6603d256cddb526c5bf9efd9b546b38dd8a6c3cc3e59d13b53dad02b8c9084"
+    },
+    {
+      "name": "CopperDry-t180.png",
+      "sha256": "9122b146f5600eda83795967c86fe6206f8aba563128cae9758a39abb6d568f1"
+    },
+    {
+      "name": "CopperDry-t64.png",
+      "sha256": "77b1aa470d86d52afb55f3eccb22063a65374c7d28b315bc22296135de0e4380"
+    },
+    {
+      "name": "MetalControlAcid-t00.png",
+      "sha256": "2633b28e25b769a4c5d2a87e31a29b9edf340544817131241eb6b81c166890ef"
+    },
+    {
+      "name": "MetalControlAcid-t16.png",
+      "sha256": "c53a6edfa94d48e92d98223386495fd47353bea9d7aa02f6af260a005cc8b3ea"
+    },
+    {
+      "name": "MetalControlAcid-t180.png",
+      "sha256": "76f413024bb5c01a4d280f8761851b5331d0f21ab967461da623cac8cd266851"
+    },
+    {
+      "name": "MetalControlAcid-t64.png",
+      "sha256": "07fe6ba8667e258fa6c95968238ab20d44c8e7e50b9df7fc70594698f10205c1"
+    },
+    {
+      "name": "MetalControlDry-t00.png",
+      "sha256": "08cde1a6aa3ea695af52e73aade1da7c4b890128726278017b038c21ba555d69"
+    },
+    {
+      "name": "MetalControlDry-t16.png",
+      "sha256": "2adb6c0dbd9e17611088401009d21dc269d3cb4bbc60bc415f3410802e4f19d2"
+    },
+    {
+      "name": "MetalControlDry-t180.png",
+      "sha256": "4f7f7ddb161d7e4e0bc66b056bf0245d8668b5804934745870cec5647f9d5700"
+    },
+    {
+      "name": "MetalControlDry-t64.png",
+      "sha256": "b901d9006dcbd6c5831bb6388218bb2fd60d2a454b862a0c0829ad68151c4671"
+    },
+    {
+      "name": "WallControlAcid-t00.png",
+      "sha256": "0bde390154c10ac505969603354d8b72edf194a150b9c6f58dc2889832636bb5"
+    },
+    {
+      "name": "WallControlAcid-t16.png",
+      "sha256": "7ec6d15ff0009f1ed41f508f3f95367eec80c8ddea483b4589a0aacb73542025"
+    },
+    {
+      "name": "WallControlAcid-t180.png",
+      "sha256": "04a26e3a2c1bff54f6bbda42a238649f526e3519d9fb8d1adeafea79a5bd5607"
+    },
+    {
+      "name": "WallControlAcid-t64.png",
+      "sha256": "10ef09ef4c75b835b6b00deb1aefff09ce1b3eb3972c2d9aeb21f7fb1dd88278"
+    },
+    {
+      "name": "WallControlDry-t00.png",
+      "sha256": "64bd956fe5175013bdf343659b7ff89ca6e57cee21c153a505e4a4e4108ec250"
+    },
+    {
+      "name": "WallControlDry-t16.png",
+      "sha256": "90365ae8af3ae38369973ebfd957e8a6a73fa91d8b2450452b2dcdef8ee055ea"
+    },
+    {
+      "name": "WallControlDry-t180.png",
+      "sha256": "0f8293429340645f4d124312322b18a6eb89f68777f3eb8f91e7631bd4836551"
+    },
+    {
+      "name": "WallControlDry-t64.png",
+      "sha256": "f0c7ccd1efaacf592463d8a335723afb53fd442eba8c04c35e73382480fa899a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "CopperDry",
+      "input_sha256": "9d69439ccbc6d1adf99b2cba1c9b6d620922af528224e36b65c137506f04561f",
+      "initial_full_material_sha256": "8266ab9535a3ab6d81666763fa6897708639a2552f9a0c05354b766ce0161d4e",
+      "reset_full_material_sha256": "8266ab9535a3ab6d81666763fa6897708639a2552f9a0c05354b766ce0161d4e",
+      "reads": [
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "632d8a052d930dc8cc6ce98f291e3fe6433e7b9cd70f47a7a5afa6dabcc199c7",
+          "hist": {
+            "53": 144
+          },
+          "tick": 0
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "632d8a052d930dc8cc6ce98f291e3fe6433e7b9cd70f47a7a5afa6dabcc199c7",
+          "hist": {
+            "53": 144
+          },
+          "tick": 16
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "632d8a052d930dc8cc6ce98f291e3fe6433e7b9cd70f47a7a5afa6dabcc199c7",
+          "hist": {
+            "53": 144
+          },
+          "tick": 64
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "632d8a052d930dc8cc6ce98f291e3fe6433e7b9cd70f47a7a5afa6dabcc199c7",
+          "hist": {
+            "53": 144
+          },
+          "tick": 180
+        }
+      ],
+      "reset": {
+        "acid_at_or_below_y71": 0,
+        "count": 144,
+        "crop_sha256": "632d8a052d930dc8cc6ce98f291e3fe6433e7b9cd70f47a7a5afa6dabcc199c7",
+        "hist": {
+          "53": 144
+        },
+        "tick": 0
+      }
+    },
+    {
+      "label": "CopperAcid",
+      "input_sha256": "61a75c13580873fe340b7e1d5d42a895343558ea5610fd077b248f2379a7d58c",
+      "initial_full_material_sha256": "d1a9c155a431890fedd5c886462488f7291c96d5bef999cac721793b93dc5ba5",
+      "reset_full_material_sha256": "d1a9c155a431890fedd5c886462488f7291c96d5bef999cac721793b93dc5ba5",
+      "reads": [
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "3eaa36bd6437b9b5f81fb863e1c0a829310f49af538507615a14afcadfe6afc2",
+          "hist": {
+            "12": 800,
+            "53": 144
+          },
+          "tick": 0
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 78,
+          "crop_sha256": "f57223a44d1077e9a69814582fe0697d6adb0e3fa45a868198e3d14597f4d931",
+          "hist": {
+            "12": 800,
+            "53": 78
+          },
+          "tick": 16
+        },
+        {
+          "acid_at_or_below_y71": 446,
+          "count": 7,
+          "crop_sha256": "bb180bedf7dea086104e35eb239030717d22a8b2cef3c09c4f6748d97115335e",
+          "hist": {
+            "12": 800,
+            "53": 7
+          },
+          "tick": 64
+        },
+        {
+          "acid_at_or_below_y71": 617,
+          "count": 7,
+          "crop_sha256": "e13453a8761a6d625886a934036f9365df7a9ea0ac7966b043242ab9bd4f68ee",
+          "hist": {
+            "12": 800,
+            "53": 7
+          },
+          "tick": 180
+        }
+      ],
+      "reset": {
+        "acid_at_or_below_y71": 0,
+        "count": 144,
+        "crop_sha256": "3eaa36bd6437b9b5f81fb863e1c0a829310f49af538507615a14afcadfe6afc2",
+        "hist": {
+          "12": 800,
+          "53": 144
+        },
+        "tick": 0
+      }
+    },
+    {
+      "label": "ChemicalGlassDry",
+      "input_sha256": "c2ec9f0cf5c928cd0e6ac7b4b6d1ef86a5d7ae5c6944a41be28b34a0384b0dd8",
+      "initial_full_material_sha256": "3e6bf026262775b6052da25e3d1a9ff5116a090015ab54e42edbb84a15f66025",
+      "reset_full_material_sha256": "3e6bf026262775b6052da25e3d1a9ff5116a090015ab54e42edbb84a15f66025",
+      "reads": [
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "84ea1bfb0afab9f742c600b015f6cbd72277aed57de18b5f158234534c37d2ee",
+          "hist": {
+            "71": 144
+          },
+          "tick": 0
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "84ea1bfb0afab9f742c600b015f6cbd72277aed57de18b5f158234534c37d2ee",
+          "hist": {
+            "71": 144
+          },
+          "tick": 16
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "84ea1bfb0afab9f742c600b015f6cbd72277aed57de18b5f158234534c37d2ee",
+          "hist": {
+            "71": 144
+          },
+          "tick": 64
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "84ea1bfb0afab9f742c600b015f6cbd72277aed57de18b5f158234534c37d2ee",
+          "hist": {
+            "71": 144
+          },
+          "tick": 180
+        }
+      ],
+      "reset": {
+        "acid_at_or_below_y71": 0,
+        "count": 144,
+        "crop_sha256": "84ea1bfb0afab9f742c600b015f6cbd72277aed57de18b5f158234534c37d2ee",
+        "hist": {
+          "71": 144
+        },
+        "tick": 0
+      }
+    },
+    {
+      "label": "ChemicalGlassAcid",
+      "input_sha256": "ef37cee89294a9efcf0cc0e902760a6418b2fc368b55069188af8a7d57fa1d73",
+      "initial_full_material_sha256": "bb52f5c437775c0e8225e0aab402461f35ede04df1a009aa688025fe589f9b03",
+      "reset_full_material_sha256": "bb52f5c437775c0e8225e0aab402461f35ede04df1a009aa688025fe589f9b03",
+      "reads": [
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "62ee36d7d40509c98fa69063d63cab87900236ddd71b6f1db37a0333a06b70d2",
+          "hist": {
+            "12": 800,
+            "71": 144
+          },
+          "tick": 0
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 78,
+          "crop_sha256": "fcfd79e0f827483ae2de2e65a183c3ea5b9c1ef365a7ec5d387169dc58dbf83e",
+          "hist": {
+            "12": 800,
+            "71": 78
+          },
+          "tick": 16
+        },
+        {
+          "acid_at_or_below_y71": 446,
+          "count": 7,
+          "crop_sha256": "adac798dd30c72d5fccb70661aec4c336fe96c7f0d076376c4f0160e4a90d16e",
+          "hist": {
+            "12": 800,
+            "71": 7
+          },
+          "tick": 64
+        },
+        {
+          "acid_at_or_below_y71": 617,
+          "count": 7,
+          "crop_sha256": "f7a4fd58dba249d5cf7273bedd9db52a9774f599e952890ba39cb0f47e17ad29",
+          "hist": {
+            "12": 800,
+            "71": 7
+          },
+          "tick": 180
+        }
+      ],
+      "reset": {
+        "acid_at_or_below_y71": 0,
+        "count": 144,
+        "crop_sha256": "62ee36d7d40509c98fa69063d63cab87900236ddd71b6f1db37a0333a06b70d2",
+        "hist": {
+          "12": 800,
+          "71": 144
+        },
+        "tick": 0
+      }
+    },
+    {
+      "label": "MetalControlDry",
+      "input_sha256": "9247c8f120fc5ef3ef4996b30e1547e054e50d710c98fa16ded8ce684b669374",
+      "initial_full_material_sha256": "7f08fc28a361b6e64a18d569596727ba38aea291a5f747ac3daa5244234d1db4",
+      "reset_full_material_sha256": "7f08fc28a361b6e64a18d569596727ba38aea291a5f747ac3daa5244234d1db4",
+      "reads": [
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "7ffaf2a687777a3b74e0e2069374c130d755e2f2f1e95a5d102eec84c0a6c167",
+          "hist": {
+            "28": 144
+          },
+          "tick": 0
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "7ffaf2a687777a3b74e0e2069374c130d755e2f2f1e95a5d102eec84c0a6c167",
+          "hist": {
+            "28": 144
+          },
+          "tick": 16
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "7ffaf2a687777a3b74e0e2069374c130d755e2f2f1e95a5d102eec84c0a6c167",
+          "hist": {
+            "28": 144
+          },
+          "tick": 64
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "7ffaf2a687777a3b74e0e2069374c130d755e2f2f1e95a5d102eec84c0a6c167",
+          "hist": {
+            "28": 144
+          },
+          "tick": 180
+        }
+      ],
+      "reset": {
+        "acid_at_or_below_y71": 0,
+        "count": 144,
+        "crop_sha256": "7ffaf2a687777a3b74e0e2069374c130d755e2f2f1e95a5d102eec84c0a6c167",
+        "hist": {
+          "28": 144
+        },
+        "tick": 0
+      }
+    },
+    {
+      "label": "MetalControlAcid",
+      "input_sha256": "00848387175aa2037c2f67be2fb53a8b4e3b39fec9a42d4039c2fe57c089a744",
+      "initial_full_material_sha256": "be4567b139b2c0c6b77fcc2714bae1577aeea49a34d33ea0bb73ee326cc4b937",
+      "reset_full_material_sha256": "be4567b139b2c0c6b77fcc2714bae1577aeea49a34d33ea0bb73ee326cc4b937",
+      "reads": [
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "5190a2da7887e043f1ed24969529c299d24b49d9759de5e568739fb3a5fe1daa",
+          "hist": {
+            "12": 800,
+            "28": 144
+          },
+          "tick": 0
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 70,
+          "crop_sha256": "7ef90fd4bfd1d6178934b95ad842bed702b17f7bb90a4cd61dc84e78a8fc3a4f",
+          "hist": {
+            "12": 765,
+            "28": 70,
+            "29": 14
+          },
+          "tick": 16
+        },
+        {
+          "acid_at_or_below_y71": 363,
+          "count": 0,
+          "crop_sha256": "e05eb975835089e8a135094dbfb5511cfa58803154415675554151bb414ccf0c",
+          "hist": {
+            "12": 719,
+            "29": 28
+          },
+          "tick": 64
+        },
+        {
+          "acid_at_or_below_y71": 538,
+          "count": 0,
+          "crop_sha256": "3a490b63323b157d3bb03346ca891125043ae02909937d57d0e3ec8c4545ec19",
+          "hist": {
+            "12": 719
+          },
+          "tick": 180
+        }
+      ],
+      "reset": {
+        "acid_at_or_below_y71": 0,
+        "count": 144,
+        "crop_sha256": "5190a2da7887e043f1ed24969529c299d24b49d9759de5e568739fb3a5fe1daa",
+        "hist": {
+          "12": 800,
+          "28": 144
+        },
+        "tick": 0
+      }
+    },
+    {
+      "label": "WallControlDry",
+      "input_sha256": "038993ba380648cad305d40e6d10ebd7a127e22a9c88690d58ddc30a122807b7",
+      "initial_full_material_sha256": "6a87a855a82f82129346e0e21f6949d159a3b33d527142dc1136ff48f8f2ada1",
+      "reset_full_material_sha256": "6a87a855a82f82129346e0e21f6949d159a3b33d527142dc1136ff48f8f2ada1",
+      "reads": [
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "63198a8cb69784dc3fa5be70b51a9ee52489114505d9c6fb948ac02f8fbe2015",
+          "hist": {},
+          "tick": 0
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "63198a8cb69784dc3fa5be70b51a9ee52489114505d9c6fb948ac02f8fbe2015",
+          "hist": {},
+          "tick": 16
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "63198a8cb69784dc3fa5be70b51a9ee52489114505d9c6fb948ac02f8fbe2015",
+          "hist": {},
+          "tick": 64
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "63198a8cb69784dc3fa5be70b51a9ee52489114505d9c6fb948ac02f8fbe2015",
+          "hist": {},
+          "tick": 180
+        }
+      ],
+      "reset": {
+        "acid_at_or_below_y71": 0,
+        "count": 144,
+        "crop_sha256": "63198a8cb69784dc3fa5be70b51a9ee52489114505d9c6fb948ac02f8fbe2015",
+        "hist": {},
+        "tick": 0
+      }
+    },
+    {
+      "label": "WallControlAcid",
+      "input_sha256": "695dd42e654ca9ebb244897ce2a98dc4ab33a80b2294b33e12dcc7aacf994d0d",
+      "initial_full_material_sha256": "4f1878cbd51c1cb48e900c80f554253b99d33375659e201e58d9e660a32e2364",
+      "reset_full_material_sha256": "4f1878cbd51c1cb48e900c80f554253b99d33375659e201e58d9e660a32e2364",
+      "reads": [
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "8c4798186ba29be244bd9623550e1f5d12697c36c17d2ea4667a35349c139362",
+          "hist": {
+            "12": 800
+          },
+          "tick": 0
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "af7d63f053c56d5d74107f47c5d9c9fb05180f8220059a30942e1b1c6d7281c0",
+          "hist": {
+            "12": 800
+          },
+          "tick": 16
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "5e498676d3d705c4c30e593913ed743a3b077c4cca16a3b64359ced568abad72",
+          "hist": {
+            "12": 800
+          },
+          "tick": 64
+        },
+        {
+          "acid_at_or_below_y71": 0,
+          "count": 144,
+          "crop_sha256": "f3486dfdb3a72ed88e9ceae788c613efabf87f31da437a3000dc32717b7d1761",
+          "hist": {
+            "12": 800
+          },
+          "tick": 180
+        }
+      ],
+      "reset": {
+        "acid_at_or_below_y71": 0,
+        "count": 144,
+        "crop_sha256": "8c4798186ba29be244bd9623550e1f5d12697c36c17d2ea4667a35349c139362",
+        "hist": {
+          "12": 800
+        },
+        "tick": 0
+      }
+    }
+  ]
+}
