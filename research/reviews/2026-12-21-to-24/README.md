@@ -34,3 +34,5 @@ Earlier reviews already published in the website repo are reference inputs, not 
 No raw model replies, provider identifiers, prompts, private profile paths, screenshots, or account data are required to reuse this pack. Quality holds remain preserved as source evidence and are not automatically selected for gallery display.
 
 - [Astra Placement A/B: 94 Workbench reviews and source planes](placement-ab-astra/README.md).
+
+- [ACAC059 Astra: 83 previously unrated Workbench candidates](acac059-astra-candidate-completion/README.md).
