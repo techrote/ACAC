@@ -32,3 +32,5 @@ Earlier reviews already published in the website repo are reference inputs, not 
 - **Keep provenance through export.** The shipping Canvas publisher historically used source IDs to form titles and omitted the link field. The tested [lineage helper](tools/canvas_lineage.py) joins stable gallery IDs against exact publisher image digest, model and dimensions, emits only safe provenance keys, and refuses conflicting links. Future assets should carry a stable source artifact reference. Add a batch/job identity only when a receipt proves it. For derived work retain/checkpoint contributor lineage instead of inventing a single source job. The website itself has not been changed by this archive.
 
 No raw model replies, provider identifiers, prompts, private profile paths, screenshots, or account data are required to reuse this pack. Quality holds remain preserved as source evidence and are not automatically selected for gallery display.
+
+- [Astra Placement A/B: 94 Workbench reviews and source planes](placement-ab-astra/README.md).
