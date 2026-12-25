@@ -1,9 +1,19 @@
+"""Rebuild the Suture marker housings from pinned Wide City layers."""
 from pathlib import Path
 import hashlib,json,sys
 p=Path(sys.argv[1]);old=Path(sys.argv[2])
+PIN = {
+ 'wide-play.json':'709b3264e3dca1ee00ca694f9629258577c3cf66d00f72895567cf84498b59f6',
+ 'wide-room-band.json':'6bbb3ed1ec060bbd6909d9bef9b2677ca0e4bda340f6c1b1aa2ba952f7b5f8ea',
+ 'wide-east-rear.json':'62d306d21a6297fe50438a53e58f816d50eed0fa26ee2f772b3f4279eab25f7a',
+}
+for name, expected in PIN.items():
+ if hashlib.sha256((old/name).read_bytes()).hexdigest()!=expected:
+  raise ValueError('Refusing different source layer: '+name)
 read=lambda f:json.loads((old/f).read_text('utf-8-sig'))
 raw=(old/'wide-play.u16').read_bytes(); digest=hashlib.sha256(raw).hexdigest()
-assert digest=='9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a'
+if digest!='9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a': raise ValueError('Refusing different Play plane')
+assert len(raw)==8192*512*2
 cells=memoryview(raw).cast('H')
 band=read('wide-room-band.json'); rear=read('wide-east-rear.json')
 layers={x['id']:x for x in band['planes']}
@@ -31,7 +41,9 @@ assert len(rows)>=100
 assert all(any((cx+5,y) in rows and (cx+4,y) in occupied for y in range(floor[cx]-23,floor[cx]-17)) for cx in [5138,5176,5214,5252])
 for (x,y),m in sorted(rows.items()):
  layers['background']['rectangles'].append([x-4608,y,1,1,m])
+p.mkdir(parents=True,exist_ok=False)
 (p/'wide-room-band-candidate.json').write_text(json.dumps(band,separators=(',',':'))+'\n')
 (p/'wide-east-rear-candidate.json').write_text(json.dumps(rear,separators=(',',':'))+'\n')
 (p/'threshold-edit.json').write_text(json.dumps(dict(play_sha=digest,changes=len(rows),bounds=[min(x for x,y in rows),min(y for x,y in rows),max(x for x,y in rows),max(y for x,y in rows)],floor_samples={x:floor[x] for x in [5102,5140,5180,5220,5260,5280]},rear_only=True,exact_added=[[x,y,m] for (x,y),m in sorted(rows.items())]),indent=2))
 print('Grade',floor[5102],floor[5280],'background guidance cells',len(rows))
+
