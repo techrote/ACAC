@@ -1,0 +1,358 @@
+{
+  "source": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 OpenGL Compatibility / GTX 1650 SUPER",
+  "extent": [
+    512,
+    512
+  ],
+  "pocket": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "cases": [
+    {
+      "label": "BrambleShrubEarth",
+      "counts": [
+        4,
+        222,
+        869,
+        1894
+      ],
+      "initial_full_material_sha256": "2a4cc4bf95a9c748f4dcc9e64052178dc08868a4e88ce5defb7f72bdf545cb90",
+      "reset_full_material_sha256": "2a4cc4bf95a9c748f4dcc9e64052178dc08868a4e88ce5defb7f72bdf545cb90",
+      "crop_hashes": [
+        "5a7820648aad98080674ac5595c45928f3bd7e9ba2db2fdd22dbff3709690329",
+        "9097fc0be3b407c8cf64284146526bad7758de6f47315cd4245ef0723def5118",
+        "dbbb8c878fbe6ab6c00d76e2cd4d519119481ae05ed55a12fc69afd99a8f1074",
+        "4a1cb79006af8d536c255af63c4888ca4c4a62fb2b4c6629ad9c940c74779283"
+      ],
+      "mask_hashes": [
+        "5b67aa805eb77779a9432fee7c926f47629d3915b0fa3756788725e2a7a3f149",
+        "f3d5bfffbbc2f52c21e1acfec74fee6f887f5b8c18a12d3a9bd8146ee34e4639",
+        "378ed337890b75e1006ac0e15a4310c5f3099c783be0df1b43396103110c7ad1",
+        "b3320f574cd388d6842263fa59a3abd04e28b1437e4922a7dac982736568d38c"
+      ],
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "4080f376e6b001dd7a6938e5278ce91a2113faf25f8e885b98e6bf94f2ae89fe"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "6473f5679ac5c40a72dccba8a90aef94646e9d9111360835776acdfcabdbd9c4"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "9a419d74552c365d2980727aef624e64d9bed2e1e27e44ee4c48b6baae01ce56"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "107e2adf416e9af2d90bf8faf959dd0d12553e8bfa95c934a8f0356ae843514a"
+        }
+      ]
+    },
+    {
+      "label": "BrambleShrubWall",
+      "counts": [
+        4,
+        119,
+        443,
+        585
+      ],
+      "initial_full_material_sha256": "005038d1439da65da8ebae818cb173775aa25fb45e5e3c5b6878a5ed3629f64d",
+      "reset_full_material_sha256": "005038d1439da65da8ebae818cb173775aa25fb45e5e3c5b6878a5ed3629f64d",
+      "crop_hashes": [
+        "e59533eb45f17c0a4ae7e9f56dd4022319050414f2b70b3c9ca501360d8bde7e",
+        "aeae66110839e9b5599c66030482fcb5d3f559cb8644072f02c79c12fa2e8fc5",
+        "044732face81a70f438356711e4e1f32cbd9171db5dfbed2274400aeb59b15cf",
+        "4ff16805fed71cfd5d6c5808199ec3ea7811813d0f6378171f979c38beaa0546"
+      ],
+      "mask_hashes": [
+        "5b67aa805eb77779a9432fee7c926f47629d3915b0fa3756788725e2a7a3f149",
+        "09bdb74d15927a05547dda4f5ef004925460a364b34fc91a7c7d011e08282bab",
+        "99e57a8c61cfb6349ea25f7baa905b3ed1a61b1a088e529dc8724bf60bb2be52",
+        "d3afd0026fe3d83a68cc7decdc40bbe99d3d96dcf88b47d85d4e8d100fc410b8"
+      ],
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "832f09d87d37773418bd7176a7273890c684becf22f303674e27d61161abfd59"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "5e06a5f95aacccc5534954e8684c11acf971bbdd30b60673973e7db598d70dcf"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "3a4c62b6e751f719b5724a332b56abe8e7c921b28d5b36d02bd94f2b8f56f429"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "5b1c8e265511d850ab2bdc3b78c0f6e2a621ae2eabecd9d6825839425bbc85f5"
+        }
+      ]
+    },
+    {
+      "label": "CarpetMossEarth",
+      "counts": [
+        4,
+        228,
+        534,
+        552
+      ],
+      "initial_full_material_sha256": "fb9fd89826fc68fa1015006d174d7734a47eb99bdbc44b9e5c789f9bdbc60377",
+      "reset_full_material_sha256": "fb9fd89826fc68fa1015006d174d7734a47eb99bdbc44b9e5c789f9bdbc60377",
+      "crop_hashes": [
+        "790f4a9606b2516075509427e6809b82e531b332dd1fac79aa26d9c83979ec40",
+        "44aa2259bad2987a7437771efbc365e0ebdfbea5e199120f87e76d44847d2551",
+        "5099f1009ab81a12265bbc91b3bdc55a4440cce2f34e59d4b291a3a163bd7f16",
+        "c1b969a98d40d4c257f09ae32af81f3413a47336515e89cc2b04d04c2431ed91"
+      ],
+      "mask_hashes": [
+        "5b67aa805eb77779a9432fee7c926f47629d3915b0fa3756788725e2a7a3f149",
+        "dc8a5c6aefbae0b0a151da629e8481b79a336e1cd1bc04c748f1448b7d58b9fc",
+        "76fb5f6535e3eeb47f9f1c753326ac944e70ca7b1c665121b7505c6ea04cdb95",
+        "051098dbd11dcd1382c34bf3aedbc0f8e647ab7e891aca6e8232c5a1f9c02f49"
+      ],
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "e1268df34dff5faf700256083192cd83f51124d1f8ed8496d5efb044e47f768e"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "194de7a76bc1176fcf50a46da18ea632a4da04399a0de2be71b6a22df66d0def"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "e9e6209ca4860ff4e2e7fe2bc4cd30a49c6c0f2bafc057aa141b49d2d4f171e2"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "700aa992a5c9d6f32118163e56ffc115b627781c38c7810ca210a017b6575842"
+        }
+      ]
+    },
+    {
+      "label": "CarpetMossWall",
+      "counts": [
+        4,
+        127,
+        304,
+        329
+      ],
+      "initial_full_material_sha256": "f8b15e06e330741e1f92717690eb67e6d3bec6fccbfd348b9ce22955b5a3f939",
+      "reset_full_material_sha256": "f8b15e06e330741e1f92717690eb67e6d3bec6fccbfd348b9ce22955b5a3f939",
+      "crop_hashes": [
+        "6b0e90064d6b09fb1e80d8cf09775bc8efc7b2dc08d52acd470fb7b23d9786ca",
+        "0d4a97ef63742660b49ac4f1d91e660dcff2c7812c89ac9cbd49337e7259d0c0",
+        "2c1a45f70d93c9fdc2422bdc79a0f14226e391b0524ac42a3b4e71d8f62c842b",
+        "57db7c463f5067595cc16ea57edb36385cfcd2c38f0cafaf5a7a62b25ae54b60"
+      ],
+      "mask_hashes": [
+        "5b67aa805eb77779a9432fee7c926f47629d3915b0fa3756788725e2a7a3f149",
+        "c60e329b07b4de45a5d6afbbc47aa30189be6b2386d297c32152cd3329b6e059",
+        "197c1471791852b99f560b84e3576837630f7cb9e03f8f495f4772ded4047fbd",
+        "6daa7f7c95ac21fffea5a8fd5bc1893df2add74d31715d20abe059963439fe71"
+      ],
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "269dce5c7d74cd587a032cc9ecf0bc239918fed04dfaa1604fbd11c957c4516f"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "4a23817c1dd4e46f82001344a6cd064eeb3e27a3378785f59c918d3099ac7375"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "4c64f4cc6ddf2084e5584f1a04a18dc0db8de06c31e5797bb654d4aafe39226c"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "83ef3c03d16ec07fbbb8d05f93b77d3cde3ae75fe999f300bc9e42fe5b803852"
+        }
+      ]
+    },
+    {
+      "label": "MeadowGrassEarth",
+      "counts": [
+        4,
+        219,
+        983,
+        1561
+      ],
+      "initial_full_material_sha256": "d9eecc6a426e6adb481077dc22be3b5302589c8796e232b2b67bc721b3d4e86e",
+      "reset_full_material_sha256": "d9eecc6a426e6adb481077dc22be3b5302589c8796e232b2b67bc721b3d4e86e",
+      "crop_hashes": [
+        "c387d6461fc682adf274b2c94b1f5c1347b0ba70d80c8ccde3661a193600a766",
+        "7924e6df9fe215f8c3c0d6c232953a43a1b9545ca45a793f95651380a35704ff",
+        "03df32bfa04d7e38b3bccea03a7b88f15b7779fb28b397731be0131be4d92976",
+        "090f03e98f35b951dbbd3a6d0d94c9f249d929cef1df4ec96e7e975429bcac1a"
+      ],
+      "mask_hashes": [
+        "5b67aa805eb77779a9432fee7c926f47629d3915b0fa3756788725e2a7a3f149",
+        "af99d8f027b37458e8de70bf93768d5328d3c2ff1a05fe8a07208cce2d289660",
+        "817befda8c316a55fd2e030e79a9786420348e0d52640bf5422c00eebaa43dd9",
+        "8cbba5271402bea79ca2b59f38214f91aa2ace04f081f91c4411e9bb38c83e85"
+      ],
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "35d0a0244db1153e3b4305d7927d61e748e9e9cf309f1f6a7bdc6dca204987de"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "6ae031ed777f3745e943180d4365563fb12f6d9b6f03da4f4f620729a9f82182"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "b9a7fefb0cdd027f9f013a7e79f637b96c2da49f1bea223ff9246f0a7ffa63a7"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "6108e98154037bb3891cf7b2ad12ca7ac18780854ca21fd54a8f58f363e66332"
+        }
+      ]
+    },
+    {
+      "label": "MeadowGrassWall",
+      "counts": [
+        4,
+        93,
+        269,
+        326
+      ],
+      "initial_full_material_sha256": "bc04abcc646d73a09baf36dfba73f628a0623a9637d8ceceb2fee48761ca1819",
+      "reset_full_material_sha256": "bc04abcc646d73a09baf36dfba73f628a0623a9637d8ceceb2fee48761ca1819",
+      "crop_hashes": [
+        "231cbcd65ba1ddd594fceaa6602625c8180f9bfa872401dd85e96e1887c2e80b",
+        "478780925a9039c1b3c1c3844252bff884ca2061b431bda4cecfd23fea8a4057",
+        "7cf4b14577e1ad628468980249ff6f382473f3fecb8542670f707e7688d852c9",
+        "d5d7fc5c805051c2ad3dbde63769c06afe1b9302e2afda19e2c17c334e5f7fa0"
+      ],
+      "mask_hashes": [
+        "5b67aa805eb77779a9432fee7c926f47629d3915b0fa3756788725e2a7a3f149",
+        "831be95adc5278661c857ece6f0c2194ded5948d1b4cd1a8bf5b2add43228629",
+        "d8bc6434bc7c7b02125ee53252f1d532c938fad6b88d2a9ed393fb80df4ea6ea",
+        "7a142e6f2f72edee4a4949b59e8ef7bc95f2a8af5b2e2fa7c2ef410e4c1ca7c5"
+      ],
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "f3c82cbffc21919e4b02e32c6677597c877dc62c0e9da7b9b7c725fb73a847eb"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "9f706c1a4647e3d6c0f5aefe52204ea584e061a89e3aa1698b957a0954ad8cff"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "470559fd62bd5275bfe84848a94e214548f598ed6a1f79744c8346e42711659c"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "f4133b01f38c3cab9ff76877aac801b4c4360af77c31258ce3544fa613e0f227"
+        }
+      ]
+    }
+  ]
+}
