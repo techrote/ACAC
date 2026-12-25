@@ -1,0 +1,306 @@
+{
+  "size": [
+    512,
+    512
+  ],
+  "capture": [
+    1440,
+    900
+  ],
+  "ticks": [
+    0,
+    8,
+    16,
+    40,
+    96
+  ],
+  "crop": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": [
+    {
+      "case": "SeedContact",
+      "source_plane_sha256": "ce4c11612838642d47720687c9fd3280ce1d71664bd735a38c366b6aaa989554",
+      "whole_reset_sha256": "c8cdb51a0bdd7a9bb8a067d8fe9c8076eb8a3c729800b32bd42f204c13accfae",
+      "samples": [
+        {
+          "tick": 0,
+          "seed": 4,
+          "plant": 0,
+          "materials": {
+            "19": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "5aed25e2ac7395ad3b2ee69b47f2691e2fdb1b2fa49e81eb7d8ae8d022f93017"
+        },
+        {
+          "tick": 8,
+          "seed": 4,
+          "plant": 4,
+          "materials": {
+            "11": 4,
+            "19": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "79ed6a22291d87c1819bb3edba7e07768f8ea8edffd1621581bdfba61172d5bd"
+        },
+        {
+          "tick": 16,
+          "seed": 4,
+          "plant": 17,
+          "materials": {
+            "11": 17,
+            "19": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "16606c656eb9b22fd5a84bc3799f32236cc09d5e745612498c6ab38f8da8efa9"
+        },
+        {
+          "tick": 40,
+          "seed": 1,
+          "plant": 23,
+          "materials": {
+            "11": 23,
+            "19": 1,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "acbda5d05426666681645f263e47a3f56ad3ba49d5cea2220bb6e79b913f9765"
+        },
+        {
+          "tick": 96,
+          "seed": 0,
+          "plant": 60,
+          "materials": {
+            "11": 60,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "6974d46e47cfc36af6f206f7a41fdca9bf6681ab13d7800ed7046b738aff5f1f"
+        }
+      ],
+      "frame_sha256": [
+        "2a12d95c0d39c6be859074ed2572cff679c2c176882048943a529e1b147de537",
+        "72e3e6fd98932340647cb5f01f176235fce2520353ee4d2ec71de892a4963bd5",
+        "eddf9e77390cdf65e1b34348475f09a9bfca3624e8a517193374c8121ba2918d",
+        "660711db1c1779bc4b7a40b7cd53f4dec2cf730b4abdcb4a17fc78b438f68cdc",
+        "70ba4e969889208e03689cd356572bd70733644f846991d634371c7a3f797718"
+      ]
+    },
+    {
+      "case": "SeedBarrier",
+      "source_plane_sha256": "b18da4febc72757b7a06e6aa59c2b582de3ace7743f450cd34e5551ae2305ad8",
+      "whole_reset_sha256": "a34de62730d1121011b49f081fb4ab7ccd3bc54e55ce692fe8be57d2aaaaf46e",
+      "samples": [
+        {
+          "tick": 0,
+          "seed": 4,
+          "plant": 0,
+          "materials": {
+            "1": 77,
+            "19": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "70363eb92b0e735ece6857c365b5c6cddc0d7ec75df013108468a675bcdfedf5"
+        },
+        {
+          "tick": 8,
+          "seed": 4,
+          "plant": 0,
+          "materials": {
+            "1": 77,
+            "19": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "70363eb92b0e735ece6857c365b5c6cddc0d7ec75df013108468a675bcdfedf5"
+        },
+        {
+          "tick": 16,
+          "seed": 4,
+          "plant": 0,
+          "materials": {
+            "1": 77,
+            "19": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "70363eb92b0e735ece6857c365b5c6cddc0d7ec75df013108468a675bcdfedf5"
+        },
+        {
+          "tick": 40,
+          "seed": 4,
+          "plant": 0,
+          "materials": {
+            "1": 77,
+            "19": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "70363eb92b0e735ece6857c365b5c6cddc0d7ec75df013108468a675bcdfedf5"
+        },
+        {
+          "tick": 96,
+          "seed": 4,
+          "plant": 0,
+          "materials": {
+            "1": 77,
+            "19": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "70363eb92b0e735ece6857c365b5c6cddc0d7ec75df013108468a675bcdfedf5"
+        }
+      ],
+      "frame_sha256": [
+        "ec3482705209ffa3aa62d41053ce715d185d5c17740baf726dffc4940e21e9a9",
+        "ea19e4726542dce62f677a6c8120305fcaa42c7ed43905981db324496f56f6a3",
+        "d99a3c41ea84102e205489d24339a5658efdb1738159c2de0dedbdea179593d0",
+        "dbaf10e87de0d6100fb1f179e586e66353c234ce8ba52b7986104975ec7b4e13",
+        "964decee3bbb234ab059ae432b0bf22450e6d7057b799ee3c3b612395a543543"
+      ]
+    },
+    {
+      "case": "NoSeed",
+      "source_plane_sha256": "a62a506e264e6eea675308af5d7346f89fe0818765f27b6f1b78fd1b8d0e66d7",
+      "whole_reset_sha256": "17154cac0757faf43c98742564e9531940c236512cb636fb7757187f04646f07",
+      "samples": [
+        {
+          "tick": 0,
+          "seed": 0,
+          "plant": 0,
+          "materials": {
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "5060526cc0ab6ff494515e9be02bd0366b711e62147c1190e0478f5404bbf9b5"
+        },
+        {
+          "tick": 8,
+          "seed": 0,
+          "plant": 0,
+          "materials": {
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "5060526cc0ab6ff494515e9be02bd0366b711e62147c1190e0478f5404bbf9b5"
+        },
+        {
+          "tick": 16,
+          "seed": 0,
+          "plant": 0,
+          "materials": {
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "5060526cc0ab6ff494515e9be02bd0366b711e62147c1190e0478f5404bbf9b5"
+        },
+        {
+          "tick": 40,
+          "seed": 0,
+          "plant": 0,
+          "materials": {
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "5060526cc0ab6ff494515e9be02bd0366b711e62147c1190e0478f5404bbf9b5"
+        },
+        {
+          "tick": 96,
+          "seed": 0,
+          "plant": 0,
+          "materials": {
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "5060526cc0ab6ff494515e9be02bd0366b711e62147c1190e0478f5404bbf9b5"
+        }
+      ],
+      "frame_sha256": [
+        "aaef5db32a2fb222239d7d013cb84d16eb927acea52cc8fe9e2f16a0cc4518e7",
+        "3b36a38ab8616631af604435176afa2428d09f603c64e97f15c00be3610475ee",
+        "b6b9a8b044b5c99f91b9334766ebe5d4d6c3907a6a56da316c454332f23ee677",
+        "91a7ee383537f66709087bc61d2b60bb4d922e3cb02bd2f92541ae5f433faffb",
+        "0836f2ccc8db9b4894ed818e018f794972e81d38c8b65faa8503cad21325ad2d"
+      ]
+    },
+    {
+      "case": "PlantReference",
+      "source_plane_sha256": "40562323edc7d5802cf63148c154a4d58c31a088010756761ebfa663fdd295ad",
+      "whole_reset_sha256": "2e89c6c9804631ae7f2325553536103cb76a2bc85c3da6f338db491f3e71d83e",
+      "samples": [
+        {
+          "tick": 0,
+          "seed": 0,
+          "plant": 4,
+          "materials": {
+            "11": 4,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "c226dbe2e16ba51d0caf4fe7ebb4daf5de726903bc63c9fecb0b2270354876d8"
+        },
+        {
+          "tick": 8,
+          "seed": 0,
+          "plant": 20,
+          "materials": {
+            "11": 20,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "043cb47e8a7032e057d4a6606526fb2cf74bb9075e1d5274e5ee9a43f47b4eb7"
+        },
+        {
+          "tick": 16,
+          "seed": 0,
+          "plant": 83,
+          "materials": {
+            "11": 83,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "1455c236b3579956699c836da8c813a04d3df60f0862582f5ceb246c6cdfcfd2"
+        },
+        {
+          "tick": 40,
+          "seed": 0,
+          "plant": 103,
+          "materials": {
+            "11": 103,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "b8e74c2de8ade2adb2139e778eae9e4904c05956f8b890b559e869f91426cec0"
+        },
+        {
+          "tick": 96,
+          "seed": 0,
+          "plant": 103,
+          "materials": {
+            "11": 103,
+            "2": 1078,
+            "28": 536
+          },
+          "crop_sha256": "b8e74c2de8ade2adb2139e778eae9e4904c05956f8b890b559e869f91426cec0"
+        }
+      ],
+      "frame_sha256": [
+        "24a6a8c6a6e5bd92968b4f264c296360c2754ea6fd9a3841c18bae67b883e380",
+        "2c5a21498c0908c8902ea0178d48eeb42ba5314085a5191fa2632e87a1b19a4c",
+        "3aba09b899d461d6209302e7074d7504bea1ac2d7b5428d073a9d1f3528594b2",
+        "74039e08e05de65e2088ea250dd7c116c1c9e1f19c68c986cde5eb9b0b4814d8",
+        "f77f064b7bec6e12155066e25e2912ae13e7aabbcce96658d740e5af3ff84409"
+      ]
+    }
+  ]
+}
