@@ -1,0 +1,216 @@
+{
+  "source": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 OpenGL Compatibility / GTX 1650 SUPER",
+  "extent": [
+    512,
+    512
+  ],
+  "pocket": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "cases": [
+    {
+      "label": "SignalIntact",
+      "input_sha256": "99e34185538094c2f6dae7a422fe426f66c238ce943b915e3601b3e9136f0645",
+      "mesh_cells": 35,
+      "initial_full_material_sha256": "856723ec4bdeeec73619ba205ceaf5a52aaa5d4246e05c339a7e854f697056ff",
+      "reset_full_material_sha256": "856723ec4bdeeec73619ba205ceaf5a52aaa5d4246e05c339a7e854f697056ff",
+      "static_crop_sha256": "cc672b22f280584b4cd3398ce06395523f6d3dd3c161009a01f5175a927f57d9",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "40aa484c61fd63d2d975475e0cc959645d7e624fff299b860e045b5c079587b2"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "d51faf498da9e4156af0e163933d2e16cfa61e045a05fb268efbb54cd2eca58f"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "3e2fa764894938fca7ed03ecf15f579d40df1d636598b78f170254ff5b11863c"
+        },
+        {
+          "tick": 64,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "8ac7b35b0929de7df53b2bc11e55f5011159c188136b0feed75c22ff0c5b4fe6"
+        },
+        {
+          "tick": 112,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "95d91d1532856c0dd1f238eb0e7db9f554d73b514c170616644c1a2e5eb58c8c"
+        }
+      ]
+    },
+    {
+      "label": "SignalNoSource",
+      "input_sha256": "24cab568c9a664491d57b3289b35c60743a9fc5b9925d7de3c16e49a9604cdee",
+      "mesh_cells": 35,
+      "initial_full_material_sha256": "1189febeb8ce496ea2703212ea73949cc3e2ab9d37b646ed1c99d800910afa97",
+      "reset_full_material_sha256": "1189febeb8ce496ea2703212ea73949cc3e2ab9d37b646ed1c99d800910afa97",
+      "static_crop_sha256": "45a32658ae00bb16bceb16a7a6f1308911dffb1e45827cf08db95b082a78d91f",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "62acb417ba558da5480111c9e6a861ac4211f27860ae8203a1aee7ae46537689"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "04f0994c40b0dbccfb9467b13bbf142821f8d850cfdc487cc4f8c8f022292382"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "a15114233388e0eba5eaf6a26be43e4a0d0347074ee25994470567421b2c579c"
+        },
+        {
+          "tick": 64,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "8ec99b6a32d74e191df40489fa9a87c1fc63a6f460942bb56cfdb3593a558c5b"
+        },
+        {
+          "tick": 112,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "71fc0d1b8feb49b54ab3f057550b096ea826a190fc8f2efeea4d0d72c2254380"
+        }
+      ]
+    },
+    {
+      "label": "SignalBroken",
+      "input_sha256": "17fc0c188a019afb86a9f34a6d3025a138147ff603048ee511d5ca6de74168b6",
+      "mesh_cells": 35,
+      "initial_full_material_sha256": "772dc551d0c87c3b68905e52348254f26b700a3d9dd1a9345fb792821e9a8119",
+      "reset_full_material_sha256": "772dc551d0c87c3b68905e52348254f26b700a3d9dd1a9345fb792821e9a8119",
+      "static_crop_sha256": "d94d9deb422043a7aa0d7310651b3f77066613cf4946c0831b700e454834592d",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "890bb158895d4834b0bf4a6a06ad978b458d46882ab6ecf2c78694159103cae1"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "4e472231824031cc55defcd572d95aa1a9c4f2bdc1634d079acc94f2b1c3b0ae"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "f5743a8a6a74ecc584bd85303ca8a96f9eb6f1d3a8778fb51d1d4b53545ecca7"
+        },
+        {
+          "tick": 64,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "4ebf2eb1d253721a58cda1fcaf7bc01300966eab58ef854381f679e725597de5"
+        },
+        {
+          "tick": 112,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "a4a2adf1d2328342d9fa58bc80e060f98c835efbf2d9af3f49f9440f547690a3"
+        }
+      ]
+    },
+    {
+      "label": "SignalInhibited",
+      "input_sha256": "b4035fc0529af4d4c684a72d8911c7b062e55ab80d04a22b115cb33ad52884b9",
+      "mesh_cells": 35,
+      "initial_full_material_sha256": "917c2fba20c96522d075984908877bdb2e37d1fcf9e814fde0377a09553a0a56",
+      "reset_full_material_sha256": "917c2fba20c96522d075984908877bdb2e37d1fcf9e814fde0377a09553a0a56",
+      "static_crop_sha256": "e4e3d7c47c845364383013b7becf8d311b24f29797b5a545da796eb190dcd73c",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "7b10a69d546ccca3cca6a990e0cf090565f4ea4280b8bc8c8f7cc23d10e546cd"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "aa97233711df50f7b26720fb1dbc3bf7e0b757fdab0692486cdcf4f048374f9d"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "602eabb7701ec16e0399fe25ccb4ce2a23286afc2e86f135a9d1f9852d4eeca3"
+        },
+        {
+          "tick": 64,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "21f7daef7b8e8c3b7d8d07bd6b7aea704dbf31ecf1b31131cc245b835b73fbcf"
+        },
+        {
+          "tick": 112,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "c2c21037742eb34658711acaeff0be5e5b76c27f9b02d52bc22b1eac8789b1e5"
+        }
+      ]
+    }
+  ]
+}
