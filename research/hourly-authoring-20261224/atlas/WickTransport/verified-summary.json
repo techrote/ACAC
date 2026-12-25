@@ -1,0 +1,163 @@
+{
+  "ticks": [
+    0,
+    8,
+    24,
+    48,
+    96,
+    160,
+    256
+  ],
+  "size": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "isolated_lower_strip_capacity_cells": 16,
+  "cases": [
+    {
+      "case": "IntactOil",
+      "source_plane_sha256": "3835907083e2191d06357b94086d3d550f2943f31b28b5191e19b71bddd9d159",
+      "whole_reset_sha256": "512a204eca57669737c11b7852d4ce06dc27c14c88698f77606b63f103bdbc3d",
+      "frame_sha256": [
+        "e9f0538200f29d67ffe11acdde56e7ce0185e55c915bce75e22c5d30c05a30e0",
+        "2cb0555f2c042653eec76b63698d188e0271ac94e129030f30aa5e084aa4adb0",
+        "9984377b3864b02df08f4820b254650298c6d16588e61f45efc4e67b7520eb49",
+        "e9b4b8ca7323fedc5f181eef354257df1c195a22ce26323505690109e7191bee",
+        "ab79c10609556020b08b8f79cdcd294715b640f139666fedcbae5327188eb47c",
+        "8a267f0cc936950e755848f44ae93bdf5f5c30a449162b678b0af3c408bbea41",
+        "e43be6ab6d1453849a62f9790c4a8153a1f782f9b89a07a155c7032948bfb0b4"
+      ],
+      "visible_oil": [
+        544,
+        540,
+        534,
+        531,
+        524,
+        520,
+        513
+      ],
+      "occupied_water": 0,
+      "wick_cells": 60,
+      "crop_sha256": [
+        "c3791bc28f7b93fb24e0a603a3a7614843431d15be6932190a605a1358d5e32a",
+        "0b77490b58b6b9a9459ca1dfe38845ec844507f8b9a7763983921e0b19dcf99e",
+        "eb3f2e5876cd48bf6cc381f5a9f5ef8901972b955834fbec68a3c9918ac702f7",
+        "29d7c3da1e7cd4abd2cda90b62899de8d66064883af4e9a71deaf71ae5ace3ac",
+        "b088e7eb15df3862d39639fff1c25c0dc3e67dcd55308c5fc8f6933502c46add",
+        "80427bed5530b774a8ccc9819bab4cd8f70190906d9e9b0e133d02e3521c7a31",
+        "1b961b6d9f2c1689a1183582559ae83f4393772c1ed524a9efbe7f2472404735"
+      ]
+    },
+    {
+      "case": "GapOil",
+      "source_plane_sha256": "4703744265a25faf2640e462b9ce196ce8c71ad63357d190e8d0f8345b97476d",
+      "whole_reset_sha256": "aebe162c0018490014c9336028dcd52a1a2fe554b1fb2639b33cc363348ea09b",
+      "frame_sha256": [
+        "6663c5559ba1c104bfef045857e067f51da587efb803f8814c013eb5f216a11e",
+        "81c75fa98207b027d89777db14823a07e4e630251b5ea2fad72bc4ca55ac9f3e",
+        "abc52ffac40a394ef8ebf1839d679e6f375e46352b62d4e7405843001a040d6e",
+        "4e589eff0221562ccdbc08b0ca74df5f81bf7059f99a5900cc07983da180dbb1",
+        "2476ee4685b0563105dbb73e41537fbe1f15ff17bcb6640f942fa750413838fa",
+        "a2d8ae83917eb9c9f607a58662179dc34ff8947918d75d6d2cc5a7e9aa9f2383",
+        "fa885f599e03f9db92f0db758716a62e39186bdd29d53a5f582c909bb7aaf7da"
+      ],
+      "visible_oil": [
+        544,
+        540,
+        534,
+        532,
+        528,
+        528,
+        528
+      ],
+      "occupied_water": 0,
+      "wick_cells": 48,
+      "crop_sha256": [
+        "7bce27a87fbfc0989caf762d521f14143563a66a3187c5949d864ec7e3889e1e",
+        "46cc6854f6d6a464969f66df331e0d1d83c16cbd81ec5f35b50a211241f99f8c",
+        "0efe63621566d4ca44445382ae4d6b8296b716cc7a69a11fe4b2d6fb206ec704",
+        "877c8f56053b69ee52cb5c755f7c7568b8234a69735f7023d8b1becd0809d6c8",
+        "4f231cf541ff1e157e8fec78948c06a495ad0335875ea8bfc8841ad949e61962",
+        "d3bac6b0fb67863db98fe369922b528b0ace8df814e2353bda02122d78aff862",
+        "5587a4dc2a9aeae4b9830f28dda52d606c0836a990db031bc62dff56bd73f099"
+      ]
+    },
+    {
+      "case": "NoFeed",
+      "source_plane_sha256": "268ee6bf7eaa096a49233fec8dc8d97d23f1da05ae855ee742e0832926dbefb2",
+      "whole_reset_sha256": "cda42f9a60c13d96e1280adb8262d60aaeb5df7d5e630621f85602e55eda0b51",
+      "frame_sha256": [
+        "0885f282f931e825303392d2071826f95894c02acd562583fea1850af6b4a654",
+        "bd7f91da4b18136aa8c22c18c16f0ef2450057d5a18cf7c971219640921c6bc6",
+        "cd45d951008514fac66f81a9ace0df54e05f878633c206eb76ff0341a0fa73a7",
+        "81a1d913f5de0e208aa194c4c6af49f9d9832e9512ce89ad46424a2ad52af237",
+        "cd737ecb94c285aad5da999d56817334424bb3f08c9b0608b23e22edbe80692d",
+        "cd737ecb94c285aad5da999d56817334424bb3f08c9b0608b23e22edbe80692d",
+        "54c0b45b4a263d1348f4f8ad9df52fe7b3a9aa66732fffd9d83b631d5dffb998"
+      ],
+      "visible_oil": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupied_water": 0,
+      "wick_cells": 60,
+      "crop_sha256": [
+        "d94047279fb185bab08baba5a2c3447ff1ebd68ca47c9b8be6b749554d9fa650",
+        "d94047279fb185bab08baba5a2c3447ff1ebd68ca47c9b8be6b749554d9fa650",
+        "d94047279fb185bab08baba5a2c3447ff1ebd68ca47c9b8be6b749554d9fa650",
+        "d94047279fb185bab08baba5a2c3447ff1ebd68ca47c9b8be6b749554d9fa650",
+        "d94047279fb185bab08baba5a2c3447ff1ebd68ca47c9b8be6b749554d9fa650",
+        "d94047279fb185bab08baba5a2c3447ff1ebd68ca47c9b8be6b749554d9fa650",
+        "d94047279fb185bab08baba5a2c3447ff1ebd68ca47c9b8be6b749554d9fa650"
+      ]
+    },
+    {
+      "case": "IntactWater",
+      "source_plane_sha256": "4949b8f94beab1981fc6ee4e8db41be064bd73664902339179b2d8a340a7818b",
+      "whole_reset_sha256": "9ab6955e871a2d4772ed8fb4e6983cdc06f7adba6a374dd35fc9dbb6149ad49b",
+      "frame_sha256": [
+        "1d622c24d792aabc1056c1369a1ce1e34a61065056c22004aeee053f714dc4d1",
+        "c1e7fb495e4218b106b0be0dff0886ed60a4d7cfd477e3ecaa0cda603079eb1c",
+        "80b1ca484936537db49197703a96e0d2a8fdae00ab75b6cc493853beec7369df",
+        "a98679d6bccce1e37d7d6c501eaa14dd1afa0ce8dffdf53f49de754e70872b99",
+        "12d77023ab1483eb162a3aecd7a5ce7bcca825a2faec465e2db0faad68fe0488",
+        "15d45a96b26f898fcb557868fa2973cabdf50032e2051e9009906d8f36da9887",
+        "af9c75f38ebec4e32dd1b7244ed016d628a87e0c533e5dbd4d623db852d4ce63"
+      ],
+      "visible_oil": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupied_water": 544,
+      "wick_cells": 60,
+      "crop_sha256": [
+        "6b7b25b3838061097a40ee81798ac7aae95ac331c1b75efa0369e001ff70f2e4",
+        "6b7b25b3838061097a40ee81798ac7aae95ac331c1b75efa0369e001ff70f2e4",
+        "6b7b25b3838061097a40ee81798ac7aae95ac331c1b75efa0369e001ff70f2e4",
+        "6b7b25b3838061097a40ee81798ac7aae95ac331c1b75efa0369e001ff70f2e4",
+        "6b7b25b3838061097a40ee81798ac7aae95ac331c1b75efa0369e001ff70f2e4",
+        "6b7b25b3838061097a40ee81798ac7aae95ac331c1b75efa0369e001ff70f2e4",
+        "6b7b25b3838061097a40ee81798ac7aae95ac331c1b75efa0369e001ff70f2e4"
+      ]
+    }
+  ]
+}
