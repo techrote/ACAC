@@ -1,0 +1,528 @@
+{
+  "arms": {
+    "gate_closed": {
+      "bead_first_by_id": {
+        "135": 27,
+        "136": 155,
+        "137": 24,
+        "163": 0
+      },
+      "rows": [
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 0
+        },
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 20
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 2,
+          "tail_latched": true,
+          "tick": 40
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 11,
+          "tail_latched": true,
+          "tick": 64
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 35,
+          "tail_latched": true,
+          "tick": 128
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 69,
+          "tail_latched": true,
+          "tick": 220
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 128,
+          "tail_latched": true,
+          "tick": 400
+        }
+      ]
+    },
+    "live": {
+      "bead_first_by_id": {
+        "135": 27,
+        "136": 155,
+        "137": 24,
+        "163": 0
+      },
+      "rows": [
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 0
+        },
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 24,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 20
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 104,
+          "scar": 2,
+          "tail_latched": true,
+          "tick": 40
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 7,
+          "receiver_sol": 194,
+          "scar": 11,
+          "tail_latched": true,
+          "tick": 64
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 51,
+          "receiver_sol": 299,
+          "scar": 35,
+          "tail_latched": true,
+          "tick": 128
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 146,
+          "receiver_sol": 261,
+          "scar": 69,
+          "tail_latched": true,
+          "tick": 220
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 278,
+          "receiver_sol": 187,
+          "scar": 128,
+          "tail_latched": true,
+          "tick": 400
+        }
+      ]
+    },
+    "no_feed": {
+      "bead_first_by_id": {
+        "135": 27,
+        "136": 155,
+        "137": 24,
+        "163": 0
+      },
+      "rows": [
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 0
+        },
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 24,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 20
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 104,
+          "scar": 2,
+          "tail_latched": true,
+          "tick": 40
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 7,
+          "receiver_sol": 194,
+          "scar": 11,
+          "tail_latched": true,
+          "tick": 64
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 51,
+          "receiver_sol": 299,
+          "scar": 35,
+          "tail_latched": true,
+          "tick": 128
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 146,
+          "receiver_sol": 261,
+          "scar": 69,
+          "tail_latched": true,
+          "tick": 220
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 278,
+          "receiver_sol": 187,
+          "scar": 96,
+          "tail_latched": true,
+          "tick": 400
+        }
+      ]
+    },
+    "no_pulse": {
+      "bead_first_by_id": {
+        "135": 27,
+        "136": 155,
+        "137": 24,
+        "163": 0
+      },
+      "rows": [
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 0
+        },
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 24,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 20
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 104,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 40
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 7,
+          "receiver_sol": 194,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 64
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 51,
+          "receiver_sol": 299,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 128
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 146,
+          "receiver_sol": 261,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 220
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 278,
+          "receiver_sol": 187,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 400
+        }
+      ]
+    },
+    "no_seed": {
+      "bead_first_by_id": {
+        "135": 27,
+        "136": 155,
+        "137": 24,
+        "163": 0
+      },
+      "rows": [
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 0,
+          "receiver_sol": 0,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 0
+        },
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 0,
+          "receiver_sol": 24,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 20
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 0,
+          "receiver_sol": 104,
+          "scar": 2,
+          "tail_latched": true,
+          "tick": 40
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 0,
+          "receiver_sol": 200,
+          "scar": 11,
+          "tail_latched": true,
+          "tick": 64
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 0,
+          "receiver_sol": 349,
+          "scar": 35,
+          "tail_latched": true,
+          "tick": 128
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 0,
+          "receiver_sol": 406,
+          "scar": 69,
+          "tail_latched": true,
+          "tick": 220
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 0,
+          "receiver_sol": 469,
+          "scar": 128,
+          "tail_latched": true,
+          "tick": 400
+        }
+      ]
+    },
+    "no_water_contact": {
+      "bead_first_by_id": {
+        "0": 116,
+        "135": 99,
+        "136": 227,
+        "137": 96,
+        "163": 0
+      },
+      "rows": [
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 0,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 0
+        },
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 24,
+          "scar": 0,
+          "tail_latched": false,
+          "tick": 20
+        },
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 1,
+          "receiver_sol": 104,
+          "scar": 2,
+          "tail_latched": true,
+          "tick": 40
+        },
+        {
+          "bead": 163,
+          "contact_cartridge": {
+            "163": 4
+          },
+          "receiver_quartz": 7,
+          "receiver_sol": 194,
+          "scar": 11,
+          "tail_latched": true,
+          "tick": 64
+        },
+        {
+          "bead": 0,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 51,
+          "receiver_sol": 299,
+          "scar": 35,
+          "tail_latched": true,
+          "tick": 128
+        },
+        {
+          "bead": 135,
+          "contact_cartridge": {
+            "135": 4
+          },
+          "receiver_quartz": 146,
+          "receiver_sol": 261,
+          "scar": 69,
+          "tail_latched": true,
+          "tick": 220
+        },
+        {
+          "bead": 136,
+          "contact_cartridge": {
+            "136": 4
+          },
+          "receiver_quartz": 278,
+          "receiver_sol": 187,
+          "scar": 128,
+          "tail_latched": true,
+          "tick": 400
+        }
+      ]
+    }
+  },
+  "save_sha": "b42c03211e8dc8eacf04e5f5656cf944c387c3b8a7659c70f6b0510660e3e983"
+}
