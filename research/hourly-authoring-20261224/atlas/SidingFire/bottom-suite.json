@@ -1,0 +1,58 @@
+[
+  {
+    "label": "CardboardCold",
+    "file": "CardboardCold.u16",
+    "sha256": "f9d6a9345e69756b846c8045eed1a86646d1ecfce7026cecc80f035105a4bf28",
+    "material": 93,
+    "fire_start": 0
+  },
+  {
+    "label": "CardboardFire",
+    "file": "CardboardFire.u16",
+    "sha256": "4a02cc1c329e631293c5e67d5303734f42a18fd832c2780821be05f6075bff41",
+    "material": 93,
+    "fire_start": 160
+  },
+  {
+    "label": "CedarCold",
+    "file": "CedarCold.u16",
+    "sha256": "be5284fbe348961e438ce11192aca25b444ff26939324fc4643eda880ec222e2",
+    "material": 89,
+    "fire_start": 0
+  },
+  {
+    "label": "CedarFire",
+    "file": "CedarFire.u16",
+    "sha256": "aca0a3e01441d35c814c877cc0bf94ec5f8a4ec8828bd509830440f78860e938",
+    "material": 89,
+    "fire_start": 160
+  },
+  {
+    "label": "WoodControlCold",
+    "file": "WoodControlCold.u16",
+    "sha256": "c2b77e34dc12c4579e50ccf0d544aaf35231bd7191fc98fb5bed62a831a215b0",
+    "material": 7,
+    "fire_start": 0
+  },
+  {
+    "label": "WoodControlFire",
+    "file": "WoodControlFire.u16",
+    "sha256": "6d0bab9cdf8c17b7daa492a7a3a7252d5917e4a152eea02d8d968527591a8129",
+    "material": 7,
+    "fire_start": 160
+  },
+  {
+    "label": "WallControlCold",
+    "file": "WallControlCold.u16",
+    "sha256": "645ebfcb2660894b4f4acabdbf3f2fbada9dd2a22499d1c3fb9dfc8f698fbc46",
+    "material": 1,
+    "fire_start": 0
+  },
+  {
+    "label": "WallControlFire",
+    "file": "WallControlFire.u16",
+    "sha256": "bee501629d8a91e70c95c970601abc750fa831deb3e6d332ee123af3cfc6dd85",
+    "material": 1,
+    "fire_start": 160
+  }
+]
