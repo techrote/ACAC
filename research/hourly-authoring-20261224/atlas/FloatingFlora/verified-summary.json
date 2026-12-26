@@ -1,0 +1,295 @@
+{
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    215,
+    96
+  ],
+  "ticks": [
+    0,
+    48,
+    128,
+    256
+  ],
+  "fixture_adapter": "Workbench 047a8d743f8f",
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "native_captures": 20,
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "FernDry": {
+      "material": 179,
+      "start_sha256": "c2edcea490e04f94bd3f1d23b5bf5e9fa684d4567f090559312cf947213e16c6",
+      "reset_material_sha256": "80ed2ee52abb654cfe7be86453b599a61b3104928807aa3f3e3cb4ef01f6f917",
+      "target_cells": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "occupied_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "at_or_above_initial_surface": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "inclusive_bounds": [
+        [
+          70,
+          77,
+          150,
+          77
+        ],
+        [],
+        [],
+        []
+      ],
+      "crop_sha256": [
+        "0d638416693c9cd2ce73f8876cbf2fe13fdf5a319ce04b80dc978d330bcd164b",
+        "66a6e2e05c5dfa69889ff82ed77d5866ab8d06510f88d8dae7d40b07784d2cd9",
+        "66a6e2e05c5dfa69889ff82ed77d5866ab8d06510f88d8dae7d40b07784d2cd9",
+        "66a6e2e05c5dfa69889ff82ed77d5866ab8d06510f88d8dae7d40b07784d2cd9"
+      ],
+      "frame_sha256": [
+        "12f4991fc8fe7115a334dc4d312a03a63616788537d8a7c8c1302e9cb6a99579",
+        "798dc2b9ce41af107c0e8cabb386b6d1d91f05bfb613ef998ca9b7303a92a62f",
+        "22b0184cbd75cfa7517d5bcf61a9c3ac471e8e8667cab1da95aa95efae05a5de",
+        "0384fca63d6aa0503d1652a1840e3011c65a004b9690b92240c952e2e7cb0dab"
+      ]
+    },
+    "FernWet": {
+      "material": 179,
+      "start_sha256": "22fd4808308c394a5dff45e06aeb55b39c78bc7a453634d8de24f7c0eed0587c",
+      "reset_material_sha256": "8f7e33e77aa3ac3eb5370a0d47e18d48705a081bb3bb92af95a3ab1dab0f5d43",
+      "target_cells": [
+        3,
+        233,
+        274,
+        274
+      ],
+      "occupied_water": [
+        760,
+        874,
+        886,
+        882
+      ],
+      "at_or_above_initial_surface": [
+        3,
+        230,
+        271,
+        271
+      ],
+      "inclusive_bounds": [
+        [
+          70,
+          77,
+          150,
+          77
+        ],
+        [
+          45,
+          74,
+          178,
+          78
+        ],
+        [
+          37,
+          74,
+          184,
+          78
+        ],
+        [
+          37,
+          74,
+          184,
+          78
+        ]
+      ],
+      "crop_sha256": [
+        "9a2dbbec0a581f32f7a72e0777d4cfe36c2d974c9b972646efc17571e9863982",
+        "3b9576d342cfe071f20743f4c14a1d2fdd0b43cc7359435346ef66344cda8084",
+        "f1c58f4c3bde2545706af495378cb4c5e762132c6b3936f8c76b51d8bfb33759",
+        "aed0cc8e83034a203ccf20a7fb93a0f8fc44399c012f6f55aba307510fc506cc"
+      ],
+      "frame_sha256": [
+        "dac659ec85e0c2696b696eda9beba2bc3d06e6443d9c606c1ba160644ab727ee",
+        "63c08775953afa2aa910ce82869f7c70a252a65dfc081edd450dd78c231d25f6",
+        "692580c0455039f081a97e742b2efc54a58c7870af7ceb19cd282dc68c2a6b01",
+        "8f642efc7acc0ea5d4d67727b966145877bf94a62a3654915fc8b2b35698fde9"
+      ]
+    },
+    "LilyDry": {
+      "material": 192,
+      "start_sha256": "0753313b840c1ca119e7a1f70b2cc04de4257dc331623eb2a5595535f3565ba6",
+      "reset_material_sha256": "d2f1de396f5e1f20d7634127ca7e9d9cc4d68876b76d64cd7ca1e6d0b4b76fb6",
+      "target_cells": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "occupied_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "at_or_above_initial_surface": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "inclusive_bounds": [
+        [
+          70,
+          77,
+          150,
+          77
+        ],
+        [
+          70,
+          77,
+          150,
+          77
+        ],
+        [
+          70,
+          77,
+          150,
+          77
+        ],
+        [
+          70,
+          77,
+          150,
+          77
+        ]
+      ],
+      "crop_sha256": [
+        "f6baa729e26fd3e72819ab714b9e034f21a3021bc4f6e673e1f9c983b5948463",
+        "037dd0ac3f6c1a83a86146dc847351c415829030b3450048ddff3dba58f38026",
+        "037dd0ac3f6c1a83a86146dc847351c415829030b3450048ddff3dba58f38026",
+        "037dd0ac3f6c1a83a86146dc847351c415829030b3450048ddff3dba58f38026"
+      ],
+      "frame_sha256": [
+        "d8cc48505ff47cf395e49fe868a8a8eb7930a020817129190bd01067b2b350d7",
+        "c01832aea13e3377c5b841a11b436f4b112a0a603b3bd2885654ec84f381570a",
+        "c2d9f657c8bcd0e6410f968f8b42f601a4711376a93ef1ab34c402fb008206eb",
+        "0c2ef0db9f22223dfc4fe6741326c07d487830deb0b5fc343f5079fd611f55b0"
+      ]
+    },
+    "LilyWet": {
+      "material": 192,
+      "start_sha256": "31d82b487653727637fb704574068643aa2f5540aa10061787f9c4c8b7d5da67",
+      "reset_material_sha256": "8c50ad79151ffa5535f1d4712cbf50aa7111754d0a0c7b3e86da46d873005bf0",
+      "target_cells": [
+        3,
+        229,
+        252,
+        252
+      ],
+      "occupied_water": [
+        760,
+        884,
+        891,
+        891
+      ],
+      "at_or_above_initial_surface": [
+        3,
+        221,
+        244,
+        244
+      ],
+      "inclusive_bounds": [
+        [
+          70,
+          77,
+          150,
+          77
+        ],
+        [
+          45,
+          72,
+          173,
+          78
+        ],
+        [
+          33,
+          72,
+          184,
+          78
+        ],
+        [
+          33,
+          72,
+          184,
+          78
+        ]
+      ],
+      "crop_sha256": [
+        "0bff06a732292639e7d61fe739df6c1d840b5b1f101d03fa2c1c5316dcdaa196",
+        "21e52f76a6eee89ccb037ad7704ad065c305d2a65a32b5f0ff76409175289ea9",
+        "7f75c424f4a22297367e809387bbec9cdb318f502a4671a1a891dfc637adb080",
+        "7f75c424f4a22297367e809387bbec9cdb318f502a4671a1a891dfc637adb080"
+      ],
+      "frame_sha256": [
+        "5d665fb2e652287180cb272e37f7af94eeda35375c156dd713f8490df40d572a",
+        "5e60341a58aa36fe1a1b2902d9d4eff67b6e9e5fd41871ba2a7854a8fda77219",
+        "5426e311dc4e4bc71e255ceb0c6e6a6b84d4fc3e2fc800e28186f16013f2e4f2",
+        "6c934b27da5b9be543a99090756802ccc20c8a373d039a073b0cc8e027b75e72"
+      ]
+    },
+    "NoPlantWet": {
+      "material": 192,
+      "start_sha256": "8e8822fd9d3d8dd7227f035854679f95afeeb3c63c498623b3a96250c0256a29",
+      "reset_material_sha256": "16b499911c9fd286b9f4e6ecac32f540160b55664d329c79c3d4621b9b373cb3",
+      "target_cells": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupied_water": [
+        760,
+        861,
+        909,
+        909
+      ],
+      "at_or_above_initial_surface": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "inclusive_bounds": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "crop_sha256": [
+        "7afa17bfdd4a29c5ded46d20d14aa0514384dc54b5e80b2dcaa8acb6fa528596",
+        "fa9fc33fc2c0d8680dff86876d7936b2b5cfe1e541182646c3e3eef8557c47c8",
+        "015b85a0462a980f926389df73428a8e0bb1aab15df0475c2b9f0dbb6911e28e",
+        "015b85a0462a980f926389df73428a8e0bb1aab15df0475c2b9f0dbb6911e28e"
+      ],
+      "frame_sha256": [
+        "7fcd8fd7261cda0f45ead00c84cf23739fe6600a82e2775d1dd1c832101a44af",
+        "3c02d64b1bd602058b1c244ac8c8781d98ba6b880571363f6e1052927254359d",
+        "db91c4a4b74e466b73b08e18f7a59600ce52c4faf4a7a424559cb627ea1d5cbb",
+        "f252cc0b06c0582c45fa1525f00beee4d512fb74ee2a1b2d6bb3747805c2a2f9"
+      ]
+    }
+  }
+}
