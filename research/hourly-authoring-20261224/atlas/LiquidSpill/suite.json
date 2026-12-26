@@ -1,0 +1,26 @@
+[
+  {
+    "label": "MercurySpill",
+    "file": "MercurySpill.u16",
+    "material": 33,
+    "reference_count": 460,
+    "count_water": 0,
+    "sha256": "5b015b48004ce26a079a2f5a924c468ac0dd9a090c755eed4e9c819c9d35e873"
+  },
+  {
+    "label": "WaterSpill",
+    "file": "WaterSpill.u16",
+    "material": 3,
+    "reference_count": 460,
+    "count_water": 460,
+    "sha256": "0a4b2670b2957bb2c14e716ba16d01a6dd1d9bf5fec3334b0a0f207c3d36e2bb"
+  },
+  {
+    "label": "WallControl",
+    "file": "WallControl.u16",
+    "material": 1,
+    "reference_count": 460,
+    "count_water": 0,
+    "sha256": "945d348cdfe5a8d74b5dfa12be15366e14818d0c938038076a95d20e472eac66"
+  }
+]
