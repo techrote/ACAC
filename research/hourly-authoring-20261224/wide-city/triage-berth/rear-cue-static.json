@@ -1,0 +1,26 @@
+{
+  "actor_edits": 0,
+  "evidence": "static composition only; not rendered, playtested or installed",
+  "foreground_edits": 0,
+  "mount_floor_y": 319,
+  "mount_x": [
+    5565,
+    5603
+  ],
+  "play_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "recolored_rear_cells": 170,
+  "rectangles": 116,
+  "rollback_matches": true,
+  "safe_headroom_cells": 1568,
+  "verified_flat_deck_cells": 49,
+  "world_extent": [
+    8192,
+    512
+  ],
+  "checks": [
+    "deterministic candidate and preserved non-rear layers",
+    "reject mismatched Play",
+    "reject effects-layer overlap",
+    "reject missing mounting deck"
+  ]
+}

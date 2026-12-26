@@ -1,0 +1,159 @@
+{
+  "size": [
+    512,
+    512
+  ],
+  "capture": [
+    1440,
+    900
+  ],
+  "ticks": [
+    0,
+    8,
+    16,
+    40,
+    96
+  ],
+  "crop": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": [
+    {
+      "case": "QuartzBath",
+      "source_plane_sha256": "d1d304d4f2869bd49a0b683d81b44ccda8d4f1fe628d27a2b6ead0d68e0b736c",
+      "whole_reset_sha256": "4e155f9ddc2b48f70a0df78e71977b0c29ccd8aaa2e283fbe39dbe7a0b275239",
+      "samples": [
+        {
+          "tick": 0,
+          "quartz": 1,
+          "solution": 2939,
+          "crop_sha256": "80783fa1149576c7b580fbbc0fc3d98a7976e20d74fdc4a898f311a3b33002d9"
+        },
+        {
+          "tick": 8,
+          "quartz": 5,
+          "solution": 2935,
+          "crop_sha256": "052dd7efeaf30ee32b8e4c1841a61d76e2f66f8ffe5faa14ef0dcf3942e2bcb9"
+        },
+        {
+          "tick": 16,
+          "quartz": 10,
+          "solution": 2930,
+          "crop_sha256": "30ffe756e185caf897d8fe42f9ca70576dc5f8a1882445ccc9bf42f4c49f8375"
+        },
+        {
+          "tick": 40,
+          "quartz": 30,
+          "solution": 2910,
+          "crop_sha256": "22373079e16741f3fb2651b8ece1db735b52eae805fc36028fb927437dbc4edf"
+        },
+        {
+          "tick": 96,
+          "quartz": 158,
+          "solution": 2782,
+          "crop_sha256": "c18777474949c079cf3d228772fa2563b78446e682a572970f92a5d02c96724d"
+        }
+      ],
+      "frame_sha256": [
+        "3f28ed0c6ed3edde0892207bc58f6a9aeb177cae5e172d1bb83e009f504e9715",
+        "2fbb892556d6281938eb0dddf19667cd93cf9a2df81624894b8f466d1f505ecb",
+        "32bc857732ac4e772498829f4f4514d3df3540e5f57fea64cd989803ac8f5518",
+        "89f643335cf60b7c82ec8e0529df8655bf4adcd87f9561a5c2b1bac602907954",
+        "40c5b2a64d309c59e75c6bd23e36878bc1dd001a4a03967209b8ab4f7615c616"
+      ]
+    },
+    {
+      "case": "UnseededBath",
+      "source_plane_sha256": "022dff554145e75962a23d6b974fcbaf9118fbf8bb7d3e8f0fb844229ad35407",
+      "whole_reset_sha256": "2af1479be68d5bbd7fecfcbe94f93a5cb54a9b91bc0cc1fa2f787822feb0a8ab",
+      "samples": [
+        {
+          "tick": 0,
+          "quartz": 0,
+          "solution": 2939,
+          "crop_sha256": "f8b33c1479047cd141894145cd617001f939dfead5f38bff590d1cccef36c574"
+        },
+        {
+          "tick": 8,
+          "quartz": 0,
+          "solution": 2939,
+          "crop_sha256": "f8b33c1479047cd141894145cd617001f939dfead5f38bff590d1cccef36c574"
+        },
+        {
+          "tick": 16,
+          "quartz": 0,
+          "solution": 2939,
+          "crop_sha256": "f8b33c1479047cd141894145cd617001f939dfead5f38bff590d1cccef36c574"
+        },
+        {
+          "tick": 40,
+          "quartz": 0,
+          "solution": 2939,
+          "crop_sha256": "f8b33c1479047cd141894145cd617001f939dfead5f38bff590d1cccef36c574"
+        },
+        {
+          "tick": 96,
+          "quartz": 0,
+          "solution": 2939,
+          "crop_sha256": "f8b33c1479047cd141894145cd617001f939dfead5f38bff590d1cccef36c574"
+        }
+      ],
+      "frame_sha256": [
+        "574490cc29309722b1eb213df5dfb2584d6378242fb1ed81afc63572021c25dc",
+        "9601814e294509e774829825661ff0c46f81e30c2fadc7ee12e6aa1a586c8565",
+        "1060ec6f14333f8ade2940d5af32a43cbef4bc1667b6040f28a306c6d0807396",
+        "cd0506a6d36f8e0e0d073767a522843e3825919e6b8c67ce97828d2aef162d5c",
+        "793cbafd865c99f5972d5b9e8aa666f49056a93ba689be6252b967bd7921a940"
+      ]
+    },
+    {
+      "case": "QuartzDry",
+      "source_plane_sha256": "af5dfbeec6716a961eb11415d8d07dccb68583f5f5aa14db33144b620e81ec97",
+      "whole_reset_sha256": "640e80ef627343c91292e265baa7bfa7050973a9d8e6e521abbd269b8b787fd7",
+      "samples": [
+        {
+          "tick": 0,
+          "quartz": 1,
+          "solution": 0,
+          "crop_sha256": "7f102f335c27350f2ad98679fa5aba2c623426784d5d070d3aaec8cb196f9192"
+        },
+        {
+          "tick": 8,
+          "quartz": 1,
+          "solution": 0,
+          "crop_sha256": "7f102f335c27350f2ad98679fa5aba2c623426784d5d070d3aaec8cb196f9192"
+        },
+        {
+          "tick": 16,
+          "quartz": 1,
+          "solution": 0,
+          "crop_sha256": "7f102f335c27350f2ad98679fa5aba2c623426784d5d070d3aaec8cb196f9192"
+        },
+        {
+          "tick": 40,
+          "quartz": 1,
+          "solution": 0,
+          "crop_sha256": "7f102f335c27350f2ad98679fa5aba2c623426784d5d070d3aaec8cb196f9192"
+        },
+        {
+          "tick": 96,
+          "quartz": 1,
+          "solution": 0,
+          "crop_sha256": "7f102f335c27350f2ad98679fa5aba2c623426784d5d070d3aaec8cb196f9192"
+        }
+      ],
+      "frame_sha256": [
+        "bd9a752a53be4611c39c8d4700876403f4a88d13f86384f6a3e3d157333acf97",
+        "bc2df66f988f324f4c577b83cbd2b0ad8092122f7bf8e8465b92b4230aaad8f7",
+        "14072691668a94776e7809be5e3d02dac3f3a43de3284321de278f52ecdbfbb1",
+        "58cd387eae9ecaafd2c4da40b03b4714d0362bdd4106dcf4fc846ed57cdfe2c8",
+        "7e273bf59eaa04a7675eb9ccd864ef909788ac94c387dcf200fbccd51f4087f3"
+      ]
+    }
+  ]
+}

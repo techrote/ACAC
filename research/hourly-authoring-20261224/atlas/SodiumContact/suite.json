@@ -1,0 +1,56 @@
+[
+  {
+    "label": "SodiumDry",
+    "file": "SodiumDry.u16",
+    "material": 25,
+    "wet": false,
+    "reference_count": 64,
+    "count_water": 0,
+    "sha256": "f8fa871d31380596a1d8416e24605eb2d7c897146f26cc59d3956ecd263b8049"
+  },
+  {
+    "label": "SodiumWet",
+    "file": "SodiumWet.u16",
+    "material": 25,
+    "wet": true,
+    "reference_count": 64,
+    "count_water": 2560,
+    "sha256": "4db442637670c1951c8c52f67b311c56bb5397095f3a306f4fdb6cb04bd8d10d"
+  },
+  {
+    "label": "SaltDry",
+    "file": "SaltDry.u16",
+    "material": 23,
+    "wet": false,
+    "reference_count": 64,
+    "count_water": 0,
+    "sha256": "b76b97d07049c2e37b7674e0001552678a9cf4f1aaaa21bed5782cd5e0812b92"
+  },
+  {
+    "label": "SaltWet",
+    "file": "SaltWet.u16",
+    "material": 23,
+    "wet": true,
+    "reference_count": 64,
+    "count_water": 2560,
+    "sha256": "be75793728cb1e94af1bd80f6ece1a349d04627ddf5b7a1a645446b618351cf4"
+  },
+  {
+    "label": "WallDry",
+    "file": "WallDry.u16",
+    "material": 1,
+    "wet": false,
+    "reference_count": 64,
+    "count_water": 0,
+    "sha256": "7913e4e883852eb0a1a0606450cdc9ba1f8c25372852b4434f071a8fbcb89f36"
+  },
+  {
+    "label": "WallWet",
+    "file": "WallWet.u16",
+    "material": 1,
+    "wet": true,
+    "reference_count": 64,
+    "count_water": 2560,
+    "sha256": "04b8aa770987d1bde69d41a2d61ff659fa0efc9dc6cd76f88afd2bb471737325"
+  }
+]

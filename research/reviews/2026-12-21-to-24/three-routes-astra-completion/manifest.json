@@ -1,0 +1,22 @@
+{
+  "batch_astra": 44,
+  "previously_captured": 18,
+  "new_visual_reviews": 25,
+  "technical_hold": 1,
+  "visual_dispositions": {
+    "pick": 10,
+    "situational": 11,
+    "hold": 4
+  },
+  "material_pack_sha256": "1d0273b686e242362273a7ededc2b8bcbe7b8ca64e02d54906231ad4f8ec252f",
+  "render_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+    "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+  }
+}

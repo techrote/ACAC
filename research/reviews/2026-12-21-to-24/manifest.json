@@ -1,0 +1,47 @@
+{
+  "review_rows": 2360,
+  "unique_review_ids": 2352,
+  "counts": {
+    "blackout-depot-full": {
+      "pick": 665,
+      "situational": 446,
+      "hold": 55
+    },
+    "joinable-district-astra": {
+      "pick": 31,
+      "situational": 29,
+      "hold": 4
+    },
+    "late-astra-route-connectors": {
+      "situational": 12,
+      "pick": 10,
+      "hold": 5
+    },
+    "overnight-astra-stamps": {
+      "situational": 41,
+      "pick": 60,
+      "hold": 9
+    },
+    "overnight-brush-first-round": {
+      "pick": 185,
+      "situational": 296,
+      "hold": 223
+    },
+    "overnight-canary": {
+      "hold": 2,
+      "situational": 10,
+      "pick": 4
+    },
+    "overnight-tile-and-scene": {
+      "situational": 107,
+      "pick": 136,
+      "hold": 30
+    }
+  },
+  "verified_scene_rows": 472,
+  "material_planes": 2637,
+  "material_bytes": 43310260,
+  "reviewed_planes_missing": 0,
+  "all_plane_entries_missing": 0,
+  "archive_sha256": "0caa8d40b35f1e59c93cc946a6891c63b05512abb6482a24fa73ff3300f4a44c"
+}

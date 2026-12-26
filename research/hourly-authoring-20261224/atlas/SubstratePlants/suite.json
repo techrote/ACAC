@@ -1,0 +1,56 @@
+[
+  {
+    "label": "BrambleShrubEarth",
+    "material": 175,
+    "substrate": 56,
+    "count_water": 0,
+    "reference_count": 4,
+    "file": "BrambleShrubEarth.u16",
+    "sha256": "495270c87062bd31b7a88131cae09822d0529d4d8e1b7cac943bd9dca763d151"
+  },
+  {
+    "label": "BrambleShrubWall",
+    "material": 175,
+    "substrate": 1,
+    "count_water": 0,
+    "reference_count": 4,
+    "file": "BrambleShrubWall.u16",
+    "sha256": "d596b7d9a2b8086e981b121966f38f88cf7cff94306508c64e1ee8ffab855334"
+  },
+  {
+    "label": "CarpetMossEarth",
+    "material": 177,
+    "substrate": 56,
+    "count_water": 0,
+    "reference_count": 4,
+    "file": "CarpetMossEarth.u16",
+    "sha256": "398ff7e373cc9dd2335d4d665db99ae59560e591f6b47e31a69b129ac8aa88a9"
+  },
+  {
+    "label": "CarpetMossWall",
+    "material": 177,
+    "substrate": 1,
+    "count_water": 0,
+    "reference_count": 4,
+    "file": "CarpetMossWall.u16",
+    "sha256": "2dfc8208ce689ed028f4b7fba39b966ce1602cae515e13dfb6229e161a3d7398"
+  },
+  {
+    "label": "MeadowGrassEarth",
+    "material": 173,
+    "substrate": 56,
+    "count_water": 0,
+    "reference_count": 4,
+    "file": "MeadowGrassEarth.u16",
+    "sha256": "fef1aabc32604ea67cf58595a2986c6b269c43a0bd8f4a9376d3a1f5069a6932"
+  },
+  {
+    "label": "MeadowGrassWall",
+    "material": 173,
+    "substrate": 1,
+    "count_water": 0,
+    "reference_count": 4,
+    "file": "MeadowGrassWall.u16",
+    "sha256": "02e0f69527aeddf0e1e13e9359b85f4fa1bea54b222faffaf73833d270cbf9fe"
+  }
+]

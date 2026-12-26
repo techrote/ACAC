@@ -1,0 +1,88 @@
+{
+  "after": {
+    "wide-east-rear.json": "f3e43f39add0aa49f4b87542f77e94af0f19a7b2edc3f2c6b39e5c54804672c1",
+    "wide-play.json": "709b3264e3dca1ee00ca694f9629258577c3cf66d00f72895567cf84498b59f6",
+    "wide-play.u16": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+    "wide-room-band.json": "d23869e059f527b867771b098aaef3c5fa21525ae36e59b54dae22f79a669bbf"
+  },
+  "before": {
+    "wide-east-rear.json": "f3e43f39add0aa49f4b87542f77e94af0f19a7b2edc3f2c6b39e5c54804672c1",
+    "wide-play.json": "709b3264e3dca1ee00ca694f9629258577c3cf66d00f72895567cf84498b59f6",
+    "wide-play.u16": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+    "wide-room-band.json": "ff6ea49b1f63558cd9277c80e5804e384b291788fea7538ce46b82ae4a81b656"
+  },
+  "bounds": [
+    6620,
+    333,
+    6641,
+    354
+  ],
+  "cells": 404,
+  "materials": {
+    "27": 77,
+    "49": 109,
+    "50": 118,
+    "54": 32,
+    "60": 12,
+    "72": 53,
+    "79": 3
+  },
+  "rectangles": 124,
+  "extent": [
+    8192,
+    512
+  ],
+  "archived_candidate_exact": true,
+  "earlier_layer_variant_rejected_before_output": true,
+  "rollback": "Restore the pinned original room-band file.",
+  "archived_compatibility_frames": {
+    "resolution": [
+      1440,
+      900
+    ],
+    "requested_camera": [
+      6570,
+      252,
+      275,
+      200
+    ],
+    "screen_roi_half_open": [
+      426,
+      446,
+      541,
+      556
+    ],
+    "frames": [
+      {
+        "file": "00-approach-decor.png",
+        "width": 1440,
+        "height": 900,
+        "count": 4772,
+        "changed_bounds": [
+          429,
+          447,
+          502,
+          535
+        ],
+        "stock": "2b12c55fd67a47b691f2ad70264807e213de12f451212988bfddaab3a7ba6f65",
+        "candidate": "ec1d44994a7ec407afe7216b12100c0c8f664062399e0da379b56113e0b52d0d"
+      },
+      {
+        "file": "01-approach-play-only.png",
+        "width": 1440,
+        "height": 900,
+        "count": 12,
+        "changed_bounds": [
+          459,
+          447,
+          462,
+          449
+        ],
+        "stock": "25e2282761e93d0eee5033dcaddee68cd9b65bf4aa34b356a5a7d6b69d27ff58",
+        "candidate": "3029a62120758ce38fbed95bb5627e0d58c6400b902f11675b89265f8aa8b4ee"
+      }
+    ]
+  },
+  "new_runtime_run": false,
+  "live_install": false
+}

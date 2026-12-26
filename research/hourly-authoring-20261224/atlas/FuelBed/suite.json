@@ -1,0 +1,66 @@
+[
+  {
+    "label": "CoalCold",
+    "file": "CoalCold.u16",
+    "material": 27,
+    "reference_count": 384,
+    "count_water": 0,
+    "sha256": "f60663e17b0c5f487ce2818cdbaf627ccbaf9c4d542adf3ecf793c294cd9bd9b"
+  },
+  {
+    "label": "CoalFire",
+    "file": "CoalFire.u16",
+    "material": 27,
+    "reference_count": 384,
+    "count_water": 0,
+    "sha256": "161a0b7568a819c5aa0d652168a0af87fa564519729b3bb4fda103aa862754db"
+  },
+  {
+    "label": "CharredTimberCold",
+    "file": "CharredTimberCold.u16",
+    "material": 90,
+    "reference_count": 384,
+    "count_water": 0,
+    "sha256": "bc9df8e875f50acf699d0a623f01720193acd1db807d38f4c6daa3ce536c5b0e"
+  },
+  {
+    "label": "CharredTimberFire",
+    "file": "CharredTimberFire.u16",
+    "material": 90,
+    "reference_count": 384,
+    "count_water": 0,
+    "sha256": "dbe3df3a17f7d944cd461104948d00fefbc019b9f8ad26e9636dde88857850a1"
+  },
+  {
+    "label": "OilCold",
+    "file": "OilCold.u16",
+    "material": 16,
+    "reference_count": 384,
+    "count_water": 0,
+    "sha256": "654c1a59de168c44026cdc7e2ec9a9d6e2644a6a8d8deffd5e77b04277387ea5"
+  },
+  {
+    "label": "OilFire",
+    "file": "OilFire.u16",
+    "material": 16,
+    "reference_count": 384,
+    "count_water": 0,
+    "sha256": "32d1287ed78d7fbd8152df28323cfc009fd2b0a8c1cbde4a478ba72e828fb6a9"
+  },
+  {
+    "label": "WallCold",
+    "file": "WallCold.u16",
+    "material": 1,
+    "reference_count": 384,
+    "count_water": 0,
+    "sha256": "7b3ef91a8bc05a395cba7d19a7f4497e472d4d4ab06a9cb19ed0f6334a5b57b5"
+  },
+  {
+    "label": "WallFire",
+    "file": "WallFire.u16",
+    "material": 1,
+    "reference_count": 384,
+    "count_water": 0,
+    "sha256": "efd4238b1cf0f4c80c94a0d3ea23c485697a426e860e5c9810a3984d1b322959"
+  }
+]

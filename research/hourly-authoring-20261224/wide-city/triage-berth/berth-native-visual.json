@@ -1,0 +1,48 @@
+{
+  "witness": "matched paused native frames, not playtesting",
+  "engine": "Godot 4.7 Compatibility",
+  "gpu": "NVIDIA GeForce GTX 1650 SUPER",
+  "driver": "616.92",
+  "play_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "extent": [
+    8192,
+    512
+  ],
+  "fixture_actors": 6,
+  "mount_floor_y": 319,
+  "world_camera_rect": [
+    5536,
+    279,
+    112,
+    70
+  ],
+  "framebuffer": [
+    1440,
+    900
+  ],
+  "roi": [
+    450,
+    298,
+    435,
+    300
+  ],
+  "decorated": {
+    "frame": "00-approach-decor.png",
+    "changed_pixels": 22248,
+    "changed_bounds_inclusive": [
+      471,
+      329,
+      860,
+      568
+    ],
+    "stock_sha256": "af497de7befbb79788c01e10911276de8b3c9a2fb4253d8b8241b9c74db91828",
+    "candidate_sha256": "44e148ae8c7f7b97dd8e851029fef7b5e909e7b0d9e2452481f8b3e41a4f702f"
+  },
+  "play_only": {
+    "frame": "01-approach-play-only.png",
+    "changed_pixels": 0,
+    "changed_bounds_inclusive": null,
+    "stock_sha256": "5718e546e31b7cb4e41c51d7a4ea67f5d211521e9bfe8656ab45ff6b7f75e1da",
+    "candidate_sha256": "0e5f973e21a9ae04f9f75acb1528374dde1673874b1b9d37d0e88437ab74870d"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "accepted": 388,
+  "actors": 6,
+  "bounds": [
+    5096.39453125,
+    294.670959472656,
+    309.714202880859
+  ],
+  "extent": [
+    8192,
+    512
+  ],
+  "finish": "(5096.642, 309.353)",
+  "landed": 99,
+  "nodes": [
+    [
+      5223,
+      30,
+      5222.18798828125,
+      297.243835449219
+    ],
+    [
+      5189,
+      53,
+      5183.50537109375,
+      299.038879394531
+    ],
+    [
+      5155,
+      70,
+      5153.17822265625,
+      304.106109619141
+    ],
+    [
+      5121,
+      89,
+      5119.3046875,
+      306.919677734375
+    ],
+    [
+      5103,
+      99,
+      5101.2939453125,
+      308.879272460938
+    ]
+  ],
+  "passed": true,
+  "play_actor": 4,
+  "play_sha": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "start": "(5243.0, 295.0)",
+  "runtime": "Godot 4.7 / Rapier2D 0.35.2 on DevRig, native headless",
+  "grounded_samples": 114,
+  "first_grounded_sample_tick": 2,
+  "west_input_after_tick": 12,
+  "primary_and_secondary": false,
+  "rendered": false
+}
