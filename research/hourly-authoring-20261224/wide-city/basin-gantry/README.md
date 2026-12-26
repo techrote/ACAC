@@ -1,0 +1,7 @@
+# Basin Gantry
+
+The Sediment Vault lower bay now continues west over the basin instead of ending above the waterline. Walk the preserved service grade, climb the outer bulkhead, then cross a pile-supported dry gantry to an open lookout. The glazed lookout and cantilever from the Vault portal mark the change in room; the deck ends at the water rather than disguising a climbable connection farther west. The water and underlying pressure chamber are not repainted. Stay on the dry deck for the return. Dropping into the basin, other vehicles and the remote Foundry are not part of this playtest.
+
+Rebuild the exact lower-bay recipe first (see the sibling folder). Run `python make.py ARCHIVED_PLAY_U16 LOWER_BAY_RECIPE OUTPUT_GANTRY_JSON`, which checks both input identities before applying the new rectangles. The new section spans x4116–4450 and changes 10,272 actual Play cells relative to the lower-bay recipe. It preserves the six-actor setup and gallery spawn.
+
+Use the pinned native Workbench and environment documented in the lower-bay README with this folder's roundtrip.gd and output recipe. Set SUTURE_MANUAL=1 for the ordinary keyboard session. From the gallery, A/Left takes the Acrobat west to the lookout; release or turn before leaving the deck, then D/Right returns through the same lower bay. The scripted validation uses this movement gateway in both directions, without jump, boost, teleport, or switching actors.
