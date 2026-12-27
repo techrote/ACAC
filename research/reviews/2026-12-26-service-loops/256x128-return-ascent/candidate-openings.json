@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "service-loops-1226-terra-1172",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 31,
+        "floor_y": 32,
+        "clear_depth": 4,
+        "tag": "popening"
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 51,
+        "floor_y": 52,
+        "clear_depth": 4,
+        "tag": "popening"
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1665",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 83,
+        "y1": 105,
+        "floor_y": 106,
+        "clear_depth": 4,
+        "tag": "popening"
+      }
+    ]
+  }
+]
