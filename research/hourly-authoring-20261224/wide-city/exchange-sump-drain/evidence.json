@@ -1,0 +1,43 @@
+{
+  "rendered_dev_rig": {
+    "start": {
+      "below": 0,
+      "cap": 24,
+      "receiver": 0,
+      "tick": 0,
+      "upper": 975
+    },
+    "closed": {
+      "below": 0,
+      "cap": 24,
+      "receiver": 0,
+      "tick": 121,
+      "upper": 1079
+    },
+    "opened": {
+      "below": 0,
+      "cap": 0,
+      "receiver": 0,
+      "tick": 121,
+      "upper": 1079
+    },
+    "drained": {
+      "below": 894,
+      "cap": 0,
+      "receiver": 841,
+      "tick": 332,
+      "upper": 369
+    }
+  },
+  "scout_eastbound_headless": {
+    "end": "(2030.462, 380.0985)",
+    "gap_near_road_samples": 31,
+    "ordinary_inputs": 845,
+    "start": "(1797.666, 357.8859)",
+    "went_past": true
+  },
+  "native_drain_and_scout_joint_receipt_passed": true,
+  "solver": "Wave Flow (FreeMass carrier)",
+  "renderer": "Godot 4.7 Compatibility, GTX 1650 SUPER",
+  "controls": "Empty + filled rectangle to remove cap while acknowledged paused; original Scout receives right-only native drive input"
+}
