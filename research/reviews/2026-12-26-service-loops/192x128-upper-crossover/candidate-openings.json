@@ -1,0 +1,48 @@
+[
+  {
+    "source_id": "service-loops-1226-terra-0036",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 53,
+        "floor_y": 54,
+        "clear_depth": 4,
+        "tag": "popening",
+        "note": "Exterior-air candidate edge landing, not a confirmed doorway."
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 26,
+        "floor_y": 27,
+        "clear_depth": 4,
+        "tag": "popening",
+        "note": "Exterior-air candidate edge landing, not a confirmed doorway."
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-0537",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 53,
+        "floor_y": 54,
+        "clear_depth": 4,
+        "tag": "popening",
+        "note": "Exterior-air candidate edge landing, not a confirmed doorway."
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 20,
+        "floor_y": 21,
+        "clear_depth": 4,
+        "tag": "popening",
+        "note": "Exterior-air candidate edge landing, not a confirmed doorway."
+      }
+    ]
+  }
+]
