@@ -1,0 +1,41 @@
+--- a/roundtrip.gd
++++ b/roundtrip.gd
+@@ -189,0 +190,8 @@
++	var ballast_path:=OS.get_environment("WIDE_BALLAST_RETURN")
++	var ballast: Variant=null
++	if not ballast_path.is_empty():
++		ballast=JSON.parse_string(FileAccess.get_file_as_string(ballast_path))
++		if not counterflow_on or not ballast is Dictionary or ballast.parent_sha256!=FileAccess.get_sha256(counterflow_path):
++			bail("wrong Ballast Return parent");return
++		for q in ballast.edits:
++			setup.edits.append([int(q[0]),int(q[1]),int(q[2]),int(q[3]),int(q[4])])
+@@ -217,0 +226,7 @@
++	if ballast is Dictionary:
++		wb._set_view(Vector2(1815,125),Vector2i(400,246))
++		if manual:
++			print("BALLAST_RETURN_READY")
++			return
++		await ballast_replay(ballast,render)
++		return
+@@ -552,0 +568,21 @@
++
++func ballast_replay(recipe: Dictionary, render: bool) -> void:
++	var start:Dictionary=wb.body_state(5)
++	var up:=await interlock_fly("east-ascent",[Vector2(2044,333),Vector2(2044,205),Vector2(2044,163),Vector2(1927,163)],1050)
++	wb._set_view(Vector2(1815,133),Vector2i(260,218))
++	if render and not await snap_valid("ballast-upper-entry"):return
++	var aims:Array=[]
++	for pos: Array in recipe.return_waypoints:
++		aims.append(Vector2(pos[0],pos[1]))
++	var down:=await interlock_fly("west-ballast-return",aims,1760) if up.get("passed",false) else {}
++	wb._set_view(Vector2(1815,125),Vector2i(400,246))
++	if render and not await snap_valid("ballast-loop-home"):return
++	var result:Dictionary={"passed":up.get("passed",false) and down.get("passed",false),
++		"start":str(start.position),"actor":5,"actors":wb.applied.actors.size(),
++		"ordinary_inputs":host.accepted,"outbound":up,"return":down,"rendered":render}
++	print("BALLAST_RETURN_RESULT ",JSON.stringify(result))
++	var f:=FileAccess.open(out.path_join("ballast-result.json"),FileAccess.WRITE)
++	if f==null:bail("result path");return
++	f.store_string(JSON.stringify(result,"  "))
++	f.close()
++	quit(0 if result.passed else 3)
