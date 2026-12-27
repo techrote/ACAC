@@ -1,0 +1,18 @@
+[
+  {
+    "label": "OakTankFeed",
+    "file": "OakTankFeed.u16",
+    "material": 46,
+    "reference_count": 5800,
+    "count_water": 6000,
+    "sha256": "ebf8caaf1a0b7f40757e74e1c9adcf4e3e4081bf623020d2e9b6f4c7c8b78ba5"
+  },
+  {
+    "label": "ThatchTankFeed",
+    "file": "ThatchTankFeed.u16",
+    "material": 47,
+    "reference_count": 5800,
+    "count_water": 6000,
+    "sha256": "6122b5c4f8496ee8653a73414a4c928f52b778d3bace8aefd8a2f782213e919c"
+  }
+]
