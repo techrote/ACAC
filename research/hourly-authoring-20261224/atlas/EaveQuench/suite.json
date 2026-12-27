@@ -1,0 +1,18 @@
+[
+  {
+    "label": "OakEaves",
+    "file": "OakEaves.u16",
+    "material": 46,
+    "reference_count": 5704,
+    "count_water": 5136,
+    "sha256": "ae2068a5c7cafaebabe808016ebea0d3ec1075409e4feaccd59aa5b360022c55"
+  },
+  {
+    "label": "ThatchEaves",
+    "file": "ThatchEaves.u16",
+    "material": 47,
+    "reference_count": 5704,
+    "count_water": 5136,
+    "sha256": "9a34540cbecd4fe6a4d80196232506e12156686be8f8e4d5678f574d0adfbda3"
+  }
+]
