@@ -1,0 +1,26 @@
+[
+  {
+    "label": "DeadwoodContact",
+    "file": "DeadwoodContact.u16",
+    "material": 194,
+    "reference_count": 1,
+    "count_water": 0,
+    "sha256": "110dfe8ce7b55e90f6c60bbdedc82153b5932e9a134e2ed7312865730ac3e7e4"
+  },
+  {
+    "label": "WallContact",
+    "file": "WallContact.u16",
+    "material": 194,
+    "reference_count": 1,
+    "count_water": 0,
+    "sha256": "ce90c48ba9496642bdf695832312c091f7a94d388c550e0f95806f799a4b77ff"
+  },
+  {
+    "label": "DeadwoodUnseeded",
+    "file": "DeadwoodUnseeded.u16",
+    "material": 194,
+    "reference_count": 0,
+    "count_water": 0,
+    "sha256": "cb1daab29adc9b8ea3b79a8c15c0868d87d933f526b7ab9ca917287acd7dffb7"
+  }
+]
