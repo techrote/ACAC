@@ -1,0 +1,103 @@
+[
+  {
+    "source_id": "service-loops-1226-terra-0070",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 71,
+        "floor_y": 72,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 30,
+        "floor_y": 31,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-0502",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 66,
+        "y1": 173,
+        "floor_y": 174,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": false
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 50,
+        "floor_y": 51,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 69,
+        "y1": 141,
+        "floor_y": 142,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": false
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-0521",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 17,
+        "floor_y": 18,
+        "clear_depth": 8,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 17,
+        "floor_y": 18,
+        "clear_depth": 8,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-0964",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 27,
+        "floor_y": 28,
+        "clear_depth": 10,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 139,
+        "floor_y": 140,
+        "clear_depth": 10,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  }
+]
