@@ -1,0 +1,30 @@
+[
+  {
+    "label": "OakShutter",
+    "file": "OakShutter.u16",
+    "material": 46,
+    "reference_count": 5800,
+    "count_water": 7800,
+    "plug": [
+      385,
+      223,
+      18,
+      3
+    ],
+    "sha256": "76ca7c4b5689a576d2fc8817f0ec4f37e10d026135553cb4ee8fa6226b45033d"
+  },
+  {
+    "label": "ThatchShutter",
+    "file": "ThatchShutter.u16",
+    "material": 47,
+    "reference_count": 5800,
+    "count_water": 7800,
+    "plug": [
+      385,
+      223,
+      18,
+      3
+    ],
+    "sha256": "a233be826efb7c19c7ee46d28594a9e6b20217eb01790483393ca8606f1f1e65"
+  }
+]
