@@ -1,0 +1,797 @@
+{
+  "title": "Eave Rescue",
+  "water_cells_per_bay": 2600,
+  "release_ticks": [
+    0,
+    48,
+    144,
+    null
+  ],
+  "render": "DevRig NVIDIA GTX 1650 SUPER · Godot 4.7 Compatibility · native Workbench",
+  "cases": [
+    {
+      "label": "OakRescue",
+      "stock_id": 46,
+      "input_plane_sha256": "e6cb0ff42c84f9622522bdfb556500ca91e54b407b9dd92a2c677c0b1a2a584c",
+      "identical_native_and_rendered_reads": true,
+      "exact_reset_material_sha256": "8c2bcf26f4c205a587d899c65c828e5ac1bf2509bfa51201fc44cda28d12a685",
+      "validated_releases": [
+        {
+          "after": [
+            0,
+            54,
+            54,
+            54
+          ],
+          "bay": 0,
+          "before": [
+            54,
+            54,
+            54,
+            54
+          ],
+          "tick": 0,
+          "water_count_unchanged": true
+        },
+        {
+          "after": [
+            0,
+            0,
+            54,
+            54
+          ],
+          "bay": 1,
+          "before": [
+            0,
+            54,
+            54,
+            54
+          ],
+          "tick": 48,
+          "water_count_unchanged": true
+        },
+        {
+          "after": [
+            0,
+            0,
+            0,
+            54
+          ],
+          "bay": 2,
+          "before": [
+            0,
+            0,
+            54,
+            54
+          ],
+          "tick": 144,
+          "water_count_unchanged": true
+        }
+      ],
+      "samples": [
+        {
+          "tick": 0,
+          "fire": [
+            510,
+            510,
+            510,
+            510
+          ],
+          "far_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "starter_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            54,
+            54,
+            54,
+            54
+          ],
+          "water": [
+            2600,
+            2600,
+            2600,
+            2600
+          ]
+        },
+        {
+          "tick": 32,
+          "fire": [
+            392,
+            594,
+            614,
+            606
+          ],
+          "far_fire": [
+            2,
+            0,
+            0,
+            1
+          ],
+          "starter_water": [
+            69,
+            0,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            54,
+            54,
+            54
+          ],
+          "water": [
+            2561,
+            2633,
+            2632,
+            2631
+          ]
+        },
+        {
+          "tick": 48,
+          "fire": [
+            344,
+            654,
+            673,
+            659
+          ],
+          "far_fire": [
+            12,
+            6,
+            2,
+            9
+          ],
+          "starter_water": [
+            108,
+            0,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            54,
+            54,
+            54
+          ],
+          "water": [
+            2631,
+            2639,
+            2639,
+            2642
+          ]
+        },
+        {
+          "tick": 80,
+          "fire": [
+            272,
+            458,
+            676,
+            694
+          ],
+          "far_fire": [
+            24,
+            21,
+            28,
+            20
+          ],
+          "starter_water": [
+            144,
+            40,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            54,
+            54
+          ],
+          "water": [
+            2608,
+            2682,
+            2661,
+            2663
+          ]
+        },
+        {
+          "tick": 144,
+          "fire": [
+            206,
+            280,
+            668,
+            647
+          ],
+          "far_fire": [
+            22,
+            21,
+            27,
+            18
+          ],
+          "starter_water": [
+            54,
+            136,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            54,
+            54
+          ],
+          "water": [
+            2645,
+            2674,
+            2668,
+            2667
+          ]
+        },
+        {
+          "tick": 176,
+          "fire": [
+            181,
+            230,
+            414,
+            549
+          ],
+          "far_fire": [
+            4,
+            13,
+            15,
+            8
+          ],
+          "starter_water": [
+            27,
+            93,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            0,
+            54
+          ],
+          "water": [
+            2634,
+            2690,
+            2585,
+            2674
+          ]
+        },
+        {
+          "tick": 256,
+          "fire": [
+            16,
+            12,
+            23,
+            39
+          ],
+          "far_fire": [
+            0,
+            0,
+            12,
+            7
+          ],
+          "starter_water": [
+            142,
+            69,
+            33,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            0,
+            54
+          ],
+          "water": [
+            3004,
+            2955,
+            2797,
+            2675
+          ]
+        },
+        {
+          "tick": 384,
+          "fire": [
+            10,
+            1,
+            0,
+            39
+          ],
+          "far_fire": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "starter_water": [
+            37,
+            48,
+            70,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            0,
+            54
+          ],
+          "water": [
+            2915,
+            3136,
+            3166,
+            2684
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "OakRescue-t00.png",
+          "sha256": "1bb76f19fbd41ffc4362b510a73a1b6bafc7fc0591467cbdf1fdb50ac6810088"
+        },
+        {
+          "name": "OakRescue-t176.png",
+          "sha256": "cb760e84bc0e9a52cb0e6a09d2a1bc5852b2a63247037e136316844f23c776ea"
+        },
+        {
+          "name": "OakRescue-t384.png",
+          "sha256": "49d9c96db394900dee24ed811ff23aca33c825a12f9504ce529793c1ca55f69a"
+        },
+        {
+          "name": "OakRescue-t80.png",
+          "sha256": "cd16f12224ee294f8f57d71300e4653a7f92286742b72763fa19f235fb7d2fe7"
+        }
+      ]
+    },
+    {
+      "label": "ThatchRescue",
+      "stock_id": 47,
+      "input_plane_sha256": "6286460ee33a7a946bb31a2970e5411fc5918e80f230972902d87bbd62766bc4",
+      "identical_native_and_rendered_reads": true,
+      "exact_reset_material_sha256": "1a14af25e505f93c39e6c73d9908743d2d325581fd2eefd3108131ff95d092dd",
+      "validated_releases": [
+        {
+          "after": [
+            0,
+            54,
+            54,
+            54
+          ],
+          "bay": 0,
+          "before": [
+            54,
+            54,
+            54,
+            54
+          ],
+          "tick": 0,
+          "water_count_unchanged": true
+        },
+        {
+          "after": [
+            0,
+            0,
+            54,
+            54
+          ],
+          "bay": 1,
+          "before": [
+            0,
+            54,
+            54,
+            54
+          ],
+          "tick": 48,
+          "water_count_unchanged": true
+        },
+        {
+          "after": [
+            0,
+            0,
+            0,
+            54
+          ],
+          "bay": 2,
+          "before": [
+            0,
+            0,
+            54,
+            54
+          ],
+          "tick": 144,
+          "water_count_unchanged": true
+        }
+      ],
+      "samples": [
+        {
+          "tick": 0,
+          "fire": [
+            510,
+            510,
+            510,
+            510
+          ],
+          "far_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "starter_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            54,
+            54,
+            54,
+            54
+          ],
+          "water": [
+            2600,
+            2600,
+            2600,
+            2600
+          ]
+        },
+        {
+          "tick": 32,
+          "fire": [
+            392,
+            594,
+            614,
+            606
+          ],
+          "far_fire": [
+            2,
+            0,
+            0,
+            1
+          ],
+          "starter_water": [
+            69,
+            0,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            54,
+            54,
+            54
+          ],
+          "water": [
+            2561,
+            2633,
+            2632,
+            2631
+          ]
+        },
+        {
+          "tick": 48,
+          "fire": [
+            344,
+            654,
+            673,
+            659
+          ],
+          "far_fire": [
+            12,
+            6,
+            2,
+            9
+          ],
+          "starter_water": [
+            108,
+            0,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            54,
+            54,
+            54
+          ],
+          "water": [
+            2631,
+            2639,
+            2639,
+            2642
+          ]
+        },
+        {
+          "tick": 80,
+          "fire": [
+            272,
+            458,
+            676,
+            694
+          ],
+          "far_fire": [
+            24,
+            21,
+            28,
+            20
+          ],
+          "starter_water": [
+            144,
+            40,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            54,
+            54
+          ],
+          "water": [
+            2608,
+            2682,
+            2661,
+            2663
+          ]
+        },
+        {
+          "tick": 144,
+          "fire": [
+            206,
+            280,
+            668,
+            647
+          ],
+          "far_fire": [
+            22,
+            21,
+            27,
+            18
+          ],
+          "starter_water": [
+            54,
+            136,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            54,
+            54
+          ],
+          "water": [
+            2645,
+            2674,
+            2668,
+            2667
+          ]
+        },
+        {
+          "tick": 176,
+          "fire": [
+            181,
+            230,
+            414,
+            549
+          ],
+          "far_fire": [
+            4,
+            13,
+            15,
+            8
+          ],
+          "starter_water": [
+            27,
+            93,
+            0,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            0,
+            54
+          ],
+          "water": [
+            2634,
+            2690,
+            2585,
+            2674
+          ]
+        },
+        {
+          "tick": 256,
+          "fire": [
+            16,
+            12,
+            23,
+            39
+          ],
+          "far_fire": [
+            0,
+            0,
+            12,
+            7
+          ],
+          "starter_water": [
+            142,
+            69,
+            33,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            0,
+            54
+          ],
+          "water": [
+            3004,
+            2955,
+            2797,
+            2675
+          ]
+        },
+        {
+          "tick": 384,
+          "fire": [
+            10,
+            1,
+            0,
+            39
+          ],
+          "far_fire": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "starter_water": [
+            37,
+            48,
+            70,
+            0
+          ],
+          "far_stock": [
+            312,
+            312,
+            312,
+            312
+          ],
+          "shutters": [
+            0,
+            0,
+            0,
+            54
+          ],
+          "water": [
+            2915,
+            3136,
+            3166,
+            2684
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "ThatchRescue-t00.png",
+          "sha256": "173a63b9b6101bdc3bf42baa7dbba42925c474d1469fa17ecea0689e07b8669e"
+        },
+        {
+          "name": "ThatchRescue-t176.png",
+          "sha256": "ecec0f123df322fffbc0de051adc8228d16c9f6eec289ed54af85e20b8b1dca6"
+        },
+        {
+          "name": "ThatchRescue-t384.png",
+          "sha256": "6520708ffd28264e364360171472d6031ac1974d46420ddeff42e6abc4b8943b"
+        },
+        {
+          "name": "ThatchRescue-t80.png",
+          "sha256": "61bb0a39115df0a11e752b89ba82f2aa9c4b563b336241d3c1f09ac8f4a607fa"
+        }
+      ]
+    }
+  ]
+}
