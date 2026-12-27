@@ -1,0 +1,467 @@
+{
+  "title": "Quench Ladder",
+  "renderer": "Godot 4.7 Compatibility on GTX 1650 SUPER",
+  "pinned_workbench": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "bays": [
+    "open wet hot",
+    "sealed wet hot",
+    "open dry hot",
+    "open wet cold"
+  ],
+  "boards": [
+    {
+      "board": "GlassLadder",
+      "material": 120,
+      "input_sha256": "49bfc6417e5d805947f718624f46bb0cf0234b3f14949c1f9fe7e31bde47f608",
+      "reset_material_sha256": "44fdbb125ab7ecd6c69a4628733de14804fe01c9387eb84d8805640da98dbd07",
+      "native_matches_render": true,
+      "samples": [
+        {
+          "tick": 0,
+          "liner": [
+            350,
+            350,
+            350,
+            350
+          ],
+          "lower_stone": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "48f4e046bfdaff2a2e27b79420894d6c24494091a27ca2191091f878e54602f7",
+          "water": [
+            408,
+            408,
+            0,
+            408
+          ],
+          "lava": [
+            576,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 12,
+          "liner": [
+            172,
+            166,
+            167,
+            350
+          ],
+          "lower_stone": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "dc334ed1ba5e543e84d7a754bbe31de8446fe6ea9f9a57c41efcf3a8a1b059a2",
+          "water": [
+            408,
+            439,
+            0,
+            454
+          ],
+          "lava": [
+            576,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            161,
+            184,
+            183,
+            0
+          ]
+        },
+        {
+          "tick": 32,
+          "liner": [
+            0,
+            0,
+            0,
+            350
+          ],
+          "lower_stone": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "ebb5cd722f315f23bce10125d8af18e468141527967039b06900a619cee4cbab",
+          "water": [
+            531,
+            472,
+            0,
+            579
+          ],
+          "lava": [
+            576,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            296,
+            350,
+            350,
+            0
+          ]
+        },
+        {
+          "tick": 72,
+          "liner": [
+            0,
+            0,
+            0,
+            350
+          ],
+          "lower_stone": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            20,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "087daa02008b76f659cce0af9f146f0ae6eb687dee4505c2846f163b5b5cf3b4",
+          "water": [
+            616,
+            472,
+            0,
+            669
+          ],
+          "lava": [
+            576,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            277,
+            350,
+            350,
+            0
+          ]
+        },
+        {
+          "tick": 144,
+          "liner": [
+            0,
+            0,
+            0,
+            350
+          ],
+          "lower_stone": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            33,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "afb7b14c7c90e87bf49d91da6ce858137c4f2232f5797dca245531d27d9ceb4f",
+          "water": [
+            647,
+            471,
+            0,
+            696
+          ],
+          "lava": [
+            576,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            277,
+            350,
+            350,
+            0
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "GlassLadder-t00.png",
+          "sha256": "29acc5b9263b1ad181842019a8fa0e8c8512b490476142c907543969aecc21d9"
+        },
+        {
+          "name": "GlassLadder-t144.png",
+          "sha256": "477722dce6c3b8777f23b25e4bb3f4c9688da25293bebb176c043e8c86bde60d"
+        },
+        {
+          "name": "GlassLadder-t32.png",
+          "sha256": "0fed4732fda91956072c49c155fc13cb2daf2e40919520f93dd40de8e90bdc53"
+        },
+        {
+          "name": "GlassLadder-t72.png",
+          "sha256": "57cff84891a6852b9bc777d1d2d3c380c026c263a18321a7fde1671f1d13a110"
+        }
+      ]
+    },
+    {
+      "board": "TileLadder",
+      "material": 70,
+      "input_sha256": "d77557c2153554115b660e7520c8961378305a247d531584b5a23029e7670715",
+      "reset_material_sha256": "32ee892e7498f44ebfdd10bbcd4d7ced325ed408a36e77c388615bcde1b1f8d5",
+      "native_matches_render": true,
+      "samples": [
+        {
+          "tick": 0,
+          "liner": [
+            350,
+            350,
+            350,
+            350
+          ],
+          "lower_stone": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "55624b65569b248efb4bee4ad546fb8abcd387a5b251bd77cb85a8d16430fba8",
+          "water": [
+            408,
+            408,
+            0,
+            408
+          ],
+          "lava": [
+            576,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 12,
+          "liner": [
+            350,
+            350,
+            350,
+            350
+          ],
+          "lower_stone": [
+            15,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "6e124b1da2c3ad53d9715bf151e2a85d665f6554575f4606cdeabaee567b422b",
+          "water": [
+            413,
+            439,
+            0,
+            454
+          ],
+          "lava": [
+            561,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 32,
+          "liner": [
+            350,
+            350,
+            350,
+            350
+          ],
+          "lower_stone": [
+            59,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "4329807d9a75e2d8861521a6967bbf9f4af0f5a1ef056ffa039cdcce5e919df4",
+          "water": [
+            531,
+            472,
+            0,
+            579
+          ],
+          "lava": [
+            517,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 72,
+          "liner": [
+            350,
+            350,
+            350,
+            350
+          ],
+          "lower_stone": [
+            77,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            20,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "d148c7204abf136f300207966e25542f0829983df714120abc091aa95678aec5",
+          "water": [
+            610,
+            472,
+            0,
+            669
+          ],
+          "lava": [
+            499,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 144,
+          "liner": [
+            350,
+            350,
+            350,
+            350
+          ],
+          "lower_stone": [
+            77,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            41,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "5abbaf85fac3ff7468111bc36115402bf69270240802d5452d12c15fab82077f",
+          "water": [
+            646,
+            471,
+            0,
+            696
+          ],
+          "lava": [
+            499,
+            576,
+            576,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "TileLadder-t00.png",
+          "sha256": "1f441601f7384e1918c1e3014ca4e7700e0cfa7ae0084ca855de8700c4d20531"
+        },
+        {
+          "name": "TileLadder-t144.png",
+          "sha256": "470108a9458951ceaf616430bc3446746a4d1d56c875150ba7f5f0bc061b333b"
+        },
+        {
+          "name": "TileLadder-t32.png",
+          "sha256": "c4fccd8f29931a5809085d8409c777e5becb11c70d3571913d72a0a1403df5ff"
+        },
+        {
+          "name": "TileLadder-t72.png",
+          "sha256": "c4ff899ee1e9b9469dd839678513e0b0eaa5d1b9e9ad94e196888efe66d70693"
+        }
+      ]
+    }
+  ]
+}
