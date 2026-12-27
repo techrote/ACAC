@@ -1,0 +1,260 @@
+{
+  "engine": "Workbench 047a8d743f8f",
+  "renderer": "GTX 1650 SUPER Compatibility",
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    10,
+    178,
+    490,
+    154
+  ],
+  "same_native_and_graphical_crops": true,
+  "whole_plane_reset_sha256": "1b4e857a769111a8daa560f85ce2fc5da5d32b9dfb94a170506625d661d6a8e2",
+  "plane_sha256": "f4fa864458d8184cc83e2738551d0def287f575c3c7cbc7a8b7369c0ce3e724c",
+  "ordered_bays": [
+    "open lit",
+    "divided lit",
+    "wet lit",
+    "no starter"
+  ],
+  "reads": [
+    {
+      "tick": 0,
+      "fire": [
+        144,
+        144,
+        144,
+        0
+      ],
+      "smoke": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "oil": [
+        621,
+        549,
+        621,
+        621
+      ],
+      "water": [
+        0,
+        0,
+        616,
+        0
+      ],
+      "wicker": [
+        378,
+        306,
+        378,
+        378
+      ],
+      "downstream_fire": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "downstream_wood": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "capture_sha256": "eb85cdcd08840997117cd16ecf040ad8708f6504d0fa5b9ff0b34ecebc3dcdea",
+      "crop_sha256": "6214b3a6921954f67eb36c380d94dd5acc53663a15815bde5792dc0595d9f876"
+    },
+    {
+      "tick": 8,
+      "fire": [
+        147,
+        147,
+        125,
+        0
+      ],
+      "smoke": [
+        0,
+        0,
+        19,
+        0
+      ],
+      "oil": [
+        621,
+        549,
+        621,
+        621
+      ],
+      "water": [
+        0,
+        0,
+        613,
+        0
+      ],
+      "wicker": [
+        378,
+        306,
+        378,
+        378
+      ],
+      "downstream_fire": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "downstream_wood": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "capture_sha256": "7d6978ad264ef097e2e051a64705658eb1b07e041973a79b62f87a86cf360f36",
+      "crop_sha256": "239129e06059e19e32151a3bf40c9ec3eb9843cf57def8eeb2ef6eb9671d576e"
+    },
+    {
+      "tick": 32,
+      "fire": [
+        228,
+        240,
+        132,
+        0
+      ],
+      "smoke": [
+        0,
+        0,
+        82,
+        0
+      ],
+      "oil": [
+        621,
+        549,
+        621,
+        621
+      ],
+      "water": [
+        0,
+        0,
+        575,
+        0
+      ],
+      "wicker": [
+        378,
+        306,
+        378,
+        378
+      ],
+      "downstream_fire": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "downstream_wood": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "capture_sha256": "51f1e202eb105072001dffc91530a0370dc1099f0e5b87d69df6dff72bdfd956",
+      "crop_sha256": "eb543e2a734ebd622c4806a3dd9da106e93a540935ffd668136a2eec14bc8706"
+    },
+    {
+      "tick": 96,
+      "fire": [
+        262,
+        225,
+        135,
+        0
+      ],
+      "smoke": [
+        193,
+        183,
+        237,
+        0
+      ],
+      "oil": [
+        621,
+        549,
+        621,
+        621
+      ],
+      "water": [
+        0,
+        0,
+        596,
+        0
+      ],
+      "wicker": [
+        378,
+        306,
+        378,
+        378
+      ],
+      "downstream_fire": [
+        19,
+        0,
+        21,
+        0
+      ],
+      "downstream_wood": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "capture_sha256": "1b0975d944dcde7ecdaba2f8e99cd0537d8cc1d74f5740c3aabc1b210c4263ed",
+      "crop_sha256": "d9d6a917f6747aab0b56bfda37c0c6970e18269bebc5f06f870c323f04b9d87b"
+    },
+    {
+      "tick": 192,
+      "fire": [
+        204,
+        168,
+        130,
+        0
+      ],
+      "smoke": [
+        495,
+        386,
+        507,
+        0
+      ],
+      "oil": [
+        42,
+        232,
+        197,
+        621
+      ],
+      "water": [
+        0,
+        0,
+        638,
+        0
+      ],
+      "wicker": [
+        378,
+        306,
+        378,
+        378
+      ],
+      "downstream_fire": [
+        43,
+        0,
+        58,
+        0
+      ],
+      "downstream_wood": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "capture_sha256": "cfef0b310a03966de12cf2519f1341a60820aca790e7c6eec191d8122a19ae98",
+      "crop_sha256": "10563ddefc774c463af1e010f4efa25435ae5ffda20b52e998a84644741b8881"
+    }
+  ]
+}
