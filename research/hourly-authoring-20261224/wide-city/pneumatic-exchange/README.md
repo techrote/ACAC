@@ -1,0 +1,7 @@
+# Wide City | Pneumatic Exchange
+
+The new Exchange extends west from Stilling Loft. Fly through the new side doorway into the pressure-control bay, cross the valve bridge, then descend through the tall west headframe. The lower works takes you east to a new opening into Pump Hall. The upper line trades vertical flying and two tight lintels for an open lateral crossing; the low return has a shallower ceiling under the pipe racks. The old Condenser bridge and lift loop are still there.
+
+This is an editable Play-layer add-on, not a pasted image or a route drawn over the background. It uses the visual grammar of Terra's Ore Washer 0442, Tram Terminal 0890 and Pneumatic Yard 1867 as a reference, with original authored geometry. None of those raw scenes are imported or published. All collision, openings and footing come from the foreground edits in `exchange.json`. The tiny colored inserts identify the arch thresholds and lower service route.
+
+Apply the `exchange.json` rectangles immediately after the exact Stilling Loft recipe named by its SHA. `make.py` regenerates the rectangles alongside that recipe. Follow the parent Workbench run wiring, add `WIDE_EXCHANGE` pointing to this recipe, and use this `roundtrip.gd`. The manual launcher retains the six existing actor placements. The focused automated witness starts the existing Drifter in the prior Pump Hall and uses ordinary Game/Workbench flight input to cross both new seams and return to the same room. That is not evidence of a ground-actor or human crossing.
