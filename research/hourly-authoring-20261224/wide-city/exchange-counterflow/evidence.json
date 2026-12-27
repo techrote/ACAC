@@ -1,0 +1,121 @@
+{
+  "rig": "4ly_drifter #5",
+  "native_actor_roster": 6,
+  "as_authored_open_outbound": {
+    "passed": true,
+    "label": "open-up",
+    "positions": [
+      [
+        0,
+        210,
+        2044.7177734375,
+        333.998321533203
+      ],
+      [
+        1,
+        467,
+        2043.93212890625,
+        211.188049316406
+      ],
+      [
+        2,
+        567,
+        2043.99975585938,
+        169.151550292969
+      ],
+      [
+        3,
+        753,
+        1927.28735351563,
+        162.89143371582
+      ]
+    ],
+    "end": [
+      1927.28735351563,
+      162.89143371582
+    ],
+    "min_y": 161.941635131836,
+    "max_y": 345.584991455078,
+    "ticks": 753
+  },
+  "as_authored_open_return": {
+    "passed": true,
+    "label": "open-down",
+    "positions": [
+      [
+        0,
+        219,
+        2043.72888183594,
+        163.700698852539
+      ],
+      [
+        1,
+        561,
+        2044.04968261719,
+        328.599060058594
+      ],
+      [
+        2,
+        750,
+        2162.90209960938,
+        336.974639892578
+      ],
+      [
+        3,
+        785,
+        2174.95971679688,
+        338.214447021484
+      ]
+    ],
+    "end": [
+      2174.95971679688,
+      338.214447021484
+    ],
+    "min_y": 162.89143371582,
+    "max_y": 338.214447021484,
+    "ticks": 785
+  },
+  "exact_headless_rendered_position_match": true,
+  "preserved_road_and_drain": {
+    "authored_cells": 31571,
+    "overlaps_same_value": 3242,
+    "changed_cells": 0
+  },
+  "matched_gate_points": 8,
+  "control_closed": {
+    "passed": false,
+    "label": "closed",
+    "positions": [
+      [
+        0,
+        210,
+        2044.7177734375,
+        333.998321533203
+      ]
+    ],
+    "end": [
+      2042.15612792969,
+      253.499649047852
+    ],
+    "min_y": 253.499649047852,
+    "max_y": 345.584991455078,
+    "ticks": 420
+  },
+  "live_cut_not_cleared": {
+    "passed": false,
+    "label": "open-up",
+    "positions": [],
+    "end": [
+      2042.48010253906,
+      253.499649047852
+    ],
+    "min_y": 253.499649047852,
+    "max_y": 255.420486450195,
+    "ticks": 840
+  },
+  "live_cut_workbench_message": "Native source changed during planning; draw again.",
+  "input": "ordinary physical Workbench actor-control submissions; no teleport after start; scripted steering, not human input",
+  "renderer": "DevRig GTX 1650 SUPER / Godot Compatibility",
+  "play_start_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "source_parent_sha256": "c947c40a610a73480b180b8fc3df66f0cbba3bac069b64de30bc898f3acdf694"
+}
