@@ -1,0 +1,27 @@
+[
+  {
+    "id": "service-loops-1226-terra-1358",
+    "status": "parse_refused",
+    "reason": "Expecting value: line 1 column 5090 (char 5089)"
+  },
+  {
+    "id": "service-loops-1226-terra-0872",
+    "status": "budget_refused",
+    "why": null,
+    "op": null,
+    "value": null
+  },
+  {
+    "id": "service-loops-1226-terra-1377",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 28,
+    "value": {
+      "material": 29.0,
+      "radius": 18.0,
+      "shape": "disc",
+      "x": 17.0,
+      "y": 82.0
+    }
+  }
+]
