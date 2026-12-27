@@ -1,0 +1,11 @@
+{
+  "selected": 96,
+  "native_visual": 95,
+  "verdicts": {
+    "pick": 84,
+    "situational": 11
+  },
+  "technical_holds": 1,
+  "edge_candidate_scenes": 6,
+  "openings_semantics": "Geometry-only potential openings (popening): >=16 empty cells high and four cells deep, with four contiguous solid floor cells at the exact edge. No playability claim."
+}
