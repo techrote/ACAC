@@ -1,0 +1,129 @@
+{
+  "prior_accepted": "2dbde7ed940b069276b4bf58f5474b0e76b09ed8",
+  "rendered_recipe_sha256": "fd0c56940cff8cfa58ba2ad163b4e0d8d14e06cf13b5910499f3daaee59d65ef",
+  "published_recipe_lf_sha256": "24467e6131c853d8c5e866e127befea143c22a9393c6d6b5c1e7f71a2f3d585d",
+  "exchange_sha256": "68e7708154b18e5c87a6ed31761400bc510256a65c11988074f7d0732b9f5c4e",
+  "initial_steep_climb_stalled_at_x": 2064.2,
+  "rendered_hard_join_stalled_on_return_at_x": 2206.3,
+  "native": {
+    "accepted": 5213,
+    "actors": 6,
+    "controls": "native left and right; no jump, jet, gun, teleport or published raw map",
+    "finish": "(1767.694, 352.0806)",
+    "floor_samples": 132,
+    "gates": [
+      [
+        0,
+        91,
+        1815.228515625,
+        359.792175292969
+      ],
+      [
+        1,
+        232,
+        1924.7060546875,
+        384.702117919922
+      ],
+      [
+        2,
+        325,
+        1990.4462890625,
+        386.499053955078
+      ],
+      [
+        3,
+        578,
+        2135.13525390625,
+        356.348907470703
+      ],
+      [
+        4,
+        693,
+        2202.58056640625,
+        348.356964111328
+      ],
+      [
+        5,
+        965,
+        2103.75146484375,
+        360.544250488281
+      ],
+      [
+        6,
+        1200,
+        1929.724609375,
+        386.531646728516
+      ],
+      [
+        7,
+        1522,
+        1767.6943359375,
+        352.080627441406
+      ]
+    ],
+    "passed": true,
+    "scout": 1,
+    "start": "(1753.0, 348.0)"
+  },
+  "rendered_compatibility_gtx1650s": {
+    "accepted": 4626,
+    "actors": 6,
+    "controls": "native left and right; no jump, jet, gun, teleport or published raw map",
+    "finish": "(1767.694, 352.0806)",
+    "floor_samples": 132,
+    "gates": [
+      [
+        0,
+        92,
+        1815.40100097656,
+        360.015380859375
+      ],
+      [
+        1,
+        233,
+        1924.69592285156,
+        384.679901123047
+      ],
+      [
+        2,
+        326,
+        1990.42492675781,
+        386.4990234375
+      ],
+      [
+        3,
+        579,
+        2135.134765625,
+        356.348937988281
+      ],
+      [
+        4,
+        694,
+        2202.5810546875,
+        348.356964111328
+      ],
+      [
+        5,
+        966,
+        2103.75,
+        360.544250488281
+      ],
+      [
+        6,
+        1201,
+        1929.724609375,
+        386.531646728516
+      ],
+      [
+        7,
+        1523,
+        1767.6943359375,
+        352.080627441406
+      ]
+    ],
+    "passed": true,
+    "scout": 1,
+    "start": "(1753.0, 348.0)"
+  },
+  "scope": "One real existing Scout, six actor instances, natural bidirectional roll; no physical keyboard or human claim. Captures retained privately; no independently rerun full older route."
+}
