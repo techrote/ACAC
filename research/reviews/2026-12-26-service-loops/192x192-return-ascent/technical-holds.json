@@ -1,0 +1,61 @@
+[
+  {
+    "id": "service-loops-1226-terra-0201",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 39,
+    "value": {
+      "material": 29.0,
+      "radius": 20.0,
+      "shape": "disc",
+      "x": 16.0,
+      "y": 65.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-0675",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 106,
+    "value": {
+      "material": 27.0,
+      "radius": 4.0,
+      "shape": "disc",
+      "x": 2.0,
+      "y": 52.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-0729",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 26,
+    "value": {
+      "material": 27.0,
+      "radius": 25.0,
+      "shape": "disc",
+      "x": 169.0,
+      "y": 91.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-1161",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 13,
+    "value": {
+      "material": 29.0,
+      "radius": 25.0,
+      "shape": "disc",
+      "x": 20.0,
+      "y": 48.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-1724",
+    "status": "budget_refused",
+    "why": null,
+    "op": null,
+    "value": null
+  }
+]
