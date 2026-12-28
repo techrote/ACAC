@@ -1,0 +1,32 @@
+{
+  "sources": 108,
+  "native": 107,
+  "ratings": {
+    "pick": 93,
+    "situational": 14,
+    "technical hold": 1
+  },
+  "normalization": {
+    "remove single trailing brace": 30,
+    "append closing array bracket": 77
+  },
+  "exact_plan_sha256": "919ee60aa064798f2cda4f604ae3f86c3cb207bc371950c613d75bd7f2bae55c",
+  "exact_receipts_sha256": "ee04d6615d3ee34f38be5572e8c01253726047fd9008c13059c828ec8f572d96",
+  "pins": [
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "f52261a1e33549835cf76a7c2635648609488e2f37382c74cf876dfe4eb8ac87"
+    }
+  ],
+  "ported_joinable": 0,
+  "strict_joinable": 0,
+  "reported_margin_fail": 0,
+  "industrial_bilateral_proxy": 18,
+  "playtested": false
+}
