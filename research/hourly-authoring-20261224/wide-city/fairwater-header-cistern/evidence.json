@@ -1,0 +1,92 @@
+{
+  "candidate_play_sha256": "601e6b38ce01ceac55493397e61dc68958a4258bb217d0f9f61e9dde2c8a7878",
+  "scope": "Isolated native Workbench, real material edits and scripted standard approach actions. No update to live builds.",
+  "gpu": "GTX 1650 SUPER, Godot Compatibility",
+  "native_material_witness": {
+    "actors": 6,
+    "passed": true,
+    "play_sha": "601e6b38ce01ceac55493397e61dc68958a4258bb217d0f9f61e9dde2c8a7878",
+    "read": {
+      "charged": {
+        "deck": 980,
+        "header": 94,
+        "lower_plug": 336,
+        "tank": 0,
+        "upper_plug": 0,
+        "west": 0
+      },
+      "drained": {
+        "deck": 101,
+        "header": 31,
+        "lower_plug": 0,
+        "tank": 1040,
+        "upper_plug": 0,
+        "west": 0
+      },
+      "initial": {
+        "deck": 0,
+        "header": 1056,
+        "lower_plug": 336,
+        "tank": 0,
+        "upper_plug": 126,
+        "west": 0
+      },
+      "passed": true,
+      "sealed": {
+        "deck": 0,
+        "header": 1056,
+        "lower_plug": 336,
+        "tank": 0,
+        "upper_plug": 126,
+        "west": 0
+      },
+      "turn_windows": [
+        45,
+        112,
+        123
+      ]
+    },
+    "render": true,
+    "updates": 0
+  },
+  "grounded_dry_approach": {
+    "actors": 6,
+    "passed": true,
+    "play_sha": "601e6b38ce01ceac55493397e61dc68958a4258bb217d0f9f61e9dde2c8a7878",
+    "read": {
+      "end": [
+        8033.24169921875,
+        358.734008789063
+      ],
+      "floor_marks": [
+        [
+          "lower terminus",
+          338,
+          8091.7119140625,
+          359.747528076172
+        ],
+        [
+          "Fairwater return",
+          389,
+          8033.24169921875,
+          358.734008789063
+        ]
+      ],
+      "jumps": [],
+      "passed": true,
+      "pics": [],
+      "start": [
+        7510,
+        314
+      ],
+      "ticks": 389
+    },
+    "render": false,
+    "updates": 1020
+  },
+  "capture_sha256": {
+    "02-deck-charge.png": "5eabe796069a60d73dcb8ae92a58374b0ce9fecfaad883aa7938ce18616bfc17",
+    "03-drained-to-tank.png": "f42d445339d76c4c5ec06a9567cef1d3fc7ec6afcad78a0d108b296b4125d477",
+    "01-cistern-sealed.png": "092d9cdc375fc2966ecef003a4da4f44b02e644c7ca274ee180e27995986e1da"
+  }
+}
