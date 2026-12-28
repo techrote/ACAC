@@ -1,0 +1,127 @@
+--- a/roundtrip.gd
++++ b/roundtrip.gd
+@@ -189,0 +190,16 @@
++	var ballast_path:=OS.get_environment("WIDE_BALLAST_RETURN")
++	var ballast: Variant=null
++	if not ballast_path.is_empty():
++		ballast=JSON.parse_string(FileAccess.get_file_as_string(ballast_path))
++		if not counterflow_on or not ballast is Dictionary or ballast.parent_sha256!=FileAccess.get_sha256(counterflow_path):
++			bail("wrong Ballast Return parent");return
++		for q in ballast.edits:
++			setup.edits.append([int(q[0]),int(q[1]),int(q[2]),int(q[3]),int(q[4])])
++	var equalizer:Variant=null
++	var equalizer_path:=OS.get_environment("WIDE_EQUALIZER")
++	if not equalizer_path.is_empty():
++		equalizer=JSON.parse_string(FileAccess.get_file_as_string(equalizer_path))
++		if not ballast is Dictionary or not equalizer is Dictionary or equalizer.parent_sha256!=FileAccess.get_sha256(ballast_path):
++			bail("wrong Equalizer parent");return
++		for q:Array in equalizer.edits:
++			setup.edits.append([int(q[0]),int(q[1]),int(q[2]),int(q[3]),int(q[4])])
+@@ -217,0 +234,14 @@
++	if equalizer is Dictionary:
++		wb._set_view(Vector2(1738,128),Vector2i(483,248))
++		if manual:
++			print("EQUALIZER_READY")
++			return
++		await equalizer_replay(equalizer,render)
++		return
++	if ballast is Dictionary:
++		wb._set_view(Vector2(1815,125),Vector2i(400,246))
++		if manual:
++			print("BALLAST_RETURN_READY")
++			return
++		await ballast_replay(ballast,render)
++		return
+@@ -482,0 +513,9 @@
++func shutter_sample(area: Rect2i) -> Dictionary:
++	var result := {}
++	if not wb.paint_editor.art_context_capture(area,func(r: Dictionary) -> void: result.merge(r)):
++		return result
++	var deadline := Time.get_ticks_msec()+10000
++	while result.is_empty() and Time.get_ticks_msec()<deadline:
++		await process_frame
++	return result
++
+@@ -483,0 +523,13 @@
++	for i in range(3):
++		await process_frame
++	var before:=await shutter_sample(area)
++	# A just-paused native publication can invalidate a read, never an admitted edit.
++	# Wait for readiness then retry only the read, against the same bounded area.
++	if before.get("status","")=="invalidated":
++		if not await ready(): return false
++		await process_frame
++		before=await shutter_sample(area)
++	var old:PackedInt32Array=before.get("materials",PackedInt32Array())
++	if before.get("status","")!="completed" or old.size()!=area.get_area() or old.count(53)!=area.get_area():
++		print("SHUTTER_BEFORE_REFUSED ",before.get("status","")," ",old.size()," ",old.count(53))
++		return false
+@@ -488 +540,17 @@
+-	return wb.paint_editor.commit_cells(cut,"Release Counterflow shutter") and await ready()
++	var done:={}
++	var listener:=func(token: int, receipt: Dictionary) -> void:
++		if token==8301:done.merge(receipt)
++	wb.paint_editor.cells_operation_finished.connect(listener)
++	var admitted:bool=wb.paint_editor.commit_cells(cut,"Release Counterflow shutter",8301)
++	var deadline:=Time.get_ticks_msec()+10000
++	while admitted and done.is_empty() and Time.get_ticks_msec()<deadline:
++		await process_frame
++	wb.paint_editor.cells_operation_finished.disconnect(listener)
++	if not admitted or done.get("status","")!="completed" or not await ready():
++		print("SHUTTER_EDIT_REFUSED ",JSON.stringify(done))
++		return false
++	var after:=await shutter_sample(area)
++	var now:PackedInt32Array=after.get("materials",PackedInt32Array())
++	var passed:bool=after.get("status","")=="completed" and now.size()==area.get_area() and now.count(0)==area.get_area()
++	print("LIVE_SHUTTER_RECEIPT ",JSON.stringify({"before_copper":old.count(53),"after_empty":now.count(0),"before_tick":before.get("source",{}).get("tick",-1),"after_tick":after.get("source",{}).get("tick",-1),"edit":done.get("status",""),"passed":passed}))
++	return passed
+@@ -552,0 +621,49 @@
++
++func ballast_replay(recipe: Dictionary, render: bool) -> void:
++	var start:Dictionary=wb.body_state(5)
++	var up:=await interlock_fly("east-ascent",[Vector2(2044,333),Vector2(2044,205),Vector2(2044,163),Vector2(1927,163)],1050)
++	wb._set_view(Vector2(1815,133),Vector2i(260,218))
++	if render and not await snap_valid("ballast-upper-entry"):return
++	var aims:Array=[]
++	for pos: Array in recipe.return_waypoints:
++		aims.append(Vector2(pos[0],pos[1]))
++	var down:=await interlock_fly("west-ballast-return",aims,1760) if up.get("passed",false) else {}
++	wb._set_view(Vector2(1815,125),Vector2i(400,246))
++	if render and not await snap_valid("ballast-loop-home"):return
++	var result:Dictionary={"passed":up.get("passed",false) and down.get("passed",false),
++		"start":str(start.position),"actor":5,"actors":wb.applied.actors.size(),
++		"ordinary_inputs":host.accepted,"outbound":up,"return":down,"rendered":render}
++	print("BALLAST_RETURN_RESULT ",JSON.stringify(result))
++	var f:=FileAccess.open(out.path_join("ballast-result.json"),FileAccess.WRITE)
++	if f==null:bail("result path");return
++	f.store_string(JSON.stringify(result,"  "))
++	f.close()
++	quit(0 if result.passed else 3)
++
++
++func equalizer_replay(recipe:Dictionary, render:bool)->void:
++	var start:Dictionary=wb.body_state(5)
++	var closed:=await interlock_fly("closed",[Vector2(2044,333),Vector2(2044,207)],420)
++	if closed.get("positions",[]).size()!=1 or closed.get("min_y",0.0)<246.0:
++		bail("shutter failed physical closure");return
++	if not await interlock_open(Rect2i(2016,245,56,5)):
++		bail("edit to open the shutter failed");return
++	var up:=await interlock_fly("opened east ascent",[Vector2(2044,205),Vector2(2044,163),Vector2(1927,163)],1000)
++	if not up.get("passed",false):
++		bail("ascent failed");return
++	var branch: Array=[]
++	for v:Array in recipe.return_waypoints:
++		branch.append(Vector2(v[0],v[1]))
++	if render: wb._set_view(Vector2(1736,143),Vector2i(415,240))
++	var side:=await interlock_fly("equalizer bay",branch.slice(0,5),1300)
++	print("EQUALIZER_BAY ",JSON.stringify(side))
++	if render and not await snap_valid("equalizer-bay"):return
++	var back:=await interlock_fly("equalizer return",branch.slice(5),1750) if side.get("passed",false) else {}
++	var result:Dictionary={"passed":side.get("passed",false) and back.get("passed",false),"closed":closed,"up":up,"bay":side,
++		"back":back,"start":str(start.position),"actor":5,"actors":wb.applied.actors.size(),"inputs":host.accepted,"rendered":render}
++	print("EQUALIZER_RESULT ",JSON.stringify(result))
++	var f:=FileAccess.open(out.path_join("equalizer-result.json"),FileAccess.WRITE)
++	if f==null:bail("result path");return
++	f.store_string(JSON.stringify(result,"  "))
++	f.close()
++	quit(0 if result.passed else 3)
