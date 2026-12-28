@@ -1,0 +1,107 @@
+[
+  {
+    "id": "078-salt-dock-transition-03-production",
+    "kit": "salt-dock",
+    "subject": "low wall foot; unbroken join",
+    "transition_axis": "y",
+    "transition_ends": [
+      13,
+      58
+    ],
+    "input_tokens": 339,
+    "output_tokens": 1125,
+    "http": 200,
+    "finish": "completed",
+    "render": "parse_refused"
+  },
+  {
+    "id": "078-salt-dock-transition-10-production",
+    "kit": "salt-dock",
+    "subject": "graded drip lip; thin beveled join",
+    "transition_axis": "x",
+    "transition_ends": [
+      29,
+      28
+    ],
+    "input_tokens": 340,
+    "output_tokens": 1264,
+    "http": 200,
+    "finish": "completed",
+    "render": "parse_refused"
+  },
+  {
+    "id": "078-basalt-spillway-transition-13-production",
+    "kit": "basalt-spillway",
+    "subject": "flush sill; low-relief join",
+    "transition_axis": "y",
+    "transition_ends": [
+      13,
+      58
+    ],
+    "input_tokens": 342,
+    "output_tokens": 1669,
+    "http": 200,
+    "finish": "completed",
+    "render": "parse_refused"
+  },
+  {
+    "id": "078-tidal-pump-transition-09-production",
+    "kit": "tidal-pump",
+    "subject": "low wall foot; thin beveled join",
+    "transition_axis": "x",
+    "transition_ends": [
+      29,
+      28
+    ],
+    "input_tokens": 341,
+    "output_tokens": 1748,
+    "http": 200,
+    "finish": "completed",
+    "render": "parse_refused"
+  },
+  {
+    "id": "078-tidal-pump-transition-19-production",
+    "kit": "tidal-pump",
+    "subject": "flush sill; staggered inset join",
+    "transition_axis": "x",
+    "transition_ends": [
+      58,
+      28
+    ],
+    "input_tokens": 340,
+    "output_tokens": 1308,
+    "http": 200,
+    "finish": "completed",
+    "render": "parse_refused"
+  },
+  {
+    "id": "078-basalt-spillway-transition-09-production",
+    "kit": "basalt-spillway",
+    "subject": "low wall foot; thin beveled join",
+    "transition_axis": "y",
+    "transition_ends": [
+      58,
+      13
+    ],
+    "input_tokens": 343,
+    "output_tokens": 2864,
+    "http": 200,
+    "finish": "completed",
+    "render": "parse_refused"
+  },
+  {
+    "id": "078-cable-tunnel-transition-22-production",
+    "kit": "cable-tunnel",
+    "subject": "graded drip lip; staggered inset join",
+    "transition_axis": "y",
+    "transition_ends": [
+      13,
+      28
+    ],
+    "input_tokens": 343,
+    "output_tokens": 2515,
+    "http": 200,
+    "finish": "completed",
+    "render": "parse_refused"
+  }
+]
