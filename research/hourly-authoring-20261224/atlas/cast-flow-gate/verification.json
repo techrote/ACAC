@@ -1,0 +1,387 @@
+{
+  "input_sha256": "6a99e918b3ad5dd4cda50ddcfcb21a0a93ee3060d255743dd3741dfdd4c16d95",
+  "initial_full_material_sha256": "d073113c24c15f36f97011f355313e52b6866955a66813863fa7b767ce067c2d",
+  "reset_full_material_sha256": "d073113c24c15f36f97011f355313e52b6866955a66813863fa7b767ce067c2d",
+  "reads": [
+    {
+      "cap": [
+        132,
+        132,
+        132,
+        132
+      ],
+      "count": 50,
+      "crop_sha256": "828c5ca976b10b5ad0853c805cd5cabd84a99813467cf50ffa2d632441ecde42",
+      "glass": [
+        0,
+        0,
+        20,
+        0
+      ],
+      "lower": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "molten": [
+        20,
+        10,
+        0,
+        20
+      ],
+      "tick": 0,
+      "upper": [
+        1056,
+        1056,
+        1056,
+        1056
+      ],
+      "water_cells": 4224
+    },
+    {
+      "cap": [
+        132,
+        132,
+        132,
+        132
+      ],
+      "count": 50,
+      "crop_sha256": "828c5ca976b10b5ad0853c805cd5cabd84a99813467cf50ffa2d632441ecde42",
+      "glass": [
+        0,
+        0,
+        20,
+        0
+      ],
+      "lower": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "molten": [
+        20,
+        10,
+        0,
+        20
+      ],
+      "tick": 384,
+      "upper": [
+        1056,
+        1056,
+        1056,
+        1056
+      ],
+      "water_cells": 4224
+    },
+    {
+      "cap": [
+        132,
+        132,
+        132,
+        132
+      ],
+      "count": 0,
+      "crop_sha256": "612152472d7779018a61840f5351226498c85039a6109db8c80c572313284784",
+      "glass": [
+        20,
+        10,
+        20,
+        20
+      ],
+      "lower": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "molten": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tick": 720,
+      "upper": [
+        1056,
+        1056,
+        1056,
+        1056
+      ],
+      "water_cells": 4224
+    },
+    {
+      "cap": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "count": 0,
+      "crop_sha256": "138c52d3a32477bda107aa69417a5310141dab0582651d3c988bd786bdb647e2",
+      "glass": [
+        20,
+        10,
+        20,
+        20
+      ],
+      "lower": [
+        0,
+        638,
+        0,
+        0
+      ],
+      "molten": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tick": 768,
+      "upper": [
+        1111,
+        732,
+        1103,
+        1097
+      ],
+      "water_cells": 4681
+    },
+    {
+      "cap": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "count": 0,
+      "crop_sha256": "218fea254cc371072a82e43c82fa2ba3f000342dcf31bdb15085187312057ac1",
+      "glass": [
+        20,
+        10,
+        20,
+        20
+      ],
+      "lower": [
+        0,
+        969,
+        0,
+        0
+      ],
+      "molten": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tick": 896,
+      "upper": [
+        1135,
+        331,
+        1139,
+        1139
+      ],
+      "water_cells": 4713
+    },
+    {
+      "cap": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "count": 0,
+      "crop_sha256": "51e179fc9b5621a1e9f2f680a3eecf75e519f7f7cdf42cb2711ed38075205494",
+      "glass": [
+        20,
+        10,
+        20,
+        12
+      ],
+      "lower": [
+        0,
+        1075,
+        0,
+        691
+      ],
+      "molten": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tick": 960,
+      "upper": [
+        1136,
+        209,
+        1133,
+        727
+      ],
+      "water_cells": 4971
+    }
+  ],
+  "releases": [
+    {
+      "after": {
+        "cap": [
+          100,
+          100,
+          100,
+          100
+        ],
+        "count": 0,
+        "crop_sha256": "107fc1b1706dd9392eb936b17fead4d290520671cef902ed1c48e81d09f58132",
+        "glass": [
+          20,
+          10,
+          20,
+          20
+        ],
+        "lower": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "molten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 720,
+        "upper": [
+          1056,
+          1056,
+          1056,
+          1056
+        ],
+        "water_cells": 4224
+      },
+      "before": {
+        "cap": [
+          132,
+          132,
+          132,
+          132
+        ],
+        "count": 0,
+        "crop_sha256": "612152472d7779018a61840f5351226498c85039a6109db8c80c572313284784",
+        "glass": [
+          20,
+          10,
+          20,
+          20
+        ],
+        "lower": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "molten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 720,
+        "upper": [
+          1056,
+          1056,
+          1056,
+          1056
+        ],
+        "water_cells": 4224
+      },
+      "edit_cells": 208,
+      "tick": 720
+    },
+    {
+      "after": {
+        "cap": [
+          100,
+          100,
+          100,
+          100
+        ],
+        "count": 0,
+        "crop_sha256": "711b2caa5d7cf687dae42ddf28afd486e4b540d360d2b74cbde296b81011c717",
+        "glass": [
+          20,
+          10,
+          20,
+          12
+        ],
+        "lower": [
+          0,
+          969,
+          0,
+          0
+        ],
+        "molten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 896,
+        "upper": [
+          1135,
+          331,
+          1139,
+          1139
+        ],
+        "water_cells": 4713
+      },
+      "before": {
+        "cap": [
+          100,
+          100,
+          100,
+          100
+        ],
+        "count": 0,
+        "crop_sha256": "218fea254cc371072a82e43c82fa2ba3f000342dcf31bdb15085187312057ac1",
+        "glass": [
+          20,
+          10,
+          20,
+          20
+        ],
+        "lower": [
+          0,
+          969,
+          0,
+          0
+        ],
+        "molten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 896,
+        "upper": [
+          1135,
+          331,
+          1139,
+          1139
+        ],
+        "water_cells": 4713
+      },
+      "edit_cells": 8,
+      "tick": 896
+    }
+  ],
+  "pinned_app": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Classic / DevRig GTX 1650 SUPER",
+  "frames": {
+    "CastFlowGate-t00.png": "78ea0d87a15ffab94b276bf1904eba74a6c5fea2fc59d376ac4dc1fd5b99b576",
+    "CastFlowGate-t720.png": "87be08bfd019240257bff3d1a16a30e3a1e9eea3c6a938ddf0765fcf20be46f5",
+    "CastFlowGate-t768.png": "3dec3d81bbbccc6097d2fbd108e5ef6f05c30b5c8def40682a5c11b02f2fafb0",
+    "CastFlowGate-t896.png": "6ab44676ead39c065a36e3c1b6e27590f22706b680cec3f197e7d6092d81ec1e",
+    "CastFlowGate-t960.png": "f37b09b7f3464e710304611060130219d943e78fdbd3234e5d56c4cc38388d19"
+  },
+  "claim": "Counts are occupied material cells, not water volume or structural strength."
+}

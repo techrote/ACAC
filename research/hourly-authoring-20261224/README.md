@@ -19,6 +19,9 @@ Recent fixtures: [Surface Weir](atlas/surface-weir/),
 [Split Casting Mold](atlas/split-casting-mold/). Split Casting Mold adds a
 direct native witness for retained Copper Pipe mold material and an
 operable divider under Molten Glass and neighboring Lava.
+[Cast Flow Gate](atlas/cast-flow-gate/) puts the cured plugs to work:
+intact cast and installed glass shut out water, while deliberate missing
+and operated openings feed independent catch basins.
 
 ## Wide City
 
