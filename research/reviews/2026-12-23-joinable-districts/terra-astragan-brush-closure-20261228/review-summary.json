@@ -1,0 +1,35 @@
+{
+  "brushes": 12,
+  "prior_fixed": 463,
+  "prior_residual_scenes": 165,
+  "technical_holds": 0,
+  "verdicts": {
+    "pick": 8,
+    "situational": 4
+  },
+  "envelopes": {
+    "one missing outer ] appended": 11,
+    "one extraneous outer } removed": 1
+  },
+  "overlap_cells_min": 30.0,
+  "overlap_cells_max": 406.0,
+  "csv_sha256": "65e6c176481c83c00ae64bc37ac1552cbc1e3a30629337bd41ef822e2cad1f51",
+  "source_index_sha256": "02eceae7308abf08c98aeae5758279b7f9a8f877544b81f5bf9693ef453456b9",
+  "verified_index_sha256": "5baf8279e4ba865f8dcac38ef0e8e755265f25ddcb544f5be6d541f767cfa273",
+  "adapter_sha256": "5c4aa1eb29c6b21213e889f1649e45aa32a53f260b25a5bf779494352bd19fdb",
+  "board_sha256": "5c9c8edb5cb4cb8728509e6cf4d57d287171dff16be4fbc9cd69a8c2c1ffd5ff",
+  "limits": "No attachment lifecycle/interaction, scene opening, or gameplay claim. Tests isolated and overlapping sparse native paint dabs only.",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+    "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+  },
+  "source_plan_sha256": "6c748d1c404462fa32206145cfacfef8d13f9432eca1438036d74eb7240f6b88",
+  "native_dabs": 36,
+  "joinable_completed_reconciled": 640
+}
