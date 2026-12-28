@@ -1,0 +1,137 @@
+{
+  "counts": {
+    "archive_head": "dcb32d76926645011cb9cc8cf4e4d5c2132a5e56",
+    "selected": 114,
+    "excluded": {
+      "edge_or_hole_hold": 8,
+      "parse_refused": 8,
+      "previous": 10
+    },
+    "cases": 76,
+    "prior_components": 67,
+    "kits": {
+      "basalt-spillway": 22,
+      "cable-tunnel": 24,
+      "salt-dock": 21,
+      "stormlock": 23,
+      "tidal-pump": 24
+    },
+    "dimensions": {
+      "64": 51,
+      "96": 63
+    }
+  },
+  "render_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  },
+  "visual_disposition": {
+    "hold": 69,
+    "situational": 39,
+    "pick": 6
+  },
+  "per_kit": {
+    "basalt-spillway": {
+      "hold": 15,
+      "situational": 6,
+      "pick": 1
+    },
+    "cable-tunnel": {
+      "hold": 14,
+      "situational": 9,
+      "pick": 1
+    },
+    "salt-dock": {
+      "hold": 12,
+      "situational": 8,
+      "pick": 1
+    },
+    "stormlock": {
+      "situational": 9,
+      "pick": 2,
+      "hold": 12
+    },
+    "tidal-pump": {
+      "hold": 16,
+      "situational": 7,
+      "pick": 1
+    }
+  },
+  "eligible_unique": 114,
+  "native_boards": 76,
+  "technical_holds": 16,
+  "new_generation_requests": 0,
+  "exact_xy_edge_matches": 114,
+  "repeats_per_side": 3,
+  "prior_reviewed": 10,
+  "historical_input_tokens": 35894,
+  "historical_output_tokens": 140485,
+  "shortlist": [
+    {
+      "id": "078-basalt-spillway-quiet-field-51-production",
+      "kit": "basalt-spillway",
+      "subject": "polished weir stone; fine weathering",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "Small consistent grey masonry with subdued broken white wears behind fixtures without hard framing."
+    },
+    {
+      "id": "078-salt-dock-quiet-field-23-production",
+      "kit": "salt-dock",
+      "subject": "wet paving; fine diagonal grain",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "Soft diagonal wear blends into grey paving with small varied warm grit rather than framing each tile."
+    },
+    {
+      "id": "078-stormlock-quiet-field-14-production",
+      "kit": "stormlock",
+      "subject": "dark door liner; subtle staggered courses",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "Low-value bricks with tiny irregular warm flecks make stable storm backing without a conspicuous seam."
+    },
+    {
+      "id": "078-stormlock-quiet-field-34-production",
+      "kit": "stormlock",
+      "subject": "gritted hatch floor; subtle staggered courses",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "Dense small grey fragmented courses share similar value and spread small oxide without a loud repeated border."
+    },
+    {
+      "id": "078-cable-tunnel-quiet-field-31-production",
+      "kit": "cable-tunnel",
+      "subject": "cable bed floor; fine weathering",
+      "size": [
+        96,
+        96
+      ],
+      "reason": "Scattered short muted scuffs sit on a coherent charcoal cable-bed surface without a stamped focal shape."
+    },
+    {
+      "id": "078-tidal-pump-quiet-field-43-production",
+      "kit": "tidal-pump",
+      "subject": "subtle grout; fine diagonal grain",
+      "size": [
+        96,
+        96
+      ],
+      "reason": "Fine grey stone grain and restrained oxide specks spread without a large repeating focal mark."
+    }
+  ]
+}
