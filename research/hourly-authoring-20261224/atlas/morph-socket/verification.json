@@ -1,0 +1,285 @@
+{
+  "title": "Morph Socket",
+  "build": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Compatibility / DevRig",
+  "bays": [
+    "fed, steel contact",
+    "gel without feed, steel contact",
+    "fed, adjacent inhibitor held",
+    "fed, adjacent inhibitor replaced with steel at t48"
+  ],
+  "start_sha256": "45d5cb15ca8f85644a2ac6d99340a2e89746d73b11bdabe608363ca7f1391629",
+  "exact_reset_material_sha256": "0e3e0c372e4b91eb4dda5a1509d5ac034072986b42afd698a4ea340d7fba2ce2",
+  "native_render_parity": true,
+  "edit": {
+    "after": [
+      0,
+      0,
+      48,
+      0
+    ],
+    "bay": 4,
+    "before": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "branch_before_resume": [
+      48,
+      0,
+      0,
+      0
+    ],
+    "pins_replaced": 48,
+    "socket_steel": [
+      48,
+      48,
+      0,
+      48
+    ],
+    "tick": 48
+  },
+  "readbacks": [
+    {
+      "tick": 0,
+      "feed": [
+        48,
+        0,
+        48,
+        48
+      ],
+      "inhibit": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "branch": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "waste": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "socket_steel": [
+        48,
+        48,
+        0,
+        0
+      ],
+      "morph_gel": [
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "tick": 16,
+      "feed": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "inhibit": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "branch": [
+        48,
+        0,
+        0,
+        0
+      ],
+      "waste": [
+        48,
+        0,
+        0,
+        0
+      ],
+      "socket_steel": [
+        48,
+        48,
+        0,
+        0
+      ],
+      "morph_gel": [
+        0,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "tick": 48,
+      "feed": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "inhibit": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "branch": [
+        48,
+        0,
+        0,
+        0
+      ],
+      "waste": [
+        48,
+        0,
+        0,
+        0
+      ],
+      "socket_steel": [
+        48,
+        48,
+        0,
+        0
+      ],
+      "morph_gel": [
+        0,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "tick": 96,
+      "feed": [
+        0,
+        0,
+        48,
+        0
+      ],
+      "inhibit": [
+        0,
+        0,
+        48,
+        0
+      ],
+      "branch": [
+        48,
+        0,
+        0,
+        48
+      ],
+      "waste": [
+        48,
+        0,
+        0,
+        48
+      ],
+      "socket_steel": [
+        48,
+        48,
+        0,
+        48
+      ],
+      "morph_gel": [
+        0,
+        48,
+        48,
+        0
+      ]
+    },
+    {
+      "tick": 160,
+      "feed": [
+        0,
+        0,
+        48,
+        0
+      ],
+      "inhibit": [
+        0,
+        0,
+        48,
+        0
+      ],
+      "branch": [
+        48,
+        0,
+        0,
+        48
+      ],
+      "waste": [
+        48,
+        0,
+        0,
+        48
+      ],
+      "socket_steel": [
+        48,
+        48,
+        0,
+        48
+      ],
+      "morph_gel": [
+        0,
+        48,
+        48,
+        0
+      ]
+    },
+    {
+      "tick": 256,
+      "feed": [
+        0,
+        0,
+        48,
+        0
+      ],
+      "inhibit": [
+        0,
+        0,
+        48,
+        0
+      ],
+      "branch": [
+        48,
+        0,
+        0,
+        48
+      ],
+      "waste": [
+        48,
+        0,
+        0,
+        48
+      ],
+      "socket_steel": [
+        48,
+        48,
+        0,
+        48
+      ],
+      "morph_gel": [
+        0,
+        48,
+        48,
+        0
+      ]
+    }
+  ],
+  "frames": {
+    "MorphSocket-t00.png": "7389c2d7252735bb42064ea81711090f4d3bf59e8aab3663e6851335bf6ee30b",
+    "MorphSocket-t256.png": "0a35f2cee752fed2469c885e0a79d14e969647dea7529a4bf3d5de3c423160f6",
+    "MorphSocket-t48.png": "655451ad0513d5484819ddb645bc85f88abd309d08959dc4dff561b1a3e04de5",
+    "MorphSocket-t96.png": "ec531e23a708a688469dd427da0161f9d51a1da5b6df67f010ecf08864474f11"
+  }
+}
