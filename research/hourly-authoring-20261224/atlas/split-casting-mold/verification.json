@@ -1,0 +1,373 @@
+{
+  "title": "Split Casting Mold",
+  "build": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Compatibility / DevRig",
+  "bays": [
+    "pre-separated cold beads",
+    "continuous three-cell melt",
+    "continuous melt split by operator at t96",
+    "pre-separated beads with one neighboring Lava cell"
+  ],
+  "start_sha256": "1fa45b5daf3b8fd7152a3d96881d3524138ed7ad65c5ec3c74ec58b34e10c51a",
+  "exact_reset_material_sha256": "6a5f7351d6d40c9fe40f3e8d793ad984a760e647a80dd6d7d809a837220f8325",
+  "native_render_parity": true,
+  "edit": {
+    "bay": 3,
+    "center_after": [
+      24,
+      0,
+      24,
+      24
+    ],
+    "center_before": [
+      24,
+      0,
+      0,
+      24
+    ],
+    "divider_cells": 24,
+    "glass_now": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "molten_after": [
+      48,
+      72,
+      48,
+      48
+    ],
+    "molten_before": [
+      48,
+      72,
+      72,
+      48
+    ],
+    "tick": 96
+  },
+  "readbacks": [
+    {
+      "tick": 0,
+      "pipe": [
+        2328,
+        2304,
+        2304,
+        2304
+      ],
+      "center": [
+        24,
+        0,
+        0,
+        24
+      ],
+      "glass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "glass_left": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "glass_right": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lava": [
+        0,
+        0,
+        0,
+        24
+      ],
+      "molten_glass": [
+        48,
+        72,
+        72,
+        48
+      ]
+    },
+    {
+      "tick": 96,
+      "pipe": [
+        2328,
+        2304,
+        2304,
+        2304
+      ],
+      "center": [
+        24,
+        0,
+        0,
+        24
+      ],
+      "glass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "glass_left": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "glass_right": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lava": [
+        0,
+        0,
+        0,
+        24
+      ],
+      "molten_glass": [
+        48,
+        72,
+        72,
+        48
+      ]
+    },
+    {
+      "tick": 384,
+      "pipe": [
+        2328,
+        2304,
+        2328,
+        2304
+      ],
+      "center": [
+        24,
+        0,
+        24,
+        24
+      ],
+      "glass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "glass_left": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "glass_right": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lava": [
+        0,
+        0,
+        0,
+        24
+      ],
+      "molten_glass": [
+        48,
+        72,
+        48,
+        48
+      ]
+    },
+    {
+      "tick": 720,
+      "pipe": [
+        2328,
+        2304,
+        2328,
+        2304
+      ],
+      "center": [
+        24,
+        0,
+        24,
+        24
+      ],
+      "glass": [
+        48,
+        0,
+        0,
+        24
+      ],
+      "glass_left": [
+        24,
+        0,
+        0,
+        0
+      ],
+      "glass_right": [
+        24,
+        0,
+        0,
+        24
+      ],
+      "lava": [
+        0,
+        0,
+        0,
+        24
+      ],
+      "molten_glass": [
+        0,
+        72,
+        48,
+        24
+      ]
+    },
+    {
+      "tick": 768,
+      "pipe": [
+        2328,
+        2304,
+        2328,
+        2304
+      ],
+      "center": [
+        24,
+        0,
+        24,
+        24
+      ],
+      "glass": [
+        48,
+        0,
+        0,
+        24
+      ],
+      "glass_left": [
+        24,
+        0,
+        0,
+        0
+      ],
+      "glass_right": [
+        24,
+        0,
+        0,
+        24
+      ],
+      "lava": [
+        0,
+        0,
+        0,
+        24
+      ],
+      "molten_glass": [
+        0,
+        72,
+        48,
+        24
+      ]
+    },
+    {
+      "tick": 896,
+      "pipe": [
+        2328,
+        2304,
+        2328,
+        2304
+      ],
+      "center": [
+        24,
+        0,
+        24,
+        24
+      ],
+      "glass": [
+        48,
+        0,
+        48,
+        24
+      ],
+      "glass_left": [
+        24,
+        0,
+        24,
+        0
+      ],
+      "glass_right": [
+        24,
+        0,
+        24,
+        24
+      ],
+      "lava": [
+        0,
+        0,
+        0,
+        24
+      ],
+      "molten_glass": [
+        0,
+        72,
+        0,
+        24
+      ]
+    },
+    {
+      "tick": 1024,
+      "pipe": [
+        2328,
+        2304,
+        2328,
+        2304
+      ],
+      "center": [
+        24,
+        0,
+        24,
+        24
+      ],
+      "glass": [
+        48,
+        0,
+        48,
+        24
+      ],
+      "glass_left": [
+        24,
+        0,
+        24,
+        0
+      ],
+      "glass_right": [
+        24,
+        0,
+        24,
+        24
+      ],
+      "lava": [
+        0,
+        0,
+        0,
+        24
+      ],
+      "molten_glass": [
+        0,
+        72,
+        0,
+        24
+      ]
+    }
+  ],
+  "frames": {
+    "SplitCastingMold-t00.png": "04e7b2b05e8fc97db6fc40d5df6cc14f4e314578dcac726a0b76173f1ec9c2fe",
+    "SplitCastingMold-t1024.png": "b14320878c91f0620bb5c81d9139e04a09cb6bd6243d38708d54ecd3bf5c7aa6",
+    "SplitCastingMold-t768.png": "7162c8a2f9441db536b18e10e4a3840ed325229f5334d201ba6659b13f47a66f",
+    "SplitCastingMold-t896.png": "0ea20f15b7d8db999060cfc8e32d0d22517dd2abc0224d7b393f90f1d507256f",
+    "SplitCastingMold-t96.png": "4ebe5312204051078fedfdc1e54874d54d1cdf2e7e665bc65ae4a6e37d2e459b"
+  }
+}

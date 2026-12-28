@@ -8,15 +8,17 @@ checking in full canvas dumps, captured PNGs or Windows executables.
 See [atlas/](atlas/) for editable fixtures and compact native evidence.
 The pinned Workbench for this Atlas roster is
 `047a8d743f8f362712f8b4ebbdf8de6c606a5ba2`; the roster is not the newest
-engine material catalogue. The live review ledger has 120 of 197 entries
-native-render verified and 77 untouched. These results describe particular
+engine material catalogue. The live review ledger has 121 of 197 entries
+native-render verified and 76 untouched. These results describe particular
 authored starts, not universal material laws.
 
 Recent fixtures: [Surface Weir](atlas/surface-weir/),
 [Drain Before Spill](atlas/drain-before-spill/),
-[Condensate Latch](atlas/condensate-latch/), and
-[Morph Socket](atlas/morph-socket/). Morph Socket adds a direct native
-witness for Morph Gel with matched feed and inhibition controls.
+[Condensate Latch](atlas/condensate-latch/),
+[Morph Socket](atlas/morph-socket/), and
+[Split Casting Mold](atlas/split-casting-mold/). Split Casting Mold adds a
+direct native witness for retained Copper Pipe mold material and an
+operable divider under Molten Glass and neighboring Lava.
 
 ## Wide City
 
