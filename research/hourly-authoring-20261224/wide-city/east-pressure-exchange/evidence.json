@@ -1,0 +1,149 @@
+{
+  "actor_instances": 6,
+  "ancestor": {
+    "commit": "23103b7",
+    "path": "east-pump-gallery",
+    "play_sha256": "5d7af275dd99ddb9ae4af62a62febd7b771ea41a5be00fc94c3983d4a589422d"
+  },
+  "changed_bounds": [
+    7721,
+    251,
+    426,
+    197
+  ],
+  "changed_play_cells": 14075,
+  "classic_foot": null,
+  "classic_frame_sha256": {},
+  "confirmed_upper_west_floor_trace": [
+    600,
+    7831.814,
+    315.1842
+  ],
+  "editable_recipe_sha256": "71cc16578a43ec2bac1cb0af3680e6d5f3ca8b8ee7c30270e3bb4daf55229bf1",
+  "foot": {
+    "actors": 6,
+    "passed": true,
+    "play_sha": "b3d27bc3ce84e49ed12d227e2d07d7c684995652a11e5ba47a1708fafc619424",
+    "read": {
+      "end": [
+        7508.39208984375,
+        317.955291748047
+      ],
+      "floor_marks": [
+        [
+          "lower terminus",
+          338,
+          8091.7119140625,
+          359.747528076172
+        ],
+        [
+          "upper east landing",
+          475,
+          7983.669921875,
+          316.014770507813
+        ],
+        [
+          "upper west landing",
+          559,
+          7839.18115234375,
+          303.434509277344
+        ],
+        [
+          "Fairwater return",
+          919,
+          7508.39208984375,
+          317.955291748047
+        ]
+      ],
+      "jumps": [
+        [
+          376,
+          8067.09814453125,
+          358.963714599609,
+          "steps"
+        ],
+        [
+          411,
+          8033.57275390625,
+          344.573638916016,
+          "steps"
+        ],
+        [
+          447,
+          8008.36962890625,
+          331.703399658203,
+          "steps"
+        ],
+        [
+          529,
+          7891.86572265625,
+          319.240875244141,
+          "grate"
+        ],
+        [
+          737,
+          7603.00048828125,
+          359.983947753906,
+          "steps"
+        ],
+        [
+          754,
+          7594.73046875,
+          351.869293212891,
+          "steps"
+        ],
+        [
+          784,
+          7577.57080078125,
+          347.385131835938,
+          "steps"
+        ],
+        [
+          801,
+          7577.85693359375,
+          344.076324462891,
+          "steps"
+        ],
+        [
+          818,
+          7577.49951171875,
+          339.232696533203,
+          "steps"
+        ],
+        [
+          844,
+          7560.98779296875,
+          332.212707519531,
+          "steps"
+        ],
+        [
+          861,
+          7560.66845703125,
+          327.856628417969,
+          "steps"
+        ],
+        [
+          878,
+          7559.82275390625,
+          321.352874755859,
+          "steps"
+        ]
+      ],
+      "passed": true,
+      "pics": [],
+      "start": [
+        7510.0,
+        314.0
+      ],
+      "ticks": 919
+    },
+    "render": false,
+    "updates": 2131
+  },
+  "original_fairwater_wet_and_approach_bytes_preserved": true,
+  "physics": "pinned Godot 4.7 native Workbench on DevRig, automated shipped Acrobat action input",
+  "play_sha256": "b3d27bc3ce84e49ed12d227e2d07d7c684995652a11e5ba47a1708fafc619424",
+  "schema": 1,
+  "wide_baseline_play_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "witness_sha256": "65dc24681db42a83b973b040f990a83bf3d06e2d52ca7f9ab6312d3843437976"
+}
