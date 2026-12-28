@@ -1,0 +1,130 @@
+{
+  "status": "verified isolated upper traverse and separate native motorboat out-and-back",
+  "runtime": "DevRig Godot 4.7 / Rapier2D 0.35.2, GTX 1650 SUPER Compatibility still",
+  "extent": [
+    8192,
+    512
+  ],
+  "original_play_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "parent_play_sha256": "30b70ec235697d7c88be8fb6501ff85dbeb1ca55dc4d96c3e2f09b69251de022",
+  "candidate_play_sha256": "8efa07310f3ef7d5464d062e3621f019f8aa9f4bcd20d0cea8193044c794c5b5",
+  "changed_play_cells": 50352,
+  "scope_box": [
+    7137,
+    221,
+    463,
+    269
+  ],
+  "opened_old_bumper": [
+    7137,
+    279,
+    13,
+    44
+  ],
+  "authored_water_charge": [
+    7165,
+    397,
+    428,
+    68
+  ],
+  "east_service_drop": [
+    7555,
+    285,
+    38,
+    65
+  ],
+  "witness_limits": "Separate isolated actor starts. Geometry of east drop reconstructed but dry-to-water pilot transfer and dock contact were not tested.",
+  "upper": {
+    "actor": 4,
+    "actors": 6,
+    "input_updates": 1706,
+    "mode": "foot",
+    "passed": true,
+    "play_sha": "8efa07310f3ef7d5464d062e3621f019f8aa9f4bcd20d0cea8193044c794c5b5",
+    "read": {
+      "bounds": [
+        7078.56787109375,
+        312.936065673828,
+        7521.3154296875,
+        319.500427246094
+      ],
+      "end": [
+        7078.56787109375,
+        319.435150146484
+      ],
+      "jumps": [],
+      "marks": [
+        [
+          0,
+          252,
+          7511.31494140625,
+          319.083099365234
+        ],
+        [
+          1,
+          524,
+          7078.56787109375,
+          319.435150146484
+        ]
+      ],
+      "passed": true,
+      "quiet": [],
+      "start": [
+        7080.0,
+        314.0
+      ],
+      "ticks": 524
+    }
+  },
+  "lower": {
+    "actor": 3,
+    "actors": 6,
+    "input_updates": 5779,
+    "mode": "boat",
+    "passed": true,
+    "play_sha": "8efa07310f3ef7d5464d062e3621f019f8aa9f4bcd20d0cea8193044c794c5b5",
+    "read": {
+      "bounds": [
+        7216.103515625,
+        387.275817871094,
+        7496.455078125,
+        402.138031005859
+      ],
+      "end": [
+        7235.9921875,
+        402.075103759766
+      ],
+      "jumps": [],
+      "marks": [
+        [
+          0,
+          873,
+          7480.267578125,
+          397.391448974609,
+          0.201357051730156
+        ],
+        [
+          1,
+          1820,
+          7235.9921875,
+          402.075103759766,
+          0.181693807244301
+        ]
+      ],
+      "passed": true,
+      "quiet": [
+        75,
+        7221.41748046875,
+        397.091674804688
+      ],
+      "start": [
+        7220.0,
+        392.0
+      ],
+      "ticks": 1820
+    }
+  },
+  "frames": {
+    "00-fairwater-terminal.png": "dfa25d77303455e1d18204f66fdb0f27d1b173fbf738245222183fd9015cbe04"
+  }
+}
