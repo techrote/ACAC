@@ -9,7 +9,7 @@ All 480 source IDs are accounted for. Visual decisions use exact native Godot Cl
 | [Tower](tower.csv) | 160 | 131 | 29 | 0 | 0 |
 | **Total** | **471** | **371** | **97** | **3** | **9** |
 
-**Prescribed edge fit, independent of taste:** both edges met contract in 264/297 horizontal shells, 47/116 vertical transitions, and 31/34 near-wall inserts. All 24 distant bitmap donors had no prescribed seam. Vertical failures were not just clutter: across 232 planned vertical edge openings in the rendered set, 72 lacked the full six-cell floor row and 49 contained blocking material. These categories can overlap. In the CSV, `L@124:0/24/18` means left floor y=124, zero filled opening cells, 24 supported cells in the four-row lip (six on vertical briefs, which only specify a floor row), and 18 supported cells along the inward floor strip. The openings themselves are 27 high by six deep. Report no route or collision claim from this measurement.
+**Prescribed edge fit, independent of taste:** both edges met contract in 264/297 horizontal shells, 47/116 vertical transitions, and 31/35 near-wall inserts. All 23 rendered distant bitmap donors had no prescribed seam. Vertical failures were not just clutter: across 232 planned vertical edge openings in the rendered set, 72 lacked the full six-cell floor row and 49 contained blocking material. These categories can overlap. In the CSV, `L@124:0/24/18` means left floor y=124, zero filled opening cells, 24 supported cells in the four-row lip (six on vertical briefs, which only specify a floor row), and 18 supported cells along the inward floor strip. The openings themselves are 27 high by six deep. Report no route or collision claim from this measurement.
 
 ## Three first assembly candidates
 
