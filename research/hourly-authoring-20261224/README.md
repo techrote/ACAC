@@ -8,8 +8,8 @@ checking in full canvas dumps, captured PNGs or Windows executables.
 See [atlas/](atlas/) for editable fixtures and compact native evidence.
 The pinned Workbench for this Atlas roster is
 `047a8d743f8f362712f8b4ebbdf8de6c606a5ba2`; the roster is not the newest
-engine material catalogue. The live review ledger has 122 of 197 entries
-native-render verified and 75 untouched. These results describe particular
+engine material catalogue. The live review ledger has 123 of 197 entries
+native-render verified and 74 untouched. These results describe particular
 authored starts, not universal material laws.
 
 Recent fixtures: [Surface Weir](atlas/surface-weir/),
@@ -24,6 +24,7 @@ intact cast and installed glass shut out water, while deliberate missing
 and operated openings feed independent catch basins.
 [Tide Kelp Nursery](atlas/tide-kelp-nursery/) demonstrates controlled growth
 from freshwater or brine and an unchanged isolated dry control.
+[Bloom Climber Support Handoff](atlas/bloom-climber-handoff/) shows that one foothold can start growth, but a short rail does not confine it.
 
 ## Wide City
 

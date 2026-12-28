@@ -1,0 +1,352 @@
+{
+  "input_sha256": "0d398faf8473d72476e1248328b78eaa61351e777cdc47cc1a02783dd8a0f240",
+  "initial_full_material_sha256": "479678a6182988dd6e26d075ef8f3c022b0b00a738e604322a143834ab465a53",
+  "reset_full_material_sha256": "479678a6182988dd6e26d075ef8f3c022b0b00a738e604322a143834ab465a53",
+  "reads": [
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 12,
+      "crop_sha256": "390b46c0a95da8c8c953c4712d2d34791a637a142b16125874d5bf300f1512cf",
+      "growth": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "highest_y": [
+        282,
+        282,
+        282,
+        282
+      ],
+      "steel": [
+        219,
+        3,
+        0,
+        0
+      ],
+      "tick": 0,
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 49,
+      "crop_sha256": "a1facf0f5e4470ca9523bdcc8a7058cd24273e48f1f0c480ddd516d25f4f786a",
+      "growth": [
+        21,
+        22,
+        3,
+        3
+      ],
+      "highest_y": [
+        276,
+        275,
+        282,
+        282
+      ],
+      "steel": [
+        219,
+        3,
+        0,
+        0
+      ],
+      "tick": 16,
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 119,
+      "crop_sha256": "afb5dc262ad54e5907f381135f68e73ac1e827fed14a0814e80879c7760fe5fe",
+      "growth": [
+        57,
+        56,
+        3,
+        3
+      ],
+      "highest_y": [
+        264,
+        266,
+        282,
+        282
+      ],
+      "steel": [
+        219,
+        3,
+        0,
+        0
+      ],
+      "tick": 48,
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 152,
+      "crop_sha256": "6e52bae76ded87211bd78558870956d137e57529cd712c946d115cdfcb9119e9",
+      "growth": [
+        74,
+        72,
+        3,
+        3
+      ],
+      "highest_y": [
+        259,
+        261,
+        282,
+        282
+      ],
+      "steel": [
+        219,
+        3,
+        0,
+        0
+      ],
+      "tick": 64,
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 259,
+      "crop_sha256": "3ec32cdd83cdcec69ee2baf9e085c94f78795898b1b7ea4bb867ec14d6273e55",
+      "growth": [
+        112,
+        108,
+        3,
+        36
+      ],
+      "highest_y": [
+        247,
+        251,
+        282,
+        271
+      ],
+      "steel": [
+        219,
+        3,
+        0,
+        3
+      ],
+      "tick": 96,
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 415,
+      "crop_sha256": "7f9d8a3f42c1547c71eb55a2234550a4cdf355d223dbc29901b57b7b03a4e679",
+      "growth": [
+        161,
+        160,
+        3,
+        91
+      ],
+      "highest_y": [
+        233,
+        235,
+        282,
+        256
+      ],
+      "steel": [
+        219,
+        3,
+        0,
+        3
+      ],
+      "tick": 144,
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        9,
+        0,
+        0,
+        0
+      ],
+      "count": 686,
+      "crop_sha256": "61b4d52569c1b1945f937a4ece0554788a039f68b975f94bb33306b94fe57a66",
+      "growth": [
+        258,
+        246,
+        3,
+        179
+      ],
+      "highest_y": [
+        205,
+        211,
+        282,
+        229
+      ],
+      "steel": [
+        219,
+        3,
+        0,
+        3
+      ],
+      "tick": 224,
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        30,
+        30,
+        0,
+        0
+      ],
+      "count": 804,
+      "crop_sha256": "3472dc9c02b1c86da3cb42d9978a6373d788520958f8eadda36ca27aff904cf0",
+      "growth": [
+        279,
+        279,
+        3,
+        243
+      ],
+      "highest_y": [
+        202,
+        202,
+        282,
+        212
+      ],
+      "steel": [
+        219,
+        3,
+        0,
+        3
+      ],
+      "tick": 320,
+      "water_cells": 0
+    }
+  ],
+  "releases": [
+    {
+      "after": {
+        "above_rail": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 152,
+        "crop_sha256": "2adc23a6f9915a53a4f53ea3c88a2e232dc02c5196d33251518e66e56f763540",
+        "growth": [
+          74,
+          72,
+          3,
+          3
+        ],
+        "highest_y": [
+          259,
+          261,
+          282,
+          282
+        ],
+        "steel": [
+          219,
+          3,
+          0,
+          3
+        ],
+        "tick": 64,
+        "water_cells": 0
+      },
+      "before": {
+        "above_rail": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 152,
+        "crop_sha256": "6e52bae76ded87211bd78558870956d137e57529cd712c946d115cdfcb9119e9",
+        "growth": [
+          74,
+          72,
+          3,
+          3
+        ],
+        "highest_y": [
+          259,
+          261,
+          282,
+          282
+        ],
+        "steel": [
+          219,
+          3,
+          0,
+          0
+        ],
+        "tick": 64,
+        "water_cells": 0
+      },
+      "edit_cells": 3,
+      "tick": 64
+    }
+  ],
+  "reset": {
+    "above_rail": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "count": 12,
+    "crop_sha256": "390b46c0a95da8c8c953c4712d2d34791a637a142b16125874d5bf300f1512cf",
+    "growth": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "highest_y": [
+      282,
+      282,
+      282,
+      282
+    ],
+    "steel": [
+      219,
+      3,
+      0,
+      0
+    ],
+    "tick": 0,
+    "water_cells": 0
+  },
+  "pinned_app": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Classic / GTX 1650 SUPER",
+  "frames": {
+    "BloomClimberHandoff-t00.png": "6519c2cf477f3211f33bb20b03d93e9ce5b130964ea3e677722bb9b379660405",
+    "BloomClimberHandoff-t144.png": "036762dcdc672206750c2af642a49d1854ba97dd3121e0b727976f4273f15afb",
+    "BloomClimberHandoff-t320.png": "e12e67694136b9e321b9e9874f0045ec27889ff4c807fece854a9aa8d2dad812",
+    "BloomClimberHandoff-t64.png": "3a579f236264929606abd9772d788647f94c975a2eacd081e11a4d731f8e8bef"
+  },
+  "claim": "Occupied Bloom Climber cells; no actor traversal, rail containment, or future growth beyond the fixture is established."
+}
