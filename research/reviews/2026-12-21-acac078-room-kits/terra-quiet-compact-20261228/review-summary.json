@@ -1,0 +1,175 @@
+{
+  "counts": {
+    "archive_head": "dcb32d76926645011cb9cc8cf4e4d5c2132a5e56",
+    "selected": 134,
+    "excluded": {
+      "parse_refused": 3,
+      "edge_or_hole_hold": 3
+    },
+    "cases": 15,
+    "prior_components": 67,
+    "kits": {
+      "basalt-spillway": 27,
+      "cable-tunnel": 27,
+      "salt-dock": 28,
+      "stormlock": 24,
+      "tidal-pump": 28
+    },
+    "dimensions": {
+      "32": 68,
+      "48": 66
+    }
+  },
+  "render_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  },
+  "visual_disposition": {
+    "pick": 13,
+    "hold": 71,
+    "situational": 50
+  },
+  "per_kit": {
+    "basalt-spillway": {
+      "pick": 6,
+      "hold": 10,
+      "situational": 11
+    },
+    "cable-tunnel": {
+      "situational": 14,
+      "hold": 10,
+      "pick": 3
+    },
+    "salt-dock": {
+      "hold": 16,
+      "pick": 2,
+      "situational": 10
+    },
+    "stormlock": {
+      "hold": 16,
+      "situational": 8
+    },
+    "tidal-pump": {
+      "hold": 19,
+      "situational": 7,
+      "pick": 2
+    }
+  },
+  "eligible_unique": 134,
+  "native_boards": 15,
+  "technical_holds": 6,
+  "new_generation_requests": 0,
+  "exact_xy_edge_matches": 134,
+  "repeats_per_side": 3,
+  "prior_reviewed": 0,
+  "historical_input_tokens": 42191,
+  "historical_output_tokens": 124693,
+  "shortlist": [
+    {
+      "id": "078-basalt-spillway-quiet-field-24-production",
+      "kit": "basalt-spillway",
+      "subject": "damp basalt pavement; subtle staggered courses",
+      "size": [
+        32,
+        32
+      ],
+      "reason": "Restrained dark brick courses distribute tiny warm damp flecks without breaking the field."
+    },
+    {
+      "id": "078-basalt-spillway-quiet-field-25-production",
+      "kit": "basalt-spillway",
+      "subject": "damp basalt pavement; spread but subdued discoloration",
+      "size": [
+        48,
+        48
+      ],
+      "reason": "Damp diagonal scuffs interrupt cool paving subtly; no hard rectangular border separates repeats."
+    },
+    {
+      "id": "078-basalt-spillway-quiet-field-34-production",
+      "kit": "basalt-spillway",
+      "subject": "flat quarry slabs; subtle staggered courses",
+      "size": [
+        32,
+        32
+      ],
+      "reason": "Small staggered grey slabs keep a consistent value with only occasional dark cuts and rust hairs."
+    },
+    {
+      "id": "078-cable-tunnel-quiet-field-34-production",
+      "kit": "cable-tunnel",
+      "subject": "cable bed floor; subtle staggered courses",
+      "size": [
+        48,
+        48
+      ],
+      "reason": "Thin short silver and rust strokes break up a dark bed without a surrounding tile frame."
+    },
+    {
+      "id": "078-cable-tunnel-quiet-field-39-production",
+      "kit": "cable-tunnel",
+      "subject": "cable bed floor; quiet close-set bands",
+      "size": [
+        48,
+        48
+      ],
+      "reason": "Fine silver runs and sparse rust have subdominant value over a generally dark cable floor."
+    },
+    {
+      "id": "078-cable-tunnel-quiet-field-54-production",
+      "kit": "cable-tunnel",
+      "subject": "insulation seam; subtle staggered courses",
+      "size": [
+        48,
+        48
+      ],
+      "reason": "Dispersed short grey threads with infrequent rust keep a dark quiet field without a border."
+    },
+    {
+      "id": "078-salt-dock-quiet-field-11-production",
+      "kit": "salt-dock",
+      "subject": "salted deck; fine weathering",
+      "size": [
+        32,
+        32
+      ],
+      "reason": "Small desaturated cream flakes stay fairly even against cold slate; no dominant chalk patch."
+    },
+    {
+      "id": "078-salt-dock-quiet-field-26-production",
+      "kit": "salt-dock",
+      "subject": "wet paving; flat mineral grain",
+      "size": [
+        32,
+        32
+      ],
+      "reason": "Small muted mineral flecks sit among short dark courses with no dominant large feature."
+    },
+    {
+      "id": "078-tidal-pump-quiet-field-46-production",
+      "kit": "tidal-pump",
+      "subject": "subtle grout; flat mineral grain",
+      "size": [
+        48,
+        48
+      ],
+      "reason": "Small low-key flecks stay irregular enough across courses, with no single stamped feature to track."
+    },
+    {
+      "id": "078-tidal-pump-quiet-field-51-production",
+      "kit": "tidal-pump",
+      "subject": "quiet damp brick; fine weathering",
+      "size": [
+        48,
+        48
+      ],
+      "reason": "Brick-scale warm rust accents distribute across grey courses without a big stamp or strong seam."
+    }
+  ]
+}
