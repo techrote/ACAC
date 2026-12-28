@@ -1,0 +1,67 @@
+{
+  "scope": "ACAC078 remaining eligible Terra fixture stamps",
+  "fixture_capture": "Exact original stamp pixels aligned on a contextual floor, isolated pinned Classic native Workbench; never gameplay",
+  "total": 174,
+  "verified_native_boards": 31,
+  "ratings": {
+    "visual pick": 117,
+    "situational donor": 56,
+    "visual hold": 1
+  },
+  "by_kit": {
+    "basalt-spillway": {
+      "visual pick": 25,
+      "situational donor": 11
+    },
+    "cable-tunnel": {
+      "situational donor": 10,
+      "visual pick": 17
+    },
+    "salt-dock": {
+      "visual pick": 32,
+      "situational donor": 10
+    },
+    "stormlock": {
+      "situational donor": 12,
+      "visual pick": 19
+    },
+    "tidal-pump": {
+      "situational donor": 13,
+      "visual pick": 24,
+      "visual hold": 1
+    }
+  },
+  "exact_review_base": "86eb4b49fd2aa13cd9bd8a5ebf04ac40e1bd863e",
+  "previous_fixture_archive": "be1e9653bd89b257a3d9a787e377d629b4c80bbb",
+  "case_partition": {
+    "other_asset:brush": 200,
+    "other_asset:quiet-field": 350,
+    "other_asset:panel": 160,
+    "other_asset:transition": 120,
+    "fixture_not_eligible:parse_refused": 34,
+    "previous_room_composite": 27,
+    "this_review": 174,
+    "first_review": 120,
+    "fixture_not_eligible:review_edge_contact": 14,
+    "fixture_not_eligible:geometry_refused": 1
+  },
+  "eligible_fixture_remainder": 0,
+  "original_planned_cases": 1200,
+  "floor_contact_one_column": 4,
+  "nongrounded_cells_cases": 3,
+  "contact_max": 100,
+  "shortlist_practical_filter": "Visual pick, at least six floor-contact columns, no detached pixels. Fixture is alignment, not load or in-game validation.",
+  "historical_input": 45458,
+  "historical_output": 233696,
+  "new_calls": 0,
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  }
+}

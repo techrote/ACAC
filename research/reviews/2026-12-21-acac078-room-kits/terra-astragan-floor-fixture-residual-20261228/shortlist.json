@@ -1,0 +1,167 @@
+[
+  {
+    "source_id": "078-basalt-spillway-fixture-42-production",
+    "kit": "basalt-spillway",
+    "subject": "sluice cover; low service version",
+    "reason": "Robust long recessed cover with distinct orange edge trace.",
+    "contact_columns": 89,
+    "source_material_sha256": "1b92eabdd315497d6ec5617bddea0c89e1f52aedebd114743fd98c3938eaff9d",
+    "capture_png_sha256": "f826952af35c0df463c36b63def4418683b6dd6139e4cf8dd4b53bb21c8a92dd",
+    "fixture_board_id": "room-fixture-003",
+    "panel_native_bounds": "[6,8,160,195]"
+  },
+  {
+    "source_id": "078-basalt-spillway-fixture-38-production",
+    "kit": "basalt-spillway",
+    "subject": "sluice cover; recessed version",
+    "reason": "Broad concentric frame keeps dark central grille separate from scuffed edge.",
+    "contact_columns": 87,
+    "source_material_sha256": "5e65345dcf7bc0743aa0ed5b23811f8395fd0888f40de23ff5e421f0c51fc8a0",
+    "capture_png_sha256": "f826952af35c0df463c36b63def4418683b6dd6139e4cf8dd4b53bb21c8a92dd",
+    "fixture_board_id": "room-fixture-003",
+    "panel_native_bounds": "[6,226,160,195]"
+  },
+  {
+    "source_id": "078-basalt-spillway-fixture-66-production",
+    "kit": "basalt-spillway",
+    "subject": "silt trap; recessed version",
+    "reason": "Bright amber core sits inside clear concentric heavy casing.",
+    "contact_columns": 80,
+    "source_material_sha256": "4fe1c9e31bfaaa71495cfd7cde907b06e8d6aa91f124cc62ab56a602da0add9b",
+    "capture_png_sha256": "ea9213d8fc694d19debb8a2d56e1f792be21ac4a06d9eab9d61947113e9c9b23",
+    "fixture_board_id": "room-fixture-005",
+    "panel_native_bounds": "[6,226,160,195]"
+  },
+  {
+    "source_id": "078-cable-tunnel-fixture-09-production",
+    "kit": "cable-tunnel",
+    "subject": "splice boot; open-frame version",
+    "reason": "Elongated loop and rust caps form a strongly detailed clamp mouth.",
+    "contact_columns": 49,
+    "source_material_sha256": "3835fec74c7dcedf8319c0a8b4ded1f99eec9d1287fee4ade90b90ba51118582",
+    "capture_png_sha256": "3ec14a84e5599c10f9fd03def2241a6c5275fe660019f3265ff634612a5525d4",
+    "fixture_board_id": "room-fixture-009",
+    "panel_native_bounds": "[338,8,160,195]"
+  },
+  {
+    "source_id": "078-cable-tunnel-fixture-45-production",
+    "kit": "cable-tunnel",
+    "subject": "split strain relief; recessed version",
+    "reason": "Solid barrel is recognizably joined to the conduit and keeps distinct texture.",
+    "contact_columns": 48,
+    "source_material_sha256": "1277e3aec371e89c1f641e71853cad7b49b322aef177c4aeff7ca89b1953fc07",
+    "capture_png_sha256": "d4385c7df64b47333e88b06c88789b04fa5854553b64d1254bf53718410bff4a",
+    "fixture_board_id": "room-fixture-011",
+    "panel_native_bounds": "[172,8,160,195]"
+  },
+  {
+    "source_id": "078-cable-tunnel-fixture-49-production",
+    "kit": "cable-tunnel",
+    "subject": "split strain relief; low service version",
+    "reason": "Massive elongated sheath has strong pale clamps and clearly separated open tail.",
+    "contact_columns": 45,
+    "source_material_sha256": "765ca38059e82d9dfb39240225e8a3c36257cf57895c541d2a2528b5b0b7f6e0",
+    "capture_png_sha256": "623f496e5c2bc0c1e5aeeaf7e59e5e403e13acf2f68b3d600e76a56925d52b3e",
+    "fixture_board_id": "room-fixture-010",
+    "panel_native_bounds": "[338,226,160,195]"
+  },
+  {
+    "source_id": "078-salt-dock-fixture-56-production",
+    "kit": "salt-dock",
+    "subject": "chain keeper; low service version",
+    "reason": "Broad arched keeper and well defined stepped plinth clearly suit floor seating.",
+    "contact_columns": 62,
+    "source_material_sha256": "91029379200b68553fbbdcdea7bec93100f4f3dd0b8898561ee48600058143fd",
+    "capture_png_sha256": "edca607f20e6b3f2be29599ee525fa7197a1e4b6a3519562d8600577a68326f8",
+    "fixture_board_id": "room-fixture-015",
+    "panel_native_bounds": "[338,226,160,195]"
+  },
+  {
+    "source_id": "078-salt-dock-fixture-15-production",
+    "kit": "salt-dock",
+    "subject": "winch ratchet; compact floor foot",
+    "reason": "Offset ratchet lever and marked hub visibly land on a clean rectangular foot.",
+    "contact_columns": 60,
+    "source_material_sha256": "719fcccd1648cf9895da79ce9a9a192e9d841a40e412225b789202563bc09d2e",
+    "capture_png_sha256": "f6894fb1e44a6dc2b358652981e47712986a2b3225570f801639f1d5801af331",
+    "fixture_board_id": "room-fixture-016",
+    "panel_native_bounds": "[6,8,160,195]"
+  },
+  {
+    "source_id": "078-salt-dock-fixture-07-production",
+    "kit": "salt-dock",
+    "subject": "closed fairlead; low service version",
+    "reason": "Oblong black eye and wide flared base; clean fairlead silhouette.",
+    "contact_columns": 54,
+    "source_material_sha256": "0b1c24ecae9783b1b9fe547b19896e42fb90d61b08c2fd596d0b8932436f84cf",
+    "capture_png_sha256": "8c46c2df15b9c0de16d90f91e70604bcef6ddd3ac37ff7f84a90c8b10042fa2b",
+    "fixture_board_id": "room-fixture-017",
+    "panel_native_bounds": "[338,226,160,195]"
+  },
+  {
+    "source_id": "078-stormlock-fixture-24-production",
+    "kit": "stormlock",
+    "subject": "threshold drain; recessed version",
+    "reason": "Long open central slot, thin rim and clean seating; reusable trench drain art.",
+    "contact_columns": 100,
+    "source_material_sha256": "bcf793734f5be7e629c81ecd89f426daff6d81d8e660fdf639ff3388eacee259",
+    "capture_png_sha256": "cc63f5e62e9d10504fd69b2d5521378e954cac9876b5a98a16033e986996c13c",
+    "fixture_board_id": "room-fixture-022",
+    "panel_native_bounds": "[6,8,160,195]"
+  },
+  {
+    "source_id": "078-stormlock-fixture-32-production",
+    "kit": "stormlock",
+    "subject": "hatch stop; braced footprint",
+    "reason": "Sloped triangular prop with open cut and long bottom rail; strong hatch wedge.",
+    "contact_columns": 76,
+    "source_material_sha256": "a9591ab08a18d4ae51311d153356db795932626330fb02493ce52a74f55ec31c",
+    "capture_png_sha256": "2ab376e2d4d176813e10d5eb902455b26089a48cbdc829d40c39e0e6b4c4a059",
+    "fixture_board_id": "room-fixture-019",
+    "panel_native_bounds": "[172,8,160,195]"
+  },
+  {
+    "source_id": "078-stormlock-fixture-36-production",
+    "kit": "stormlock",
+    "subject": "seal wiper; compact floor foot",
+    "reason": "Tall stepped riser and broad articulated double crossbar; useful heavy seal housing.",
+    "contact_columns": 61,
+    "source_material_sha256": "2b17887118477bf44fb3d44d6bc2c9114bc13e45f6fa21641e47cc6867dca788",
+    "capture_png_sha256": "ed26b44911e480aeec52224563f1aa11738b008c7cbcae223284649643c514a0",
+    "fixture_board_id": "room-fixture-024",
+    "panel_native_bounds": "[6,8,160,195]"
+  },
+  {
+    "source_id": "078-tidal-pump-fixture-35-production",
+    "kit": "tidal-pump",
+    "subject": "baffle shoe; low service version",
+    "reason": "Strong wide plinth and recessed center with contrasting rust; seating is easy to read.",
+    "contact_columns": 80,
+    "source_material_sha256": "1d3a0517bc8eb81ddca4b325f6bdfe245f9d143dc75fffab40b90d2870004f80",
+    "capture_png_sha256": "11b3632c829c6d3651db790643387f7d2a2ed46135b498e3397d43b14ef75001",
+    "fixture_board_id": "room-fixture-028",
+    "panel_native_bounds": "[338,8,160,195]"
+  },
+  {
+    "source_id": "078-tidal-pump-fixture-50-production",
+    "kit": "tidal-pump",
+    "subject": "bypass spool; compact floor foot",
+    "reason": "Solid lower shoe and vertical broad tube with stepped inset, useful compact floor unit.",
+    "contact_columns": 63,
+    "source_material_sha256": "e97104dc0beca86ae1431a1c6e99812fa15552f2be455cee83360225c73c8b8e",
+    "capture_png_sha256": "0e23021e5a02d6532dcd90fc3cc580b0ea0060f150e89080b3cd4f4b95a45a19",
+    "fixture_board_id": "room-fixture-030",
+    "panel_native_bounds": "[338,226,160,195]"
+  },
+  {
+    "source_id": "078-tidal-pump-fixture-07-production",
+    "kit": "tidal-pump",
+    "subject": "sluice gate winder; low service version",
+    "reason": "Circular wheel, neck and wide braced plinth make a coherent winder centerpiece.",
+    "contact_columns": 61,
+    "source_material_sha256": "9042ecaa4518508dad4aeaeaa48705751dd5fe3c666a447842da2e1b4a3f2367",
+    "capture_png_sha256": "20aa645bdf820fe42b6f601e80d82daf8719b10adbeb0bbecedd06c325694b57",
+    "fixture_board_id": "room-fixture-027",
+    "panel_native_bounds": "[6,8,160,195]"
+  }
+]
