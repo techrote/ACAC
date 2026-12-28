@@ -1,0 +1,381 @@
+{
+  "title": "Condensate Latch",
+  "build": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Compatibility / DevRig",
+  "bays": [
+    "hot acrylic outlet opened t48",
+    "hot acrylic outlet opened t192",
+    "hot terracotta held sealed",
+    "cold acrylic held sealed"
+  ],
+  "start_sha256": "4f65f01150c2d1f2d07ddadbaa314a7871cd225bde4c5f7edad9c8f7b8888aee",
+  "exact_reset_material_sha256": "678496be8dbae644410dc564fd08fbaaa5d926222570745de14713ac27bb4324",
+  "native_render_parity": true,
+  "edits": [
+    {
+      "bay": 1,
+      "before": [
+        304,
+        304,
+        304,
+        304
+      ],
+      "opened": [
+        0,
+        304,
+        304,
+        304
+      ],
+      "tick": 48,
+      "water_below": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "bay": 2,
+      "before": [
+        0,
+        304,
+        304,
+        304
+      ],
+      "opened": [
+        0,
+        0,
+        304,
+        304
+      ],
+      "tick": 192,
+      "water_below": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "readbacks": [
+    {
+      "tick": 0,
+      "gate": [
+        304,
+        304,
+        304,
+        304
+      ],
+      "steam": [
+        1596,
+        1596,
+        1596,
+        1596
+      ],
+      "upper_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fire": [
+        1152,
+        1152,
+        1152,
+        0
+      ],
+      "oil": [
+        504,
+        504,
+        504,
+        504
+      ]
+    },
+    {
+      "tick": 48,
+      "gate": [
+        304,
+        304,
+        304,
+        304
+      ],
+      "steam": [
+        1596,
+        1596,
+        1596,
+        1596
+      ],
+      "upper_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fire": [
+        1172,
+        1172,
+        1177,
+        0
+      ],
+      "oil": [
+        504,
+        504,
+        504,
+        504
+      ]
+    },
+    {
+      "tick": 96,
+      "gate": [
+        0,
+        304,
+        304,
+        304
+      ],
+      "steam": [
+        1596,
+        1596,
+        1596,
+        1596
+      ],
+      "upper_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fire": [
+        1178,
+        1184,
+        1184,
+        0
+      ],
+      "oil": [
+        504,
+        504,
+        504,
+        504
+      ]
+    },
+    {
+      "tick": 160,
+      "gate": [
+        0,
+        304,
+        304,
+        304
+      ],
+      "steam": [
+        1596,
+        1596,
+        1596,
+        1596
+      ],
+      "upper_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fire": [
+        1186,
+        1179,
+        1186,
+        0
+      ],
+      "oil": [
+        16,
+        14,
+        14,
+        504
+      ]
+    },
+    {
+      "tick": 192,
+      "gate": [
+        0,
+        304,
+        304,
+        304
+      ],
+      "steam": [
+        229,
+        0,
+        0,
+        0
+      ],
+      "upper_water": [
+        1367,
+        1622,
+        1627,
+        1625
+      ],
+      "lower_water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fire": [
+        958,
+        1185,
+        1192,
+        0
+      ],
+      "oil": [
+        16,
+        14,
+        14,
+        504
+      ]
+    },
+    {
+      "tick": 224,
+      "gate": [
+        0,
+        0,
+        304,
+        304
+      ],
+      "steam": [
+        821,
+        587,
+        0,
+        0
+      ],
+      "upper_water": [
+        844,
+        696,
+        1639,
+        1635
+      ],
+      "lower_water": [
+        178,
+        444,
+        0,
+        0
+      ],
+      "fire": [
+        363,
+        596,
+        1180,
+        0
+      ],
+      "oil": [
+        16,
+        14,
+        14,
+        504
+      ]
+    },
+    {
+      "tick": 256,
+      "gate": [
+        0,
+        0,
+        304,
+        304
+      ],
+      "steam": [
+        1111,
+        879,
+        0,
+        0
+      ],
+      "upper_water": [
+        0,
+        0,
+        1625,
+        1635
+      ],
+      "lower_water": [
+        778,
+        936,
+        0,
+        0
+      ],
+      "fire": [
+        0,
+        0,
+        31,
+        0
+      ],
+      "oil": [
+        16,
+        14,
+        14,
+        504
+      ]
+    },
+    {
+      "tick": 384,
+      "gate": [
+        0,
+        0,
+        304,
+        304
+      ],
+      "steam": [
+        662,
+        650,
+        0,
+        0
+      ],
+      "upper_water": [
+        449,
+        229,
+        1631,
+        1627
+      ],
+      "lower_water": [
+        797,
+        911,
+        0,
+        0
+      ],
+      "fire": [
+        0,
+        0,
+        27,
+        0
+      ],
+      "oil": [
+        16,
+        14,
+        14,
+        504
+      ]
+    }
+  ],
+  "frames": {
+    "CondensateLatch-t00.png": "56e38fc3fea71cbe07b4c991a776875d4047a14b1f007821aa21e26e5ad17430",
+    "CondensateLatch-t160.png": "93df4c99e872efed25f1c97b3e15b39b426b849443a468f48eb8d61b53575ebf",
+    "CondensateLatch-t224.png": "f7309d692ab20a7a9b469c2ed389ff8480d1a68ba272f69ac408f8f40939892a",
+    "CondensateLatch-t384.png": "d417b5fd7433b426c3c5e65c27ff73d13495284e4ea4d08751051dd458cd957e",
+    "CondensateLatch-t48.png": "fa315d3555e242e54a0e763f73bab4c36a92181d6d6201a283f96d916bd59e2f"
+  }
+}

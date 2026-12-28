@@ -5,14 +5,17 @@ checking in full canvas dumps, captured PNGs or Windows executables.
 
 ## Living Material Atlas
 
-See atlas/ for the seven recorded December 24 comparisons. Each subdirectory
-contains the local fixture generator and/or Workbench suite where available,
-and a compact result extracted from the verified native receipt. The pinned
-Workbench source for these comparisons is 047a8d743f8f362712f8b4ebbdf8de6c606a5ba2.
-The original atlas roster is not the newest native material catalogue.
-At the last checkpoint 60 of 197 were native-render verified, 136 untouched,
-and Wood was staged. These tests describe particular authored starts, not
-universal material laws.
+See [atlas/](atlas/) for editable fixtures and compact native evidence.
+The pinned Workbench for this Atlas roster is
+`047a8d743f8f362712f8b4ebbdf8de6c606a5ba2`; the roster is not the newest
+engine material catalogue. The live review ledger has 119 of 197 entries
+native-render verified and 78 untouched. These results describe particular
+authored starts, not universal material laws.
+
+Recent fixtures: [Surface Weir](atlas/surface-weir/),
+[Drain Before Spill](atlas/drain-before-spill/), and
+[Condensate Latch](atlas/condensate-latch/). The latter adds direct
+native witnesses for Acrylic Sheet and Terracotta Tile.
 
 ## Wide City
 
