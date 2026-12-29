@@ -1,0 +1,1832 @@
+{
+  "title": "Greenglass Annex Terra: final compact and square reviews",
+  "reviewed_at_utc": "2026-12-29T12:05:00Z",
+  "renderer": "Pinned native CyberSand Workbench Classic",
+  "original_campaign_reconciled": 1752,
+  "this_review": {
+    "native_visual": 84,
+    "picks": 67,
+    "parts_donors": 17,
+    "new_technical_holds": 0
+  },
+  "join_geometry": "None of the final 24 compact and 18 square prescribed-sill scenes passed all requested sides at the prescribed row or within eight rows, using a four-column minimum with 24 clear cells. In the full square group, GG-T-0367 was the only all-requested-sides match (20 left and 19 right at y168); traversal untested.",
+  "shortlist": {
+    "compact": [
+      "GG-T-1549 faceted green viewer",
+      "GG-T-1550 staggered braced deck",
+      "GG-T-1617 twin sump",
+      "GG-T-1739 cracked glazing"
+    ],
+    "square": [
+      "GG-T-1545 dual piers and lower bracing",
+      "GG-T-1664 silver duct junction",
+      "GG-T-1668 torn room with a clear intact half"
+    ]
+  },
+  "cohorts": [
+    {
+      "format": "greenglass-lir-small-review-v1",
+      "totals": {
+        "pick": 38,
+        "parts_donor": 10
+      },
+      "source_plan_sha256": "5fff8b7224a2dfa1c02770367e0d4dbcf7d838d7609fba0f67919dfb3f54f54c",
+      "native_capture_index_sha256": "b9cf982c5a443420b0f93c7f6388a63e1b37d8b543d3b9790c436ddeac877193",
+      "results": [
+        {
+          "id": "gg-t-1549",
+          "rating": "pick",
+          "note": "Strong faceted green viewport flanked by deep dark setbacks",
+          "source_sha256": "1b3c9812fb6cd2d154ea26b3b5599b02db676d6956a0e2564f9d94c67bbeb837",
+          "plane_sha256": "8fee4f2ebd002b8d3f7447ff4ef9659713e7e7233e9d9fd2bbd584527ee85a83",
+          "native_sha256": "65e70a6a48cca4a2d75438f8e3c9601ff6190d94eb960cfb1447f18208e379cc",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1549",
+            "floor": 72,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                80
+              ],
+              "right": [
+                0,
+                80
+              ]
+            },
+            "plane_sha256": "8fee4f2ebd002b8d3f7447ff4ef9659713e7e7233e9d9fd2bbd584527ee85a83"
+          }
+        },
+        {
+          "id": "gg-t-1550",
+          "rating": "pick",
+          "note": "Rust-braced asymmetrical multiple deck heights over a distinct low service bay",
+          "source_sha256": "ad419c12cff76122e2bda29e2bbe4344fef007d567dbe7392d42fcee1200e82d",
+          "plane_sha256": "46578c1ea0e57ab9162ce2d1f377711bc8b7bda98663aaa9b33e4f6f875670a5",
+          "native_sha256": "3f9588faf1a3ac44004c6a00b7a1a5b8c1fc49b046fffc7be205414a00683ae3",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1551",
+          "rating": "pick",
+          "note": "Tall narrow dark opening, pale jambs and a recessed mechanical right face",
+          "source_sha256": "e70f461d09b8a882953557efb2df95cb324af97b11aeaebc22542c97e1315d9e",
+          "plane_sha256": "7563742d32ea577c07cd2b3986363e049aa82724e9db55f2797d065bf517cb36",
+          "native_sha256": "d2b2c1af1714f96a5714a46f1a6dadd65048c39b8bb2f723e3f819b122403989",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1552",
+          "rating": "parts_donor",
+          "note": "Grouped lift rails useful separately, right-side cavity could use redistribution",
+          "source_sha256": "e3da8a00c7e9aa29999a0294a9d66ae97abe6988638e0b8859d8634e825abae6",
+          "plane_sha256": "7d2de1e51a36a13c8db8f63f3f340fdf84962ce18047e154cbe8c1acb85490c7",
+          "native_sha256": "11317cb4b021347974707165220f5fe2a83acefe4cf515edd07d2b96b12b536c",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1553",
+          "rating": "pick",
+          "note": "Two individually framed vessels show contrasting fissure and green charge",
+          "source_sha256": "7262d8c16e9ce288a573186b99f6dc2322c6ffb56a9c1dcdec62447abc03dadf",
+          "plane_sha256": "864c8054b1ef253756c41114c974fa5c3dd917565bd21190f0de2fd2cebd3dc8",
+          "native_sha256": "d20e026ff277bc992713f5d7a1028ab2421fa3adab44d4852896a00de90901ba",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1553",
+            "floor": 74,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "864c8054b1ef253756c41114c974fa5c3dd917565bd21190f0de2fd2cebd3dc8"
+          }
+        },
+        {
+          "id": "gg-t-1554",
+          "rating": "pick",
+          "note": "Tall pale lab back with one quiet bench framed by cool vertical glass",
+          "source_sha256": "bc9ab13a0556e88edee918bb85f82ccf64cbc259090756262c0f1bba58eb50a7",
+          "plane_sha256": "c664b513f117e3ea9292e06fb5d60e4ca7a7fc149c0aa570fd2a61e754f4845d",
+          "native_sha256": "2f9a1c014bfbc7644135cfe00214adfa11950700a37e24e94821c58ddfd63e29",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1554",
+            "floor": 74,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "c664b513f117e3ea9292e06fb5d60e4ca7a7fc149c0aa570fd2a61e754f4845d"
+          }
+        },
+        {
+          "id": "gg-t-1555",
+          "rating": "pick",
+          "note": "Central orange gantry silhouette clear against restrained dark support piers",
+          "source_sha256": "ff524a88f5aa99def3a90251a0950e5f5a3d9e5269b50240d4d69b02fff57372",
+          "plane_sha256": "7e3c7672841bca8da520a80fde404da1b34e3ff05af34b03a84010df7f9ea8ba",
+          "native_sha256": "188b46da9b9e97a4a558216de6cf5e3fee767e1780828fc345d7c41019c9cd7e",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1555",
+            "floor": 72,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                80
+              ],
+              "right": [
+                0,
+                80
+              ]
+            },
+            "plane_sha256": "7e3c7672841bca8da520a80fde404da1b34e3ff05af34b03a84010df7f9ea8ba"
+          }
+        },
+        {
+          "id": "gg-t-1556",
+          "rating": "pick",
+          "note": "Orange branch lines and understated junctions preserve distinct machine outline",
+          "source_sha256": "2d2e65355e4982fc412b9ff39915da902ceb970b8e5bbe9e1015dd9de3d6dab2",
+          "plane_sha256": "e43e292a89a92e045d8645a662977d6bba600515c62a0bd0f17e641cef09efe5",
+          "native_sha256": "2347293824787decb5558b4aadebb2b07dc900dee1f3608432f7c89e7707ab8c",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1557",
+          "rating": "parts_donor",
+          "note": "Rectangular sump structure is legible but repeats similar plate lengths",
+          "source_sha256": "02d1d074c272e5735d51d94ca2a3ce94d070a0c9dfd6ef8bd8aa12e4fea2b73f",
+          "plane_sha256": "6b6eafbff16d2043ada2acb02e963fe0a979e6452bf761434ada26d8e1672a15",
+          "native_sha256": "d56263240b84d8a1992ea5d4e11e5c40656e4bdc224bafc499155753a4b53747",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1558",
+          "rating": "pick",
+          "note": "Freestanding technical wall with clean white cladding interrupted by black recesses",
+          "source_sha256": "a323639cc9b07300fea078f04df43bac2f358e3458a8ba780a523c66406b0a19",
+          "plane_sha256": "ee5270dd2294a9676e80a6b702dc6df68bae7e3b8779fc86596d2944a94998af",
+          "native_sha256": "31d5afa6db75d012484fe2c8e1007dab74fda153fea740e61b6a76d935b37f1b",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1559",
+          "rating": "pick",
+          "note": "Heavy central dark viewport beside well-isolated circular warm lock",
+          "source_sha256": "d368de645d07d184b4509a8ba192479b27af6829107facf9062fce0af23db034",
+          "plane_sha256": "a32b0410997826fa1b193fc6e87ca75c94d158c8a811a87cd5dbb384ce17aaf0",
+          "native_sha256": "3b903da6b2e5fb0a2ab691a4b3f615eed51d191a0acc46b5485e53ec66c9d4e2",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1559",
+            "floor": 74,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "a32b0410997826fa1b193fc6e87ca75c94d158c8a811a87cd5dbb384ce17aaf0"
+          }
+        },
+        {
+          "id": "gg-t-1560",
+          "rating": "parts_donor",
+          "note": "Paired interface doors legible but shared repetitive borders flatten silhouette",
+          "source_sha256": "50042fb83f505e5bdb451dd7e88c9681a23a0d5d8fa878520740a52f7652775e",
+          "plane_sha256": "9554f217da47eb4b98b22786a8e831334992d76406d0eb343bb208b5fa955221",
+          "native_sha256": "05f7697ea43b504b87c7c38eb44d8ac0a62e6658d28beb409524ab824054bfcf",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1560",
+            "floor": 74,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "9554f217da47eb4b98b22786a8e831334992d76406d0eb343bb208b5fa955221"
+          }
+        },
+        {
+          "id": "gg-t-1609",
+          "rating": "pick",
+          "note": "Layered orange-rimmed segmented green viewport with balanced dark lateral bays",
+          "source_sha256": "002f316f0ccebc2c968b5eed29dbe706e58e741d6deb254f0f89a0b6b548592a",
+          "plane_sha256": "3e81f623018731317e2f5fb7e2e0eef061b62cc33ad0a98377c4a0a801835b85",
+          "native_sha256": "bb59480aadfe6234e88e4fe92f5de944ee9cbff73b9d33d797885421c1060353",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1609",
+            "floor": 72,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                80
+              ],
+              "right": [
+                0,
+                80
+              ]
+            },
+            "plane_sha256": "3e81f623018731317e2f5fb7e2e0eef061b62cc33ad0a98377c4a0a801835b85"
+          }
+        },
+        {
+          "id": "gg-t-1610",
+          "rating": "parts_donor",
+          "note": "Small repeating deck stack with usable blue apertures",
+          "source_sha256": "b1634bfc88b7e8007e7de3efd6d093bc386248bbaa921742bb3c3b6634bd5bac",
+          "plane_sha256": "573e93658d7709b9afd92eb3be49429ff6635201a812ccaae29923bf318b490d",
+          "native_sha256": "ab5e9a0d7836721da0a9c65f2918c4b633b3f15c05e1f5b2f22712c5c983ef8e",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1611",
+          "rating": "pick",
+          "note": "Orange pressure-front masonry and distinct green window beside a dark opening",
+          "source_sha256": "378b6c07036051f9171bce68c8548047770b23f8f78be19e110ad9f658253769",
+          "plane_sha256": "fa35e23504d2846be14e16a1a49b60c44e293d7128680b846358112173ea7079",
+          "native_sha256": "67d23b7f48ceee1474d5e9121c3045b1213076420a78e02a2424cd2c6fddb92d",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1612",
+          "rating": "parts_donor",
+          "note": "Lift shafts reusable individually, surrounding fixtures clutter approach",
+          "source_sha256": "1c9e22a9ade68f5517248861237176de413212e8238dd6322f53b9c7d811726d",
+          "plane_sha256": "f60ac3ae527628106d770691389a0493f2c315704ad43230fa98dbbc62f03304",
+          "native_sha256": "5f4ec170eb1f7475edfcf88c832bf1c46c507a243def18a182dd81ceca6ff12e",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1613",
+          "rating": "pick",
+          "note": "Intact-looking and chipped-looking vessel siblings beneath a single clear support rail",
+          "source_sha256": "d7557c20f665ddcb1b364d7b72677e564120f2b6b88af24654dff0751b720f84",
+          "plane_sha256": "f36d454f447583c8627b7e7d52dca68614407b007b97afeb03e7a0edf6e3afb3",
+          "native_sha256": "f7f64ba86ffab7b770725676e778914fe447a5b34d4a7a45fb275a7785dbd018",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1613",
+            "floor": 74,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "f36d454f447583c8627b7e7d52dca68614407b007b97afeb03e7a0edf6e3afb3"
+          }
+        },
+        {
+          "id": "gg-t-1614",
+          "rating": "pick",
+          "note": "White lab panel deliberately quiet around a small sparse workstation",
+          "source_sha256": "68d979c745224ceaed961c3dff7f4b97d0c735792e870d3eb227bee37e5a369a",
+          "plane_sha256": "97ddc31808db1353b07ebc250b4fffd4041e511e8603a73f9a08058413a986e8",
+          "native_sha256": "ed6baf386e2fec6c349738b938d33c479478436aa483f907ef98ea1ebd0c25a3",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1614",
+            "floor": 74,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "97ddc31808db1353b07ebc250b4fffd4041e511e8603a73f9a08058413a986e8"
+          }
+        },
+        {
+          "id": "gg-t-1615",
+          "rating": "pick",
+          "note": "Compact mounted mechanical arm and carriage stand out from lateral louvers",
+          "source_sha256": "498ac03ac893c99e9c432c834bd9beefa3a4e147c869910c1b373ecef5f9683b",
+          "plane_sha256": "44f175c9c17e60c7173df6a8174d467295c48d436a21b4baa2db57b3b6527527",
+          "native_sha256": "fc95c6ed517abf46451e815bc21a2e088ec6f48dff7311e011c9c59e9fab04df",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1615",
+            "floor": 72,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                80
+              ],
+              "right": [
+                0,
+                80
+              ]
+            },
+            "plane_sha256": "44f175c9c17e60c7173df6a8174d467295c48d436a21b4baa2db57b3b6527527"
+          }
+        },
+        {
+          "id": "gg-t-1616",
+          "rating": "pick",
+          "note": "Cross-connected orange pipework with clear rectangular negative space",
+          "source_sha256": "11e46c5327991d7fa2692f0767d4a3d11f34b136a45b8e7d3b2488c27fe8d5eb",
+          "plane_sha256": "3e6531b6826c7d02b77b0d6cbc05a2a5a08a4939cff2142fdf14e6b8fc6fd89d",
+          "native_sha256": "e9ebf818a55ef2e2f945a7df03c55da575b469a4ff0422ca56b42aecef4218d2",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1617",
+          "rating": "pick",
+          "note": "Deep twin subfloor basins and clear steel decks above them",
+          "source_sha256": "831439ab5f6dab7ffd87d98785cf89236cc8137acaa98c4f43972bcd01632dfb",
+          "plane_sha256": "856778ddf10fa9bf4403418f3782a4d6f1095c108706881490f20ff9157cb490",
+          "native_sha256": "01b583d5fb90ca00cc2479c8f57bbf04f37e92953d44ded65d19a7275ed5a86e",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1618",
+          "rating": "pick",
+          "note": "Freestanding rear skin with clear dark disruptions in a large tiled area",
+          "source_sha256": "efa88763a51e6aecef2d09e45e457a0497960f5393bdffaa2e6718977fe1ef35",
+          "plane_sha256": "3db46343edb241a94d5ea5f4b6f9d0ea86250eee74c878fc1686ba54eb93dba0",
+          "native_sha256": "0db72dfd9581ed55d43804a83ff6cf8851f105885db0a9e4686a236cb5c57c36",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1619",
+          "rating": "pick",
+          "note": "Focused concentric green quarantine window and separate service module",
+          "source_sha256": "81ef5ee8601132ae78182ed71615c624a8186b377ebd0b0c37faa1745d565544",
+          "plane_sha256": "0c6d6cf49c72979f61b4c97058316fb7d5a9aa37c3c03b229e467f1fa317867e",
+          "native_sha256": "bccfe458e42a61b716d8337f8340f0caa3ae28d595bd2dbed197f948e5bd9eb8",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1619",
+            "floor": 74,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "0c6d6cf49c72979f61b4c97058316fb7d5a9aa37c3c03b229e467f1fa317867e"
+          }
+        },
+        {
+          "id": "gg-t-1620",
+          "rating": "pick",
+          "note": "Orange machinery and bright structural bridge create clean right-side hierarchy",
+          "source_sha256": "bc3f2d20dccba2ca046c693566fd4632863b2024e10f12014f8fa2bf95b679d7",
+          "plane_sha256": "b0a9b154cddfdbf9450e72a7e92ae361bb72e36dfeef194d9dc1df89997f9518",
+          "native_sha256": "3c685c43c580a28263ca69285c4898664058db900ef54852f6eb44773fd341e5",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1620",
+            "floor": 74,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "b0a9b154cddfdbf9450e72a7e92ae361bb72e36dfeef194d9dc1df89997f9518"
+          }
+        },
+        {
+          "id": "gg-t-1669",
+          "rating": "pick",
+          "note": "Two octagonal window casings show thoughtful opaque-to-shattered variation",
+          "source_sha256": "07cf496fe6e4841ec62ecfdd305612ce96ef5bfa34b931e5c079e6b9f091d815",
+          "plane_sha256": "e01881738b889778c531614e38cc8c52adea4b53238251743a0eb59948f28970",
+          "native_sha256": "6c21788e311551114df5dfa5c535f8f00275b64fe683cc6521de839c3c6a38c0",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1669",
+            "floor": 74,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "e01881738b889778c531614e38cc8c52adea4b53238251743a0eb59948f28970"
+          }
+        },
+        {
+          "id": "gg-t-1670",
+          "rating": "parts_donor",
+          "note": "Repeated platform cells with useful small connecting walk but limited individuality",
+          "source_sha256": "a021514b0602ad6e05ae79c21d67461b63ce868ac1f7c4517a5bf78dbe61bbea",
+          "plane_sha256": "67ba421872faec14d6c000ecfed1e40e4e3b77389eba061d60c8444816029464",
+          "native_sha256": "5e561d13dd54c42aeb1ebc9580c4e8bd2e38c51db70a0d585ef08d617216ea0d",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1670",
+            "floor": 72,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                80
+              ],
+              "right": [
+                0,
+                80
+              ]
+            },
+            "plane_sha256": "67ba421872faec14d6c000ecfed1e40e4e3b77389eba061d60c8444816029464"
+          }
+        },
+        {
+          "id": "gg-t-1671",
+          "rating": "pick",
+          "note": "Strong dark pressure aperture beside small independent shadowed faces",
+          "source_sha256": "32be841a283c41ff63d8a680f59f6ff411d28192690c5503b4e47b6fcbd58b82",
+          "plane_sha256": "00348ea730b93b3573abf4806f7a460fa6027e6c8932f1a51b488c8dca32ca7b",
+          "native_sha256": "a3217f08e80e109447f5d424f5a4be2f834abd40a5dde9461b9c1e4a5c57d00d",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1672",
+          "rating": "pick",
+          "note": "Weathered lift shafts separated by readable ladder geometry and round motor",
+          "source_sha256": "a58f322b5312b0c75002e9dcec2a568f1713a9407ddaa14dc5c49b91fd03e0fc",
+          "plane_sha256": "4d39371308aa030472aaf8b003513fc1f697cb4db8d2ede63b57f205a9665bed",
+          "native_sha256": "5972387630da08052f369040dc174648461f7ef5017ef6f4574a14e4550b1a62",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1673",
+          "rating": "pick",
+          "note": "Recognizable paired vessels with distinct pale rupture outlines",
+          "source_sha256": "c37f86c6cee5f5043e4d27cd19edce15749693bee872d72fdc096af8262524e4",
+          "plane_sha256": "194960fda0b3696884caadb4936a2292cd4ec83e2de8dabcd10edef72670e01e",
+          "native_sha256": "1e3fba041311b5ae9edac86dae28b1386f45984817c154ab98fb500375d18c82",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1674",
+          "rating": "pick",
+          "note": "Very distinct shadowed cupboard sits against broad bright lab cladding",
+          "source_sha256": "0d32a4d35237f7bf7459478b8c64b5855b8ca1e288440d518ca42b369e62c478",
+          "plane_sha256": "464fa9457629aad4abdb9473be970be6dc61ad78fd23cc562aa2cbe9476e32d5",
+          "native_sha256": "da1e1db6f5a1fff801118152ce7bebbd1c91e0f4621a890054d059a274450d53",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1674",
+            "floor": 74,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "464fa9457629aad4abdb9473be970be6dc61ad78fd23cc562aa2cbe9476e32d5"
+          }
+        },
+        {
+          "id": "gg-t-1675",
+          "rating": "pick",
+          "note": "Compact cold gantry and separate deep rail bay with speed-readable contrast",
+          "source_sha256": "42ef5ec5f6dc0a029bdde3c35238af73fc3c0e650683a182d10dd8665075ce23",
+          "plane_sha256": "3a1a1e30f60ad45cd57108e10c3641eb89757e43bb6fd3857b4b4250cc4de03c",
+          "native_sha256": "67eae236eca1f3345de7decdd87616d28c742c017b9d582850a8059e173dbde2",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1675",
+            "floor": 74,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "3a1a1e30f60ad45cd57108e10c3641eb89757e43bb6fd3857b4b4250cc4de03c"
+          }
+        },
+        {
+          "id": "gg-t-1676",
+          "rating": "pick",
+          "note": "White pipe carrier and orange rotor convey plausible connected mechanism",
+          "source_sha256": "c2fd75c7101cda69f57695b2ba469fbcd95ae86376d6c94bf91d4ca7d65035d1",
+          "plane_sha256": "880016797610bbac2dcca32804afa203a453c59f00c3a79247ae2cc46ad7032c",
+          "native_sha256": "c227b75ad0c13c9003f5faf3c698230b3c5f27e9f9a57175a5f1e2b884b4565d",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1676",
+            "floor": 72,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                80
+              ],
+              "right": [
+                0,
+                80
+              ]
+            },
+            "plane_sha256": "880016797610bbac2dcca32804afa203a453c59f00c3a79247ae2cc46ad7032c"
+          }
+        },
+        {
+          "id": "gg-t-1677",
+          "rating": "pick",
+          "note": "Freestanding sump with loosely matched but differentiated upright supports",
+          "source_sha256": "968e321b22c7422d6bf3cf4edcf2c469cd6e238444c612d41399af671ca86290",
+          "plane_sha256": "23c16ebbef5902bf1494e134f402cd2f908088e51d01bda5385e0f9b4f76b06c",
+          "native_sha256": "ad28c1896b1585a7123aa425f8541063095845dd81da0c4691ef548ecd294fc7",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1678",
+          "rating": "parts_donor",
+          "note": "Bright rear grid supports repeated fit-out; silhouette itself lacks focal point",
+          "source_sha256": "20e6cb7f99f0a7dba90ff33ca1122314b33850b81f817dc6549a409560f30e9a",
+          "plane_sha256": "11a538eaffd800d17f939d70b7faf7681ab96832db687bfb3ad6065bd39ed24c",
+          "native_sha256": "4bcbdb57e27dc8071173f9c654edae5b9937076ded8329f978116fcb32be77c2",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1679",
+          "rating": "pick",
+          "note": "Small carefully cut-out quarantine shell with spared open corners and warm trims",
+          "source_sha256": "dc42a04943813f98e7a360b4082802b2348e2218cd74e7913366626b2108086f",
+          "plane_sha256": "f3dd93bba9534b94fe2d6c53a78e862569dd630d64b51757b2e1c8ebedd704ef",
+          "native_sha256": "b95281fcd8f7add78bba826a0405a50620e845a3c6668eea150c161a7b2491db",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1680",
+          "rating": "parts_donor",
+          "note": "Vertical light cabinet useful apart from a nearly unarticulated dark area",
+          "source_sha256": "36b985d29969068fab509ca9ce6529850e70de26584520ce4e9ea0da295695a5",
+          "plane_sha256": "ceb142f0c6956c75ec0c0fda19e8962440dc54f93fac3ea6c253599f37a4a1e5",
+          "native_sha256": "b04833ca0d9e999dfa70eb31763cf7203693d5a2e549afd20fee5be60f324ffc",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1680",
+            "floor": 74,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "ceb142f0c6956c75ec0c0fda19e8962440dc54f93fac3ea6c253599f37a4a1e5"
+          }
+        },
+        {
+          "id": "gg-t-1729",
+          "rating": "pick",
+          "note": "Rounded green viewer with intact-looking left module and real pigment breaks",
+          "source_sha256": "ad0303cc8fc1742b17b41b8e757348f5f397a56de446aabc8ba72de2521e49aa",
+          "plane_sha256": "2590f2b5d9546d0dcb954a94aef10454ccb4a79c4f5ef6d04d1ed008031dc3a3",
+          "native_sha256": "4d414302f1d957695174e369298882be752696fa1cbadfabf440bd88cc7d09ff",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1729",
+            "floor": 74,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "2590f2b5d9546d0dcb954a94aef10454ccb4a79c4f5ef6d04d1ed008031dc3a3"
+          }
+        },
+        {
+          "id": "gg-t-1730",
+          "rating": "pick",
+          "note": "Open stepped orange racks on either side of a cool split support",
+          "source_sha256": "fd07b3ce21653ae07060c1454558739167d3ac2d1e447bb88a3df3ba76db8e5b",
+          "plane_sha256": "db6c1c4e987ed861c791ec99edd23ef430826c556bf946d5a947362854e61040",
+          "native_sha256": "86f22e7e5f3795cf68b17a66a01eab838a4bb86c826629c825f7b8c1ada3a1d7",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1730",
+            "floor": 72,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                80
+              ],
+              "right": [
+                0,
+                80
+              ]
+            },
+            "plane_sha256": "db6c1c4e987ed861c791ec99edd23ef430826c556bf946d5a947362854e61040"
+          }
+        },
+        {
+          "id": "gg-t-1731",
+          "rating": "pick",
+          "note": "Pale-framed door recess and clearly separated crawl hatch at different heights",
+          "source_sha256": "035a832f598660d8554b2a7893971a041e810833f1200136bffcfcc870c2d03a",
+          "plane_sha256": "9af1f42393c50f0ac1de694ed546222a459e2c3aad4c913ca96ad52ef64d6c0e",
+          "native_sha256": "890b0a177ae01b62e4b3dd8ad27d21a1474da9c6024683ad891a8a6439fcd4a2",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1732",
+          "rating": "parts_donor",
+          "note": "Lift fronts pack useful rail details but are crowded by uniform stiff support",
+          "source_sha256": "48730011af4c822f75589fc527b3900aff885a909933ec1660ea6fa6cc800737",
+          "plane_sha256": "dabfab9fab8076326466dbf80dcde828930f83504a155d1e28274e1d0aa2e345",
+          "native_sha256": "f47ab128975852ffe5043247e20f19062ae2f40c0d03753ed9e492630f2dd8d5",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1733",
+          "rating": "pick",
+          "note": "Distinct cracked blue vessel hangs from a shared pale beam alongside dark twin",
+          "source_sha256": "d83aa4e75460fc77407bb96c02237df99ccc19f3da985c4e864b88e2622244be",
+          "plane_sha256": "e345f3e4b5619afb27ef2189fab802856e8bd68edeec7a23c8c7893ef4657018",
+          "native_sha256": "963bc105dcbaf5dfd9017160724a63b2f14b85561ad41ca5332de364d522d6b0",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1734",
+          "rating": "pick",
+          "note": "Narrow independent cyan window and divided white lab instrument bank",
+          "source_sha256": "a9e4b8f0d86fbdca91daaaa2a8eb0d767e68ebcf41949725ae8a30dda90ea44b",
+          "plane_sha256": "e7eea7cbcb877aa08e47470350bc9ff6adb3af436cd581f4f825e5a3c5880750",
+          "native_sha256": "6b3dbe50145a264c24808b0da4513db37ecefce9fc74af20bb1581bd04dc249c",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1734",
+            "floor": 74,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "e7eea7cbcb877aa08e47470350bc9ff6adb3af436cd581f4f825e5a3c5880750"
+          }
+        },
+        {
+          "id": "gg-t-1735",
+          "rating": "pick",
+          "note": "Understated suspended gantry tools sit well against dark field and offset control",
+          "source_sha256": "1f7602e221f2ee5d5618b35122f56779db4cda429d10d67423a97e4f98835bd5",
+          "plane_sha256": "df22b51206b44821c05205bbb58e4d7099660f81c5d81e4d968800e5838c8558",
+          "native_sha256": "738b5502c6ea6cb88f55df883361cbd48e1ba775361cdceedb86ca852b3078ac",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1735",
+            "floor": 74,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "df22b51206b44821c05205bbb58e4d7099660f81c5d81e4d968800e5838c8558"
+          }
+        },
+        {
+          "id": "gg-t-1736",
+          "rating": "pick",
+          "note": "Broken white branchwork and round junctions make excellent detached machinery",
+          "source_sha256": "edc1d8e86ef088ad598e7df47c3b697e77369c913053ecccfda92369d19cf9b8",
+          "plane_sha256": "acd715cbc5509ddcee3e129f4fc81467c2dbab3fb4e590cc031bdb05eeb79abc",
+          "native_sha256": "a6318ae88983f8f9da87814983cfda5decc2864d1212fca94c2af2643cd03478",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1736",
+            "floor": 72,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                80
+              ],
+              "right": [
+                0,
+                80
+              ]
+            },
+            "plane_sha256": "acd715cbc5509ddcee3e129f4fc81467c2dbab3fb4e590cc031bdb05eeb79abc"
+          }
+        },
+        {
+          "id": "gg-t-1737",
+          "rating": "pick",
+          "note": "Green sump pan below contrasting high bright pipe cover and deep drain",
+          "source_sha256": "fc42adc534a45c289548c67be9b6cdad90debca4296843c4a851102fbf6ad6e5",
+          "plane_sha256": "0d9737b1a1ad55e1c499f98453de91871b7f93e76bfa4e9d90d5578e109fe547",
+          "native_sha256": "2beec4b7a5e0631377875299a7e315d943c9e52c72392eea2b762ee18e52aa36",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1738",
+          "rating": "parts_donor",
+          "note": "Rear cladding remains technical but too flat to carry whole scene",
+          "source_sha256": "632150ed714c532d60ca5e876b16700b4eca9e798132a39657e9eb20bf7f08bb",
+          "plane_sha256": "8975e3e994a177d1fa472e261a108e3033f48521ea6b78e63bb4b91e8dac16d9",
+          "native_sha256": "210c9042c7e8a46536ca0c3ba4e664998b227e292a099cb720ba600c8b391e00",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1739",
+          "rating": "pick",
+          "note": "Freestanding dual green fractured quarantine panes under well-resolved white cap",
+          "source_sha256": "14380c667773c37f09f818b92bee345b2d60c6e8b4caa4f85d197c149d8e812c",
+          "plane_sha256": "f436d36f363accd64ee712fde6cc968618f920aa65a4815fd2d5d30929e6f08f",
+          "native_sha256": "6bd487b450ff9296b7ce3c84505de8fde22d3e6bd7f3aaaaaafa6abaafd12467",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1740",
+          "rating": "pick",
+          "note": "White housing distinguishes bright teal aperture from rust and pale partition",
+          "source_sha256": "5219e81ac7be826984e84490ac5266d1cc5b1932dfda8a1c66b44cb549a3208a",
+          "plane_sha256": "ba5dabc1eeba983080b78b3bc8eb92dec9772ae8a5770dc13b5c2f6a897a424b",
+          "native_sha256": "badf0b02973cc4c009661a5cf1fba6427e632e04d9a0287bbed93446f2d305b8",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1740",
+            "floor": 74,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                82
+              ]
+            },
+            "plane_sha256": "ba5dabc1eeba983080b78b3bc8eb92dec9772ae8a5770dc13b5c2f6a897a424b"
+          }
+        }
+      ]
+    },
+    {
+      "format": "greenglass-lir-square-review-v1",
+      "totals": {
+        "pick": 29,
+        "parts_donor": 7
+      },
+      "source_plan_sha256": "4d93575e65b29e672df06bb884bc4095704cf964fd1fc3fe29880720828ab102",
+      "native_capture_index_sha256": "1dffc58f7bd50c848e4c646e3aac5344c63980bb61dcd911381d225a8e512bb0",
+      "results": [
+        {
+          "id": "gg-t-1537",
+          "rating": "pick",
+          "note": "Offset narrow armored teal lens and separate empty bay have strong proportions.",
+          "source_sha256": "4f57a01a6177db9bf4961783cd70170500fdbff2f58ced3b491411724c47da08",
+          "plane_sha256": "aab8ddab660a3724ec8279d965692a20916e968bb2fce0ba0ce954c81cab11c8",
+          "native_sha256": "4c6f45f60dc8f514f34f1d21c135dfe985f088fdfd8bbf8a28347f505b7f56f0",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1537",
+            "floor": 170,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "aab8ddab660a3724ec8279d965692a20916e968bb2fce0ba0ce954c81cab11c8"
+          }
+        },
+        {
+          "id": "gg-t-1538",
+          "rating": "parts_donor",
+          "note": "Repetitive grille and glazing at similar visual weight; one cabinet useful.",
+          "source_sha256": "3b97387190c5f79634b6e5b5c26fd716fedda6e01f1b6633bbcb9aa5adcb25a4",
+          "plane_sha256": "358e9e32a78d541d037401dd6b20468fe3607865d57f23344dd6edfb6ec74749",
+          "native_sha256": "332967e2ea2f037c523133b3339eb05d02b070965c96c29fe5b669bfb1186700",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1538",
+            "floor": 168,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                176
+              ],
+              "right": [
+                0,
+                176
+              ]
+            },
+            "plane_sha256": "358e9e32a78d541d037401dd6b20468fe3607865d57f23344dd6edfb6ec74749"
+          }
+        },
+        {
+          "id": "gg-t-1539",
+          "rating": "parts_donor",
+          "note": "Flat white lattice dominates high rust doorway; doorway outline reusable alone.",
+          "source_sha256": "dbb1b6ab00e24a779a329fa44407d048a58c1a8da787c0139abf3f42f84a03d9",
+          "plane_sha256": "9c845446d3a39c12b49a36b17a8468a93f5d7aa95349c54d87994fa5bac60c8d",
+          "native_sha256": "b6d1e256263b089ef97b141d537b7924c6dc4c2f4461bb9160cc38b818d44c23",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1540",
+          "rating": "pick",
+          "note": "Tall dark lift mechanism with copper overhead support and lateral rods.",
+          "source_sha256": "6b47299e194f70432936fa339ef536243cdb273bda0d1e2113103829087585ae",
+          "plane_sha256": "3efc674a370d436f5f8cfd57d18cc1409b1757bfdb54dd692cde8fbc28e22812",
+          "native_sha256": "fc2de8489d49e61dd29159753a2357e7e6a39806c3b2885c4b336c75673a2593",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1541",
+          "rating": "pick",
+          "note": "Two independent pale and empty suspended vessels display meaningful condition variation.",
+          "source_sha256": "1674d85b50517f8143a45da2bbe7e8e397f65842c43c94b6175f24b45e1552ab",
+          "plane_sha256": "06c2559e6f9a16a79c6995a534b9a5d4da6676d84401efafdb1613b0cb26030e",
+          "native_sha256": "0244f40e1a1ba0382e837a667ef8a1a3b7ab2ddb56e6aa67c3798875d0ad05ce",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1542",
+          "rating": "pick",
+          "note": "Deep inset upper glazing makes a distinct quiet platform wall.",
+          "source_sha256": "43810cf9e196ac303dc622856b9481fdde7d81911189669b22b5ecb601f4f3fc",
+          "plane_sha256": "f3f30bc49e75ce8e0c89fc7ffca00e974886bccb9688339bda13bcedd659189f",
+          "native_sha256": "831cef35212cefc14d1868fdfb6821ba792a0361a2a5780b9ed6e13d75dc98cb",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1542",
+            "floor": 170,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "f3f30bc49e75ce8e0c89fc7ffca00e974886bccb9688339bda13bcedd659189f"
+          }
+        },
+        {
+          "id": "gg-t-1543",
+          "rating": "pick",
+          "note": "Bricky hoist arms and stepped mechanic deck leave purposeful dark recess.",
+          "source_sha256": "fd181b76c78ea004e246496613b26071b4e42a56cd3600aa3e26053180977943",
+          "plane_sha256": "7a9b81a3050cd39fd83f942b31a1c9f2569112e23821c81216a105c02ea897dc",
+          "native_sha256": "2a8c2ac233fe100e568c2aa8e1f24646a6836ea146cd6f8e5956a705b18bf170",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1543",
+            "floor": 170,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "7a9b81a3050cd39fd83f942b31a1c9f2569112e23821c81216a105c02ea897dc"
+          }
+        },
+        {
+          "id": "gg-t-1544",
+          "rating": "pick",
+          "note": "Strong copper-ringed pipe junction among smaller asymmetrical fixtures.",
+          "source_sha256": "7a68bce072c2d0cbddee0826d88366e8ef147d60ccbd39faf6cc71f63509effa",
+          "plane_sha256": "9380a36086d2c7df78fdc7266167785d628cd7960ca200298d4c8754faf560c8",
+          "native_sha256": "68d8dc964b6c287d3f0cd16b26f660e4654333f499c638399f627c2518587ff5",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1544",
+            "floor": 168,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                176
+              ],
+              "right": [
+                0,
+                176
+              ]
+            },
+            "plane_sha256": "9380a36086d2c7df78fdc7266167785d628cd7960ca200298d4c8754faf560c8"
+          }
+        },
+        {
+          "id": "gg-t-1545",
+          "rating": "pick",
+          "note": "Excellent modular open section with paired piers and exposed lower bracing.",
+          "source_sha256": "a52c35d08d59ea1cffb916decfe8019961184bbbf02672a03f79ef6219319131",
+          "plane_sha256": "8cdbb59c638da9b0690638016d648598c32e7a1074563631a1ece68fd5265d1d",
+          "native_sha256": "85c843b61310942be7d669d8bdf89e35fee57bc93d44953be0c9314b74f404ed",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1546",
+          "rating": "parts_donor",
+          "note": "White tiled fronts repeat strongly; isolate central green eye and vents.",
+          "source_sha256": "226c65bcedc324857c414e10bba68a304465f7f986124082f31815416b99324e",
+          "plane_sha256": "7252014711118ab555b70481d3bec9398636583a6631eab0fbe0d7e2946a9b61",
+          "native_sha256": "7ed906ccb3ca2cc34335f840dde5cde8427e2e515e3162a9b1eb72486edf7ac5",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1547",
+          "rating": "pick",
+          "note": "Compact freestanding beveled frame encloses a coherent dark green work unit.",
+          "source_sha256": "4a4e05b387d2a38a14a54eeee66511e12d6e3eaa24b85640ccdd9dace216f25a",
+          "plane_sha256": "1ee85d1ed2b3dba7ff696b792050475b1c9a8f5ef809315347d66868b49d926c",
+          "native_sha256": "215b0661466875b65f7f24e6a5c9a2be6cbf057238dd8329c788fca3ac2cb99e",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1548",
+          "rating": "pick",
+          "note": "Narrow orange control strip contrasts the isolated cavernous steel bay.",
+          "source_sha256": "193362fe717aecb3430c6aac1d9142136bf0786aa8d6f91ff7d9ac1398cf05e7",
+          "plane_sha256": "de6779ed869124dcc446a3743f9ed190910e028da7a3398f81459ac8cbf00ff4",
+          "native_sha256": "7b1758e3e9928583bf02c3cf86960346166857ff1c00350abe4d3f179017b3d7",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1548",
+            "floor": 170,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "de6779ed869124dcc446a3743f9ed190910e028da7a3398f81459ac8cbf00ff4"
+          }
+        },
+        {
+          "id": "gg-t-1597",
+          "rating": "pick",
+          "note": "Cohesive rounded circuit panel with contrasted dark backing and rust insteps.",
+          "source_sha256": "32d6e3060e0a882dec5bfcaa66313eb740647709644a3b50031a41a4e324e50e",
+          "plane_sha256": "6556a78b390567ad9d059ce2bf863cdb41a753997c3fd39b02191c20a483003d",
+          "native_sha256": "37630a495637735dd9bd4073d9e8c18bad860190470a9b31f0e4abbc486a0469",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1597",
+            "floor": 170,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "6556a78b390567ad9d059ce2bf863cdb41a753997c3fd39b02191c20a483003d"
+          }
+        },
+        {
+          "id": "gg-t-1598",
+          "rating": "pick",
+          "note": "Layered projecting work decks and recessed equipment in clean upper void.",
+          "source_sha256": "ec78bee44b85c002b883281765a0f57594c6042c9265fa101d509c0730586cd7",
+          "plane_sha256": "e1ac7f59d4a30c57730d29c37562b72431175bf58a1022e5bb1b4ff845aa9bb7",
+          "native_sha256": "8c771bd0c3ae5d72d123d6788bc50953c42596e4bf1227d449e62074d19fd3c1",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1598",
+            "floor": 168,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                176
+              ],
+              "right": [
+                0,
+                176
+              ]
+            },
+            "plane_sha256": "e1ac7f59d4a30c57730d29c37562b72431175bf58a1022e5bb1b4ff845aa9bb7"
+          }
+        },
+        {
+          "id": "gg-t-1599",
+          "rating": "pick",
+          "note": "Strong central dark entrance and multiple finely separated lights.",
+          "source_sha256": "dff9704f0bb099951e599b54c30c1a76734ea496560f3162fbf2d84a741fcc89",
+          "plane_sha256": "d511df34781382589c1a93e8ae09428e65153aaaed8423ee87984d9de34d407f",
+          "native_sha256": "fcb67d6f4083967ebe3236f0af382245ad4f2ec9be220913f78a0b4deb2182f1",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1600",
+          "rating": "pick",
+          "note": "Tight orange and steel lift with readable two-level alignment.",
+          "source_sha256": "89371e0b09cd09fdc8c077d5d06f5d54417160a94ed2f8f615ab1d75521bf809",
+          "plane_sha256": "e19f3a5ee765103483202af5162ed2c6f2ecc44f67690c3bb4408a3dd9a8b3f4",
+          "native_sha256": "f7a098cb7ca4e922cb864904693deb145afb39df644fd9e82a9715b40ccd3902",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1601",
+          "rating": "pick",
+          "note": "Paired ivory capsules suspended independently within warm structural frame.",
+          "source_sha256": "9ffb67a43fc6086fcee8ec8aac45a85562ce0dcb4c57f06b47b1a39b7fdc1af4",
+          "plane_sha256": "db80658cd2621bd76a37618687581a697f383324856e4aea715ffe0e140554f7",
+          "native_sha256": "6f8c6dc8418aa0298026f8fdaed89e110c943944a42116969b5d2bc49c92d365",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1602",
+          "rating": "parts_donor",
+          "note": "Wide pale field dominates useful dark digital column; split into parts.",
+          "source_sha256": "4d60f8daf1fbce784a8ca74f076b47bc2287f92627154470dc338c880180c0f5",
+          "plane_sha256": "43846a0a78becd5c605e42825513017d125d263b9c18af65a291065085e71355",
+          "native_sha256": "0556d643848ba9f3db32c66c14cc58e8497150ba642cb042454c6dd77bda1f31",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1602",
+            "floor": 170,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "43846a0a78becd5c605e42825513017d125d263b9c18af65a291065085e71355"
+          }
+        },
+        {
+          "id": "gg-t-1603",
+          "rating": "pick",
+          "note": "Fine coherent single wall with a raised device and bare teal window division.",
+          "source_sha256": "3c6c0090d2586103ef9ee2a3f317f5aef37f7160223de823960fbe8a67969951",
+          "plane_sha256": "4d06f81771d957f0a0cddd4fbc2f0084a5230ab3f25a4b90df8e31c93d2145bb",
+          "native_sha256": "1a19b66970a890f2e63bfb1f5256a6a56737dda2218202cd3d27b87d509cadee",
+          "source_normalization": [
+            "missing closing array delimiter; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1603",
+            "floor": 170,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "4d06f81771d957f0a0cddd4fbc2f0084a5230ab3f25a4b90df8e31c93d2145bb"
+          }
+        },
+        {
+          "id": "gg-t-1604",
+          "rating": "pick",
+          "note": "Fine vertical and horizontal white support lines make orange bars readable.",
+          "source_sha256": "c4fa24ada2c3f5aaf19b161b36b5bafa49265dc13d9a5194a53c56040122429a",
+          "plane_sha256": "5e233448b7deb7568d0202d15280cbe17e3f4b3b2854d9f37f018278e0af9949",
+          "native_sha256": "49d11f4cca39396c8e25fcec5691adabdd93950a4fa0c43de956b2fb71bb1ffd",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1604",
+            "floor": 168,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                176
+              ],
+              "right": [
+                0,
+                176
+              ]
+            },
+            "plane_sha256": "5e233448b7deb7568d0202d15280cbe17e3f4b3b2854d9f37f018278e0af9949"
+          }
+        },
+        {
+          "id": "gg-t-1605",
+          "rating": "pick",
+          "note": "Warm raised mechanical nook and long lower cyan panel balance each other.",
+          "source_sha256": "acc795eef63c0e459ff48b5743ed2abc8f2c0461dbd8dda09ef32ba2dc2e6e94",
+          "plane_sha256": "a4dbb3e58bc7cb9784dbe998e92cc767f9dab3201b96ef28da7fbf54b20e68f3",
+          "native_sha256": "bd4581cb1106e9c3898307cdfbad70e269634e37b088435be9d89728313dfd8a",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1606",
+          "rating": "parts_donor",
+          "note": "Repetitive white lattice, useful mint dial isolated from whole.",
+          "source_sha256": "3ed9f58802c189107c8fbbbe71e00b4266ee54dbb84d087184ad5e7d06663f1c",
+          "plane_sha256": "78624fde2a5ece90eb5888e26db135029193bdbc9c76636b1076e796fdd39c05",
+          "native_sha256": "857ccdfdcd909d10f838c3b2a5a3c3e1be1e1ac1c50665a6ae4d659741b4f9c3",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1607",
+          "rating": "pick",
+          "note": "Freestanding compact mint-and-blue terminal with balanced plinth.",
+          "source_sha256": "fb1b5809388cebca1a0a39659160b70d9de6c1a36bf3b4ee8f19094c9117a413",
+          "plane_sha256": "2eaa9f108eb71643beada91e26757f8d70b7b9bd2db72de6a7fee3adfc5d1da5",
+          "native_sha256": "b426cbb3e7af39e3f0d313ffeba952d9f59dfdc97548bf3cc357ffab50b255ad",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1608",
+          "rating": "pick",
+          "note": "Clearly unequal bays with detailed orange and cobalt frame transitions.",
+          "source_sha256": "47c7684adabf7b7339f6ee57c39ff531be228d8d06ee417dfb73561c36da8631",
+          "plane_sha256": "56a92f592f5172d44c2de7d65f3755793f02daceea03003ba135da215b08e727",
+          "native_sha256": "97d737c8488044561ac01158ebf269ef4bcdd7ea3b184c2a942f8b88f29db0df",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1608",
+            "floor": 170,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "56a92f592f5172d44c2de7d65f3755793f02daceea03003ba135da215b08e727"
+          }
+        },
+        {
+          "id": "gg-t-1657",
+          "rating": "pick",
+          "note": "Rounded green inset and dark opposite port make a distinctive nested pair.",
+          "source_sha256": "c5f8f716991fceca3551ea4653c1c720c9eef25ed4caa022e3f865d2debccda7",
+          "plane_sha256": "2678dd0b4f8472a79c59bb497e6012a75bcaa5efa2966c549834da58bf1ebf35",
+          "native_sha256": "9a596a13ea03bba8239c339c4461f25a3d925a1e3338d707ccd7585d79a030f9",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1657",
+            "floor": 170,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "2678dd0b4f8472a79c59bb497e6012a75bcaa5efa2966c549834da58bf1ebf35"
+          }
+        },
+        {
+          "id": "gg-t-1658",
+          "rating": "pick",
+          "note": "Exposed backed deck levels have different braces and useful green cabinet shapes.",
+          "source_sha256": "1466041c319516acb2a9f4a90bfd3cdda8bba8898770ecbd04e5c070b695db90",
+          "plane_sha256": "7891b255c296de8ec552e4342f4047d2302747dea6719df499f027c2a554dcdc",
+          "native_sha256": "cfd5f489198017dcfe04a998523e2b4e9970176e516209c33c2069e3ef21c5f3",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1658",
+            "floor": 170,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "7891b255c296de8ec552e4342f4047d2302747dea6719df499f027c2a554dcdc"
+          }
+        },
+        {
+          "id": "gg-t-1659",
+          "rating": "pick",
+          "note": "Two visibly offset entries and burgundy rust marks read as separate service purposes.",
+          "source_sha256": "ed409c71853a4924c9214cbfa422e5565e25952de3b2c29fcaeed6996f86f66a",
+          "plane_sha256": "1d8fd8aa7b2167e448e6c31224eddc81cb685d55d256f50726ce99fe52fad260",
+          "native_sha256": "284035a509b70ee6d178868899ea1ea8d858e57cee31e493c2e52f9f7b0fea34",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1659",
+            "floor": 168,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                176
+              ],
+              "right": [
+                0,
+                176
+              ]
+            },
+            "plane_sha256": "1d8fd8aa7b2167e448e6c31224eddc81cb685d55d256f50726ce99fe52fad260"
+          }
+        },
+        {
+          "id": "gg-t-1660",
+          "rating": "pick",
+          "note": "Dark stair cage and separate cut steel platform have an unusual lateral division.",
+          "source_sha256": "7058622e9ea080a8ba9c1151d4b4570f0267f56b51f9ae1b5bcdfbc3cda87c4e",
+          "plane_sha256": "f6fa3c5ce7416239d29be13ee819ea643ec06f84e6bb1840bddfb70df1f554bf",
+          "native_sha256": "dd260510143e53ab54be0e1dbdbb1792fb03a3f334633cb7ca12fca7bc27bb0d",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1661",
+          "rating": "pick",
+          "note": "Blue-black fractured capsules visibly contrast and retain individual mounts.",
+          "source_sha256": "7e7fe409a8d77d9155344bddf7e10b8f3ea2f513a0760bf2665f0e4433392179",
+          "plane_sha256": "b5fc0f46dfc69e27e770b299c6e1818fa87d3d20ffb24ec4cfe0c9194b50ee9a",
+          "native_sha256": "01c1e837e1fce4f31e0235e3d9318ad085507579351aeb8536aae76aa3f31f8d",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1662",
+          "rating": "pick",
+          "note": "Lower warm work area reads well against elevated dark mezzanine.",
+          "source_sha256": "da46108dde276060189635f8dcd5087e5d18482faeb5b57dd951f2e50ddfe1b9",
+          "plane_sha256": "0fcf253fc4d821dcca41eed2e6852b0eed91dc19eb5145f4aa7d1c6845a336fe",
+          "native_sha256": "9853bef46a6b88f390338f6441c2466fcccc24cca1e095f977ff5b491faf9f94",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1663",
+          "rating": "pick",
+          "note": "Contrasting broad stair frame and separate suspended service platform.",
+          "source_sha256": "5a4014bc2b4b072f3283c1926b6ae4b5d08b8091982b23ae084d7098af65ec33",
+          "plane_sha256": "bdbd5b9744a6d2c40ff5a32cbd0a599e47b8dfb16ab78ffd7b51bb9c5f3efef8",
+          "native_sha256": "d2b689107665782f09d29d5a6c57b18ca14a40ab78bff5d6133346a761fa1ec8",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1663",
+            "floor": 170,
+            "sides": [
+              "left"
+            ],
+            "exact": {
+              "left": 0
+            },
+            "near": {
+              "left": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "bdbd5b9744a6d2c40ff5a32cbd0a599e47b8dfb16ab78ffd7b51bb9c5f3efef8"
+          }
+        },
+        {
+          "id": "gg-t-1664",
+          "rating": "pick",
+          "note": "Silver circular junctions and layered ducting form a convincing mechanical block.",
+          "source_sha256": "3574324e4ceddb59796b2a6715b1c1eb6d6bacbed4ab5fe6e8c547bad8461a41",
+          "plane_sha256": "f6f8ffcc45bd400f93ab869e6f45c65ef9410c139e44dd777960ac8ea49e9794",
+          "native_sha256": "5278129381103b9cd6de0f223a2baa788def8f9869f7ff97df606013e542fcb2",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1664",
+            "floor": 170,
+            "sides": [
+              "right"
+            ],
+            "exact": {
+              "right": 0
+            },
+            "near": {
+              "right": [
+                0,
+                178
+              ]
+            },
+            "plane_sha256": "f6f8ffcc45bd400f93ab869e6f45c65ef9410c139e44dd777960ac8ea49e9794"
+          }
+        },
+        {
+          "id": "gg-t-1665",
+          "rating": "parts_donor",
+          "note": "Extremely dark frame with weak central focal point; reuse a small cyan controller.",
+          "source_sha256": "74adeadb9390b68f0be0c770624f942557cd7ad87624dd697139feaa419a92d6",
+          "plane_sha256": "f6bbf4b275a4653a3f29f80f06476190f8053d3e63c3b46998e011e1503251de",
+          "native_sha256": "d23297b87ea12077994dc844ce25045c1a9d698e601a2b20b84706467465edbd",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": {
+            "id": "gg-t-1665",
+            "floor": 168,
+            "sides": [
+              "left",
+              "right"
+            ],
+            "exact": {
+              "left": 0,
+              "right": 0
+            },
+            "near": {
+              "left": [
+                0,
+                176
+              ],
+              "right": [
+                0,
+                176
+              ]
+            },
+            "plane_sha256": "f6bbf4b275a4653a3f29f80f06476190f8053d3e63c3b46998e011e1503251de"
+          }
+        },
+        {
+          "id": "gg-t-1666",
+          "rating": "parts_donor",
+          "note": "Dominant bright repetitive windows obscure modest inset green panel.",
+          "source_sha256": "b08a51a7402fe055960113a200f50145842cb28c7bd3455f9603826182fa1998",
+          "plane_sha256": "db2a87dd35535c3132e20b229af5a85001a3953b58f22947538d716d4dec5f35",
+          "native_sha256": "13b4b6fc3e449a2fb2c861c6ff78785bcb2b716df75c85ddd2782e61e6088fd1",
+          "source_normalization": [
+            "extra closing brace after complete array; operations unchanged",
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1667",
+          "rating": "pick",
+          "note": "Strong glazed blue main chamber and independent narrow warm control column.",
+          "source_sha256": "96c69f76d69d9da228a04379b8dff578093c9d5630747a9dddb8b389e05636e8",
+          "plane_sha256": "5457e1b7f4ca52835f88f95003899104e0e4a0579b02d86b94ff96a3fe7a2cee",
+          "native_sha256": "d0120a6d52ab99575c475cc89a6ca69ed0b2d6786ca548eeb049b8a76fe8466c",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        },
+        {
+          "id": "gg-t-1668",
+          "rating": "pick",
+          "note": "Compact broken structure contrast: green cabin on left and rusty exposed core on right.",
+          "source_sha256": "428ff2bf189bf7c47dcbaca3c60699fe1dab692377f0afd8d434c8f53156ed3f",
+          "plane_sha256": "e3d47f50c5ab154742ebdc7802cce9ecfcc895ccab487b6b2cb597da3500a7b4",
+          "native_sha256": "63b31e0f45c1e67c3b406b10307e9b126620ea2c799f5e88722b0bbaa9bb58d5",
+          "source_normalization": [
+            "op-to-shape field alias"
+          ],
+          "sill": null
+        }
+      ]
+    }
+  ]
+}
