@@ -1,0 +1,69 @@
+{
+  "scene": "Wide City - Fairwater East Inspection Landing",
+  "actor": "stock Acrobat #4; test-staged on the existing lower stair",
+  "behavior": "normal Workbench action interface, held right until grounded in the new room, held left to return; no jump inputs or teleport after start",
+  "headless_marks": [
+    [
+      "existing inspection stair",
+      1,
+      7798.0615234375,
+      436.027160644531
+    ],
+    [
+      "through bulkhead",
+      182,
+      7936.67724609375,
+      441.490539550781
+    ],
+    [
+      "east return room",
+      232,
+      8024.59814453125,
+      460.524658203125
+    ],
+    [
+      "back through bulkhead",
+      385,
+      7905.13427734375,
+      443.926635742188
+    ]
+  ],
+  "actor_count": 6,
+  "terrain_delta_cells": 1981,
+  "guard": [
+    7858,
+    412,
+    203,
+    73
+  ],
+  "parent_play_sha256": "267aca84edd92fd1580eee6eda650c4eea9ae0eb9a1aef621bc528a443d4558c",
+  "candidate_play_sha256": "3e28a2323c53b279d7d1ce79d8bc971f38c7265db3b4dfc77c96aed46a8f78f3",
+  "starting_water_exact": true,
+  "classic_marks": [
+    [
+      "existing inspection stair",
+      1,
+      7798.0615234375,
+      436.027160644531
+    ],
+    [
+      "through bulkhead",
+      182,
+      7936.67724609375,
+      441.490539550781
+    ],
+    [
+      "east return room",
+      232,
+      8024.59814453125,
+      460.524658203125
+    ],
+    [
+      "back through bulkhead",
+      385,
+      7905.13427734375,
+      443.926635742188
+    ]
+  ],
+  "classic_capture_sha256": "918dfe8bd1c37d23e5ffd4625ba43dc57ec01c0247467543e1a7cc8c91dc636d"
+}
