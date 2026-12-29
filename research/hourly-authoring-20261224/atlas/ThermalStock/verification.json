@@ -1,0 +1,256 @@
+{
+  "title": "Thermal Stock",
+  "pinned_workbench": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "headless_native_exact": true,
+  "reset_full_material_sha256": "65d72b6689059e90f714e0af3ae7f3a79e948e7f2123ee4280954ef690e64a60",
+  "input_sha256": "3cea51355b3f5572bc570ad6f53ca64631725cf1d0b30ece8527d884081024e7",
+  "bays": [
+    "Thermite Brick lit",
+    "Thermite Brick unlit",
+    "Wax Block lit",
+    "Wax Block unlit"
+  ],
+  "new_ids": [
+    116,
+    125
+  ],
+  "occupied_cells": {
+    "0": {
+      "stock": [
+        308,
+        308,
+        308,
+        308
+      ],
+      "oil": [
+        440,
+        440,
+        440,
+        440
+      ],
+      "fire": [
+        352,
+        0,
+        352,
+        0
+      ],
+      "smoke": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lava": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "d3b98c6b5eed2503b4903719dc4a217807086bdfd2560552bb8b3cef20e2182f"
+    },
+    "64": {
+      "stock": [
+        277,
+        308,
+        262,
+        308
+      ],
+      "oil": [
+        440,
+        440,
+        486,
+        440
+      ],
+      "fire": [
+        370,
+        0,
+        454,
+        0
+      ],
+      "smoke": [
+        0,
+        0,
+        11,
+        0
+      ],
+      "lava": [
+        62,
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "418a446b5b9b275bfb3745c430119b12fc94880893672d4a2f92596e2827f6e8"
+    },
+    "128": {
+      "stock": [
+        200,
+        308,
+        169,
+        308
+      ],
+      "oil": [
+        440,
+        440,
+        579,
+        440
+      ],
+      "fire": [
+        386,
+        0,
+        524,
+        0
+      ],
+      "smoke": [
+        74,
+        0,
+        216,
+        0
+      ],
+      "lava": [
+        216,
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "3bd4da4d8366d78e729dc1d41bb43809eb8ad343c7df63fa12e6322db252eb7b"
+    },
+    "160": {
+      "stock": [
+        173,
+        308,
+        144,
+        308
+      ],
+      "oil": [
+        435,
+        440,
+        482,
+        440
+      ],
+      "fire": [
+        398,
+        0,
+        528,
+        0
+      ],
+      "smoke": [
+        121,
+        0,
+        343,
+        0
+      ],
+      "lava": [
+        270,
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "aa10e57de9484031636c6510cee9bb688e90c6f9663b44afd1e7f12c4f65cae3"
+    },
+    "208": {
+      "stock": [
+        160,
+        308,
+        127,
+        308
+      ],
+      "oil": [
+        276,
+        440,
+        132,
+        440
+      ],
+      "fire": [
+        400,
+        0,
+        534,
+        0
+      ],
+      "smoke": [
+        234,
+        0,
+        541,
+        0
+      ],
+      "lava": [
+        296,
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "ffada120086c6516725521ef9de2697cb77db924bbf7beed73f05b385a46c5f9"
+    },
+    "288": {
+      "stock": [
+        152,
+        308,
+        118,
+        308
+      ],
+      "oil": [
+        131,
+        440,
+        42,
+        440
+      ],
+      "fire": [
+        73,
+        0,
+        138,
+        0
+      ],
+      "smoke": [
+        764,
+        0,
+        1159,
+        0
+      ],
+      "lava": [
+        312,
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "af7f1a68c26fb5849e440acea0516a91bb5257726c866739f4c93e3b77359cf4"
+    },
+    "416": {
+      "stock": [
+        147,
+        308,
+        106,
+        308
+      ],
+      "oil": [
+        78,
+        440,
+        28,
+        440
+      ],
+      "fire": [
+        54,
+        0,
+        67,
+        0
+      ],
+      "smoke": [
+        1023,
+        0,
+        1453,
+        0
+      ],
+      "lava": [
+        322,
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "f6b4ed2c0d304163e0327f63b9690c1080b09a8ecc32d179e912aab07ae79e55"
+    }
+  },
+  "private_frame_hashes": {
+    "ThermalStock-t00.png": "1786a7fa89daa5f74d7f9725829eb16d19f78208569a2d78c8028cd3751c272e",
+    "ThermalStock-t128.png": "a351c7a1b027af27fa545b78fc35b22b7734aade9cfa37fcfc7c7e69f46cb68f",
+    "ThermalStock-t208.png": "4eeb093c0bd654e5ee9faa85694c53ef50badeed2eca482584d5c4a9dddf6b1b",
+    "ThermalStock-t416.png": "71ae361e5d3f4732022a46bdb4e2166cbeebc7a1deae6b4501c27e811266a07d"
+  }
+}
