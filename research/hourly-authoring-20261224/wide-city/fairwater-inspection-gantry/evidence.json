@@ -1,0 +1,177 @@
+{
+  "scene": "Fairwater west inspection gantry",
+  "scope": "Stock Drifter #5, scripted normal Workbench actor input. Test-only staging on previously verified original roof berth; then fly west over service hood, land and hold neutral at inspection gantry, fly east and re-land. Not human play or dismount.",
+  "marks_columns": [
+    "stage",
+    "actor_tick",
+    "x",
+    "y",
+    "grounded",
+    "speed"
+  ],
+  "headless_marks": [
+    [
+      0,
+      119,
+      8096.99755859375,
+      199.26643371582,
+      false,
+      16.2057342529297
+    ],
+    [
+      1,
+      330,
+      8019.248046875,
+      197.494247436523,
+      false,
+      14.1851196289063
+    ],
+    [
+      2,
+      400,
+      8021.08447265625,
+      215.067367553711,
+      false,
+      13.6352043151855
+    ],
+    [
+      3,
+      466,
+      8021.02685546875,
+      227.500030517578,
+      true,
+      0.0835248455405235
+    ],
+    [
+      4,
+      518,
+      8021.02685546875,
+      227.500091552734,
+      true,
+      8.24865509230222e-08
+    ],
+    [
+      5,
+      610,
+      8021.01416015625,
+      196.056701660156,
+      false,
+      15.3573474884033
+    ],
+    [
+      6,
+      820,
+      8099.23583984375,
+      194.49592590332,
+      false,
+      15.081750869751
+    ],
+    [
+      7,
+      1055,
+      8097.0087890625,
+      241.496978759766,
+      true,
+      0.345071524381638
+    ],
+    [
+      8,
+      1103,
+      8097.0078125,
+      241.500091552734,
+      true,
+      2.9277989810339e-08
+    ]
+  ],
+  "neutral_grounded_ticks_at_each_berth": 48,
+  "actor_count": 6,
+  "authored_spawn_changed": false,
+  "initial_water_exact": true,
+  "no_existing_play_cells_replaced": true,
+  "terrain_delta_cells": 1368,
+  "guard": [
+    7967,
+    190,
+    79,
+    75
+  ],
+  "parent_play_sha256": "a93d740e252be2c82512f126469c33b75ad1a60db7d081bb954e43aefe485f68",
+  "candidate_play_sha256": "f956e95f39819853a998e15430e9482f766ffd5bd49c6f5374d5f674510333b7",
+  "classic_marks": [
+    [
+      0,
+      119,
+      8096.99755859375,
+      199.26643371582,
+      false,
+      16.2057342529297
+    ],
+    [
+      1,
+      328,
+      8018.7431640625,
+      197.537109375,
+      false,
+      15.1170082092285
+    ],
+    [
+      2,
+      396,
+      8021.20458984375,
+      214.548126220703,
+      false,
+      14.7414073944092
+    ],
+    [
+      3,
+      462,
+      8021.01123046875,
+      227.500030517578,
+      true,
+      0.120633989572525
+    ],
+    [
+      4,
+      510,
+      8021.01123046875,
+      227.500091552734,
+      true,
+      1.09235188006096e-07
+    ],
+    [
+      5,
+      603,
+      8021.01123046875,
+      196.327377319336,
+      false,
+      16.0265350341797
+    ],
+    [
+      6,
+      812,
+      8099.2607421875,
+      194.528396606445,
+      false,
+      15.1268424987793
+    ],
+    [
+      7,
+      1047,
+      8097.0087890625,
+      241.496994018555,
+      true,
+      0.347430884838104
+    ],
+    [
+      8,
+      1095,
+      8097.0078125,
+      241.500076293945,
+      true,
+      2.07140278263296e-08
+    ]
+  ],
+  "classic_exact_marks_match": false,
+  "inspection_capture_sha256": "6394aed137224acbe2f493eff19edb7da223a9241acd7bd5731c78685a4070a7",
+  "return_capture_sha256": "a31c5c0ba73dbb378d4fda6d483e192cb9c5e54a4e33cd2e0fb2aa8fd60bb8e0"
+}
