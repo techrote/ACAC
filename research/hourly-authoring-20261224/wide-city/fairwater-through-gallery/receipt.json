@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "scene": "Wide City - Fairwater through-gallery",
+  "status": "native_classic_pass",
+  "latest_source_commit": "c1cea5edb6da78ab13ee829c0b2c4cad5898e27b",
+  "parent_play_sha256": "601e6b38ce01ceac55493397e61dc68958a4258bb217d0f9f61e9dde2c8a7878",
+  "base_play_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "play_sha256": "012f2e2a7b23e2cdc7b511a3dd6dfd866d2cb18395c802816a33f75005b69072",
+  "changed_cells": 1074,
+  "guard_box": [
+    7368,
+    260,
+    113,
+    43
+  ],
+  "authored_delta": [
+    [
+      7368,
+      289,
+      92,
+      6,
+      62
+    ],
+    [
+      7371,
+      289,
+      85,
+      2,
+      71
+    ],
+    [
+      7458,
+      298,
+      23,
+      5,
+      62
+    ],
+    [
+      7460,
+      298,
+      19,
+      2,
+      71
+    ],
+    [
+      7377,
+      265,
+      4,
+      3,
+      58
+    ],
+    [
+      7377,
+      260,
+      24,
+      5,
+      62
+    ],
+    [
+      7401,
+      260,
+      45,
+      3,
+      62
+    ],
+    [
+      7438,
+      263,
+      7,
+      5,
+      62
+    ],
+    [
+      7421,
+      284,
+      7,
+      5,
+      58
+    ],
+    [
+      7368,
+      291,
+      7,
+      4,
+      58
+    ],
+    [
+      7400,
+      295,
+      5,
+      8,
+      62
+    ],
+    [
+      7442,
+      295,
+      6,
+      7,
+      62
+    ],
+    [
+      7458,
+      295,
+      2,
+      3,
+      62
+    ]
+  ],
+  "proof": {
+    "renderer": "Godot 4.7 native OpenGL Compatibility, NVIDIA GTX 1650 SUPER",
+    "engine_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+    "actors": 6,
+    "focused_witness": "prior Fairwater staging westbound with stock Acrobat: upward launch, normal hop, continued west over the new lip, grounded on existing lower walkway without reversing",
+    "updates": 727,
+    "marks": [
+      [
+        "entrance",
+        7,
+        7506.73779296875,
+        314.209350585938
+      ],
+      [
+        "access landing",
+        36,
+        7474.77197265625,
+        293.9111328125
+      ],
+      [
+        "inspection gallery",
+        67,
+        7425.85595703125,
+        274.076385498047
+      ],
+      [
+        "west walkway landing",
+        229,
+        7298.18994140625,
+        313.21875
+      ]
+    ],
+    "role": "targeted scripted Workbench, not human playtest; west egress tested only in specified direction",
+    "preserved": "all prior occupied cells unchanged. The patch adds matter only to prior air within x7368-7480/y260-302. No old street surface, cistern, or Pressure Exchange modification. Six stock actors and inherited staging."
+  },
+  "artifacts": {
+    "candidate.json": "a4095f4f79fee7f504d86a3015b8532784910718439a37a943b43d979c51f64e",
+    "make.py": "d2e5738f4dff0fe1be8ef013289c374c50647c1fdb337f6c4bd70fb16ac37c3b",
+    "nearby-route.gd": "606ce6d3f4d37eb97ce945a6e6f289571719d6a4f393c6b941dc3ecd71459d13",
+    "parent.json": "835e7dfe6a38753f58fa53571e4cd3dfb87abb77d2cfb4d37482b20862bff077",
+    "ClassicThrough/gallery.json": "f14bf4e5efae95ea233340da066799151dd13a76ffe33fe51395f30a689797d3",
+    "ClassicThrough/native.log": "8dc845c3f2ee76c6934c164f3c9dc320ccd3e75b2a07b5f0290f6244b9d3e723",
+    "ClassicThrough/01-inspection-gallery.png": "aab410f940b121acebe9cd0692a44256ca410306d8d1a80632d4dcca769096f3",
+    "ClassicThrough/02-west-walkway.png": "e9a94a2943feb262eb7ab68b0011e779d3399eb484e0057186b2a920cb049dd4"
+  }
+}
