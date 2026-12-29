@@ -1,0 +1,239 @@
+{
+  "label": "CulletInterlock",
+  "input_sha256": "17477f768b0f1083bcab631c45d10a984359da85db5f2c71eab13df282487f9d",
+  "initial_full_material_sha256": "4fbc6ff831301ea0b0d99f54da333447f6a668455dc52d1524925edd613a02c2",
+  "reset_full_material_sha256": "4fbc6ff831301ea0b0d99f54da333447f6a668455dc52d1524925edd613a02c2",
+  "reads": [
+    {
+      "crop_sha256": "f9b0ef9760e6aa5440348a87f06b2e03ca91d15c067b2725039e2d4c4ba172ff",
+      "cullet_below_gate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cullet_in_shaft": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gate_floor": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "pilot": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tick": 0
+    },
+    {
+      "crop_sha256": "3f85f5c22d1dede691524966d3c48f80f235ec1211834cb4fb3cd43c021b2726",
+      "cullet_below_gate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cullet_in_shaft": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "gate_floor": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "pilot": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "tick": 8
+    },
+    {
+      "crop_sha256": "cb2a88f5fe527d2583c1b5a77582257a80cc91803a4ce28b9f3c93be77841239",
+      "cullet_below_gate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cullet_in_shaft": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "gate_floor": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "pilot": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "tick": 24
+    },
+    {
+      "crop_sha256": "429be092a9aadff727150697656aac45c9c7516d0a4c6b7c11693bb55d802fd1",
+      "cullet_below_gate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cullet_in_shaft": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "gate_floor": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "pilot": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "tick": 48
+    },
+    {
+      "crop_sha256": "17f3374213b7a690ce6a6b670146f964747e0f2894c8bb228da35eeaf4932433",
+      "cullet_below_gate": [
+        20,
+        0,
+        0,
+        0
+      ],
+      "cullet_in_shaft": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "gate_floor": [
+        0,
+        20,
+        20,
+        20
+      ],
+      "pilot": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "tick": 72
+    },
+    {
+      "crop_sha256": "2be68ca729fb47cfb644f40668bc931d4434f4f09ef7d9da2a7f4021595aae64",
+      "cullet_below_gate": [
+        20,
+        0,
+        0,
+        0
+      ],
+      "cullet_in_shaft": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "gate_floor": [
+        0,
+        20,
+        20,
+        20
+      ],
+      "pilot": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "tick": 120
+    },
+    {
+      "crop_sha256": "2a7bf9ebb7aa0d524287d65f31dea9e1305116e08746490c9ae2d1386b352d55",
+      "cullet_below_gate": [
+        20,
+        0,
+        0,
+        0
+      ],
+      "cullet_in_shaft": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "gate_floor": [
+        0,
+        20,
+        20,
+        20
+      ],
+      "pilot": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "tick": 208
+    },
+    {
+      "crop_sha256": "2a7bf9ebb7aa0d524287d65f31dea9e1305116e08746490c9ae2d1386b352d55",
+      "cullet_below_gate": [
+        20,
+        0,
+        0,
+        0
+      ],
+      "cullet_in_shaft": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "gate_floor": [
+        0,
+        20,
+        20,
+        20
+      ],
+      "pilot": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "tick": 416
+    }
+  ],
+  "native_runtime_sha256": "2ec0125d1b861655e391c9e75f7edeebac981959dd9e56a5ebb9123f2e6d0447",
+  "graphical_renderer": "Compatibility / GTX 1650 SUPER",
+  "frame_sha256": {
+    "CulletInterlock-t00.png": "99417241debb8ff00810ef64057077dd32b4fb212b9b1e211d5df57ac786509e",
+    "CulletInterlock-t208.png": "595357353bd9288d778c53a393b5349578d402d7e61cff4d3b0323337a199189",
+    "CulletInterlock-t416.png": "94f4f841a2f1e11bc9228e1f0469b045ffab4832ef5867bc56d1c4a1c659acd2"
+  }
+}
