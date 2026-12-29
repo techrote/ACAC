@@ -1,0 +1,1735 @@
+{
+  "scope": "SK-T-0265..0352; Collar airlock 128x192 and 256x160",
+  "source_run": "lir-20261229-sleeper-ship-structural-kits/terra",
+  "renderer": "Pinned hidden native Classic Workbench on DevRig GTX 1650 SUPER",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "100600c29887d867fe988de9a6eeb9ce3ff1ba7560f290034b711c72c57f084e",
+    "recipe_sha256": "57b2eb51fd1d50072148f0a0912bf8285a2a195f4d48dabdea5c3a8cbd799388"
+  },
+  "notes": "Visual donor ratings only; untested gameplay, support and composition. Empty = zero material ID only. Edge test requires 4 cells deep and 16/24 clear cells high above a sill of a listed stock material; this is a plane geometry test, not a load claim.",
+  "counts": {
+    "pick": 61,
+    "situational": 26,
+    "technical_hold": 1
+  },
+  "formats": {
+    "128x192": {
+      "pick": 28,
+      "situational": 16
+    },
+    "256x160": {
+      "pick": 33,
+      "situational": 10,
+      "technical_hold": 1
+    }
+  },
+  "results": [
+    {
+      "id": "SK-T-0265",
+      "source_reply_sha256": "30a8792dde9a0904eba01a067bc53c33bef7879a200f94ee21cef5c5cb3a10f6",
+      "format": "128x192",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "rating": "pick",
+      "note": "Tall recessed matte hatch framed by amber rails and battered lintel.",
+      "native_classic": true,
+      "source_plane_sha256": "f0055b931789771825e04966c0dd89874c8ba0006ea92dd7a2f8f9deeff96583",
+      "native_png_sha256": "c9189256f02b94519e69afe5a0aa2c3bb02f8967ddc7f37a738577686944584c",
+      "workbench_readback_sha256": "99382720a1052a74c43b67449c6e24cf6c1771399ea85fc7bb2000b0d579d72e",
+      "honest_empty_cell_count": 1968,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0266",
+      "source_reply_sha256": "a605203170fec435934f0f19901d62a1069433ffe40f6309dd0ddb2662a2b288",
+      "format": "128x192",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "rating": "pick",
+      "note": "Cyan inspection slit set off by matte graphite and twin grilles.",
+      "native_classic": true,
+      "source_plane_sha256": "018ceaca91ab795c25341946101f52ccc20d40dbe7006942a8f22e1f0b937919",
+      "native_png_sha256": "dbd8ae480850d83ed5057636cb0f4a9a076548e8bc8cf12d50a0a63edbbbd7ea",
+      "workbench_readback_sha256": "3f7c46d33218764baa08f159e677409883c0b3b9618f881132e3e77cb5879d2f",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0267",
+      "source_reply_sha256": "861393eba308699a2233dcb0229d39d6a58730a665460fedb695bb1434b18c0f",
+      "format": "128x192",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "rating": "pick",
+      "note": "Four circular fasteners and heavy side tracks distinguish the structural collar.",
+      "native_classic": true,
+      "source_plane_sha256": "5ca0a72305419a2a26cadf79e365756c0f321e53133dca697a098fa9d72c05a6",
+      "native_png_sha256": "fbe28c5bcc51b5110d4743a6d99de74e754def7b4f86d36cec9dfb9446ca7a38",
+      "workbench_readback_sha256": "36cec2f3d069ec46f1565ede5d554459a6dd2c0e96fb92bfeb73da6f25fee8e5",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0268",
+      "source_reply_sha256": "1e57a4ca3677d13ddcd0c8602d961208a1aa98091373eb77f4c0eab396c39fd9",
+      "format": "128x192",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "rating": "situational",
+      "note": "Useful narrow service-panel cluster; three separate silhouettes compete for center.",
+      "native_classic": true,
+      "source_plane_sha256": "0758956d1d2e9030252d757084b17231c374762ca4596c9d996671c080b313ed",
+      "native_png_sha256": "fb331ae7ea79fa7eda8a17a3107f07aa8804f6415267ef9330898106a626dd65",
+      "workbench_readback_sha256": "8053c012c2b69478eeabc6873cecfc4a17d59c8e8099fff68673ec46987497da",
+      "honest_empty_cell_count": 291,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        9,
+        24,
+        100,
+        119
+      ]
+    },
+    {
+      "id": "SK-T-0269",
+      "source_reply_sha256": "274e33e6a4cb65033bac44b39c97bf3193ed21d436f5d26ba5ce457017b50450",
+      "format": "128x192",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "rating": "situational",
+      "note": "Large dark edges make the central small-width hatch underscaled.",
+      "native_classic": true,
+      "source_plane_sha256": "d5b802ea485ea4d56f4ef647a1e83e99368a43d3e5b3ea9aa91487855fa9abd6",
+      "native_png_sha256": "fe198e34faf2397cae696e0b6cfe82ac5529567ecdcc08d64eba19428917b818",
+      "workbench_readback_sha256": "edaaeda1ffe440313ee1cad32bd0b9bf07664b889bdad4881a1be55d2cfd5542",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0270",
+      "source_reply_sha256": "c400dab09b138821db3f4986b345db83f2be044229cad8e970a9662b5f9f3379",
+      "format": "128x192",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "rating": "pick",
+      "note": "Distinct diagonal mechanical stay beside narrow glazed slit and low step.",
+      "native_classic": true,
+      "source_plane_sha256": "06f84ae3e80457cf4dcad5411b634310f1e0a773bfe830ec7952d228a2f9d018",
+      "native_png_sha256": "bbd9bda3f0fda194648029c5ab2b33b502a44bdef62d1a4b91f343d81bc217a5",
+      "workbench_readback_sha256": "16e3cfa8355e0e8fe09b7eb36258b6b384696a6c80d666114b605830fd51b49a",
+      "honest_empty_cell_count": 536,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0271",
+      "source_reply_sha256": "d4678e134e9cf6ad21dc7a3513704be5df639b80a6b986e4c076c58acf4c8727",
+      "format": "128x192",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "rating": "pick",
+      "note": "Unusually clear brick-backed central bay with independent bright side frame.",
+      "native_classic": true,
+      "source_plane_sha256": "714b0c03c7031d7326ff578025459118c3d89c5242a5e624f5b8c69436215d0b",
+      "native_png_sha256": "7ef9db742e270f47baa5ec8b89ffa93f2051302465c9525628a6376c9c4c722d",
+      "workbench_readback_sha256": "6c6bdcfeb48239b68a4c5c27706cf4b903912afdf8364a0e500d2c550e4bea3d",
+      "honest_empty_cell_count": 33,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0272",
+      "source_reply_sha256": "681f2386fa3a1a8ebce7837ac44cad5892f930ee19efbe71b3154a7c3e4605d7",
+      "format": "128x192",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "rating": "situational",
+      "note": "Bright symmetric fascia dominates; crop as threshold surround.",
+      "native_classic": true,
+      "source_plane_sha256": "8726c80aabfad812d20f2ac6ed62f4632cefcef84d2e6a4e0d746b813172ca6c",
+      "native_png_sha256": "0150cbf284b049259a7212639e21b3798acb251f7efddd2410f806feb122a60e",
+      "workbench_readback_sha256": "abbed2e25a57a84b32d8f49c1cd443dc23323fd9b84c5dd21b03644ee94c0a09",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0273",
+      "source_reply_sha256": "3fd7d24c35b5e110ff39bdd8c4a5f77a7fd2984ff2ad07be7542da7e3d7ea3ee",
+      "format": "128x192",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Side cocking assembly and overhead braces frame a readable mauled door.",
+      "native_classic": true,
+      "source_plane_sha256": "04805ecc1aefa60ae1a32a89ad4e7bbc9693fb4b04ae6a22d3984b074f6fbf34",
+      "native_png_sha256": "b48de32a9fd529ad6cb4cbd7746298cea67886fb45dfc5b6043ce1d482f5b3c9",
+      "workbench_readback_sha256": "06608737ba0f8a88315696b52f049f4bb708d9dd90bba874bfd223eb22812bb8",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0274",
+      "source_reply_sha256": "64e426e39c8ab7f2bccd30b7b0d6f237103e248de2887857c2d86b82c8c0ab65",
+      "format": "128x192",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Off-axis chevron and paired wall pockets distinguish this open-looking donor.",
+      "native_classic": true,
+      "source_plane_sha256": "0436070b7e4948e04dd29f258f560800ab324d0bff2398f2c3c009421405b76a",
+      "native_png_sha256": "3c17044892475e4e3132ac08280fb70878bd073f5afa592afe6da14c3bde5cca",
+      "workbench_readback_sha256": "5d439df8dd63eb99e86c595bbfd7603bca4c8c6f7980d6c4d914abe51400b180",
+      "honest_empty_cell_count": 1272,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        6,
+        24,
+        78,
+        130
+      ]
+    },
+    {
+      "id": "SK-T-0275",
+      "source_reply_sha256": "01013a1b84fba039e206f695b84f62822bc477704083ee032ee3de3977f4c1ad",
+      "format": "128x192",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "rating": "pick",
+      "note": "Offset plate, screw clusters, and right-hand removable module read well.",
+      "native_classic": true,
+      "source_plane_sha256": "aca51e2a3f80068fca4037ee0a83e2e3eac4a5dad62ae3d7978bd911d000db25",
+      "native_png_sha256": "6b24571e558e9f343a49f6707a2e9b7f3ef054b5caf863be83295debc7db0d3d",
+      "workbench_readback_sha256": "e0adac02f9099a1ec1886510afb0a2d1ee38581922366c090e4838f6beeb6fea",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0276",
+      "source_reply_sha256": "dfe901cc4c6f6ca779d6e0ff5891c213c0d02c991a1fb999896fcf8e86599ebd",
+      "format": "128x192",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "rating": "situational",
+      "note": "Clean tiled recess and skinny side slot; repetitive framing.",
+      "native_classic": true,
+      "source_plane_sha256": "a760aef6323c76d052bf8459b0f88e8702022fd0fafcecd26575d19b8aa78a56",
+      "native_png_sha256": "984aaf25abac9682ff78d9e1fde1b87ede0dd556deae266c91e8b94e17f4c9de",
+      "workbench_readback_sha256": "2032671028c15d05cb05c5bafc78a6df7cd51ca66ca58311a3175c6bd3046383",
+      "honest_empty_cell_count": 2736,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0277",
+      "source_reply_sha256": "6dd9e78806bdf917d4b5f0de908ab6731f4b0b294dfb2a1a8fe351528ef52ae9",
+      "format": "128x192",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "rating": "pick",
+      "note": "Copper-jamb and broad faceted opening give strong containment face.",
+      "native_classic": true,
+      "source_plane_sha256": "8c36edd0dd11167d52fd07d782e2b22d03b949309f17f2415fc11ce74ae72215",
+      "native_png_sha256": "6d7454b70f68605a08e5c90a592c6832a206c11a91b87dcba9da787a66ffe111",
+      "workbench_readback_sha256": "c434961f6be0820f66ad073faccd73ee760887d154822a46538d94b4216e098d",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0278",
+      "source_reply_sha256": "0328cc9135daa64cdda1a4fb1b468638bf43273ca06d06c8bf6a29cc85e4c3b0",
+      "format": "128x192",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "rating": "situational",
+      "note": "Useful orange pipe accents but visually rigid rectangular stack.",
+      "native_classic": true,
+      "source_plane_sha256": "e48c99c89ab8adb0d5518d00082bcc245fa63bab34dc67aa0369ac7f5ee19033",
+      "native_png_sha256": "d0d648007a71cc797c7f144436758c7ad319fbed9d95588ff3ffcf5804c55945",
+      "workbench_readback_sha256": "3f91c2f8e92ef7a3998fd82e58a102dd06411ab70acdd7a10b35245c7e79b37e",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0279",
+      "source_reply_sha256": "d68da6cced492988b0ec67fd50238d01166668ce94b226a6ac9fd25fa02c819c",
+      "format": "128x192",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "rating": "pick",
+      "note": "Strong side machinery pockets and asymmetric rusted lower lip.",
+      "native_classic": true,
+      "source_plane_sha256": "e17cf63535a774f1191be00b5dfc7b27a38f9f3ec8efb6ab40eb76321a4e6d81",
+      "native_png_sha256": "56238291682d13b775c9deb670e024a81c3b023c81ebbe0f15a6294b8a8e0db7",
+      "workbench_readback_sha256": "ddefab2a61c8787e6396be29f17d283d12866708929c76f3ed9c3b5c6740f9ec",
+      "honest_empty_cell_count": 170,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0280",
+      "source_reply_sha256": "8b1229da460e6c04123843bb644aeb9bc6a059b05a869bd42a0470a0b4f092d8",
+      "format": "128x192",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "rating": "pick",
+      "note": "Bright cyan glazing with broad structural side supports.",
+      "native_classic": true,
+      "source_plane_sha256": "2e03225291a94328eb2532a501e72f5c338fc9bf0fe0c1165c458f0eb36363de",
+      "native_png_sha256": "0e075548989044af1622be31a8d62f5213b5b2d0ed225598391c9375c896266b",
+      "workbench_readback_sha256": "2f83de67d90de5fcda929144f7ccc2742bc7a23b6122140ada5ccc3472fb4994",
+      "honest_empty_cell_count": 1264,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0281",
+      "source_reply_sha256": "03646268bd18f120bd31be5ab1e67a5717c6e51f7ea08a630a0339f516f9fd59",
+      "format": "128x192",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "rating": "pick",
+      "note": "Slim blue window and credible wall-side cabinets.",
+      "native_classic": true,
+      "source_plane_sha256": "add67300756f589fdb46314e370089f95207ef88c32778d0e8eaba1e6a873ba8",
+      "native_png_sha256": "40a4f786f56ea3e6b88e15ee47ce94221132e6059dd5514a036315294f593aff",
+      "workbench_readback_sha256": "eaf0e06a90ed5601d95e28ee7301fac95304b3ec9239c46806401007effa9bb0",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0282",
+      "source_reply_sha256": "93bc4cc9385bb583c880d9a44a6608dca3e117db708d911861f689d1b57c44f7",
+      "format": "128x192",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "rating": "situational",
+      "note": "Generic symmetric hatch and dense blank tiering.",
+      "native_classic": true,
+      "source_plane_sha256": "bf6e1901d0431a287f35e770b2f57215749794c72ba35c5cacb498ac2875dbd0",
+      "native_png_sha256": "eed0e436c3aef8926fbd13d39dcc202b3ee824d1892783fde59b2e006bcd7949",
+      "workbench_readback_sha256": "79de5c74ab219946897e326cf67d280176f7629f7e40e7238524e29e57795479",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0283",
+      "source_reply_sha256": "b315d5e912f65fc813a0f11c42b0138dd06b80b781325d6cc5905bdd53abb0ec",
+      "format": "128x192",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "rating": "pick",
+      "note": "Chamfered glazed leaf and separate doubled side recess.",
+      "native_classic": true,
+      "source_plane_sha256": "f6ca236df4cb535006117acb5f68bb773569ad6732a94e2227c59dca40f06d98",
+      "native_png_sha256": "6b6cb4da6df9f340ed365a4787579c715311be70f8c1a44b5c08b5b28a34bd5c",
+      "workbench_readback_sha256": "e42b733f64aa4e96d7269913c61c9e0211fd634c11ae3135efa3b9b93c34617a",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0284",
+      "source_reply_sha256": "7264fb5d98fdb0a59151715ff4e0038db8e59b7f8db1e9a87a3334af07250550",
+      "format": "128x192",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Broad dark center and distinct side cross-bracing for cutaway.",
+      "native_classic": true,
+      "source_plane_sha256": "e8c6afe2be8f37c565158a77b6f1f4f29643e0968925fe79ce0a6d547e8a32da",
+      "native_png_sha256": "4d32e7b04749ed18b92b78716c623dea17893736565a8423ffa29b8c08345266",
+      "workbench_readback_sha256": "41a72fa609f7f266dea828135e9c090658f23cdfeadabbb5848470eb1c2f11aa",
+      "honest_empty_cell_count": 3895,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        42,
+        24,
+        33,
+        132
+      ]
+    },
+    {
+      "id": "SK-T-0285",
+      "source_reply_sha256": "a9466e820c53727659af11559d78edbe9a575d92df06a59bbbf32c02ce3c936f",
+      "format": "128x192",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Exposed side duct crosswork differentiates this shallow central panel.",
+      "native_classic": true,
+      "source_plane_sha256": "c7bc908b2f4e3803f1e9642f523152f2502389a64217386b047d0d90cb182ae7",
+      "native_png_sha256": "00cf37780f26d9802dfd3d97e208284cd80a1f60d5c9ef3fb362b76aaf40d546",
+      "workbench_readback_sha256": "b309128e77bb869c036bb1d75bda97258c49fad97a1c49140209dc4c1f714552",
+      "honest_empty_cell_count": 408,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        1,
+        24,
+        52,
+        143
+      ]
+    },
+    {
+      "id": "SK-T-0286",
+      "source_reply_sha256": "2238d38ac16d5e30cb5fbd7aaf2cbb0b4e4bd160f2dad5613fe3d09ec0e3e53f",
+      "format": "128x192",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "rating": "situational",
+      "note": "Bright central frame is legible, surrounding square block feels imposed.",
+      "native_classic": true,
+      "source_plane_sha256": "a7e43a614b9b0f72768d2fd7f1ed57ddf483591089d2966ec212f7027690c097",
+      "native_png_sha256": "205164f270d7af6875b473a49828158254a5ba3d14cc825700ff64279a940d91",
+      "workbench_readback_sha256": "e16e7d39d18d7c0f2a1185bf6a07584f07f6bf22b94cc6b045c50b2121cf04da",
+      "honest_empty_cell_count": 982,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        13,
+        24,
+        57,
+        122
+      ]
+    },
+    {
+      "id": "SK-T-0287",
+      "source_reply_sha256": "9043d1b3b94b127068a8753267e2c0a24848174a78ec51232e08ef69abdfe721",
+      "format": "128x192",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "rating": "pick",
+      "note": "Large centered opening, sharp recessed cabinet, copper perimeter.",
+      "native_classic": true,
+      "source_plane_sha256": "d43f5b616029371e1f3fcdd855bd86eafd89e85dcc6ffffdad5e34b792589b59",
+      "native_png_sha256": "d4f8d167e2d042f39cdd5c7d1bd09edb77e47af8491fc31d12fc5f6a6f8a06f7",
+      "workbench_readback_sha256": "858daca64e72c5c9cf89e1603df065ec5ef1aa0d6a24fe5e705f9a4a0efb5e15",
+      "honest_empty_cell_count": 2322,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        24,
+        24,
+        60,
+        123
+      ]
+    },
+    {
+      "id": "SK-T-0288",
+      "source_reply_sha256": "145c19b23415794414c63e8b484abfb131b080443e6b3d090a5dcb6b00969b4a",
+      "format": "128x192",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "rating": "pick",
+      "note": "Rounded seam high dark glazing and angled side plates make a marked silhouette.",
+      "native_classic": true,
+      "source_plane_sha256": "56fe690cc36ace289c58b39a8dbde38ca4bb282ea6196006372ed342ec0e6a6e",
+      "native_png_sha256": "72e5fbdafd12b9dbf69948d11afd9f3eb784ec5a83b99989ac1447b37a185469",
+      "workbench_readback_sha256": "d4b79acd298e246aa2ddee241c406fb8d5788b3bcd0d5fa89b027af59fe0a8d7",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0289",
+      "source_reply_sha256": "62eb8bd4ed4ba408bca4a92d63dba52ef6e9e0f6a2498960bb69766cd0374a7b",
+      "format": "128x192",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "rating": "situational",
+      "note": "Credible glass insert but plain tall case; useful as infill.",
+      "native_classic": true,
+      "source_plane_sha256": "5f8622cca6e11d02cc7bb70857016e1c7dba2186d403989005dabe653891cb77",
+      "native_png_sha256": "ed5b99c2972f06e61b5cb5ea0a98401397696c85518e5093dd1a8faae0d9e9e1",
+      "workbench_readback_sha256": "cf719a5d378dcffafa9186624344327a54dd00fd7f9d3426b8f123f25ebcdc36",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0290",
+      "source_reply_sha256": "d21cffc14111b3d4969332f8e3d8540335d078d3e3bb48b09072237e42938581",
+      "format": "128x192",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "rating": "pick",
+      "note": "White framing, copper pocket, and narrow turquoise diagonal glazing read distinctly.",
+      "native_classic": true,
+      "source_plane_sha256": "156b05c049118d5ba18a807534d4691e8b22c6fa8ad2bdfbb3383a7854617c9c",
+      "native_png_sha256": "f977a9151233ee0d0754bbfa181dc7948e8c8c7378740d723577e4fe789b2a8b",
+      "workbench_readback_sha256": "8c940914ae386ef66e793c8599e80577a30dafe241e4e47ae0365faec0ebd00b",
+      "honest_empty_cell_count": 3168,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0291",
+      "source_reply_sha256": "660749adfe422df55890ec0bec80b82eaf0e5fe20982c672bd53c13f9e87f74a",
+      "format": "128x192",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "rating": "pick",
+      "note": "Irregular pane splits and articulated rails give visible machinery character.",
+      "native_classic": true,
+      "source_plane_sha256": "40507a083e662f9890b6921463ff6a414a79da1b5b37ebc597400a84412ff3f8",
+      "native_png_sha256": "2ae7c87b3141ae58fe259e58cc7e909d4c2adbdcd8f89f22e206572e76741cc5",
+      "workbench_readback_sha256": "cd61d21a6145c1acf11308b4b0b1b4642882cb1fcbdbcee8cbb6d7fd67a5027a",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0292",
+      "source_reply_sha256": "d2b1a7cd7753b26e0eb0a7cfe2e230e0b6bc6f882dc6a72cebf7605a2b173085",
+      "format": "128x192",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "rating": "situational",
+      "note": "Adjacent skinny vertical recesses need a dominant portal.",
+      "native_classic": true,
+      "source_plane_sha256": "c832c614febeda8c0985912e68f42be04918c6d092d12144d8e49c1218c1e06b",
+      "native_png_sha256": "e0844df38a338e7a0d2484be44bb30596f1cfe0f378c7378895bd8a2c17a0762",
+      "workbench_readback_sha256": "584f87e1c1d50036f5812810f2cbd9fc75e8d5020c8badd993b04a6b7c6f870d",
+      "honest_empty_cell_count": 520,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        1,
+        24,
+        80,
+        132
+      ]
+    },
+    {
+      "id": "SK-T-0293",
+      "source_reply_sha256": "bf3f97933ff5209bf54297af7d939d3fd2449b2e1205066bbc181bd3ed01b419",
+      "format": "128x192",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "rating": "pick",
+      "note": "Lintel catches warmth against graphite, open center with exposed side box.",
+      "native_classic": true,
+      "source_plane_sha256": "ad554f5350add0401bab2d9081e1bee36ae0071e88e91aa03e322a63ae50a548",
+      "native_png_sha256": "6231923469be493af6fd4686644debd788045653e4ce271ccddde38d07edfc74",
+      "workbench_readback_sha256": "034ad8b19ddcc0bac1f89a44fb75de02f428ccd8c68ad0ca642ba43f31cf13b8",
+      "honest_empty_cell_count": 1990,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        24,
+        24,
+        53,
+        140
+      ]
+    },
+    {
+      "id": "SK-T-0294",
+      "source_reply_sha256": "1b7683883795a9ec302f88f55c612bed8716f1765bf0d06dfd63aaed2b66939c",
+      "format": "128x192",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "rating": "situational",
+      "note": "Stone surround is flattened by symmetrical details and low contrast.",
+      "native_classic": true,
+      "source_plane_sha256": "6cb3dc7e5db2f546c76b8a836c41f6dde9dd46e20c72bfadd2d9df6942b65251",
+      "native_png_sha256": "4e6652b5879e905b1a477eb164e4b82a9283347c366aec3efe957b93b0b6d0fc",
+      "workbench_readback_sha256": "ee9dbab2f17595df9a9e763c7ecebf3d1e45c24b9def7120826edfa3b847abaa",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0295",
+      "source_reply_sha256": "dd16fb9114de156d9d10cea197993d050802e0c932e56fa183f722848724196c",
+      "format": "128x192",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Offset repair appendages and slim door track are distinct closely set modules.",
+      "native_classic": true,
+      "source_plane_sha256": "c447779d9e8336eb7fb953e43fe9030136d9889c357b233ed3463f9dcbb8035e",
+      "native_png_sha256": "f49270b938fb1c555a2b33175328a7c7ceab7d69a0807ad54e0712cd70b5dbee",
+      "workbench_readback_sha256": "beea06072efbdbbe44f12e5e6b827da131f32237ab8d169b40276a9f86da5eed",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0296",
+      "source_reply_sha256": "d4451cedce55b71aaed4e909e95706e7389c402b0c5c6b187969f96df46394c2",
+      "format": "128x192",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Bold upper access caps and door stay look deliberately engineered.",
+      "native_classic": true,
+      "source_plane_sha256": "f998fca967ae3282570fca2825ce3a8e5609be4c2cdfbab84c5e61fb02aa7a38",
+      "native_png_sha256": "327c3846ce7e567c658b2495630a5d42695aff7d8345af963991f81ed9bb2c8a",
+      "workbench_readback_sha256": "3efba48c770bc89345c81e48c51205a3f0bbf715f37e404756ef47809bc4bd38",
+      "honest_empty_cell_count": 491,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0297",
+      "source_reply_sha256": "a9e658b94ec0d1ce5164084f347c6fc6920f9ba35812fcc056fd5766789c812e",
+      "format": "128x192",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "rating": "situational",
+      "note": "Boxed panel group makes a credible narrow fixture but lacks a strong aperture.",
+      "native_classic": true,
+      "source_plane_sha256": "0d08673cfb2f91a1ecc4b13caf84c3d4cb674dc4ce363175c1290640553c9648",
+      "native_png_sha256": "cb06f07c7f2e1a611f05a1dbf6815e246fe12a1ca344955d325ca8df7431a3b2",
+      "workbench_readback_sha256": "8b697a0ebecf910fc8af924696280f26db704e7719d5605842b6be9099da171f",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0298",
+      "source_reply_sha256": "58f7dfa91edde8418c79c89104fd13ad8b96d30ca36533c450e20b8758735d42",
+      "format": "128x192",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "rating": "pick",
+      "note": "Narrow true void and small threshold preserve the industrial proportions.",
+      "native_classic": true,
+      "source_plane_sha256": "2d4e368dead350cffa6d8723aa5aee9de07d70a3265e61dad136046269827831",
+      "native_png_sha256": "b68758b799d59e1a7e8dbfed322be272a9a856ac3295a7b8a59e33afe57e6fac",
+      "workbench_readback_sha256": "76732c56412d7c26283500c04056836d41654837e7865fdd46bdc59ab35ae455",
+      "honest_empty_cell_count": 1932,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        28,
+        24,
+        45,
+        138
+      ]
+    },
+    {
+      "id": "SK-T-0299",
+      "source_reply_sha256": "d765c09e063c558e6d5c008b83db73bdc1277d2fd6227891b882e4dcc4e18487",
+      "format": "128x192",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "rating": "situational",
+      "note": "Two painted slab tiers flatten the recess; reuse the rail.",
+      "native_classic": true,
+      "source_plane_sha256": "3e599fd7411faebc94856a70ff6de351657a5fa947732762a9eb3c47369bdeb1",
+      "native_png_sha256": "0f21f0118148a5917e460fd66c356acc800132c41840af71f7226ace68e1ca75",
+      "workbench_readback_sha256": "2af6616270c0cc9add3ee6ac45fa409d67e6d6083fd481e3f016981ada8cfad8",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0300",
+      "source_reply_sha256": "3c148992eddcf2bc7ce27d423e837620bd324e931aac654c775118d6f6d13570",
+      "format": "128x192",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "rating": "situational",
+      "note": "Long white insert is primarily a hardware donor rather than whole collar.",
+      "native_classic": true,
+      "source_plane_sha256": "2d8ead7eafd15f3e8c082f285db53def88a32f487d4c1237addac6d26017a838",
+      "native_png_sha256": "8b7a6bf684d0ea7ecab31eada7cf82f6dd8e4610ae3206ff78142c4f645b27b6",
+      "workbench_readback_sha256": "283a5313f1087888be6ff1aa6973ba72bf52d367be58c2617f89c2310a2bc02e",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0301",
+      "source_reply_sha256": "ad0ed1c093d633d95f15db5fa5f407331469f4a144157a1dd3359cf4cdb15695",
+      "format": "128x192",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "rating": "pick",
+      "note": "Chamfered layered pocket and left inspection strip suggest believable depth.",
+      "native_classic": true,
+      "source_plane_sha256": "e928160e7c948ecbf1f6a73dd6158a4d3655eaff3894c6e2b12a0dbeb2b7efca",
+      "native_png_sha256": "b764f2902cd7e0c1978ab69580c25fc543bd67b7053d0487491f5b22c071f4cf",
+      "workbench_readback_sha256": "93ddba1f80a04adc6667426ac8a4e2e4eba57b96f2c10d56ee30cce5a6063e40",
+      "honest_empty_cell_count": 970,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        2,
+        24,
+        45,
+        118
+      ]
+    },
+    {
+      "id": "SK-T-0302",
+      "source_reply_sha256": "e9ca4daab7694272369d33b6e9a1491f73bb3f1e68389c708dcfd7450cfc30e2",
+      "format": "128x192",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "rating": "situational",
+      "note": "Overly nested rectilinear hatch; side conduit useful.",
+      "native_classic": true,
+      "source_plane_sha256": "63da846adb340e3749e46bf45138da6afc22a8022ba54d70489e17b1f562463a",
+      "native_png_sha256": "ff7661b9b7b2d65c0c0c1e961616241ea79c0301cbdd1d4e08c2a373f2ba6d12",
+      "workbench_readback_sha256": "e50ac3a6199b528a75baff3f1046099b3e3d147b59af4bf67717545e5f031417",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0303",
+      "source_reply_sha256": "84f847451564fb70e51251405a86144d9b788515323a1cf235d3806e9400ada6",
+      "format": "128x192",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "rating": "pick",
+      "note": "Staggered upper baffles and depleted fascia read as repair detail.",
+      "native_classic": true,
+      "source_plane_sha256": "db7180f5f20077fe3491afdea57c7356b488e8bc3a2d4c583414a734108d8c52",
+      "native_png_sha256": "98415519a39147f46b71e1952873380e4bf0c9560c31b59fcfb1dd038ee0e677",
+      "workbench_readback_sha256": "dde0b13f19bd73a42865293ec7190de39eb0f69f578d5072401878eba9c54e30",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0304",
+      "source_reply_sha256": "1f3ec7e4ca49aa1902374c272b404b39f6c09f8d9d9448cc3e3a2ae7974641a9",
+      "format": "128x192",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "rating": "pick",
+      "note": "Top housing, gunmetal jambs, and dark mechanical leaf clearly separate.",
+      "native_classic": true,
+      "source_plane_sha256": "2e70951f9a1ec42ee8dc14d0bb58464b9ba7b205e5c2ba986b0c9432fba27806",
+      "native_png_sha256": "17c2223d0363135422c8669c1551456b7ab0374cebbb11cc5d67ac716ee5cae3",
+      "workbench_readback_sha256": "587edb0b2a98efb26276b3e6b5b1623b3e848feb1044a0cac32a7b09d4a4ee46",
+      "honest_empty_cell_count": 1966,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        5,
+        24,
+        108,
+        139
+      ]
+    },
+    {
+      "id": "SK-T-0305",
+      "source_reply_sha256": "645d120965b4bd61c5618e56e10118cd6df904d486533b7a5444c547648bfc56",
+      "format": "128x192",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "rating": "pick",
+      "note": "Thin tall void and right-side repair spar with asymmetrical lighting.",
+      "native_classic": true,
+      "source_plane_sha256": "25ad3ba43267b4ce555da1ac0f3a15df383b36f2f1899997316c5cf4d975c79f",
+      "native_png_sha256": "dddc03e190260d03ddb77ad59d4932a3e15ab197bad34c3f736ff70ce4cf3134",
+      "workbench_readback_sha256": "5f6c8800a11aa53e4f693d58cfac67a4ad7971ad22279c3e9f2f9ebb8c76f88d",
+      "honest_empty_cell_count": 1870,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        17,
+        24,
+        55,
+        140
+      ]
+    },
+    {
+      "id": "SK-T-0306",
+      "source_reply_sha256": "075e7e18335d71881ffb6398824edbe35422ee464a6fad2ef1604c5a8e4f1d08",
+      "format": "128x192",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "situational",
+      "note": "Symmetric skinny track repeats; crop localized teal louver or sill.",
+      "native_classic": true,
+      "source_plane_sha256": "25e03d5305547368ac33f470ecefe6f93b7935f557d38af97a59e3eee7fe8691",
+      "native_png_sha256": "fbdce70cfd1e761b8efce6efb8b86ef28b4bb8855db9e3dc9a1f3d29d86c3454",
+      "workbench_readback_sha256": "58e5653138127dec5f2cfb5cdda5204d09d6457416c842ac4cfacc888a63c3e2",
+      "honest_empty_cell_count": 880,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        2,
+        24,
+        53,
+        142
+      ]
+    },
+    {
+      "id": "SK-T-0307",
+      "source_reply_sha256": "09d66509e06bfef18b3d9e0cf50c8aea6fd7538112797b7b36218fda7aeec9ce",
+      "format": "128x192",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Distinct three-panel glazed and crossed assembly under broad cast lintel.",
+      "native_classic": true,
+      "source_plane_sha256": "e014b80b8c0b0c79c0d8d8faabe1424905be558b2cb4555ac4d3bb9a8135913c",
+      "native_png_sha256": "cd86d21b3d267e82b2fc29690d75e96cb5777ae38c81ffc0cacef048c7671e95",
+      "workbench_readback_sha256": "3f8d9582927ee92db8729c106be43300306495c52d2ccf2b203a1e79f444233f",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0308",
+      "source_reply_sha256": "6e20fed7eaf0b5e70511cd02b29b3ca6a667b98e299d8645dc4901f5258f99b5",
+      "format": "128x192",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "rating": "situational",
+      "note": "Mostly bland utility cladding with an isolated side grille worth cropping.",
+      "native_classic": true,
+      "source_plane_sha256": "81f4c485e8a22634a11524c11694d26b2001b1238a0c7897fd05318f27265315",
+      "native_png_sha256": "c6b1f443af212d709282430bfa5d77d732d29342f617d8a12405a8afce0fe4bf",
+      "workbench_readback_sha256": "6d4e9e96de58ff637d36cea8c814ab8cdbb2b2be2ad099f9c87a350a57d2ff1e",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0309",
+      "source_reply_sha256": "9bff21f4e875c7cc4df8b18cd9ca58bf4aff735bdcb49c8b1731097c3a99f93f",
+      "format": "256x160",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "rating": "pick",
+      "note": "Broad triple-bay composition with coherent service railing and copper edge.",
+      "native_classic": true,
+      "source_plane_sha256": "3b0b823f2b257d1bd87b77111ab156146ccc88481cc6ec4bae06adab4e09f2f4",
+      "native_png_sha256": "93b4b54b522c2cba064bf07b2196a63d9ef6fe2c33545d7cc0ab3e78757417bf",
+      "workbench_readback_sha256": "59034b600875e19151e899a72f81ecc7f2816ed8c0121f3aa32b595a0f9676b1",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0310",
+      "source_reply_sha256": "d1a74442e5e1c0c3b00d5c9bb4900d9361636a7e2994a5ed5de7de19f0ce3416",
+      "format": "256x160",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "rating": "pick",
+      "note": "Strong asymmetry, tall sectional glazing on one side and true interior void.",
+      "native_classic": true,
+      "source_plane_sha256": "873584e0e8725246de7f08cd41fd2ef89229a3b1ab4db3aa1b76ba216ec2098f",
+      "native_png_sha256": "ee97b36346ad5a52f017b318b9b20abaf3507557926ed29c23d58e7dc592e5c0",
+      "workbench_readback_sha256": "51bc39085e7721ab264e0d8f836daa96894db9d367efb7d46539ec8b3ffbd96e",
+      "honest_empty_cell_count": 1785,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        25,
+        24,
+        117,
+        119
+      ]
+    },
+    {
+      "id": "SK-T-0311",
+      "source_reply_sha256": "32cf603aad82d67abee8eb0ab9a58e7bf6433939917efab1f780585d6a85a034",
+      "format": "256x160",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "rating": "situational",
+      "note": "Texture-heavy dark wide panel obscures leaf edge; side grille is useful.",
+      "native_classic": true,
+      "source_plane_sha256": "276aa04d93e594a8683064ac1353ff8ccd67c0c6ae919bfa6d25b499d16246e0",
+      "native_png_sha256": "49386d957fc871d1f719b02de9ca9f2a0a220e01bc522ee6451e0fa0f057004f",
+      "workbench_readback_sha256": "c65b9ed3d32ae5ad87f5da4fc2eb39edf63d2356bb47fd7563e4ed5c8a99938c",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0312",
+      "source_reply_sha256": "ba4581392eae480be895fad3d2d7af4d4bd8d076cae70179d96a93523c25de51",
+      "format": "256x160",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "rating": "pick",
+      "note": "Large chamfered collar, separate narrow left opening, clear side pocket.",
+      "native_classic": true,
+      "source_plane_sha256": "c110083883db2fa4a1bda31a6b5b7d3356b2ec8339639dd79c83d71c0a9990a2",
+      "native_png_sha256": "4dc7c725f2537b1ba86b19f409b6ceef3ac6207d919e7dc0ea03f2f07d09e3a3",
+      "workbench_readback_sha256": "b3ff5400bc88ddb3d7617cc73185760a01f06ab8fb1ca2a7d4ccb9a6f7f872de",
+      "honest_empty_cell_count": 1092,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        26,
+        24,
+        25,
+        88
+      ]
+    },
+    {
+      "id": "SK-T-0313",
+      "source_reply_sha256": "6b2c3aa9cc0d523f60831e9853b51f679ce636d388d229204e2c82d0ca48556e",
+      "format": "256x160",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "rating": "pick",
+      "note": "Broad chamfered adit, recessed left grille and readable deck pan.",
+      "native_classic": true,
+      "source_plane_sha256": "3a43dd212b7273719af07595a69f8a68567a48c5e65fc1206f8db5c512a4f955",
+      "native_png_sha256": "58b1f98a846a4d43d89d3a8d94766938eb15f498a360c3112edb6eefb3de5ba5",
+      "workbench_readback_sha256": "6e9e6563362a1b4997f5d295af3c551733a3390286603f36bf80cba2aa4c9e4d",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0314",
+      "source_reply_sha256": "857bbc2d30a8772556d1774e7045ad7955e02aa3f88c9fa44b387bbf9304b997",
+      "format": "256x160",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "rating": "pick",
+      "note": "Diagonal repair prop visually distinguishes frame from surrounding span.",
+      "native_classic": true,
+      "source_plane_sha256": "c21257b20934847c61d6b0a9c5943b7b6e59f757b834bad8283360dc94c3229e",
+      "native_png_sha256": "f75fb4af49e418054466a63edbfa4013c6582563c4f703508e3d148b2dcbafc6",
+      "workbench_readback_sha256": "5f5c14ca112ee6d5900af9e6012ae3d3459b6f9e44ade0725ea02dadeaf886f9",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0315",
+      "source_reply_sha256": "d6bde042e5a6e3e8eb938a5389798267631cdb2e9a4edff0adcb7082f33981dc",
+      "format": "256x160",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "rating": "pick",
+      "note": "Continuous orange overhead service pipe and regular independent inset cassette.",
+      "native_classic": true,
+      "source_plane_sha256": "aad3a9a7b1f8bf5113535ba67ac437ca39515fd51f590ef780edce855f1e3e04",
+      "native_png_sha256": "dd67983b64db0ecaacd21a197854bf8f1d113c4d0410c29a7606a61aebd3b887",
+      "workbench_readback_sha256": "d59e0c04c2d7f19da22f30e44e293953a78f164e8ccfd58edb3fbfac9ed5a9ba",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0316",
+      "source_reply_sha256": "5b5309e7f37c68c74e53e530d57c1c0df998aea2d31f0640ddbd1c39bd99acbc",
+      "format": "256x160",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "rating": "pick",
+      "note": "Separated wide blue glazings, upper belt and unusually expansive visible utilities.",
+      "native_classic": true,
+      "source_plane_sha256": "19daf6b4f5a6daddd5a3e000754269244f9ddd30c92cee435b1a72df8c2f43b9",
+      "native_png_sha256": "9ee21bd9f26ab00d61d44a8cd41a57d6804285262b51ac5f3099a4ca5221fa28",
+      "workbench_readback_sha256": "129823a3ab8815d224452bf16d98017168bbdbb245b7b42f73ea9ed98bb98714",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0317",
+      "source_reply_sha256": "1ffef3ad93652a60275893c2ebff8d3d239db7d1e473fbaf6490565e04f1f2e5",
+      "format": "256x160",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Skeletal gantry and framed left and right hardware stand out in dark stock.",
+      "native_classic": true,
+      "source_plane_sha256": "72c1c3e55ef3de5e61917041f99288ed94891cf0f7117841cee061f34c9d9f04",
+      "native_png_sha256": "ad07259de2e304479452b1e020b6a9c3f89da07a04f35330a751e5732c062ebb",
+      "workbench_readback_sha256": "c029f7301a3ef8348e3e094322eb97eecabc80ee4de4268066140fb6ee2c8841",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0318",
+      "source_reply_sha256": "9957d676cbe61c79e15bb8fb025d963f0ed7238ca5c0754768afde7aca9d87a8",
+      "format": "256x160",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Clear structural X bay and brightly seated central collar.",
+      "native_classic": true,
+      "source_plane_sha256": "370d90259208afd4fb62aa5a4de1ec2030720650b062758220adae33a6c5b10b",
+      "native_png_sha256": "749c9f1644572ae4c5b754ca2c38c248fdf583aeef2838467073b11e82ba5415",
+      "workbench_readback_sha256": "4930ac52a74c87c58d75a254800f5fa4db8114355dbbe42ea778eee702e4b3a6",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0319",
+      "source_reply_sha256": "ea6d97cf204d80185bbfd1de11b8f6020205aca250499adc5b56775daf1fb9bb",
+      "format": "256x160",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "rating": "situational",
+      "note": "Heavily nested dark rectangles flatten center; warm side hatch is useful.",
+      "native_classic": true,
+      "source_plane_sha256": "6a04bf3ab5f8fbd5e955ecd6b4ecfb71f869adfb06e05cb158af94a828e8fcdd",
+      "native_png_sha256": "e2f127391f74ca8453efbd5e8288bd4d7d1e7162bb8e2b13cf6ca021b8c3d12e",
+      "workbench_readback_sha256": "8a7c779a40500475536fcd5e572951a0274b3ee02105d1923dbe015351c0750b",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0320",
+      "source_reply_sha256": "a9722e4b77f5715fe942965d716259c1315d85b4d6b7606821652a5c4a4e3343",
+      "format": "256x160",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "rating": "pick",
+      "note": "Pane, clear pressure frame, and mechanical pocket sit on one silver datum.",
+      "native_classic": true,
+      "source_plane_sha256": "1ac0153673a902d5717b5a3839e9fb7dde168b6be8827393d59942bf25169231",
+      "native_png_sha256": "329f7274a757444e7b803e51a7b76b19d0469f9a6322aaa441fd7077a4eae043",
+      "workbench_readback_sha256": "a5b1be66ca1ac4d32acfcfd869c62453355837a864389127e83680b24fac5f26",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0321",
+      "source_reply_sha256": "3eac6261eb07f4ebff1d7f3ea144663dee91f292e27edae7c8069c5671d22114",
+      "format": "256x160",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "rating": "pick",
+      "note": "Stepped glazing and tiled inspection blocks establish layered bright lab cladding.",
+      "native_classic": true,
+      "source_plane_sha256": "d03409a711bbbaaf5c57a36589315375f2ad66a995f428822a0b6e6f50e224e1",
+      "native_png_sha256": "34670eea3fba9a68dad96917ab576372ea2392560a22bf3bc8420ed21fc3a84b",
+      "workbench_readback_sha256": "b04899fbba364013789c800ad44de23a9e72461580b02c1f41b700692cc711a1",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0322",
+      "source_reply_sha256": "170073b05127aa7c36135754fb3421e913b42ddac674f084ee8960471ad57d5d",
+      "format": "256x160",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "rating": "pick",
+      "note": "Emerald inset catches eye without spreading to the bearing frame.",
+      "native_classic": true,
+      "source_plane_sha256": "2ddb15df85f62127d09feba22a42e678b6172d93ca421b0dee35f131dc046057",
+      "native_png_sha256": "13154b2da7c2b4c02a211837df2b7f53a5833b747c98a86a95d0c62b96663ad9",
+      "workbench_readback_sha256": "59d4f38de0d81a326f158a6fecef352123e18954fcace35c67ebafc3d732507c",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0323",
+      "source_reply_sha256": "af7bc03b010d12089c0d429c35359c7a578df3d23e6fcb472fab56bb96f1afbb",
+      "format": "256x160",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "rating": "pick",
+      "note": "Partial branch openings beside rounded blue glazing give solid corridor rhythm.",
+      "native_classic": true,
+      "source_plane_sha256": "33802cdabed789d0b836565f7f1809ea87307e7d307f9885c166d97e1bbf05cc",
+      "native_png_sha256": "440d178225a99b99b4c4a6ec40e6efae8de118fc7d9514929d7e7908c00d3c8b",
+      "workbench_readback_sha256": "e2be49495fdb4550ad41c1c25c49b708e23c5d370f1df6d1705ac8fc4b66155b",
+      "honest_empty_cell_count": 938,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        11,
+        24,
+        232,
+        109
+      ]
+    },
+    {
+      "id": "SK-T-0324",
+      "source_reply_sha256": "e9e9b733a06c1f2f8d466a864581342aff4a03f3da66cccb44baddd2611acf35",
+      "format": "256x160",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "rating": "pick",
+      "note": "Exposed copper holding bars and contrasting turquoise panel cutouts.",
+      "native_classic": true,
+      "source_plane_sha256": "267d6055d7b003d6236d6e76319038181a30f2ffd26201d425b1db5190be20f5",
+      "native_png_sha256": "e2e88b53e6d25fbeba1c42960a4f8f61676960959ff44ec80e95b0a0756a8085",
+      "workbench_readback_sha256": "190c0f28f96cde90ce8a68b4a1a7fe3157c1efb688b07042438f1edf8ed2a3af",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0325",
+      "source_reply_sha256": "191ba64baad0c36575730afe10fa83938173c7c90c6162aa02780e7cf2aeba66",
+      "format": "256x160",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "rating": "situational",
+      "note": "Colorful pressure-wall plate is useful but green blocks dominate the opening.",
+      "native_classic": true,
+      "source_plane_sha256": "dcd64a14d87a52ae7ca25aa1664b2493595b35c015154171f2fd008f624aa5a9",
+      "native_png_sha256": "ec834761ac52414b3f8c579b81b4436e499d00ca5362d32f330ba3107200ca84",
+      "workbench_readback_sha256": "bec43ac0d7eabf9d37dab88d65010163a6ec768f134544b16402cfecb25cd86e",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0326",
+      "source_reply_sha256": "2835315d4ce2023ae388cf2f1ffe52cd66082b384475528a0a78a3b2fe81c068",
+      "format": "256x160",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "rating": "pick",
+      "note": "Asymmetric glazing, exposed overhead optics and copper stem on thick frame.",
+      "native_classic": true,
+      "source_plane_sha256": "572411525c51b50984036a8beb5e37b8acad30a3a6ed072f8da284976c9e42a7",
+      "native_png_sha256": "37d267e2a2af31f92391dd22acda6fdc735ad0f667e54f77d73fb63882482a3d",
+      "workbench_readback_sha256": "6db4f361b406a41ec3896f8bcd5c01e1e3c0c83f0f1a0744a31ac18b373559b6",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0327",
+      "source_reply_sha256": "f94e2cd6182aeded170f07c3ddddd42d3dbe7646f4e403cf6c87b9beea0873d3",
+      "format": "256x160",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "rating": "pick",
+      "note": "Deep central clearance and offset orange leaf sit under convincing heavy beamed lintel.",
+      "native_classic": true,
+      "source_plane_sha256": "26d7ac040709d81f2f7d5fb701f16178bc5b33f8d71647698905767b2ca5fb2e",
+      "native_png_sha256": "505f5eb484cdbbb95e7b10695c9e511ed5e69da2d8eb4ae0f4cc5ae4ebd08eff",
+      "workbench_readback_sha256": "c3b2db10c01ed8699d22b7a24876d8eb6d2720899ab1be4bb80d7bb45141dbea",
+      "honest_empty_cell_count": 2346,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        34,
+        24,
+        113,
+        112
+      ]
+    },
+    {
+      "id": "SK-T-0328",
+      "source_reply_sha256": "5845755fb2599dd09f00daf00a4b43472c6fc01a12b2f7109abc8c6119b0a14d",
+      "format": "256x160",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "technical_hold",
+      "reason": "Invalid or outside rectangle/line.",
+      "operation": 69,
+      "native_classic": false
+    },
+    {
+      "id": "SK-T-0329",
+      "source_reply_sha256": "8d2c56ea6c312cda8f3ee22e89b8f52f07831e89125c5bce7a5a28d6792b1cc9",
+      "format": "256x160",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Side cross-braces with centered pane, clear horizontal relationship.",
+      "native_classic": true,
+      "source_plane_sha256": "6151dcf36dc082a52f7dd44085d3b8546b70c31909592d96367b46cee00e2840",
+      "native_png_sha256": "700e6c378f0f2d4fe0dcb9c4765c5e7a0046e4d3b98859ec58e14143a8183be8",
+      "workbench_readback_sha256": "e3f56b31bfe715f8c4ad0e48a6c314c44164c3881028c3c50150f8b6d0797805",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0330",
+      "source_reply_sha256": "5bd6b889f421c541c34204f652c0c0572710edadb6faaec7c735f3e5aad6f0cd",
+      "format": "256x160",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "rating": "pick",
+      "note": "Alternating green slit, central frame and narrow right mechanism.",
+      "native_classic": true,
+      "source_plane_sha256": "e7e4056e8108647f2bff61bbafd4f18b5bc1cdcf553d7b942116c809d091be53",
+      "native_png_sha256": "8f001d28b03e838b8c8046dc09a10adc78820c491cef865c19bfee567c03ea31",
+      "workbench_readback_sha256": "ca655245d3e199dfc7568477098e59b681670beead87e7fd92d9dd9c1b7e65d5",
+      "honest_empty_cell_count": 720,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        2,
+        24,
+        213,
+        122
+      ]
+    },
+    {
+      "id": "SK-T-0331",
+      "source_reply_sha256": "f1a247e2289cbee4e0c13cc854a227e2feccf13d6e0d1af5be331357b2d740dd",
+      "format": "256x160",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "rating": "situational",
+      "note": "General utility wall or trim; central panel and surroundings same weight.",
+      "native_classic": true,
+      "source_plane_sha256": "12ece697a60db4a306f3acccd509130eb8739a4be90c91b629cd21be1e054bbe",
+      "native_png_sha256": "5be9cf65f41d133404329d2cd7dfec134c2d2a49e86958def851c5e4f043ce5d",
+      "workbench_readback_sha256": "05ca6e98a6b145b03613a70b955b7487a30fd4096e8808e2e3f8b349bd2ff0d4",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0332",
+      "source_reply_sha256": "6efcf5a866539f20ab8ba2d0f62a5378518b893b314d4cf255c6d21b82d212f2",
+      "format": "256x160",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "rating": "pick",
+      "note": "Elegant broad clipped-corner dark portal with narrow adjacent hardware.",
+      "native_classic": true,
+      "source_plane_sha256": "bb1d5defce513e7e6a8e6309a01e44dcd079aeae235f3ed6d8b51c84de54afe7",
+      "native_png_sha256": "cf6998e8e6aa773f19f2ff0daf45acac0037e229b5446ed411b881d21707e157",
+      "workbench_readback_sha256": "3664582ddfa5a848908ee279bc3d7cc79abdd2ca4ce3c8e34790d1e35ebfc50c",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0333",
+      "source_reply_sha256": "c15c4bf2d095db47ae9c917ded231ad4191e2964c709e2d68987f6ed2d1d5ef2",
+      "format": "256x160",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "rating": "situational",
+      "note": "Cyan doubled outline is conspicuous compared with faint mechanical housing.",
+      "native_classic": true,
+      "source_plane_sha256": "04a7a43b1a2337fb9cf50381718a5aa6367ef4eee1b4c0c8b988169718693a0c",
+      "native_png_sha256": "f4869221b76aab960352fd86e13e96284e4438f5e899481ba353be0667424c74",
+      "workbench_readback_sha256": "fdaaaa60e01eb58a44e54fe7e8fd0e5e66a0457ea5188d993dbc10fef27a1680",
+      "honest_empty_cell_count": 61,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        1,
+        24,
+        93,
+        102
+      ]
+    },
+    {
+      "id": "SK-T-0334",
+      "source_reply_sha256": "c65f4349d380126f536c184699cfea4d41a7dce391077ab26e7c0f6c9d9f3d79",
+      "format": "256x160",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "rating": "pick",
+      "note": "Broad lintel flanked by green inspection and slim left service window.",
+      "native_classic": true,
+      "source_plane_sha256": "3a583451aa364fa4bcb9ba6a687a56d43587f68cf6ab1379c61ec4ca40e3cec9",
+      "native_png_sha256": "dcce0434301c605dce4787faa151a1e9051c0f2bbdae14625c55882aded0e876",
+      "workbench_readback_sha256": "fbcb81f75c00263a249ba977d930b52f92e87cbb319b651b01b0877fed126a24",
+      "honest_empty_cell_count": 249,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        5,
+        16,
+        29,
+        86
+      ]
+    },
+    {
+      "id": "SK-T-0335",
+      "source_reply_sha256": "e50ea5a9a622d8fa7e63b5d5bb3658397835e493bea9cebcaf7c450999d3d381",
+      "format": "256x160",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "rating": "pick",
+      "note": "Multiple glazed gauges and strong dark center inside layered silver collar.",
+      "native_classic": true,
+      "source_plane_sha256": "3ff5c178766ab9e973adb03a4c76f891de9ca6ef73ef59d510f81294de0ca869",
+      "native_png_sha256": "c7caa1959c5fa8b4b56ff18c073d383a07dafd4f5d44341b7e367f3ca4536217",
+      "workbench_readback_sha256": "c62b955e2b4ac44b4a73f992cb830dab9c0ac420c2f76b0e40ec50b862359f2d",
+      "honest_empty_cell_count": 1853,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0336",
+      "source_reply_sha256": "d707ad4788d3e887f46193a7cb08bacdbfad6c315c9fc9da5812ddb63927a0e9",
+      "format": "256x160",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "rating": "situational",
+      "note": "Muddy values suppress door depth; rusty fixture crop is better.",
+      "native_classic": true,
+      "source_plane_sha256": "ad4927e5f489b12f6241a14da1221cd6c33f77d5314a460acdaa35842e0d7435",
+      "native_png_sha256": "59856af4aa07a5e7e8bdd811c31cda7273e171542f0c07abee402caeb89a5b3f",
+      "workbench_readback_sha256": "0606483840e165e66f1cc70835dd1be7d0c1a6e91e6202e8a7bfa2342e18c402",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0337",
+      "source_reply_sha256": "f456c550068bb2ca91c61d0fc0f61376fa6585cdd402967762f6c044c7a24b33",
+      "format": "256x160",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "rating": "pick",
+      "note": "Strong segmented roof machinery crowns the central heavy doorway.",
+      "native_classic": true,
+      "source_plane_sha256": "290428949b1a3178b62caf554765c905f1626d3821dbb2dfbbc23b0796f9072a",
+      "native_png_sha256": "039ccdb45c8cf29d7e8ebf4a61bd83fc3668121d8e65f14d0e507e28160cbe24",
+      "workbench_readback_sha256": "fbecd309a457cd87da2b649afe93e9700fdb63178d6d69bf77a241d5c5e8932c",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0338",
+      "source_reply_sha256": "0d137007772a93fb857b9ff9f20b812f2c7201a3fb91da8d70a388abe693d2c5",
+      "format": "256x160",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "rating": "pick",
+      "note": "Wide side windows, stepped brick bay and genuinely clear narrow interior.",
+      "native_classic": true,
+      "source_plane_sha256": "5b042299523a0b7297b27a8ad4f170205c5131ebe7081f49893ac2eca99c8f8c",
+      "native_png_sha256": "563902b8d5cc3da6fbc03a91ea7754bb5f4c8e11e1d4586a7b86e285eec3a831",
+      "workbench_readback_sha256": "61163b9e782a13d272e76bd4527a03b0fa5f6f323820d397961239856d16bb31",
+      "honest_empty_cell_count": 1476,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        20,
+        24,
+        124,
+        109
+      ]
+    },
+    {
+      "id": "SK-T-0339",
+      "source_reply_sha256": "76b0569e396b7f4432793c4936fe81d99aff113156e28c657d7699aebb323413",
+      "format": "256x160",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Broad true opening surrounded by clearly structural pale load frame.",
+      "native_classic": true,
+      "source_plane_sha256": "7d1243d6b34c1d314dd0774986add85348992953141c4385f6127bf1668766f6",
+      "native_png_sha256": "e981dcc4f881d01ef661d7080430633fbffd46471b25a77e6888f46c57390d15",
+      "workbench_readback_sha256": "61364f3138c0d05679d19b493e1832cc0c16f7e9580af482370fec2c99f398cc",
+      "honest_empty_cell_count": 4588,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        61,
+        24,
+        107,
+        113
+      ]
+    },
+    {
+      "id": "SK-T-0340",
+      "source_reply_sha256": "0878a5ecef894e6c56b72bc1b0752aaf8172e6df6610f7e4ee32ff5918e562cb",
+      "format": "256x160",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Strong left X brace and heavy offsets make useful joinery stock.",
+      "native_classic": true,
+      "source_plane_sha256": "3da46410e148dfbb66f05a7333e86e22dce1ed2f2ee3c3b744c3d7246fb3bd96",
+      "native_png_sha256": "131ea771c71cef4a1de9edf32cf67a2c2ceed901368f877a2a087f0b018ff463",
+      "workbench_readback_sha256": "237e452118545395a7060173d29de4ea377f67255f533425724cd098f8b0f058",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0341",
+      "source_reply_sha256": "8d69ef5cb819ab27bb2979625f86f97b88f41facb3cbae073e18ed087fd595f6",
+      "format": "256x160",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "rating": "situational",
+      "note": "Bright nested blocks read as a livelier panel chip but clutter the frame.",
+      "native_classic": true,
+      "source_plane_sha256": "ed873fa321dab45b2475d0aaf65780a8b993d7934ab82729b4e2d11a39acfee7",
+      "native_png_sha256": "b9a7fc8c82462a2a02c776cfd761a3e85a1f76c86af23c78a15decec5fd72a3a",
+      "workbench_readback_sha256": "2ccaa46d1bae9fdfdbc4497d65f1eacf3a078f5e742bba9db2f277207b2b2d17",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0342",
+      "source_reply_sha256": "f8ee9be856fca42a670909a8bcc5b55c44169785836dc98b48adcaebaa09696a",
+      "format": "256x160",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "rating": "pick",
+      "note": "Low deep glazed transom and crisp segregated side planes support an alternate proportion.",
+      "native_classic": true,
+      "source_plane_sha256": "a904b7306848006f8c82a822df2ffc6a9338fa49983a7cb575acf91355a854b4",
+      "native_png_sha256": "980d03a6849357e97cee60b7b4aa8ce01e8f242262bc6ffb052e16e273a16286",
+      "workbench_readback_sha256": "c9f7504a86fad5332e5a21744f97820f68dccc7778d8692c764450c251ef7006",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0343",
+      "source_reply_sha256": "523a25badd14d67606f523fc6f3ad3f00d9b52a3bdcef2bbe2e4879783378e40",
+      "format": "256x160",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "rating": "pick",
+      "note": "Replaceable-looking tall panel flanked by clean warm service rack.",
+      "native_classic": true,
+      "source_plane_sha256": "a519650a23502c992b546a074197b9a3ee01e05552dfdc4aa09c14c3d504301a",
+      "native_png_sha256": "fa07444764063f255a589dfc8ed38433ebb8af05ff6fe6a258d23f8dd893e3f4",
+      "workbench_readback_sha256": "f8600b62e510a9058faa074e5f02d90e516d86195b8eb5ecbe7a847bb7b46122",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0344",
+      "source_reply_sha256": "aa31a1fa834daa6ed883e5c551e192c50963c882f7195a80de0df6f6c19553dc",
+      "format": "256x160",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "rating": "situational",
+      "note": "Several concentric borders compete; left glazing and external fascia are reusable.",
+      "native_classic": true,
+      "source_plane_sha256": "fd31740f4177b3536c48665360f0e7412c1605e1f47c9e2d871727e89be07d57",
+      "native_png_sha256": "0c3c19de90e4f187fc8aa2f25b615bc0d5eaa01cf0591c5db9f1a374526782a2",
+      "workbench_readback_sha256": "ec10d53981da539c527573253fe19f88cf9a51297f9fc9c6cbd8802d76b3632b",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0345",
+      "source_reply_sha256": "aa09beb88e0a32999e54ada9fe55b7ca81bad238ecc95229c0132e2e683505d3",
+      "format": "256x160",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "rating": "pick",
+      "note": "Open left bay and separate large tinted glazing make the three modules read.",
+      "native_classic": true,
+      "source_plane_sha256": "1b7deb17e9db8d3ec9e9392bd4c96dce2670f6be95b53532b3e4b96c2fe4a288",
+      "native_png_sha256": "8c6572234829ceec46948227b79dfa31cbc6e6fe01d16bba79a611b26e48ac48",
+      "workbench_readback_sha256": "f770e45f7cda053f9fd341ee424c773d37332f09ceb9066ea531f1304b5ae458",
+      "honest_empty_cell_count": 1971,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        28,
+        24,
+        33,
+        112
+      ]
+    },
+    {
+      "id": "SK-T-0346",
+      "source_reply_sha256": "c7dd77a08867e833ac2623c7c2d9404629cf2f84813386e7ea09510bbb1609dd",
+      "format": "256x160",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "rating": "situational",
+      "note": "Copper erosion is vivid but vertical seams read busy and repetitive.",
+      "native_classic": true,
+      "source_plane_sha256": "a370649099c6b52ddf33458d9bbb348978c91ba5befde26060e78b9fa559be6c",
+      "native_png_sha256": "6fdd77996f519e193f89b044dd7b7b68719cd5dcbc2d4c872e0c6dc3b7f30a64",
+      "workbench_readback_sha256": "2f1b0294dc656dbf10a44c99aa90d8b92aa9b6604063b1e5271adeffadb17b3c",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0347",
+      "source_reply_sha256": "e52db836df4e7031374df980979e0840fac4bdb9ecdc99064792964bed73313f",
+      "format": "256x160",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "rating": "pick",
+      "note": "Wide paired bays with practical light and diagonal repair brace clearly differentiated.",
+      "native_classic": true,
+      "source_plane_sha256": "cecd09783a1900d487a4cd5e2800df05ea73d6aa4f2425efa3777f59f2e5b664",
+      "native_png_sha256": "9db1a660569dcdafb12bb3a38c1dd8b372aff4ae1e050b3768aaf88b62b6254a",
+      "workbench_readback_sha256": "039385b6da090dbcb6ff9a5a7eb6d5e3f1507bccd537df4232d4ccb0787f3945",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0348",
+      "source_reply_sha256": "1abbdf9b89dc63a6dc29b823b93a893f53eef527cd5bed8b096a914a4d0b5307",
+      "format": "256x160",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "rating": "pick",
+      "note": "Broad continuous overhead utility frame and large distinct closed glazed leaf.",
+      "native_classic": true,
+      "source_plane_sha256": "aeead8c028b986f4da848d5ba5cfb15fa4bf2e923f8f3dd0192f7aa524a87e02",
+      "native_png_sha256": "e22cf54ce4bf0c7d9a5aaf633d72484ab4045c9b8149d54ae901c2fe2f19c045",
+      "workbench_readback_sha256": "63a280bc94c38f864e9b428cc06e5876e83bcc28ad38a1ed8594af692a17eb5b",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0349",
+      "source_reply_sha256": "9da4dcf3da74af65c34f30dee2ae0e591f7bf4f008f01fb442a1ac669ef5e40e",
+      "format": "256x160",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "rating": "pick",
+      "note": "Smokerock collar with bright support and two compact orange side actuators.",
+      "native_classic": true,
+      "source_plane_sha256": "d85834f900ddb8b054f0815729f756fc91cee36b1e184c322b1ecb1dd61b5dad",
+      "native_png_sha256": "f38f317bec283de5eb5da1626f88a0b745d4d023b182c8a3e087fcd17f0f600e",
+      "workbench_readback_sha256": "f19fd0aa5c4b18a2d669f03ea8dcc69ba9a46ccdacef177e78542e5d4f37d7ce",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0350",
+      "source_reply_sha256": "ac7a88eb0362fc91ccdf24d24bd41f852b299aa48d2f3327198d2a48b988a7be",
+      "format": "256x160",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "situational",
+      "note": "Highly regular bright service wall; better as a repeatable hardware strip.",
+      "native_classic": true,
+      "source_plane_sha256": "e8b54cb9bbcd007658250524f79ff9b39c1c300e5369a388072143059e0af911",
+      "native_png_sha256": "1484331f26020dc192ea052b5952d5ce246a23d93e3bdde5f32d20d321d8fefa",
+      "workbench_readback_sha256": "dcc1db5fbc9d61e2eca519f5db922087e650aecd5656dcfb16643e519f8c6bc4",
+      "honest_empty_cell_count": 0,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": []
+    },
+    {
+      "id": "SK-T-0351",
+      "source_reply_sha256": "a289f3c4ad73f61a090d9bf09cd7ff0ce5c64383a986687ec76f985e5f786f81",
+      "format": "256x160",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "rating": "pick",
+      "note": "Left cut-shaped blank, dark small interior void and independent service sidecar.",
+      "native_classic": true,
+      "source_plane_sha256": "7fb40fdeee29cb5e1ca9bde50b54f6b99ed58d11f7b0c91d0acf3a4a31ddf300",
+      "native_png_sha256": "b08bfb71a021e0b95cf5f2fa189c4431b9f089b721544f28ce537bacb88f3073",
+      "workbench_readback_sha256": "334d4a0f6c9773813418a5d679ac3310761e21ed0b09dd81e8b2825f158d67eb",
+      "honest_empty_cell_count": 350,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        14,
+        24,
+        124,
+        100
+      ]
+    },
+    {
+      "id": "SK-T-0352",
+      "source_reply_sha256": "8741ab0ba6b02d05a9220448121e3c845a003cae5d5b7abd857a50e732418570",
+      "format": "256x160",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "rating": "pick",
+      "note": "Wide actual center clearance under bright crown with visibly separate side cartridges.",
+      "native_classic": true,
+      "source_plane_sha256": "0dc78c481d9ad4349df7dc08217ab2bc596574658f3972e94ffc39d8c84e0924",
+      "native_png_sha256": "399f1a597e437f259ef1bcf33f5964641778dfc7488a61a46c6b842c8cf24488",
+      "workbench_readback_sha256": "f0442c65621e75134d6b91594eb8e93c55434b625ea4a76e164ddbdb6b8fd09c",
+      "honest_empty_cell_count": 2988,
+      "edge_clear_with_sill": {
+        "16": {},
+        "24": {}
+      },
+      "best_sill_backed_interior_test_rectangle": [
+        44,
+        24,
+        110,
+        127
+      ]
+    }
+  ]
+}

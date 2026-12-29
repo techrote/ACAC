@@ -1,0 +1,2895 @@
+{
+  "scope": "Sleeper ship Structural kits; Deck cartridge SK-T-1497..1584 only",
+  "source_run": "lir-20261229-sleeper-ship-structural-kits/terra",
+  "evidence": "Exact native Classic Workbench captures of ordered-painted source planes; visual geometry only, not structural load, attachment, or traversal proof.",
+  "source_plan_sha256": "f9e5dce09a4e29ecb996fce92ddc119431386f6ccad4824cf3d2b5328c8e7636",
+  "selected": 88,
+  "verified_native": 83,
+  "technical_holds": [
+    {
+      "id": "SK-T-1497",
+      "status": "geometry_refused",
+      "why": "Disc outside canvas.",
+      "op": 8,
+      "width": 128,
+      "height": 192,
+      "source_sha256": "ea8977d1aa53ebcf96125f3e6ff90b16a86d8bb7bcdcd4314388138caee4b9d5"
+    },
+    {
+      "id": "SK-T-1503",
+      "status": "budget_refused",
+      "why": null,
+      "op": null,
+      "width": 128,
+      "height": 192,
+      "source_sha256": "7a493ed9d8c36c95380f25316f33d0f7ceaf3cf115b091fb40e5a759a07cc4ad"
+    },
+    {
+      "id": "SK-T-1519",
+      "status": "geometry_refused",
+      "why": "Use a material ID from the workbench paint palette.",
+      "op": 100,
+      "width": 128,
+      "height": 192,
+      "source_sha256": "4d4c9c4857ff6b6cb4af37eddccdcbcefe8c82aac6145769d7ab42fa0d02435c"
+    },
+    {
+      "id": "SK-T-1520",
+      "status": "geometry_refused",
+      "why": "Use a material ID from the workbench paint palette.",
+      "op": 94,
+      "width": 128,
+      "height": 192,
+      "source_sha256": "4e8fc48ad30d4e498da0211d89fbbcb3ae671fa75484b2ec8c3bd2c750d1e747"
+    },
+    {
+      "id": "SK-T-1540",
+      "status": "budget_refused",
+      "why": null,
+      "op": null,
+      "width": 128,
+      "height": 192,
+      "source_sha256": "980d1ac50e553bfbadebf5e5fd648835fe3e53798e738e7fdbcde7639705b8fc"
+    }
+  ],
+  "totals": {
+    "pick": 53,
+    "parts_donor": 30
+  },
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "100600c29887d867fe988de9a6eeb9ce3ff1ba7560f290034b711c72c57f084e",
+    "recipe_sha256": "57b2eb51fd1d50072148f0a0912bf8285a2a195f4d48dabdea5c3a8cbd799388"
+  },
+  "results": [
+    {
+      "id": "SK-T-1498",
+      "family": "Deck cartridge",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Coherent dark gantry cassette with readable orange carrier sides and crisp crossmembers; filled panel.",
+      "source_sha256": "ed78577c211b9c7970657beb0f3d1acb54ce1314b26ff2f8919ff1eefcdf43f3",
+      "plane_sha256": "3c22450cc7cf3b40a1f50c6d57ae984e28f93b7a6475919be6891b85a6ff6d21",
+      "native_png_sha256": "1d9d58715bc11296c347e5da5bdb466d03716b3041635ea4116474fb1ffa6fc1",
+      "admitted_plane_sha256": "2d75437827b35b2a9b4c32e4dc1baa9f7fc033278689f23840c49bf243f412ee",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1498",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1499",
+      "family": "Deck cartridge",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Strong dark paired seat registration and center split line; sculpted shape only, all cells filled.",
+      "source_sha256": "32b1f14eddfd9e968ab2e858e5b9a2f6a81858bd8b4d08624dff5473b0dbbe0f",
+      "plane_sha256": "79088bc8ce72106a58e7be8e0cfba86a628274069bd72fb6373c139ff4b032fd",
+      "native_png_sha256": "1d48cddd08f0082e15c9a83e7b1c4216e400e45cc26819781e30890a4f5502b9",
+      "admitted_plane_sha256": "2f89ce04a09b4c49a067d6aa769b088874af923818a209c722dea6bc172f661f",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1499",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1500",
+      "family": "Deck cartridge",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Thin dark cut and offset orange cassette separate the machinery convincingly.",
+      "source_sha256": "25e7d0a02ae9529e1ca2abd3b08962cd6ecf1d6710a409571f0deb82d48e16fe",
+      "plane_sha256": "d694d646a5effe784ae0211fa8c25762fa82425a7b19d7222aa686726a445667",
+      "native_png_sha256": "d7b240c9689e89b8d4c37a3e04edc97d51d41d72dff6ecb1715a3f4211c48eb8",
+      "admitted_plane_sha256": "e0f103377101c3bbd5f44718c325d21c1ae0c7db0a561c05be4803e65cac8654",
+      "occupied_cells": 23323,
+      "literal_cut": {
+        "id": "sk-t-1500",
+        "zero_cells": 1253,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              48,
+              17,
+              78,
+              174
+            ],
+            "cells": 1253,
+            "middle_cells": 951,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1501",
+      "family": "Deck cartridge",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Bright uprights frame detached center tray and offset panel; real interior relief.",
+      "source_sha256": "cb1c103a46f9a240a7d5ac5f2d5260f9119d4d1d62b5f27481124cbb119ee7ca",
+      "plane_sha256": "f79d1c3397f6330f36f4a1f321d0241da7f4fdc0a6634ae9c811cb9b57619b88",
+      "native_png_sha256": "ed2192d66648c76608220859cce926d84c5cd5775dcd23d18898e3c627078f0a",
+      "admitted_plane_sha256": "5faf6e5e2688a6292e7328a1eebfdc8dfd76dbe3359ffb245329c8f3711b6985",
+      "occupied_cells": 23631,
+      "literal_cut": {
+        "id": "sk-t-1501",
+        "zero_cells": 945,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              53,
+              21,
+              74,
+              74
+            ],
+            "cells": 614,
+            "middle_cells": 325,
+            "edge": false
+          },
+          {
+            "box": [
+              53,
+              120,
+              74,
+              131
+            ],
+            "cells": 216,
+            "middle_cells": 216,
+            "edge": false
+          },
+          {
+            "box": [
+              62,
+              25,
+              64,
+              54
+            ],
+            "cells": 90,
+            "middle_cells": 21,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1502",
+      "family": "Deck cartridge",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Amber collar and laddered supports read as a repair bay; two real apertures.",
+      "source_sha256": "69020f140433439afe0db17e68d4ae014e0ee9373d691e873475978cd0b9c2b5",
+      "plane_sha256": "427ab61975b21ed5b05799093fd5dfe86522049cd6ea52bd55ed56687fbd7178",
+      "native_png_sha256": "1a50f6fb8e3599c2af27143c298f6122bd1ea383683a271a755befb87a11554f",
+      "admitted_plane_sha256": "226a5bd1adb06c5877c95e7204d01d7aebff162118c09dc8f00d6bfa2364cd03",
+      "occupied_cells": 23304,
+      "literal_cut": {
+        "id": "sk-t-1502",
+        "zero_cells": 1272,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              56,
+              82,
+              70,
+              119
+            ],
+            "cells": 552,
+            "middle_cells": 552,
+            "edge": false
+          },
+          {
+            "box": [
+              53,
+              135,
+              72,
+              161
+            ],
+            "cells": 510,
+            "middle_cells": 165,
+            "edge": false
+          },
+          {
+            "box": [
+              76,
+              126,
+              81,
+              160
+            ],
+            "cells": 210,
+            "middle_cells": 108,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1504",
+      "family": "Deck cartridge",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Plain tall recessed square with crowded machinery directly beneath; reuse sill rather than portal.",
+      "source_sha256": "4932d22366eede52c68300064aeebaa82e4201964ee83b2be56bd826e0278294",
+      "plane_sha256": "fe873e0f5de02e2ce6af1a6e4125297326a6fedbacfc736089edb91a86a157d9",
+      "native_png_sha256": "021771de093cd9dabda90203f379d5562b6fead1fdcde176ed8e51b6c45e0c67",
+      "admitted_plane_sha256": "e75cd1dd918e9fc5c5beaa4c3a40973297debb2b1243b3a091e84ae652a3ef53",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1504",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1505",
+      "family": "Deck cartridge",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Good ribbed deck texture, but requested left edge remains closed and silhouette reads front panel.",
+      "source_sha256": "ff285060fc1522f3a4f741bc5c5105b0a089db551647127799d9b7ff19c7cb61",
+      "plane_sha256": "351aca0eb25526a8b0aa946e183026c573e87e0a3245793c52db9373d2316976",
+      "native_png_sha256": "3e1aa1f912c1aeaead71154e68fe25b8e8681d9ba25b509f02de471e7a635c4f",
+      "admitted_plane_sha256": "17d2cae9f391c68fcc21a2643c4c4838e659ccca48ad2e83fe22ac091ff93df8",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1505",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1506",
+      "family": "Deck cartridge",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Clean offset framing details around a literal central chute; not a right edge access.",
+      "source_sha256": "1638eea5030b6fade45cbd146843d21098d8703d3be3c5da5c38630be5e79d77",
+      "plane_sha256": "523b21a70d8fb56a1b21562bb276b1f97640b5079636ec160482a1b1310c6f76",
+      "native_png_sha256": "cd6613b6031ccd5a90c41e0c1d71983d24ebc99b9343991978bafb9dffe7adc4",
+      "admitted_plane_sha256": "860fd2e20928b97536c205178508716b334ec11dd1257d6888703d21ed415802",
+      "occupied_cells": 23947,
+      "literal_cut": {
+        "id": "sk-t-1506",
+        "zero_cells": 629,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              52,
+              91,
+              71,
+              125
+            ],
+            "cells": 629,
+            "middle_cells": 629,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1507",
+      "family": "Deck cartridge",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Paired curved grips and hard radial highlights give the central cartridge a defined face; filled.",
+      "source_sha256": "58103407eb3c97cd098ba0b3081062d4858296635a1462057e94432978e9b9a5",
+      "plane_sha256": "16d1a9eba483f0e30e126bc7c2897976b165f4d4b27888b82c85df24512921f2",
+      "native_png_sha256": "cbbfaada7faa66bfa25db1c7daa50f189b208cb9138b2ccfb74efb7113dbd182",
+      "admitted_plane_sha256": "5076c5e4d10ec3f3d9760e7f9d04f0977fde2622fd9688b9ea94e35f17f6ea70",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1507",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1508",
+      "family": "Deck cartridge",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Reusable white perimeter trim, overbusy nested face and no literal clearance.",
+      "source_sha256": "793ba0d796969f06a1eab52a956fc6df2edaf29cec66ed837b4f5d89dcb11a89",
+      "plane_sha256": "c8e5e2ae79167a7c7d53c49ff4597ff6ed64017aed8f521a61a7e1d894ccbcc2",
+      "native_png_sha256": "d5772b76deb08f328df9ceb59dc38bc31c13ec66976e8598787d79f7ecebb385",
+      "admitted_plane_sha256": "acb74a58556730377e921ed94d6a9a2c74857cacd3ceae105f3fe02530ebf9db",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1508",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1509",
+      "family": "Deck cartridge",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Dark-blue X brace and compact paired clamp would suit recessed machinery; filled.",
+      "source_sha256": "1a9ce072096ad92aaf6129e9433ec98ad801ddd6a742aa76c23107c43e7d0a46",
+      "plane_sha256": "28553e15ea8a6e785876b6e0e3155d38f271a8b258359ed8255bf7385397c18c",
+      "native_png_sha256": "59042473b0a6254a4e1505b447c027b04f6d734f62b4a41de1dbada99d5e2b93",
+      "admitted_plane_sha256": "380c4211ede37f96278c2e5cf8ca0f775cedc2f82dddb809ed09ab9578750800",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1509",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1510",
+      "family": "Deck cartridge",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Strong graphic break pocket on top and clean white saddle seats below.",
+      "source_sha256": "ab58ee3fb844a5f2ac85f389d7b603aeae4f259a5d3030b5ccd7fc6cf3b0bdec",
+      "plane_sha256": "f05787b4709473d638ad352e824a7dd67660432e00b45d90f8ba004d7bd2559e",
+      "native_png_sha256": "e18718c04befbd86a092b63fdbcf0ee980ddd905a0f75f0b8195063c271c5617",
+      "admitted_plane_sha256": "476a219278c2c6d3e940fd2ccc90ba972632e8db999d91f11473f7653f3d722e",
+      "occupied_cells": 22071,
+      "literal_cut": {
+        "id": "sk-t-1510",
+        "zero_cells": 2505,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              39,
+              35,
+              88,
+              83
+            ],
+            "cells": 1856,
+            "middle_cells": 1496,
+            "edge": false
+          },
+          {
+            "box": [
+              39,
+              121,
+              88,
+              156
+            ],
+            "cells": 431,
+            "middle_cells": 183,
+            "edge": false
+          },
+          {
+            "box": [
+              55,
+              91,
+              72,
+              116
+            ],
+            "cells": 92,
+            "middle_cells": 92,
+            "edge": false
+          },
+          {
+            "box": [
+              39,
+              125,
+              42,
+              142
+            ],
+            "cells": 63,
+            "middle_cells": 63,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1511",
+      "family": "Deck cartridge",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Exceptionally readable center removal with two white seats and small upper housing.",
+      "source_sha256": "877ceda997c08bda4ca393097755cd46c1fb78c4fd735f690e9a547613151666",
+      "plane_sha256": "12accb981ca4e6e236436b903daeedf24bd719df614382404d7e6add83f2fe9e",
+      "native_png_sha256": "2cadbee06703689125eb68a64c3bc047a944a64bda96f9500b3420a18ea82e74",
+      "admitted_plane_sha256": "f2a56baeb9698f3fa0c717eeb1ed122100b5943f3c32ec9b59ee0e2d2982096f",
+      "occupied_cells": 23168,
+      "literal_cut": {
+        "id": "sk-t-1511",
+        "zero_cells": 1408,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              50,
+              84,
+              77,
+              140
+            ],
+            "cells": 1408,
+            "middle_cells": 1408,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1512",
+      "family": "Deck cartridge",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Good paired bracket face, center occupied cover dominates and softens the cut.",
+      "source_sha256": "59fe48baea06f4db747e17309afc9fe3d27a60bb56bf732ff4ecbaa8b345d357",
+      "plane_sha256": "a48f401490a690a702e5cb5b18d52ba6d24e81c4637f4714965f6e4752d1819b",
+      "native_png_sha256": "cb7d3b9e686c09f608648155d524c780c52232c7fae2935fd10753f7512e1aba",
+      "admitted_plane_sha256": "f95c139b34933820cfcf4a110983759517f4df5e3325054f327c722fb5265f17",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1512",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1513",
+      "family": "Deck cartridge",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Real repair section with an open centered slot and separate side props.",
+      "source_sha256": "2bacb15c249564d92b688cf93bf92dd7d3f0cd40b9d87ea9364bd0bd4938da7d",
+      "plane_sha256": "2d113f36b4c246256374dab84f703c7493daa739579ac453419a55c437b5df9d",
+      "native_png_sha256": "1d7c9d172f4bf0529c80d3e9b803e847c94b586756ae0166409c272ae7e196a7",
+      "admitted_plane_sha256": "29409d29a1bfebf7f7d79785367e146fe1256c2cb17ece1cd9c51802ce619a8a",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1513",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1514",
+      "family": "Deck cartridge",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Useful compact panelling, but three small framed devices overwhelm the supposed opening.",
+      "source_sha256": "709e2310b6a74bc292b7fe88e99111c8d4a5e4e96b73108b058fe061008b6e28",
+      "plane_sha256": "e0046b434d54562a342559d494f0687d1d2123ce76d691efa6c6fa4bc922119f",
+      "native_png_sha256": "db4c84422b5b6f40d2325f1702bbe7e2bec9aa5ae8f7e811e75bc53963313faa",
+      "admitted_plane_sha256": "c0b93483d4b94f0f460626339b64a7d94bed401a3b0338389994c8105dd1b879",
+      "occupied_cells": 21643,
+      "literal_cut": {
+        "id": "sk-t-1514",
+        "zero_cells": 2933,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              35,
+              110,
+              92,
+              157
+            ],
+            "cells": 1389,
+            "middle_cells": 1113,
+            "edge": false
+          },
+          {
+            "box": [
+              35,
+              38,
+              92,
+              81
+            ],
+            "cells": 612,
+            "middle_cells": 572,
+            "edge": false
+          },
+          {
+            "box": [
+              44,
+              50,
+              82,
+              69
+            ],
+            "cells": 564,
+            "middle_cells": 564,
+            "edge": false
+          },
+          {
+            "box": [
+              57,
+              92,
+              70,
+              105
+            ],
+            "cells": 196,
+            "middle_cells": 196,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1515",
+      "family": "Deck cartridge",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Tall clean cut above the sill, with obvious side supports and an isolated lower insert.",
+      "source_sha256": "efbbb804b4fae7fe6e199db11c05cfe9d4549015370833fe3b73b2603b6c215a",
+      "plane_sha256": "2215a1c144f3107a5279a9067506f71d5ebc54a8da974641a3e84d9b23e2dd8a",
+      "native_png_sha256": "fb008ccd1af0bb9215e89dc394311464a70c2de3ee63404bc2b9b4690b36085c",
+      "admitted_plane_sha256": "510485323a206c2b7287cdde0bf792e9fb82f3dc5c6b4b6681d979c548a2e743",
+      "occupied_cells": 21497,
+      "literal_cut": {
+        "id": "sk-t-1515",
+        "zero_cells": 3079,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              39,
+              31,
+              88,
+              74
+            ],
+            "cells": 2060,
+            "middle_cells": 1210,
+            "edge": false
+          },
+          {
+            "box": [
+              39,
+              127,
+              88,
+              156
+            ],
+            "cells": 1019,
+            "middle_cells": 578,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1516",
+      "family": "Deck cartridge",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Asymmetrical wear on the left clamp is useful, but left edge stays shut.",
+      "source_sha256": "b2edf0ad24156109283b3d67254bec671c4fdfd9406d14269d3d8631a34bd9a7",
+      "plane_sha256": "8ed24299de6b6489760fb09d6f16ab1f46042a26eb89d21fb1f4b869b4c084d1",
+      "native_png_sha256": "68c2d6e8da590ac601b0096eb26a390690799ca6fd506a1e4cc9b76474b008e6",
+      "admitted_plane_sha256": "a04e213e6d80df15466c56f367477158c6fbf1aa6eb392d12915e354913e1760",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1516",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1517",
+      "family": "Deck cartridge",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Strong stacked shells, center reads as glass hatch rather than accessible right side.",
+      "source_sha256": "5139020cfa09069b57128b392313572207ac6990d628997e28626b4e82945cee",
+      "plane_sha256": "f8c3ecae029528a2c3ae5cce2eff25df401dd125c384b2ce8573f29eb5ea676c",
+      "native_png_sha256": "664ecb84cc0def65055f3f67a97655c9d3798c7f2c5b80c5f53beab874fb61cf",
+      "admitted_plane_sha256": "dc8f92bc894333a45232898dbedd06d32b63bb8287fb9d0c848e2619e1bcf9a9",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1517",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1518",
+      "family": "Deck cartridge",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Luminous aqua glazing and broad white sections work as a containment cover; preserve as filled dressing.",
+      "source_sha256": "3b0827fbb43c05eedf27fc31192bee0fbb19a12fd41455515c37fd35f981e3c7",
+      "plane_sha256": "945b0b79478c5f25c30f15ef6faacf969161cb459581de511d02c025791a49de",
+      "native_png_sha256": "b6cb5c124e79e8438f284390973a91bcfa74999ec88dc93086a2d81f54dbee80",
+      "admitted_plane_sha256": "d551c701dac380bb83de4f4ea4ae3f367777189b32154524cc31f431bc792870",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1518",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1521",
+      "family": "Deck cartridge",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Orange tension bands and uncluttered seam at center make a convincing joint face.",
+      "source_sha256": "37e9014f83ffb9684e42a1fb891e5d25f6791b673871141213edd06eb277a65d",
+      "plane_sha256": "3ff01fe294b2c92284ad65e273a1b28bbb6e117609960c6f61cb53090a4cd730",
+      "native_png_sha256": "3faef8c911f3ce98b268e6c0c0279e3a9409d1e495d0765e50764dfa61eec135",
+      "admitted_plane_sha256": "7f57dad73a599364826b7fd807fedde376e08f9887fffda7db74f07546538b70",
+      "occupied_cells": 21257,
+      "literal_cut": {
+        "id": "sk-t-1521",
+        "zero_cells": 3319,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              49,
+              96,
+              77,
+              103
+            ],
+            "cells": 206,
+            "middle_cells": 206,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1522",
+      "family": "Deck cartridge",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Twin round flywheel forms flank a real central slot; strongest distinctive standalone body.",
+      "source_sha256": "5a7eb999807a657c63dc3f909fef4bd07b0074b2a8e18be31dc0db6f88b4cc23",
+      "plane_sha256": "88403f5d52208bd461b932c049c68dd361202647871c12a8f2592ac57c92327c",
+      "native_png_sha256": "fb7007b5fb2416c19fda667c06e5d08b5ffcace7d3cc83a07472af5a6ae54873",
+      "admitted_plane_sha256": "37a103cfaa0daa52d8f1184124408c29c2fe1ac48c66c34400a1710abef01b93",
+      "occupied_cells": 15785,
+      "literal_cut": {
+        "id": "sk-t-1522",
+        "zero_cells": 8791,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              56,
+              93,
+              72,
+              128
+            ],
+            "cells": 612,
+            "middle_cells": 612,
+            "edge": false
+          },
+          {
+            "box": [
+              60,
+              21,
+              68,
+              66
+            ],
+            "cells": 414,
+            "middle_cells": 171,
+            "edge": false
+          },
+          {
+            "box": [
+              60,
+              140,
+              68,
+              172
+            ],
+            "cells": 297,
+            "middle_cells": 36,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1523",
+      "family": "Deck cartridge",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Long charcoal slot with local amber fasteners; clean potential break bay.",
+      "source_sha256": "f7bbc029545fe7e72aec817ae8f37dfbc75ded0483edd3305e5f74b3c6778ea0",
+      "plane_sha256": "5994b418598d1bd1fce40bb42b8c9f79226fca89a05cf262fc25fe6d01c04da0",
+      "native_png_sha256": "d60cee665d8d4d93cafb1fd4b173b0b0519f60f5301cbc813d8cbf4278747b6f",
+      "admitted_plane_sha256": "bc07516a64806a8b9d85e429b14331930985b90224511abcbd33b4ca3fa246b2",
+      "occupied_cells": 23604,
+      "literal_cut": {
+        "id": "sk-t-1523",
+        "zero_cells": 972,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              54,
+              93,
+              73,
+              128
+            ],
+            "cells": 548,
+            "middle_cells": 548,
+            "edge": false
+          },
+          {
+            "box": [
+              54,
+              23,
+              73,
+              87
+            ],
+            "cells": 361,
+            "middle_cells": 225,
+            "edge": false
+          },
+          {
+            "box": [
+              60,
+              71,
+              68,
+              76
+            ],
+            "cells": 36,
+            "middle_cells": 36,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1524",
+      "family": "Deck cartridge",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Sparse repair ladder and large separate painted work recesses make the maintenance space legible.",
+      "source_sha256": "634b228542bced2fa72e61f205e87d2b752b805558267dab703706e247cb88f1",
+      "plane_sha256": "31211b6c2b791876ed3eb0c441f4b131fbf1db3db6a81f6423d9b5c2adae00fc",
+      "native_png_sha256": "187937283ea8a542c34d6571e97f6703551289437690084c3f697716c22c7f5e",
+      "admitted_plane_sha256": "0608ab8a48bb5754c9f34362ef375fbc99bf744c70721ed81f4bfeafe5eea8be",
+      "occupied_cells": 24282,
+      "literal_cut": {
+        "id": "sk-t-1524",
+        "zero_cells": 294,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              85,
+              131,
+              97,
+              146
+            ],
+            "cells": 208,
+            "middle_cells": 143,
+            "edge": false
+          },
+          {
+            "box": [
+              58,
+              119,
+              72,
+              122
+            ],
+            "cells": 34,
+            "middle_cells": 34,
+            "edge": false
+          },
+          {
+            "box": [
+              58,
+              103,
+              72,
+              105
+            ],
+            "cells": 32,
+            "middle_cells": 32,
+            "edge": false
+          },
+          {
+            "box": [
+              58,
+              108,
+              58,
+              117
+            ],
+            "cells": 10,
+            "middle_cells": 10,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1525",
+      "family": "Deck cartridge",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Compact upper grille and orange instrument lip make low ceiling readable without losing depth.",
+      "source_sha256": "b8d8cca926ca351ceda7347c66cd666dc103a4d1c5495d538cbc3b711c87e700",
+      "plane_sha256": "059d8a00141e6cac0ac2d230cbf4d59f378732fbadcbe79d002f75b2a038e589",
+      "native_png_sha256": "d7031e8b5a4f84b2a80fc16c10eef40d034a5eb0d8b43e4f852b39b7ddce4dbd",
+      "admitted_plane_sha256": "30bde5bf797943bee13c03c9fefd36698f1e3d5d2db11950fed26e7ddc71ca53",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1525",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1526",
+      "family": "Deck cartridge",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Attractively layered frame, but broad high window reads as blind wall; harvest shoulder trim.",
+      "source_sha256": "505608c0db4e5b9cd4546aa3d668bc6c67b5e829596b48bd69ba82c27e01339d",
+      "plane_sha256": "ed8624d147f5a529b98fce4ec9664d8dd891ca1d5277d7a44356a992eb9e7c40",
+      "native_png_sha256": "44a2d0b549f397c2901222d1b0db0af22e4f8627837c110de6689ddb1451a1dc",
+      "admitted_plane_sha256": "ff46206ec7ecca15a770a83d6ccd54854917eb0269c6d7c3ebddc577f6981545",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1526",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1527",
+      "family": "Deck cartridge",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Strong staggered three-hole look and asymmetric side panels, literal interior gap only.",
+      "source_sha256": "50e21347b1bdaea60d1fb01f4e844ed07e490fe0113c29c501633f519948c50e",
+      "plane_sha256": "b34e8d5ecf060e72ae4397e40164d4648cd2dac611de6ed1f8c2d14ee57d314a",
+      "native_png_sha256": "9978c05313d1dce0fd3970ecaa580c252e2a264f8f3ea3e5516192d104b93f41",
+      "admitted_plane_sha256": "6e969967e5ec5e3e0d7b0b12ef93bd13d55b18ff13a80d694d54122eb0980bcf",
+      "occupied_cells": 19412,
+      "literal_cut": {
+        "id": "sk-t-1527",
+        "zero_cells": 5164,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              57,
+              88,
+              73,
+              121
+            ],
+            "cells": 528,
+            "middle_cells": 528,
+            "edge": false
+          },
+          {
+            "box": [
+              81,
+              18,
+              107,
+              77
+            ],
+            "cells": 1322,
+            "middle_cells": 292,
+            "edge": false
+          },
+          {
+            "box": [
+              19,
+              18,
+              47,
+              77
+            ],
+            "cells": 1366,
+            "middle_cells": 285,
+            "edge": false
+          },
+          {
+            "box": [
+              81,
+              125,
+              107,
+              150
+            ],
+            "cells": 455,
+            "middle_cells": 190,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1528",
+      "family": "Deck cartridge",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Technical gauge-like upper bay and clear amber flanks distinguish the central cut; no right edge access.",
+      "source_sha256": "ef4fe2d8c41760bd47fc96d18da78023f5e003a78808cd711b042c04ef58e972",
+      "plane_sha256": "f333c5d174e90bb43a87c09b6d1ff82bbca30ddcb49f490dd3defd9ccb88294e",
+      "native_png_sha256": "be673defe2ecda00844f36bfc38d68afcb32df37968a0d3c7ac10589a10c147c",
+      "admitted_plane_sha256": "40fedda2baaf3f02e5ac21465bd25d156851eef8d38dc46afc25372b8a445805",
+      "occupied_cells": 23482,
+      "literal_cut": {
+        "id": "sk-t-1528",
+        "zero_cells": 1094,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              55,
+              82,
+              75,
+              121
+            ],
+            "cells": 812,
+            "middle_cells": 812,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1529",
+      "family": "Deck cartridge",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Dark compact service cap works around the bright collar; the dark recess is filled.",
+      "source_sha256": "919ba6260938c320c2fa656554042e987adcef70340a55364d3380089f55517a",
+      "plane_sha256": "89213742ffb0155cd50c122e74b3c8446747b0f069fb69b72df24081e0477f02",
+      "native_png_sha256": "edb608d5be243b76081858928850748d96c7eacb40e5dc0c40b009bd1beea9c5",
+      "admitted_plane_sha256": "75f6f64060612a6bb9e7fe03e6402607e09997765d4d8734b3c5c66a609e66c3",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1529",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1530",
+      "family": "Deck cartridge",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "A legible machinery box with an isolated center slot and intact crossbar.",
+      "source_sha256": "b1286a626f3e4c1d81debeb3e83301a399d8525e9d8aad678f446730b24f78ac",
+      "plane_sha256": "d0ab0521360d3664cad2150b4a88f87af854c0295adbd0ea0ef8cd8ec14cfad6",
+      "native_png_sha256": "a33db3bd98c2c86932b7f2fef174be2d57ed4aad412b31b26368ab4325aac9de",
+      "admitted_plane_sha256": "3602edfb1497fdd5c9d2861a4c3107778133972d6269e0232622158b01c80c60",
+      "occupied_cells": 23982,
+      "literal_cut": {
+        "id": "sk-t-1530",
+        "zero_cells": 594,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              55,
+              88,
+              72,
+              120
+            ],
+            "cells": 594,
+            "middle_cells": 594,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1531",
+      "family": "Deck cartridge",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Distinct stripped rails and double diagonal brackets; useful armature appearance, no structural proof.",
+      "source_sha256": "50008e7cdddc82114a7524b45556b8d4c04ca30c21ec2e9da9149161f2f2dba0",
+      "plane_sha256": "cbb4a4893f2a44f3a633126298eab746c1a8fcd45a131e092e38e5865a804372",
+      "native_png_sha256": "e260459c09ba0bf36b6bc76ce50e3bd0bf32ad8bc32d61eba8034a458e2a88fb",
+      "admitted_plane_sha256": "26b72ba4769418e6297dcaed20c46e98b1ae803e73ccc7610ebbd2a1d9a56e9f",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1531",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1532",
+      "family": "Deck cartridge",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Upper glazing and removable small control module are reusable, but putative seam barely registers.",
+      "source_sha256": "169b7aef1f6f6e4e4f99326c4bb76c031c0f5d372e854f309182b37b90eb2687",
+      "plane_sha256": "418afdf2180e42ffdbe1942e38a4b47fbf783ed42c77e7d361d963293b78e7a4",
+      "native_png_sha256": "e088271b0a6ee2fef06f1377f6bfbf2ee2c478f278ece981a2be0f5fdff7d1bc",
+      "admitted_plane_sha256": "b47f505393dea4a136d902b5dd66e36e0996a24d8aa7c414fed2303056d0b530",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1532",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1533",
+      "family": "Deck cartridge",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Broad worn shell with clear little center break; nice asymmetry in the circular lower-right casing.",
+      "source_sha256": "0c3773f61b30b4c59679bb4d72c5b8d755ffd32764314a62977ab57baad2401f",
+      "plane_sha256": "2e31aef30ccf83074a56918d8fecff8610cfdfd2529a90850a160660cacf2791",
+      "native_png_sha256": "67250cf874746cfdc5f1c134c8a34631d75f369e12cf74f8dd8a99144c3ea026",
+      "admitted_plane_sha256": "fb3f898d73dce1b260c33042c14d66fead1a95902a85ec5bd99cc86fc3a4bb9f",
+      "occupied_cells": 24411,
+      "literal_cut": {
+        "id": "sk-t-1533",
+        "zero_cells": 165,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              58,
+              109,
+              69,
+              116
+            ],
+            "cells": 96,
+            "middle_cells": 96,
+            "edge": false
+          },
+          {
+            "box": [
+              58,
+              96,
+              69,
+              101
+            ],
+            "cells": 69,
+            "middle_cells": 69,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1534",
+      "family": "Deck cartridge",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Tall divided center void with restrained cyan edges and cracked orange wall plates.",
+      "source_sha256": "498eb79117b78bdb3b8da8cc5c326b3e84cfd1455188da02e790dd861755c6f3",
+      "plane_sha256": "bb268ae3fb8a4c03c970bef893e78917e25ef940a3ee966cb4ba406eb865e2c3",
+      "native_png_sha256": "a3d27d655cdb7d839ad01313ea65b4b3b13b478d0c226f5beb9849f503f095cb",
+      "admitted_plane_sha256": "1582b7790e2aef6365dce4b8827a86df6600b8994ee3d1aa246451595675b9eb",
+      "occupied_cells": 23447,
+      "literal_cut": {
+        "id": "sk-t-1534",
+        "zero_cells": 1129,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              51,
+              90,
+              75,
+              116
+            ],
+            "cells": 521,
+            "middle_cells": 521,
+            "edge": false
+          },
+          {
+            "box": [
+              56,
+              31,
+              71,
+              68
+            ],
+            "cells": 608,
+            "middle_cells": 336,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1535",
+      "family": "Deck cartridge",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Legible stacked cylinder banks, but repeated mirror face feels like inset decoration rather than service clearance.",
+      "source_sha256": "c8b90b6006fd0ad1af6f2374237943fc9f861b51efe74008b57771e7b3e6dd58",
+      "plane_sha256": "c8d76bda2c940892efdc04dd9c1a3dffde6e67b031ac50e25a2dcb989954ef9d",
+      "native_png_sha256": "321e484ae9f52e16bdc14cf2f3458d05a73c67accf48d259bebb65dd67453bf7",
+      "admitted_plane_sha256": "b8fb2b4a3aeec4448006716579e0eb5895eb54f55e9773bfe4c6c755637c0ff6",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1535",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1536",
+      "family": "Deck cartridge",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Two low spring-like seats and crown utilities are clear; tightly contained central dark patch.",
+      "source_sha256": "4922b22012a0b4198a5ac058d8cdd22078d1e466a91ccbc7582c53753e2aba7d",
+      "plane_sha256": "c9fe9b7432e49f4b4d3594e4065c578c2aa9de104d6edc501839663984d2f962",
+      "native_png_sha256": "8dc1a760dc569314e5b0c3e58231440f6a3bf1ed8682cd47b12cee96da75b370",
+      "admitted_plane_sha256": "7991521ffa50baed3c433b6b812334f7fa10fe67095d7f25f397107c0e0bb1d6",
+      "occupied_cells": 24576,
+      "literal_cut": {
+        "id": "sk-t-1536",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1537",
+      "family": "Deck cartridge",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Strong double rectangular opening with a clear sill and little interrupted center seat.",
+      "source_sha256": "f373a2c205824275e9405b54c5fc35c57a46f9dc5fdafc57a29c1d6050f49449",
+      "plane_sha256": "6bba1883e8b317a4c3f4611c114ded8e85de59e4b594a457a0de6cae09ebd7cf",
+      "native_png_sha256": "7c38a1284c94aafbbadb5fe415b07e7fe230b332fdfa4773f4ff29b10e1f1082",
+      "admitted_plane_sha256": "8102c4123c2368ada2493643cb6598ea260b43707263d4b621cb129105a0a964",
+      "occupied_cells": 12864,
+      "literal_cut": {
+        "id": "sk-t-1537",
+        "zero_cells": 11712,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              35,
+              45,
+              92,
+              86
+            ],
+            "cells": 2292,
+            "middle_cells": 2118,
+            "edge": false
+          },
+          {
+            "box": [
+              35,
+              119,
+              92,
+              148
+            ],
+            "cells": 1510,
+            "middle_cells": 1226,
+            "edge": false
+          },
+          {
+            "box": [
+              58,
+              92,
+              71,
+              111
+            ],
+            "cells": 277,
+            "middle_cells": 277,
+            "edge": false
+          },
+          {
+            "box": [
+              63,
+              119,
+              69,
+              120
+            ],
+            "cells": 13,
+            "middle_cells": 13,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1538",
+      "family": "Deck cartridge",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "width": 128,
+      "height": 192,
+      "rating": "pick",
+      "note": "Rust-green transom and central cut read well, but the left outside edge is closed.",
+      "source_sha256": "10a1162fe7dd3c9e16c57bbae458c60596f6822a8329009e443eb9909f722e6d",
+      "plane_sha256": "d2b4f4351dc3c8df427d87dca2cf7f45ad21aa9fc3210e8352fa6f57e5a6436c",
+      "native_png_sha256": "eb13255d73759fa8e2c1408586ccc5af193e7a727b37f355baac41bd890307c1",
+      "admitted_plane_sha256": "b234c4164239588a2b0d30ac20087818a56677c2a6f23c0862b2893cca878e3a",
+      "occupied_cells": 24018,
+      "literal_cut": {
+        "id": "sk-t-1538",
+        "zero_cells": 558,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              53,
+              85,
+              76,
+              111
+            ],
+            "cells": 558,
+            "middle_cells": 558,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1539",
+      "family": "Deck cartridge",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "width": 128,
+      "height": 192,
+      "rating": "parts_donor",
+      "note": "Rich dark perimeter border, but intended open right side is only a separate doorway motif inside the frame.",
+      "source_sha256": "64d58a7787ac43ab84ff7302c12c45c8a2c7876463cdf1ead3364b4ac81c6f6b",
+      "plane_sha256": "d252c88e88ea3eac4fbaaa200fee87757d48700d29e5f33ae17252324ceb6fda",
+      "native_png_sha256": "c7b3483be0c3c76432c4b28fe3a51e8415276ac8d369ae649f41f03dbd1bd8b0",
+      "admitted_plane_sha256": "10d33901ae6533d248008981b59200d35f67e186efbd0cf166ded7e02b51ed5f",
+      "occupied_cells": 23560,
+      "literal_cut": {
+        "id": "sk-t-1539",
+        "zero_cells": 1016,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              59,
+              87,
+              72,
+              117
+            ],
+            "cells": 434,
+            "middle_cells": 434,
+            "edge": false
+          },
+          {
+            "box": [
+              56,
+              82,
+              75,
+              122
+            ],
+            "cells": 190,
+            "middle_cells": 190,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1541",
+      "family": "Deck cartridge",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Industrial wide shell with believable ribbed screen and replaceable lower spine; filled geometry.",
+      "source_sha256": "bc6fc42a5c795abf8a10775b2059f61bf082a662004a6a136dcf3dc255294404",
+      "plane_sha256": "e14268c8613e0d363ecd5637efce5d1ff239a55544cd4277858462ec8a12318a",
+      "native_png_sha256": "24e6420a30d247a4773286dcd564d12190d5957e0f2579cb2b52523fa470dedb",
+      "admitted_plane_sha256": "6f8f612c0db4ce2b19dfbd3caef494c94d250dd77e935f10bbc6b0af75931d5a",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1541",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1542",
+      "family": "Deck cartridge",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Strong hanging skeleton, broad painted overhead service recess and a distinct separated right service module.",
+      "source_sha256": "10ea682e5cd33a20cd1ed93b93dbd766d884a7735c81f6b14507b9f1799cb25b",
+      "plane_sha256": "51f3aceaff7f6c3b17dc45f932c1eb4ac2bd2e28883ee9e2d80cf4ac53e12a53",
+      "native_png_sha256": "d168cc78f7dd1839a0fe1e8fd7a3dfd9bb14c7da463f14e56cdcda9aa2571727",
+      "admitted_plane_sha256": "17628290e839ca829565852083efefea658314811111bb318f0efdce03880856",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1542",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1543",
+      "family": "Deck cartridge",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "One visible hairline failure across a wide alternate deck, with seated extremities; painted not open.",
+      "source_sha256": "46dcb9ec484a46f251fd6339027dcf99a7db77a8655f7aaf237796f7f56dc1bf",
+      "plane_sha256": "5272cef5a105ece73ea3fc53aea69ea0e39959a9bf670be5631acead47d7c57a",
+      "native_png_sha256": "fba43cb6f16927d13aa3929ba9e811ed9504d0b9267c4dea363238fb5b936422",
+      "admitted_plane_sha256": "575d194fd030b270eb2619c6a8a19c6c9a7ea24c7f575b2c1ac7ace05b27df19",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1543",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1544",
+      "family": "Deck cartridge",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Boxed graphite grid, detached lower orange lip and small literal central opening; good sectional plate.",
+      "source_sha256": "e8dfab1617737608702c501263db98f04ad39433e33f10394cc9bc950bfb10f0",
+      "plane_sha256": "36220bb0ced7f0dd035f76bc1cad6e581783807e1e487a88a283aa7f4997a012",
+      "native_png_sha256": "1b00b6299b104a767aec53ecadcdbc9969b95d72052f7c4580a557eb23df1e9e",
+      "admitted_plane_sha256": "b7a3aeb59bd11c11f33ca6679465a0c5c8189fb5c7fd4624c9b634098d3b9ca4",
+      "occupied_cells": 40057,
+      "literal_cut": {
+        "id": "sk-t-1544",
+        "zero_cells": 903,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              89,
+              100,
+              121,
+              117
+            ],
+            "cells": 594,
+            "middle_cells": 594,
+            "edge": false
+          },
+          {
+            "box": [
+              83,
+              92,
+              127,
+              101
+            ],
+            "cells": 265,
+            "middle_cells": 265,
+            "edge": false
+          },
+          {
+            "box": [
+              121,
+              116,
+              127,
+              120
+            ],
+            "cells": 23,
+            "middle_cells": 16,
+            "edge": false
+          },
+          {
+            "box": [
+              83,
+              115,
+              88,
+              120
+            ],
+            "cells": 21,
+            "middle_cells": 15,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1545",
+      "family": "Deck cartridge",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Exceptionally clear jagged center removal and dropped cassette, with separately readable frame and left/right seats.",
+      "source_sha256": "28430efa9f2c171ace71889822d068bb6ffeee7adc78099b6b442995c76e4fb4",
+      "plane_sha256": "1b105b6beac11b54d2f296f51407b3262645dd31b572213f0589cad2eb784b68",
+      "native_png_sha256": "489baea00bb55a8e688a26c062df6c05c4eceb31769fdf596110dd694e38aa6c",
+      "admitted_plane_sha256": "783224257c95dee50e5019fa9f8510d677d8614a82b54e398719dec930641f17",
+      "occupied_cells": 37889,
+      "literal_cut": {
+        "id": "sk-t-1545",
+        "zero_cells": 3071,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              101,
+              51,
+              155,
+              110
+            ],
+            "cells": 2466,
+            "middle_cells": 2466,
+            "edge": false
+          },
+          {
+            "box": [
+              169,
+              51,
+              209,
+              66
+            ],
+            "cells": 180,
+            "middle_cells": 116,
+            "edge": false
+          },
+          {
+            "box": [
+              81,
+              51,
+              87,
+              66
+            ],
+            "cells": 112,
+            "middle_cells": 112,
+            "edge": false
+          },
+          {
+            "box": [
+              43,
+              104,
+              76,
+              112
+            ],
+            "cells": 78,
+            "middle_cells": 55,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1546",
+      "family": "Deck cartridge",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Thin trim and four dark circles are useful, but repair prop reads as a graphic accent and the plane is filled.",
+      "source_sha256": "df6faa3f0e5c1fb8cb706869f080bca4b1425d235c5e00a9fc6d879d29db49b0",
+      "plane_sha256": "32fc874848c4b858ad0d839dbee5cd5357157d4506346f209ef7229cde930b4c",
+      "native_png_sha256": "a901a0a8cb5ceda63d02e7bfea1a3c725d49d429391c1c2d0bc1be2ab48dde43",
+      "admitted_plane_sha256": "b2448abe6481d298ebb8e8e984c2cd10310a171d2abe1d39105d9ecf7d5134ea",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1546",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1547",
+      "family": "Deck cartridge",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Low profile but over-layered rectangle frame; retain only the small orange recess and lip.",
+      "source_sha256": "2f459977b7856e34ee8b2be7781d087b9ef25b5acb405a7fbaf56dc672176ab2",
+      "plane_sha256": "618de7f0f2e3517da83e47a60c9e6469da14368f4267213e3f5585bc13be5d7f",
+      "native_png_sha256": "75d3d656b0387017d15d65a0db1a8e81d1b37d43818630809aa0fcf89150f5dd",
+      "admitted_plane_sha256": "09c6448364c963ee19d5d06cd27a41653d5b9161182a58f77f349942848d768b",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1547",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1548",
+      "family": "Deck cartridge",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Strong clean containment tones; perceived tall opening is occupied dark panel.",
+      "source_sha256": "a84c7034c883eb31da043094465e3c156149a3cb233662e0ad022707cb753a99",
+      "plane_sha256": "1db8af5ef689d88e9d3c0a26a4ba6f7d2feb22065cac05230a500a7a89e094a1",
+      "native_png_sha256": "03d61c08f89702470f15fa5ab89a0e299ce739aded2e3d35ac80379fad0a5c77",
+      "admitted_plane_sha256": "1a18f8a88c5657a56f86e1853a2cfedb6d5af9173c8a46965dc3b1fec7900018",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1548",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1549",
+      "family": "Deck cartridge",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Good side machinery and trim; left portal absent and central frame overly nested.",
+      "source_sha256": "d267db7b53c38cc117a069159fa9def6c6bda451801a9917e93bdf0ec3af665c",
+      "plane_sha256": "91d2ce4fcdef47151d2cf42bb028da2e0b5d25ed508d8df4061ce30531004ea8",
+      "native_png_sha256": "891832c983d9c28e1c1dc8b27cced28a5dfddccddace7f5a4f329d0e8ba022e0",
+      "admitted_plane_sha256": "cb5d5c575abc987e77c231c0c60e5bb21c32ce5e742ef990d0669f5029b8311f",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1549",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1550",
+      "family": "Deck cartridge",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Useful front vents, but dense nested rails and filled right wall compromise the access brief.",
+      "source_sha256": "1b66ac5e8a6440676172c47932131ecece7f4528016978ad43a74bf13956e306",
+      "plane_sha256": "e11a1e7227e7a26b9b163210aff70cc29b98c1dfa9f17564e112a3a3618023d9",
+      "native_png_sha256": "acbfe0d8eccb47908b51750909f5278867a4a5c1c38aadcbb28a706078c463ec",
+      "admitted_plane_sha256": "e5eb3a05c88e09f27a991495a1da335fc61f21f77b9e33708898ba09ea5f6aaa",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1550",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1551",
+      "family": "Deck cartridge",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Local orange suspension hardware above a split sill reads clearly; only a painted dark panel.",
+      "source_sha256": "7d8617640688f15aa7041996d952ede58e6c3f1e13d48c83169644fa79c9ed81",
+      "plane_sha256": "77a475eeb83cafca77885f2087f5e81ae6b2bc15a0709daceb940e18ec14ed69",
+      "native_png_sha256": "5d7d51f48b6d9bf4d7310f33988a01c08a2f86c49f78197236e41dee1c6221aa",
+      "admitted_plane_sha256": "1c69d9382a39fcf873265dc2ef8ec9d2711070ce5fde3734bb223711a5b42d82",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1551",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1552",
+      "family": "Deck cartridge",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Excellent cool white and teal containment sleeve with repeatable window stock and solid lower frame.",
+      "source_sha256": "cdcddbc3b9098163893e107dc560c82db9fa04a9df29a5d0b6382418f7fa7181",
+      "plane_sha256": "e1a8795b3f7a3c4121cb67344abb436ee8eb648fb09bb47c580e902ef778c477",
+      "native_png_sha256": "c5cc904e64148ed58381bf93fac5862ba6483498de93aa3082d5925b9b9678fe",
+      "admitted_plane_sha256": "6bd8d75a766ac06c34378283716161ec68514d5d24170d0bcebf259a09148f74",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1552",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1553",
+      "family": "Deck cartridge",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Upper white bay crowns a distinct real lower void and separate removable plate; adaptable sidecar.",
+      "source_sha256": "56db7cb048e8b252b81066c714a11860230c80053cda011d3329de1d9af7db28",
+      "plane_sha256": "dd021dc27be911afefbbeb2045fb411d8f36b600665ee3c84ca6234aa4c8bc77",
+      "native_png_sha256": "3fe83b86818642746716bafd330fb5f83fcd1eb7a13e13ce2c0e22fc6c672642",
+      "admitted_plane_sha256": "f3be5de5281029ea0c758caa2afd3b11638c3fc4a705adf3a2bd5c153c5bd1b3",
+      "occupied_cells": 39733,
+      "literal_cut": {
+        "id": "sk-t-1553",
+        "zero_cells": 1227,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              103,
+              96,
+              153,
+              120
+            ],
+            "cells": 1227,
+            "middle_cells": 1176,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1554",
+      "family": "Deck cartridge",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Nice stacked blue glass and modular display banks, but little visual emphasis on the requested crack.",
+      "source_sha256": "086d6893f397a75c0a569e781913d3b6bff0315ec55b1865fbb51543295ac291",
+      "plane_sha256": "2e28a839a243b377ec41cd933de0c9a5a6af051f805f7ffe45213b9f20c9680f",
+      "native_png_sha256": "1d1d0b51a1126c6926d9216714d8482b306a7227e2b8bf9d49f351112432345b",
+      "admitted_plane_sha256": "9fb132a1070fbbc5fe3f2e4102dbe40cff63cfb724c64bd0af19fe32c74ac9e5",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1554",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1555",
+      "family": "Deck cartridge",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Three cool glass panels sit above a broad central lower removal; shell and deck stay visually distinct.",
+      "source_sha256": "f7b25cfd982dcae66bfed814e16af1d3b0497d799d1aaa9e55f98a8397affabd",
+      "plane_sha256": "9ebfcdcc244d9aa4d623c65dd99ab86fa8a927206806f9e1d984ad5215410497",
+      "native_png_sha256": "7794c2e1702d4714063f432ec573998388ebdde75036896318098e86c02512a7",
+      "admitted_plane_sha256": "c193dcdea3461d8a78a939ff51511a1d1676c750bc618dd4cea016be6f7033df",
+      "occupied_cells": 31789,
+      "literal_cut": {
+        "id": "sk-t-1555",
+        "zero_cells": 9171,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              93,
+              91,
+              163,
+              136
+            ],
+            "cells": 2172,
+            "middle_cells": 1269,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1556",
+      "family": "Deck cartridge",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Paired orange seats and markedly brighter utility walls frame a well-defined low literal gap.",
+      "source_sha256": "833b4addd947ee12b9fed774cb96b6c287a0f249e4b420fa1b819b74148260e0",
+      "plane_sha256": "1415a0e8d74b1494ea3428dec5b1787bae717b37fffd0a988454871998361e98",
+      "native_png_sha256": "18734220a86f775e6246a7c506b559a25d79cc2b8e3ba4d98a73b62cbf6b9b2d",
+      "admitted_plane_sha256": "f079608fd96f529d105a49e10fd845258ce3254bf461e3dfc7c713a4223dcd5c",
+      "occupied_cells": 36818,
+      "literal_cut": {
+        "id": "sk-t-1556",
+        "zero_cells": 4142,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              106,
+              84,
+              146,
+              97
+            ],
+            "cells": 574,
+            "middle_cells": 574,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1557",
+      "family": "Deck cartridge",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Coloured splice is attractive beneath the white rack, but the tiny repair gap is overwhelmed by repetitions.",
+      "source_sha256": "e38d5ccfa16adee085a39860c44f42cd7dd12032ae8039298cabe7912bd6a6a9",
+      "plane_sha256": "854c59267eb3c17952037bd25ee159b3d4adf3e2f372bf720599dd0ef8737b62",
+      "native_png_sha256": "b4e156a476ca56cab0ac6d242ff3af7e7196ce335bec7ea41d2c0c441f5eddb4",
+      "admitted_plane_sha256": "7417e14d48db62bc5061a3db2dc6d524f3a96d44eeb0edeeb277aa23b3680990",
+      "occupied_cells": 40408,
+      "literal_cut": {
+        "id": "sk-t-1557",
+        "zero_cells": 552,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              100,
+              111,
+              159,
+              123
+            ],
+            "cells": 316,
+            "middle_cells": 96,
+            "edge": false
+          },
+          {
+            "box": [
+              159,
+              111,
+              164,
+              118
+            ],
+            "cells": 41,
+            "middle_cells": 41,
+            "edge": false
+          },
+          {
+            "box": [
+              173,
+              115,
+              177,
+              134
+            ],
+            "cells": 100,
+            "middle_cells": 25,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1558",
+      "family": "Deck cartridge",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Low ceiling is clear beneath orange service band and supported teal glazing; filled appearance donor.",
+      "source_sha256": "be152b6885ac8770f8fe02be2cda0a279bd6142b8c8150104a9e450e4b0294b9",
+      "plane_sha256": "aa053b283e5b3ccdbd91e5c71fb409a9839c7dcaad63c08f20be73cd5e44077b",
+      "native_png_sha256": "601d31674fff30fd9a960aa583a2a733e3d7867e42ae43f226b148df049e24ac",
+      "admitted_plane_sha256": "8df2ca1db9f1483385997a50cff6e934d22921284783b29d54e35ee2d2ac783c",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1558",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1559",
+      "family": "Deck cartridge",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Cream sidecar has useful blocks but occupies too much of the tall central panel; no real cut.",
+      "source_sha256": "8d7c320bebc9418302497cf93e08223425936ae31624557a6952afa908b7a39f",
+      "plane_sha256": "e38ba13a77d0ca15cee1f3e746f1df70b5becad5cabf31c7de5b00b87321f164",
+      "native_png_sha256": "28d8469088c084555b04e9a1db2785fcd931c563004b97eb4b86dea3a53ed66c",
+      "admitted_plane_sha256": "576561ea5751a791885278ebf6c483a1818dc4e0a4687b7b9ba4f78d370a8efc",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1559",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1560",
+      "family": "Deck cartridge",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Clear utilitarian bands; left cue reads like an inset side-door stamp, not an edge opening.",
+      "source_sha256": "8227061d15e7270936463a2b8acd83d4e9907ea76bf2a7810cbc6d9512fb2c0a",
+      "plane_sha256": "2b0218d9a7fb7c08c671bde5a3220f6185e11fb9e2196659ac65c2a55a158723",
+      "native_png_sha256": "f700413172eebdf88f16fbbf9bf5e37c2790ec4d82e07d9b25d5588c71d9a4a7",
+      "admitted_plane_sha256": "a8e724bb0d910f3e58b3bc8adab92260ce00dad42a2b717f0917480f16af19e6",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1560",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1561",
+      "family": "Deck cartridge",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Showy orange broken plate can be harvested; almost symmetrical center does not produce right access.",
+      "source_sha256": "55f0b56ff4a5b9b6758d9bdba91bfe6ab71723b5d19bdcefee4aab8b2efca7ec",
+      "plane_sha256": "e2183ea63c411044b8e603b63fecb71860d96f57e850c7cdf7bafb04b2a4b7ea",
+      "native_png_sha256": "322c444b920604b3dfeba7ac9c857aa62813a045fb8794d492d148c170cf0814",
+      "admitted_plane_sha256": "fbb7cc591885add522b64ae266201c14c121349ed2a68f8f2a024a7797d2571a",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1561",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1562",
+      "family": "Deck cartridge",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Brighter white upper grille and single blue side light frame an emphatic cut line; filled.",
+      "source_sha256": "2e33e2aa5bcdde11470ba1aae0d10b62be56860f11a7bec9823704f2a6ce9d6c",
+      "plane_sha256": "af603bacc0ad516ad2bf8039f271b5e96e278db3e8bcc6b3e52b2956d9428d00",
+      "native_png_sha256": "ec3abf05a58fdacbaef59892c0cac3a0e00e412dca087c860e235afced071fb7",
+      "admitted_plane_sha256": "f3a2c6704d8f6b558f330476fccc6c23d38a2173aef98fcbe6e54b9114b29655",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1562",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1563",
+      "family": "Deck cartridge",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Bolted graphite panels and centered cassette have strong simple shapes; preserve trim, not inferred aperture.",
+      "source_sha256": "09bf7e95b3ba7964e2bf59b6409c9696004032304507511d3179fca1c3459743",
+      "plane_sha256": "ad4a80e8f7c3e0c082a7b57697dccb52684d0ff74c226a789e51dd769fab331c",
+      "native_png_sha256": "332291d4d87e67541400888de441ddf0ab1a4df85f74dbbec181248d04ad90d8",
+      "admitted_plane_sha256": "e0aebd457ca4bbffebd0e883b6a889452859eb51fc271fc3e65e06b9c8f8ff43",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1563",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1564",
+      "family": "Deck cartridge",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Outstanding stripped sidecar and exposed orange machine, two visibly different modules in one coherent frame.",
+      "source_sha256": "90cad7acfec45b27b68abe9b2e82aeda9be606dfc04dabbe4f79004bd8628190",
+      "plane_sha256": "86238cf8cbf6e8752ffa22aaa4281d3c67362e7b8a5d54793d0a565c1654de90",
+      "native_png_sha256": "9885cf4572eca485b055c0985919111fee3b7a9b36f67cd43444e67b7d542eac",
+      "admitted_plane_sha256": "21c290d5127e829b804991da90403d687f6148a2cb1723ad1adb4b9c64c74550",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1564",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1565",
+      "family": "Deck cartridge",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "A few useful thin horizontal trim and crack accents; filled rectangle reads as panel collage.",
+      "source_sha256": "91e997be16d5db4ebd43597ed15e7113d3cfc8f705fce113b86546e40123f2ed",
+      "plane_sha256": "0d2d6a30c91a3e718ea22ad856d008bd188c282dabc60d181b09e7e89bb7b0a5",
+      "native_png_sha256": "3f32bf07340bd9cde0e34efa4f6551b71be960e6bcc3449cb93ddb8c0291a15a",
+      "admitted_plane_sha256": "a172fd00e3abe8714f49a2f82f4aee348f8591fd4cb5c09454e2909a3e5d3eed",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1565",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1566",
+      "family": "Deck cartridge",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Straight graphite slab bounds a clean central removal with a lower displaced orange piece.",
+      "source_sha256": "d9856cbfc47160aea3b661fd1d82cdf85ac186275779a1b7523f247d643ae3e1",
+      "plane_sha256": "8af64327b5275b2316eea4031a7bd435830893dbdf71fb28e929e116b26c78fc",
+      "native_png_sha256": "948514a2bf911734d7d81f1fc358d863fd88a789d2882cf5ab07095bc1a04ccf",
+      "admitted_plane_sha256": "dc64f7ef9b3eb45d562662a0127c484f7cf597fdf1c07e5bc84ea8b3e3b26d0f",
+      "occupied_cells": 39266,
+      "literal_cut": {
+        "id": "sk-t-1566",
+        "zero_cells": 1694,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              105,
+              67,
+              151,
+              101
+            ],
+            "cells": 1645,
+            "middle_cells": 1645,
+            "edge": false
+          },
+          {
+            "box": [
+              104,
+              62,
+              152,
+              62
+            ],
+            "cells": 49,
+            "middle_cells": 49,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1567",
+      "family": "Deck cartridge",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Slanted remnant and damaged orange supports read as genuinely interrupted join, despite filled plane.",
+      "source_sha256": "a9b6ed0f6f97799653ac9857f6d41655f62ec138dfb3e587cbaf09b50c4e51c8",
+      "plane_sha256": "6e31a331a5377d71638fd29176946bf3de5288cc3918dd091a20091b1bfac7cf",
+      "native_png_sha256": "ab0cb3a934fdcf44ad89a309dfeb73160d60cc05342598c4359b77bb8334e944",
+      "admitted_plane_sha256": "c4c3d61e9b104b0077e52f376c8b3223663fb06b8fdbaa93ab2d3ac358046327",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1567",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1568",
+      "family": "Deck cartridge",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Asymmetric maintenance machinery is the meaningful counterpart to the coherent framing; keep glazed dark volume cosmetic.",
+      "source_sha256": "f01ee6722881757b4a57649c2d4c6a7c2ff23d59b38b7910a8d26eacbfe9c763",
+      "plane_sha256": "d6814f652566d3a0b0323d637d9121fbb0eaa9aceaf8cefc12e1d9c745f914f9",
+      "native_png_sha256": "393bcaa4b2dcce3ec36fef43dc893ed95e1d00f618a72fd57bc5e4d88c69c0a8",
+      "admitted_plane_sha256": "ef22bad5e7552de947e69b0759bce585e4e05e9012ea684bb316d598f795fa98",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1568",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1569",
+      "family": "Deck cartridge",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Exceptional broad low-headroom cavity with isolated bearing front details and tidy overhead service band.",
+      "source_sha256": "0af46286ceb3fc7c561e7fa994bc7dd1333c860b0d97af92ec0602842d5a43b1",
+      "plane_sha256": "aa4f2bb524d4231f62551dd87c7e15d79fcf5001dd24daf6515ec97f36d496df",
+      "native_png_sha256": "9520e551c8328d2e4ec09bf47640f251fbe8c96e9c2666b9a6b6743fab83f2fb",
+      "admitted_plane_sha256": "a3e9936a46ea20052829694e9e09bdf543116f4a168d052d9f167948eb47d59d",
+      "occupied_cells": 34112,
+      "literal_cut": {
+        "id": "sk-t-1569",
+        "zero_cells": 6848,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              32,
+              73,
+              223,
+              105
+            ],
+            "cells": 5534,
+            "middle_cells": 3678,
+            "edge": false
+          },
+          {
+            "box": [
+              20,
+              56,
+              235,
+              101
+            ],
+            "cells": 1314,
+            "middle_cells": 508,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1570",
+      "family": "Deck cartridge",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Tall real opening with clean diagonally braced upper shoulders and small visual anchor boxes.",
+      "source_sha256": "9b6531a16a49fb1011836e839340c1f713f59025add251bfb5a07b021bce3644",
+      "plane_sha256": "2b3308dae4178534a3d7967b454c9010e684094f6b16ae12b520f2d8f6b83739",
+      "native_png_sha256": "d1dc8a026281d348667c4b32ccca977b7dd57ab83a753f4cd0c4a25fc7aacbb7",
+      "admitted_plane_sha256": "2856839d5984e40a094b6016dbba52289c1149d6a7cac93f1f980a317f91eca2",
+      "occupied_cells": 36875,
+      "literal_cut": {
+        "id": "sk-t-1570",
+        "zero_cells": 4085,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              88,
+              43,
+              168,
+              105
+            ],
+            "cells": 3981,
+            "middle_cells": 3981,
+            "edge": false
+          },
+          {
+            "box": [
+              83,
+              56,
+              83,
+              103
+            ],
+            "cells": 48,
+            "middle_cells": 48,
+            "edge": false
+          },
+          {
+            "box": [
+              173,
+              57,
+              173,
+              103
+            ],
+            "cells": 47,
+            "middle_cells": 47,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1571",
+      "family": "Deck cartridge",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Strong cyan texture but filled lateral wall, center hardware reads as glossy twin cabinets.",
+      "source_sha256": "f76e21fc9bea79d9282f1eb56d242479b723b2ffff416072559fba7376d3d666",
+      "plane_sha256": "84d4a05784643c9b46de7e8e4b2cccc0d64aaf2a69eee6c5b9566967495a31e6",
+      "native_png_sha256": "466399aadc356d2ae96f2258d467d7629d717ae50d939e5f7c748c2fefa6cb9d",
+      "admitted_plane_sha256": "cde2412ad45ddfc6328be88d5e91df8d2ab2e90e16cbef44de23225100bd6897",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1571",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1572",
+      "family": "Deck cartridge",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Long secondary sided recess and small lower center module; no true right access or clear aperture.",
+      "source_sha256": "79e3964f8f95fd7699373ebf2d707010cd6df552eb0b1be2ec010adb95a7aefd",
+      "plane_sha256": "b01b01ea12db255feadd01f046f99b042c4e7bf96d3615658f3232b93ff15c7b",
+      "native_png_sha256": "cac7c09bae3c7880733e90ae0669fb3061e086c757139fe339eedb6819e73d29",
+      "admitted_plane_sha256": "24a314564c3a6e41d537d75dc12586b090a19a6831d3edddbce8c6e99e20ed1a",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1572",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1573",
+      "family": "Deck cartridge",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Bright practical striping and orange lower panel are usable parts; cut hierarchy underwhelming.",
+      "source_sha256": "7fea584949697d34fca310c6242399cdfc6ab69f598af93be217b2f4a5b4b433",
+      "plane_sha256": "09c9808ff27adfdacfa116ada3606e0abf1582943ca93e8f628c2c5bd9db97b9",
+      "native_png_sha256": "d44cccf270b754e3801da0a7bd61eb009b70da637cc9d223febba06ecbace99d",
+      "admitted_plane_sha256": "290bb00c8105633d63636007dfdde1d22b8a6788cee5f900a23a962d44f588c8",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1573",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1574",
+      "family": "Deck cartridge",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Clean dark glazed service strip with an independent sidecar and restrained hot accents; filled.",
+      "source_sha256": "365a5e49651de7ac96629b618bae1923d67e34a3e4b56790189bfffed6e1bf79",
+      "plane_sha256": "41771eaa8d7c24ef0c4eefc9f9f76e6559eb5d8bc1d253301b46bb1558dc1ad1",
+      "native_png_sha256": "347d8a60993eeddb26fe457813a0edcaf8125e4635eb5a518314186af8d91bd3",
+      "admitted_plane_sha256": "a68b5d2ebb7a71371160bf8af9096dc9f0696672938e17d15e9faac99447b8cf",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1574",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1575",
+      "family": "Deck cartridge",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Exposed crossing braces under a thin mid joint are a useful distinct donor, with a small literal cut.",
+      "source_sha256": "2c3366b546f88013d0031b05025594b73501ddb19b7d47867d0ccffade332025",
+      "plane_sha256": "d9cbbefa1ae22325a0709745fff38493562aff963edc45071c9bab3490c0bc91",
+      "native_png_sha256": "7c3f7757e9905e14f00d67e63c5f2f76cb3e427c2f541abc479054c5e20f4acd",
+      "admitted_plane_sha256": "31b063e1e232243b7bae4774676c9e3cb1d362211fc63133309cad5a3f8245a0",
+      "occupied_cells": 40591,
+      "literal_cut": {
+        "id": "sk-t-1575",
+        "zero_cells": 369,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              112,
+              97,
+              148,
+              110
+            ],
+            "cells": 333,
+            "middle_cells": 333,
+            "edge": false
+          },
+          {
+            "box": [
+              112,
+              101,
+              117,
+              106
+            ],
+            "cells": 21,
+            "middle_cells": 21,
+            "edge": false
+          },
+          {
+            "box": [
+              144,
+              101,
+              148,
+              105
+            ],
+            "cells": 15,
+            "middle_cells": 15,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1576",
+      "family": "Deck cartridge",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Visually tidy paired display fixtures, but the supposed negative space is all painted solid.",
+      "source_sha256": "5a28cb8ba108529b04485c28a1a20dcecb20c89de341f4c2f4b8dfb644f9aa40",
+      "plane_sha256": "28413b39015724e536471771c80975ddd06bc92900b91dd415076fa1d641597b",
+      "native_png_sha256": "224b67e02164bdfd0923278252a48e2a86990b2fb6c318668bad0394cd523c17",
+      "admitted_plane_sha256": "0d879676cd48f5a4cdd3ffc31604963b7adabbde51d8fcda4cc152ec1cf9c633",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1576",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1577",
+      "family": "Deck cartridge",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Strong closed upper rails and square genuine lower removal make the drop zone very legible.",
+      "source_sha256": "98fe2a523d5ce79539c87187dbb203f2ca565c97756c866bf5dad43d160ba427",
+      "plane_sha256": "ee65bf01bd6d9a4b1f95f64f02d734b7b46a3b83135ade5f7d9962ab4cf0c456",
+      "native_png_sha256": "53a71b4c21fac40341650dee69588536164825044c78e81a7ec43d2b920a49bd",
+      "admitted_plane_sha256": "cc153334a28e94e8a13c83e0f151e11475037208a637b6a5ec76708591cea619",
+      "occupied_cells": 39718,
+      "literal_cut": {
+        "id": "sk-t-1577",
+        "zero_cells": 1242,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              110,
+              85,
+              150,
+              110
+            ],
+            "cells": 1066,
+            "middle_cells": 1066,
+            "edge": false
+          },
+          {
+            "box": [
+              111,
+              112,
+              149,
+              113
+            ],
+            "cells": 78,
+            "middle_cells": 78,
+            "edge": false
+          },
+          {
+            "box": [
+              111,
+              82,
+              149,
+              83
+            ],
+            "cells": 78,
+            "middle_cells": 78,
+            "edge": false
+          },
+          {
+            "box": [
+              153,
+              88,
+              153,
+              107
+            ],
+            "cells": 20,
+            "middle_cells": 20,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1578",
+      "family": "Deck cartridge",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Tiny deco panels on either side are useful but the center break is all surface detail.",
+      "source_sha256": "16d4fc7a8ce97db53e57e70687f5278cf16895d3891f981850c694516de35183",
+      "plane_sha256": "e2ca02d702e1cb1e7435a477eb25d768a9c53a44beb2448548e0e2904bd46628",
+      "native_png_sha256": "c8b15cee707802635daa9637a497ba6c0b1871a5668cc542cc6bbf4431d94c92",
+      "admitted_plane_sha256": "d680cd7dfe74bef8ef89689af707103ed42bc39b7207f83263b17b235ac164c4",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1578",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1579",
+      "family": "Deck cartridge",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Visible temporary diagonal prop and distinct exposed service pockets; exact retaining support unproven.",
+      "source_sha256": "51b246cb9bbb18f3ba38d3662c6e775b6ec357ae2ed405d259f1fdec0466955c",
+      "plane_sha256": "982d2e7725fe61d393f40c8a5d5a8e2ce85645a455a23ad9e67d255f7e55d4c3",
+      "native_png_sha256": "7fb0db892b4f176d8a914297d8dd31dda30e9c814a7b207d13364e45dbaeff39",
+      "admitted_plane_sha256": "632053ae1317ba3e2f1a1f0e81bc28b1df95076b0b8e977d53138850a8968f5e",
+      "occupied_cells": 33353,
+      "literal_cut": {
+        "id": "sk-t-1579",
+        "zero_cells": 7607,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              105,
+              107,
+              151,
+              119
+            ],
+            "cells": 411,
+            "middle_cells": 411,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1580",
+      "family": "Deck cartridge",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Cohesive compact low-ceiling module but the aperture is a narrow seam, not an opening.",
+      "source_sha256": "d04045ad8c6ab7f009cdb7a38f1bc829fd2d9b91e9350c31cfa01575095b72ca",
+      "plane_sha256": "6f2590cd270c6a3b0e3031424067bf4588dfc34d5cb7273923784dc92f9e6a3f",
+      "native_png_sha256": "b616b84ae19bb8c76c42a4b22d8125052c1a82ef0677210f602c0c29bcc85297",
+      "admitted_plane_sha256": "54ebeb88bf5c123c755cb33eade9eca98899e836ffa3c61647ebb559edfdbc07",
+      "occupied_cells": 40874,
+      "literal_cut": {
+        "id": "sk-t-1580",
+        "zero_cells": 86,
+        "center_bearing_region_zero_components": [
+          {
+            "box": [
+              85,
+              109,
+              116,
+              111
+            ],
+            "cells": 86,
+            "middle_cells": 86,
+            "edge": false
+          }
+        ]
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1581",
+      "family": "Deck cartridge",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Tall graphite glazing and side equipment cleanly contrast the extensive white shell; filled.",
+      "source_sha256": "6dda308b2e9a9151b1f8b41cb40932c9c9bdb161149ce32833dca9bae2cb5488",
+      "plane_sha256": "df14949f2549800bb9dd97ce4ad6aad26a8abfad90a01d07bba0daa8ec5e30d0",
+      "native_png_sha256": "a7d1898f6564791aa4fe66eb146968623f2e9ffbda46ce046fbb97dc60b30503",
+      "admitted_plane_sha256": "53539cbd1ebbbeecfd76b5203bc4d88cf20dcbda84b3b3c38c0c3a99423422cd",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1581",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    },
+    {
+      "id": "SK-T-1582",
+      "family": "Deck cartridge",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Individual upright strips are usable; apparent left opening is closed along the full edge.",
+      "source_sha256": "408b7560c2d87df32d5b765c7cfe694754914113738f7721a166348f192e5bd8",
+      "plane_sha256": "ba2f5b64d3b2c41e7098905e57686685eeef6366fd8fd2037e36ecb206e81460",
+      "native_png_sha256": "fb26c6e5e1dca570fda94645c4572661f11d883bee212ed51f7e3041ea60abaf",
+      "admitted_plane_sha256": "3a313406c3e4d80f36391fe7394bd41fccd8d488eb348497af53e5b154638a00",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1582",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1583",
+      "family": "Deck cartridge",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "width": 256,
+      "height": 160,
+      "rating": "parts_donor",
+      "note": "Good enclosed ribbing, but no actual right opening and little asymmetry in use.",
+      "source_sha256": "788a7963a3c8567d1ebcbfa62fb8eb7220113eeede785df54feddbf20bdcc5fa",
+      "plane_sha256": "4b6a23981414331731ad5fdcedccc322a11b54d8e01ba1c7ef87758ab6e8e14d",
+      "native_png_sha256": "8061ce4f6856c15918c0ba91df458c8f754db23d168196dc82356359203724a8",
+      "admitted_plane_sha256": "90ebdcf2eed05bd5e5de44a5da1a150e7406de8c8e34ee6bab2737ce3b84a5ed",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1583",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": 0
+    },
+    {
+      "id": "SK-T-1584",
+      "family": "Deck cartridge",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "width": 256,
+      "height": 160,
+      "rating": "pick",
+      "note": "Three local practical fixtures and dark split deck show task lighting can clarify a filled seam.",
+      "source_sha256": "356f04088e67a2b2378946d7c36bd3883084f948bb30fe148efa1b8a16a0463d",
+      "plane_sha256": "602fbcacae9edadb4e1ec882ec36eab03e66fa616669bf980a7cc985847831cc",
+      "native_png_sha256": "3535935120129abc9adbd1829eb73fcbda3f6c973baac07334a08aed9dbca363",
+      "admitted_plane_sha256": "1c519a8256dd64bf0942b4340881a2e804226f6a9fab9780d5994221588057e5",
+      "occupied_cells": 40960,
+      "literal_cut": {
+        "id": "sk-t-1584",
+        "zero_cells": 0,
+        "center_bearing_region_zero_components": []
+      },
+      "source_normalization": [
+        "op-to-shape field alias"
+      ],
+      "requested_edge_max_clear_run_depth4": null
+    }
+  ],
+  "source_completed_manifest_sha256": "37e442382987fd94d1bfcb20663da09897cb55cc450a20bf859c0433845deee6",
+  "metrics": {
+    "zero_empty_cells": 50,
+    "requested_edge_clear_12_depth_4": 0,
+    "requested_edge_count": 16,
+    "removable_panel_center_empty": 8
+  },
+  "totals_by_size": {
+    "128x192": {
+      "pick": 28,
+      "parts_donor": 11
+    },
+    "256x160": {
+      "pick": 25,
+      "parts_donor": 19
+    }
+  }
+}

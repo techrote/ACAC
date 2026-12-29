@@ -1,0 +1,5188 @@
+{
+  "source": "lir-20261229-sleeper-ship-structural-kits/terra",
+  "reserved": "SK-T-0089..SK-T-0176 only",
+  "generation_receipt_usage": {
+    "input_tokens": 33388,
+    "output_tokens": 347244,
+    "usage": 380632
+  },
+  "plan_sha256": "f9e5dce09a4e29ecb996fce92ddc119431386f6ccad4824cf3d2b5328c8e7636",
+  "done_sha256": "37e442382987fd94d1bfcb20663da09897cb55cc450a20bf859c0433845deee6",
+  "review_counts": {
+    "pick": 58,
+    "parts": 27,
+    "technical hold": 2,
+    "visual hold": 1
+  },
+  "by_size": {
+    "128x192": {
+      "pick": 29,
+      "parts": 13,
+      "technical hold": 2
+    },
+    "256x160": {
+      "pick": 29,
+      "parts": 14,
+      "visual hold": 1
+    }
+  },
+  "guarded_rectangle_count": 70,
+  "edge_alignment": {
+    "requested_variants": 16,
+    "verified_matching_interior_edge_bands": [
+      "SK-T-0142",
+      "SK-T-0164"
+    ]
+  },
+  "identical_material_planes_in_scope": {},
+  "method": "Largest guarded interior all-zero rectangle with four nearby frame-edge occupancies >=0.48 (up to 4 px away), min 12x15; screen-space donor evidence only; nonzero includes decorative materials and is not structural verification. Connected zero holes use four-neighbor cells, exact zero only. Exterior void is not a portal. Edge4 means four clear columns throughout an internal vertical band of at least twelve rows; adjacent occupancy is not support.",
+  "capture": "DevRig pinned Godot Classic Compatibility through hidden native Workbench normal Load. Offline ordered painting preserved authored operation geometry. Exact board and admitted native material bytes verified, then native framebuffer cropped; not flat paint previews. No physics/load/playability claim.",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "100600c29887d867fe988de9a6eeb9ce3ff1ba7560f290034b711c72c57f084e",
+    "recipe_sha256": "57b2eb51fd1d50072148f0a0912bf8285a2a195f4d48dabdea5c3a8cbd799388"
+  },
+  "rows": [
+    {
+      "id": "SK-T-0089",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "reply_sha256": "558990ef2687a8299913965bec99d93515d4a7abdda3ebb224bc719c6a77582c",
+      "rating": "pick",
+      "reason": "Pale jambs, rust knees and stacked voids read as a tall load-frame donor.",
+      "syntax_normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            43,
+            76,
+            39,
+            68
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2652,
+            "bbox_xywh": [
+              43,
+              76,
+              39,
+              68
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 377,
+            "bbox_xywh": [
+              57,
+              17,
+              13,
+              29
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 273,
+            "bbox_xywh": [
+              57,
+              160,
+              13,
+              21
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "d717dd003be21ed46381b66581ee948defbf8801d99946c9eb2fa0fcb2f565d4",
+      "native_frame_sha256": "a491fc8f26ac3f96814128924a87e8d7df25057641e7013f984fd6a9d1aaeb3c",
+      "native_authored_baseline_sha256": "d3839cb25bd3f3f63d12451cce98f1b451e18dee306e0bdb341bfb1c390eccc9",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0090",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "reply_sha256": "bc12d1c6f0c451735d570cbe82b9eadbb48c0c70c63eb10c07186329311e1ddd",
+      "rating": "pick",
+      "reason": "Asymmetric side conduit and orange header are clear against dark service shell.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            43,
+            76,
+            42,
+            82
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            0.9,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3486,
+            "bbox_xywh": [
+              43,
+              76,
+              42,
+              88
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 228,
+            "bbox_xywh": [
+              37,
+              35,
+              54,
+              12
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "9b74563174d84ae6aa280188ac4c553ec068958875cdcb8b2c7c7dd1f8ec6cc8",
+      "native_frame_sha256": "91c1ef65cf4be38a2eb8b57d0396f84c44424f4b243fbb0d6dc944c67cf0ae2f",
+      "native_authored_baseline_sha256": "2ec917edad11f7e4764ff14d72bc86393a61b70a38d55b92ca28ba0603748621",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0091",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "reply_sha256": "b9b6a3dc9384c83cc08e87dd6ba45a3808dca1292b66a61dfd8cd69f0eb39fc5",
+      "rating": "pick",
+      "reason": "Clean tall opening with two-piece guide rail rhythm and strong sill.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            50,
+            86,
+            27,
+            64
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1728,
+            "bbox_xywh": [
+              50,
+              86,
+              27,
+              64
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 194,
+            "bbox_xywh": [
+              48,
+              84,
+              31,
+              68
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 155,
+            "bbox_xywh": [
+              48,
+              153,
+              31,
+              5
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "24ff9d2aa2300819276e49908f8bc1dad0b6a5f1b3b4c377093720f94dc2de6d",
+      "native_frame_sha256": "6683e9108173ae77a17c272828c10b2a4a3e35203ec2eb5f590f237f60020243",
+      "native_authored_baseline_sha256": "faf4438821aa36bb86227bbba203201b98007f300afbaa2c3eb3017dfc04d7ef",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0092",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "reply_sha256": "485374ba1f17f91416c525a7aa58583acd7bb5b960f593bb38b919cdd872b608",
+      "rating": "pick",
+      "reason": "Heavy gray overhead slabs and offset service pockets make useful modular shoulders.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            45,
+            75,
+            36,
+            82
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2952,
+            "bbox_xywh": [
+              45,
+              75,
+              36,
+              82
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 434,
+            "bbox_xywh": [
+              12,
+              110,
+              14,
+              31
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "8bd0fc01baa6a6eb3f6650c83887317488f093922fe490428665a6ef0746cf95",
+      "native_frame_sha256": "fb2d6665e1d0bb9419127726a800833aae6d0ca12bb8146392fcd4c07085f2b7",
+      "native_authored_baseline_sha256": "e55aaa98c0d5867736959753f31a15adc116639b9f50485b862d104db87f6862",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0093",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "reply_sha256": "7fb43c00d38832247fc315facc3f1b885dea8585929619613fceda25d9e36049",
+      "rating": "parts",
+      "reason": "Repeated amber studs and hanging tips suit trim; cluttered frame competes with mouth.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [
+          {
+            "zeros": 2314,
+            "bbox_xywh": [
+              47,
+              72,
+              35,
+              79
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "959105623c29c2cc6d3412902a1573d8beedc94532b26f35e0cc49ea6864a950",
+      "native_frame_sha256": "20224027f0fff512c84e5edcfec6d230111f98beaa4f9823fcbed43fca914ff0",
+      "native_authored_baseline_sha256": "c194aae97706e3864282c74babe0da23cd9b6bc2b2a9f5082b35b7cf4d245b00",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0094",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "reply_sha256": "d77874473c87a2a92ea9a42cba386d9a12f3068548be5984fa8744f02411d376",
+      "rating": "pick",
+      "reason": "Slanted temporary side prop and detached-looking console make legible maintenance variation.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            52,
+            75,
+            24,
+            69
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1656,
+            "bbox_xywh": [
+              52,
+              75,
+              24,
+              69
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 496,
+            "bbox_xywh": [
+              47,
+              70,
+              34,
+              79
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 258,
+            "bbox_xywh": [
+              96,
+              133,
+              27,
+              22
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "e889b799a9eaa77d2615e7ae5f6eb985ed573ca277b5851513f6e1e7592968a9",
+      "native_frame_sha256": "44d1bf818c248ead2c8c16d9aeee89905778a63f35b1ae909bf787556b6bbecd",
+      "native_authored_baseline_sha256": "71035067fdc351fdb0adb5e74c21302f9ef839e970c80622ceca2533276d5749",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0095",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "reply_sha256": "6377749fa39ec1d37f8607f61e6745a5b7071d7d889e9e48fcdd82a4400ee57f",
+      "rating": "pick",
+      "reason": "Broad clear mouth and orange side brackets give strong short jamb motif.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            43,
+            76,
+            43,
+            74
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3182,
+            "bbox_xywh": [
+              43,
+              76,
+              43,
+              74
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 201,
+            "bbox_xywh": [
+              41,
+              73,
+              47,
+              78
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "8f49e08b12b8d524cb3d599c78bbeb51a049001b8b21da75477e66f0212dbf65",
+      "native_frame_sha256": "610682b2ef8427e860e58176780462c4687347c957307fe36277fd95749d4949",
+      "native_authored_baseline_sha256": "1bb0a5d4907fc99420ef277726cd62b69f63213bafb333895b3144e39cea889e",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0096",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "reply_sha256": "960b51c06f444fd615bd73eb82971849fdd4e9eca2024316e047912e3d8b632f",
+      "rating": "pick",
+      "reason": "Slim opening and stacked right cabinet form a distinct service access pair.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            43,
+            60,
+            27,
+            92
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2484,
+            "bbox_xywh": [
+              43,
+              60,
+              27,
+              92
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "c8538311d50d2886df67a2240b4a7eddb26440bafbe87a09e9869c78914cb2f2",
+      "native_frame_sha256": "c235e3f8884ee296a0573abd76cd09ce1a1af03ce5e1d9b68f77f922ce1f3b8d",
+      "native_authored_baseline_sha256": "49e4a3ba65d4f6b7afd4175d50db75f98e127368f6da2650dcf465920b8e5c09",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0097",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "a7fdca35282d8163fb19ef419f0229b3e4ac94a0471cba784fe92eabdab5653c",
+      "rating": "parts",
+      "reason": "Useful skinny side void; far-left boundary remains built up rather than joined.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            50,
+            79,
+            27,
+            53
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1431,
+            "bbox_xywh": [
+              50,
+              79,
+              27,
+              53
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 723,
+            "bbox_xywh": [
+              10,
+              83,
+              17,
+              63
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 209,
+            "bbox_xywh": [
+              18,
+              48,
+              10,
+              21
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 180,
+            "bbox_xywh": [
+              18,
+              160,
+              10,
+              18
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 170,
+            "bbox_xywh": [
+              92,
+              145,
+              8,
+              25
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "a3560eacf2e600376da99383a46fc3d5ae64762d64845dbdce43dca40e11c2b5",
+      "native_frame_sha256": "0ccacec30701136944e3158e187bbb29820aaf7d657871b4391bfe8ed8d596ea",
+      "native_authored_baseline_sha256": "959812161f850981f52b549eb550318027fd8c1df29469e03d30834934f4da2b",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0098",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "b68829e3297cf9b7e0e49d2346617a0454d2eb4009bdd28ff466f83b8515ef45",
+      "rating": "technical hold",
+      "reason": "Disc outside canvas.",
+      "rejected_op": 19
+    },
+    {
+      "id": "SK-T-0099",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "reply_sha256": "efe4c5c5addcb1d05784e1f81e171fc12b6c26338bf250f4670f7e4300a8588b",
+      "rating": "parts",
+      "reason": "Wide corroded lintel salvageable; rust mass dominates the assembly.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            44,
+            76,
+            40,
+            68
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2720,
+            "bbox_xywh": [
+              44,
+              76,
+              40,
+              68
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 168,
+            "bbox_xywh": [
+              58,
+              25,
+              12,
+              14
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "dde6e0e97d4b4865d78999a63c5f30e490200c6efcef3b19b77d36613fad17cc",
+      "native_frame_sha256": "66879ed9ae3770b2d3ecb1c954bf58921c68c399fcd007cdddf68a6bd4244724",
+      "native_authored_baseline_sha256": "7e862c98c7acfde2c111471c7fcf1e204d5376f5f198f08124d17a6340de25e3",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0100",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "reply_sha256": "5c33c8a13ad37dddd30cec672c9bd4986fc59f84d09849a81c20fd0f1bb69dac",
+      "rating": "pick",
+      "reason": "Bright grid wall makes dark opening, raised sill and collar plainly separate.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            43,
+            75,
+            43,
+            73
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3139,
+            "bbox_xywh": [
+              43,
+              75,
+              43,
+              73
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 128,
+            "bbox_xywh": [
+              32,
+              56,
+              65,
+              2
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "fe65d80492efbbcc986bedec4e695c950a75dd58903bab3791b8a6140f6587da",
+      "native_frame_sha256": "cc2940123afd9f7f326ec1e58f2fbbc0b29a10ee1cb1dfa63c19b014c59429ca",
+      "native_authored_baseline_sha256": "cab1778b70d5f90c17b335f82aaf2c030fc676ba4d5adce3fae3803451bc7533",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0101",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "reply_sha256": "9d9c2aef51e9266030bc64200ec85355464e8fe8eac0d8063659754830a8c519",
+      "rating": "parts",
+      "reason": "Readable compact insert, but white grid is stronger than the thin framing.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            47,
+            75,
+            34,
+            59
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            0.94,
+            0.94,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3259,
+            "bbox_xywh": [
+              0,
+              0,
+              128,
+              192
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 2154,
+            "bbox_xywh": [
+              47,
+              70,
+              34,
+              69
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 436,
+            "bbox_xywh": [
+              34,
+              157,
+              60,
+              11
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "bc333e36c63b15b569d2323e3a4c8259ff666126bbc192cf6e756e9c095b2ce6",
+      "native_frame_sha256": "5886712e9eabcfb462769c3b9a38d35a69038a0f500145bc7063ad8a916432c0",
+      "native_authored_baseline_sha256": "8f799dccd905d4552083756ae3cb5555277fdfbff5c113a3260e7183027aa2c0",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0102",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "reply_sha256": "f74766ce737a508c94263e626db6a1290acbbcd186373e44933df94fa3711f75",
+      "rating": "pick",
+      "reason": "Teal lower grilles and raised shoulders add depth to bright lab surround.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            45,
+            84,
+            40,
+            65
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            0.93,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2711,
+            "bbox_xywh": [
+              45,
+              80,
+              40,
+              69
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "c4920cfd601d6ab480595a0a0e0b389477470639154906e4d18482c55d69ce11",
+      "native_frame_sha256": "075fb54526767a8503565fa64a9a47a495560892521a7cfc84c0b843a4e7f4ae",
+      "native_authored_baseline_sha256": "1d6bf8bf2d4fdaf7de1a2629cc76f5bf9fa09b97c502d14975a2e7f82ac9890b",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0103",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "reply_sha256": "e503a9dd9e3d8d721e35056a5609b4abddee844432f717b406aad1534167eee8",
+      "rating": "pick",
+      "reason": "Upper and lower voids make a distinct two-stage tower face.",
+      "syntax_normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            52,
+            87,
+            25,
+            65
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3336,
+            "bbox_xywh": [
+              0,
+              0,
+              128,
+              192
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 1625,
+            "bbox_xywh": [
+              52,
+              87,
+              25,
+              65
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 210,
+            "bbox_xywh": [
+              57,
+              164,
+              14,
+              15
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 182,
+            "bbox_xywh": [
+              57,
+              40,
+              14,
+              13
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 140,
+            "bbox_xywh": [
+              57,
+              55,
+              14,
+              10
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "600176763b53ada316af5a4d500e447d90f365aa81728e3b7e474a267ad39d90",
+      "native_frame_sha256": "389a31c0c1c64184a8c479a6d27ee611a4c92148e7e7c48e19b5080ccb63156f",
+      "native_authored_baseline_sha256": "ae0aec65fd26f40f4e9fb22c3fd234963d684eab100f828c9c4cb12826b23776",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0104",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "reply_sha256": "7d1fa2d6d91d60d6eed273b3913994baac7c5df109a3b9617ede36c57a902b10",
+      "rating": "parts",
+      "reason": "Dark nested and partly occluded throat; use transom and cool top stock separately.",
+      "syntax_normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            51,
+            84,
+            27,
+            61
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            0.93,
+            0.93
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1931,
+            "bbox_xywh": [
+              44,
+              84,
+              41,
+              61
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 129,
+            "bbox_xywh": [
+              43,
+              151,
+              43,
+              3
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "29d34f02e14822f8ae84db8c5375349dc04967faee92fa86e82e34b46a8187e2",
+      "native_frame_sha256": "49317107ba6f2df235c3bf21c466c42b29d7d65ee61e34745ac3f272e6a42d6c",
+      "native_authored_baseline_sha256": "b7988a4cc9688e2fe87637242b1741d8f4fc721293534395deed98e0d1742283",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0105",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "reply_sha256": "24e37b965251feff48f4382969f67ab7848c5a412c2d3309fab38587bdc46bb2",
+      "rating": "pick",
+      "reason": "Separate suspended plate, slanted prop and framed opening read cleanly on bright tile.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            51,
+            80,
+            25,
+            65
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1694,
+            "bbox_xywh": [
+              51,
+              78,
+              25,
+              68
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 288,
+            "bbox_xywh": [
+              49,
+              160,
+              30,
+              16
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 263,
+            "bbox_xywh": [
+              94,
+              136,
+              27,
+              22
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 124,
+            "bbox_xywh": [
+              50,
+              23,
+              28,
+              18
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "581c82dc8102f636cf3f9243341cdf063f7cf60f71dd4bf33bbce478fde86edf",
+      "native_frame_sha256": "8793ec91e8baf34bb6758830d8a33246de165de70459ffcc8d9dfa0f054fe557",
+      "native_authored_baseline_sha256": "fe90e76527c1e3871f923b358b061e72b1f8dbc785984f5018bda7e63dbd28ae",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0106",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "reply_sha256": "330e85f0f3780abf25f6ab1d40e138beeeb432db99ab0ae2792d553c6f8348a7",
+      "rating": "pick",
+      "reason": "Localized teal lower grille and clean white tiled finishing around an open frame.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            43,
+            70,
+            42,
+            76
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3192,
+            "bbox_xywh": [
+              43,
+              70,
+              42,
+              76
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 223,
+            "bbox_xywh": [
+              27,
+              51,
+              75,
+              3
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "05a4ed686d5e1f48c27fac0b6ce738e80c58d78c3d963758cc955939f3007021",
+      "native_frame_sha256": "18f5b38268bf84986d02ffbfe1b7733ac17828016911896e00ef7d12a7c3563c",
+      "native_authored_baseline_sha256": "1cecb9620be68bca1cfc225ca2045d3c5e450c9b4b3368c9c5e22a4d35a7d88e",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0107",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "reply_sha256": "2831e3095c0b6c86a967427e6421069492f905bf8caa9656c492bbbb7a0f2b46",
+      "rating": "pick",
+      "reason": "Strong containment variant with teal instrument bays and isolated warm lintel.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            47,
+            79,
+            34,
+            69
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2346,
+            "bbox_xywh": [
+              47,
+              79,
+              34,
+              69
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "c638f3127a7524f79ce4244915f58bb403c57c52865bc3e19bb536da3e3bfe66",
+      "native_frame_sha256": "1efcb9d1c065d32ffc3d6c60aebe0cb30de8b3921736c1ddcc134d91f2d0900a",
+      "native_authored_baseline_sha256": "628c8e5bf3f31805e3fd979ea919d2926efc4ab5a3081096a4431fc6677e5f14",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0108",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "2dea36cb841a82000879524ad45673ecd6add204d4fb15243eafa424bbcb3230",
+      "rating": "parts",
+      "reason": "Thin left strip reads as an insert, not a seam-opening to the neighboring panel.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            51,
+            77,
+            26,
+            73
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1898,
+            "bbox_xywh": [
+              51,
+              77,
+              26,
+              73
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "fa195c53b97a0ad3f511a9355cc1f2d09b3e1d5c78ddeb2ec0e31dd6bdfbbe28",
+      "native_frame_sha256": "eaff20b1de5920aa5f47e57c9b07061593ddedb1f4fc15ecf1bc2dda1cee5286",
+      "native_authored_baseline_sha256": "6cec4366111205187b67b02edfab7fff17a698670c192b9ec266e16132d57840",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0109",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "b8443f41a0782e55e511e678fdc04b3da97deb072854b4ef4b79f1c52e53ad78",
+      "rating": "pick",
+      "reason": "Distinct open central channel with narrower side bay usable as a separate sketch.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            51,
+            78,
+            26,
+            66
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1716,
+            "bbox_xywh": [
+              51,
+              78,
+              26,
+              66
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 684,
+            "bbox_xywh": [
+              98,
+              82,
+              16,
+              66
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 416,
+            "bbox_xywh": [
+              56,
+              24,
+              16,
+              26
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 272,
+            "bbox_xywh": [
+              56,
+              156,
+              16,
+              17
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "b1766413d6d9f7a3e7b50bb1c949cf6db5011cdbc3d71d255b00c5d14080a090",
+      "native_frame_sha256": "cf7f78a7e9cfbc1cb7d8d293e462230ddd873a3de04ee7d27fe839072146bec6",
+      "native_authored_baseline_sha256": "18422159b35abed56d1599831bae6ebe6af786009ad36ee7687e37fa57d2ac47",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0110",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "reply_sha256": "e811b9366caebc5916b10be3ee0b7de74abf188e5ea68d1b04ad9469d204320c",
+      "rating": "pick",
+      "reason": "Overhead teal instrument windows and bright grating create a convincing lab insert.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            48,
+            89,
+            32,
+            54
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1728,
+            "bbox_xywh": [
+              48,
+              89,
+              32,
+              54
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "39b707b160fde896493a9e989630142f0ecbabc47ba41d18f7eaf427e11b73c1",
+      "native_frame_sha256": "28a6bd39e00405156ff794624e44222420280af065187991245fffebc8e1646d",
+      "native_authored_baseline_sha256": "bb8fa2b65113ba306bfc67ae7c8952eb3111637db10463dbc3a2afc07738c44f",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0111",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "reply_sha256": "79bb1c0a556d9420ef17a937f00ae2a18ed446346171ec028ed6eea28ca61043",
+      "rating": "parts",
+      "reason": "Nested frame plus bolt box useful; deep black all-edge border interrupts assembly.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            53,
+            83,
+            22,
+            56
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 5680,
+            "bbox_xywh": [
+              0,
+              0,
+              128,
+              192
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 1232,
+            "bbox_xywh": [
+              53,
+              83,
+              22,
+              56
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 232,
+            "bbox_xywh": [
+              50,
+              79,
+              28,
+              64
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "7c1f2addc35ba50360cf9b6ddcacaa79f1a3396b738cb006c3b33bab1381413d",
+      "native_frame_sha256": "c48b94663fee7fffdd8d7fe7441ab02e30bd13d921002e624e30691601dda44d",
+      "native_authored_baseline_sha256": "e94dedc456ba14e6f76708590e92a7cee21b23c667370c3f03829a972060b27e",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0112",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "reply_sha256": "523ffd42d51be076362aca4e96cac8973d98487f1b5e4be811efd2009676b44f",
+      "rating": "pick",
+      "reason": "Well-proportioned cool collar, rust fasteners and asymmetric cabinet.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            43,
+            60,
+            37,
+            85
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3145,
+            "bbox_xywh": [
+              43,
+              60,
+              37,
+              85
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "5c43e5ddaac79effb55785a4ec928f4aaea9cba219893fa741651ccb8ba806fd",
+      "native_frame_sha256": "0b09ad453a9dc5d8ad974a218c32f3e58f8d0e4bc95a0e393a06707ce6333c12",
+      "native_authored_baseline_sha256": "5875c7e028242fb5bedc45d05dd9734c12616673419c011e75d6d72bd146b0ab",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0113",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "reply_sha256": "d13c199255d8402f428e243888c419ccb3c5167c30960ce9ea7d2e73b00bdb3b",
+      "rating": "pick",
+      "reason": "Narrow, stark dark mouth and long sill with credible orange wear rail.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            50,
+            74,
+            27,
+            73
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3360,
+            "bbox_xywh": [
+              0,
+              0,
+              128,
+              192
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 1971,
+            "bbox_xywh": [
+              50,
+              74,
+              27,
+              73
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 259,
+            "bbox_xywh": [
+              46,
+              70,
+              35,
+              80
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 204,
+            "bbox_xywh": [
+              47,
+              152,
+              34,
+              6
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 135,
+            "bbox_xywh": [
+              42,
+              55,
+              45,
+              3
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "fd4ab94af224333f8e5fb27ec6b836514dc813000089d1c0c9895fe2911827f7",
+      "native_frame_sha256": "9fe661998bae9e8dfa050c2c89c6f0b7c9a68c98a54a6929084b0b5e6dd10f1a",
+      "native_authored_baseline_sha256": "949198d60b91a825666c2a83181dc23801a219a0d8b18168d278c3a6a99b2131",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0114",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "reply_sha256": "3ddabcfcca994d33b3caf6bd6605b3b81a71f3959fc7625cb8665c1e67962b88",
+      "rating": "pick",
+      "reason": "Short open throat under deep grille; right-side cutaway controls have useful depth.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            50,
+            76,
+            29,
+            67
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1943,
+            "bbox_xywh": [
+              50,
+              76,
+              29,
+              67
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 169,
+            "bbox_xywh": [
+              103,
+              114,
+              13,
+              13
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "27f7d67cea8689d7ea071ad730cd2cb441e591ac934b35f747a60ab533147761",
+      "native_frame_sha256": "7332ba94f28289f39f9a35e4973091ac4ccea12f6ac1056c8659d3b7235e098e",
+      "native_authored_baseline_sha256": "d39c87e421b6518dc2d7fc365b1478449aaf38ec276490aa7279e7efc6750157",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0115",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "reply_sha256": "e2768dfd0991f5bea4b1d1b9cc870879e8392f8c97e10274620a8c4b78658d90",
+      "rating": "parts",
+      "reason": "Technically clean nested collar, but border-heavy floating stamp needs trimming.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            54,
+            76,
+            22,
+            70
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            0.99,
+            0.99
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 5850,
+            "bbox_xywh": [
+              0,
+              0,
+              128,
+              192
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 1622,
+            "bbox_xywh": [
+              49,
+              76,
+              31,
+              70
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "757c3aff7caf649aeb0327585754cffcfd326fb6b9786bfaef68227a7f32aba9",
+      "native_frame_sha256": "51929ae2b4591ca28b4bda2f1d2c01dc785b4e0463b39d2d09d19c5d3ed2beef",
+      "native_authored_baseline_sha256": "0811147460efce93919d60dab315d7833652621f38e4b4a09c302b15bc656216",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0116",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "reply_sha256": "a0975f4540d4d65dd642249dc1327169be4997cab4184b46682969accb833f6d",
+      "rating": "pick",
+      "reason": "Arched header, visible prop and separate under-deck opening read as real repair staging.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            54,
+            80,
+            22,
+            74
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 4552,
+            "bbox_xywh": [
+              0,
+              0,
+              128,
+              185
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 1636,
+            "bbox_xywh": [
+              53,
+              80,
+              24,
+              74
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 685,
+            "bbox_xywh": [
+              43,
+              166,
+              41,
+              19
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "65dd6555c2b7ccad7b8cf7abbdfa1e6ec00703ef58a4868044faff7180a83899",
+      "native_frame_sha256": "d9fa58b43bfdec2440b96205fe085db8451ea67bbf6fd10c6f32273a5d096175",
+      "native_authored_baseline_sha256": "ab445e0c18698662b811a9c291b281bcdaa775006f8954d5ed1b0d41e6e22d31",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0117",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "reply_sha256": "afe6ccfbac9bbefed8f63ed2cfd6a879473f5dbc8c8c952467cf8bee308c4175",
+      "rating": "parts",
+      "reason": "White gridded wings with thin door insert feel interchangeable; use the joining strips.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            51,
+            72,
+            27,
+            80
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2160,
+            "bbox_xywh": [
+              51,
+              72,
+              27,
+              80
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "4195912a92cdb183699d999dd37bdfbb967a55ea08204880b455aab9cff1fbce",
+      "native_frame_sha256": "20f529bb6baf5a5ef66f4c4b8a0dd82c960e80e2893e1f1444f7b024bc59363e",
+      "native_authored_baseline_sha256": "11d9247c8258b85a0294369bec7bd2e0acc370a8e703e6a8f49a5674e0bacefd",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0118",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "reply_sha256": "e77b110d32ccadd52fdae2099a252487e84fd1739b5490fbf70b62b89c810d3d",
+      "rating": "pick",
+      "reason": "Narrow orange-lined slot has clean tall shoulders and a separate service strip.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            53,
+            66,
+            22,
+            74
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1812,
+            "bbox_xywh": [
+              52,
+              66,
+              24,
+              76
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "4042daef279488ca6c01c7f375f9e9e8e57e39b7e5f7383f3f19395af6d48d43",
+      "native_frame_sha256": "45eb7e913a309650c13c803183062e737810967c2bd54adc0031ec1eaa4cba96",
+      "native_authored_baseline_sha256": "565aa5ff7ba0af5c48c3e1e08e1556306bbbbdce77cfb2fd20feec9cf99ee778",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0119",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "242f875fe93a8c4a6261eb74f03b10b768f824b51ba8540c5069d901085408d2",
+      "rating": "parts",
+      "reason": "Asymmetric profile and side slot are useful; broad bare frame perimeter isn't a seamless join.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            45,
+            84,
+            32,
+            61
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 5595,
+            "bbox_xywh": [
+              0,
+              0,
+              128,
+              192
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 1952,
+            "bbox_xywh": [
+              45,
+              84,
+              32,
+              61
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 819,
+            "bbox_xywh": [
+              14,
+              79,
+              13,
+              63
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "7f0aa955ef383c7aca51ebb61d0e87333268fbb9a2e8f3cf4137243138fff45e",
+      "native_frame_sha256": "9640eef3ddefeddba4aee1ae5c8b7fee988f0133764168789089e7d2b969b63b",
+      "native_authored_baseline_sha256": "ab2b379ce06d946af3201f4428253019a2121f19690aadea918e2c784e03bf6e",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0120",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "96cbf97b5846caf5f0796cb0172f36570afe5f3a9e83d4f98ae96087c72592ec",
+      "rating": "pick",
+      "reason": "Brilliant blue transom isolated against dark opening and mixed brick/slab frame.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            52,
+            78,
+            40,
+            64
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2560,
+            "bbox_xywh": [
+              52,
+              78,
+              40,
+              64
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 164,
+            "bbox_xywh": [
+              48,
+              58,
+              41,
+              4
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "fb9b5ce51e07a7c0e66ab4282b65e0c09fa2faea3b3460833a76d2e010a8f418",
+      "native_frame_sha256": "472410449a9dc4c4b90f6e81def1aa2c098e5c46d6809c621a120b367f1af053",
+      "native_authored_baseline_sha256": "67f78dc835899fabd55a6a4953ebb24de116a7c39fca7b7a931b0ebfff5179c0",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0121",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "reply_sha256": "8f6da0411f884e052b5d8b08eae66b778537149c6a890daa4c1d32dc1c7be685",
+      "rating": "pick",
+      "reason": "Rounded crown and bright narrow glass bay produce distinct hatch/sidecar hierarchy.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            44,
+            74,
+            33,
+            71
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2344,
+            "bbox_xywh": [
+              44,
+              74,
+              34,
+              71
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "ce8707d1d9680bef9ac7c4920baa87b5b273b32059ca47af9668befcb0b3d699",
+      "native_frame_sha256": "6d98376599847d498873b55324577636f8ac845ae36611532ed02c2d51658625",
+      "native_authored_baseline_sha256": "6cbb50b2e9311965c87d294e4a7027de64682274e731cc4fa224fea35df5f618",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0122",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "reply_sha256": "691ed2e0cadeea4542a5e0e5057ac8cbf6f8982a9bab11f1b4031f302429151e",
+      "rating": "pick",
+      "reason": "Rectangular mouth under illuminated lintel shelves fits taller stacked service wall.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            45,
+            83,
+            39,
+            62
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2418,
+            "bbox_xywh": [
+              45,
+              83,
+              39,
+              62
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "66a4896b092331158a6cb801c816c715928b28a1efa7cd6982bec9ce45d663ff",
+      "native_frame_sha256": "a7652c27054a450b905899d7944e8773556e360f6fb972a000a835d85e3d1d41",
+      "native_authored_baseline_sha256": "081d474ebddf7a51a7cce0108e18139738164c1dc3f7b60c9e31a5cfd76849ca",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0123",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "reply_sha256": "38b4d3ccada585f4e432365bae5890f202828f8eae2448f3b2328c03c0fef3a2",
+      "rating": "pick",
+      "reason": "Cold white shoulders with upper and lower recesses give a deep, readable vertical module.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            45,
+            71,
+            38,
+            73
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            0.97,
+            0.97
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2932,
+            "bbox_xywh": [
+              41,
+              71,
+              46,
+              73
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 368,
+            "bbox_xywh": [
+              53,
+              157,
+              23,
+              16
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 322,
+            "bbox_xywh": [
+              53,
+              27,
+              23,
+              14
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 209,
+            "bbox_xywh": [
+              105,
+              61,
+              3,
+              70
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "2e6d92dfc140f23a2e59f2326542b7fa1f33d1b0b247e18e35120f08effdc09c",
+      "native_frame_sha256": "7396bdb3e8eb7439259729928aed21c69b9256ad2a05c0e3a9a3b1c255ac67bb",
+      "native_authored_baseline_sha256": "645a902ad38ee1313fc6712774eced097a36ad095d18f87ee5189f1e4f2c4297",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0124",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "reply_sha256": "b78260429087a91f455bd08de44a3be062a06d5c66a257dee3f8086756a49213",
+      "rating": "parts",
+      "reason": "Generic thick brick collar; useful exposed hanger tips and low grille.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            46,
+            79,
+            36,
+            67
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2412,
+            "bbox_xywh": [
+              46,
+              79,
+              36,
+              67
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "0a467c8bd56936ff8d16569a7743aa42f21613095136ff704a98dea91d15f9f0",
+      "native_frame_sha256": "b4c51ea81d6f325a6d110e2400afb8f15b1aeacc86f4287b001db9de352e317b",
+      "native_authored_baseline_sha256": "e6f9e03899af657c218b829c7e9bc97ad1bf9d26f83c66e0e082035110cbe071",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0125",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "reply_sha256": "8e3cdf8de2a6030b8aa0bf6b69689406fa1e589fd45359ea44f7d93f81b0addb",
+      "rating": "pick",
+      "reason": "Good long jambs and additive side open pocket; top catwalk ribs stay separate.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            46,
+            69,
+            36,
+            89
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3544,
+            "bbox_xywh": [
+              44,
+              69,
+              40,
+              89
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 297,
+            "bbox_xywh": [
+              14,
+              112,
+              11,
+              27
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "31b0d3ff3bc86689bb4b6cf07d126574cbc6ecb74be011996ee2695b19cde688",
+      "native_frame_sha256": "c463e79cef7c77ff402276185adbd0d6117c3d475f7c68e65bc605352906ee54",
+      "native_authored_baseline_sha256": "ac1589fb2767bdcf94c1337daa393ea454a48033f1069c83397aabd2142cb2c5",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0126",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "reply_sha256": "64c0370eeacd26e6bc81d97697c5d76013d04057ecb6c5286e2c2cc6e8115f57",
+      "rating": "pick",
+      "reason": "Sparse flanking bays with offset cracked prop and vertical duct; marks read as fittings at full size.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            49,
+            70,
+            30,
+            64
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1920,
+            "bbox_xywh": [
+              49,
+              70,
+              30,
+              64
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 504,
+            "bbox_xywh": [
+              55,
+              137,
+              18,
+              28
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 291,
+            "bbox_xywh": [
+              55,
+              21,
+              18,
+              22
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "e4103b299bbb6ea4d366be2b752b7652b3f776dcac9e7f93da9db070f9b76fb2",
+      "native_frame_sha256": "037c9464268d5967e2c54f0ae1f7a971e439e5faa693bb8bb032f64d061e7815",
+      "native_authored_baseline_sha256": "6ff75a38b3ae3701b97bf8111fc0e442b0721bf0a24f0f73fd8d3e2c3ad3b252",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0127",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "reply_sha256": "2d89d05af3cb53817517ac99acc6cda06e39dbbdd5f50b66974ada3c718123ac",
+      "rating": "pick",
+      "reason": "Busy but explicit rusted bolster collar and raised machined sill; salvageable cabling.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            44,
+            78,
+            39,
+            67
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2613,
+            "bbox_xywh": [
+              44,
+              78,
+              39,
+              67
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "9ee0996c447477d31de198d9e07ae19870214e19f6377c75a89957a0f5af47cf",
+      "native_frame_sha256": "83576446a09bf5dd666636ddac1ec76841fd662b355e58a111ee3bd9e5b8815b",
+      "native_authored_baseline_sha256": "a29bea389a20961b653053ca042fcfb4e01ddfb52935d4ceb29c97188168f402",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0128",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "reply_sha256": "89408831cafbe19098bf57d4701d29d67c779f943957fe55f1f8397589ea402e",
+      "rating": "parts",
+      "reason": "Coal-toned throat is painted fill, not open space; closed control and header stock.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "98ca3384d8e093e2b739407de1ae92916525b85d70dde3763458c81df310fd87",
+      "native_frame_sha256": "8113f13ad466a5ec523bb7a7ea36aa97676e106caf1a343809da6d35448a8b14",
+      "native_authored_baseline_sha256": "bf82bcb62b1e7c7e097db1fce822c2bc8a3e01a5354788f635beeddbef9a5851",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0129",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "reply_sha256": "31f50e3d6ad7def4e190c454819de9dd25d43560aacc29f8a8b692d99fb0e5af",
+      "rating": "pick",
+      "reason": "Slim passage under long glass bar and rust-bolt jambs, with tidy pedestal.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            50,
+            61,
+            29,
+            90
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2610,
+            "bbox_xywh": [
+              50,
+              61,
+              29,
+              90
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "10fb4e69b6351086899caa3373c6df6bd1f40e9df41a9efe7a171b865dbaae34",
+      "native_frame_sha256": "d0cb042b371d6803fd001b087d058992b75afb34c0dcfceed9bcc1992bef3c56",
+      "native_authored_baseline_sha256": "99de22eaeff737d3e1d4e804e17963c4f60fb218c3e1aa6d7ef562ce26e5fad0",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0130",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "f0a520518436f7067d45a71b30a140108a05885ef58ebba4da07b34e1f4eac11",
+      "rating": "technical hold",
+      "reason": "budget_refused",
+      "rejected_op": null
+    },
+    {
+      "id": "SK-T-0131",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "2f21f662e391c2f98f23de20c8235a75ffcd589c9f1193355d60358d78f569b5",
+      "rating": "pick",
+      "reason": "Broken diagonal brace and contrasting black service channel give the tall kit a distinct flank.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            57,
+            78,
+            29,
+            68
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1972,
+            "bbox_xywh": [
+              57,
+              78,
+              29,
+              68
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 1082,
+            "bbox_xywh": [
+              103,
+              58,
+              14,
+              92
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 282,
+            "bbox_xywh": [
+              54,
+              74,
+              35,
+              75
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "750e7c46e18b9c63d9d6b99baae182202ecb544021f3669f4470c2dc1cff6b1b",
+      "native_frame_sha256": "cbd7949ddb5c3301b6077c5f6110ff4399c06203c5d9a30f8488b0ccd15f393c",
+      "native_authored_baseline_sha256": "e3aeeb714343b5d4a4dec11b5133c32a9ac34481919b863c614bc4b7e983bf6e",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0132",
+      "size": "128x192",
+      "family": "Cast portal",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "reply_sha256": "bc8f0589e5cff538bf89fa7ed76dbbddd489c6ef8fc8b5027da59a7ff87c6018",
+      "rating": "parts",
+      "reason": "Generous internal opening but multiple hard perimeter outlines will need trimming.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            48,
+            61,
+            31,
+            90
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2790,
+            "bbox_xywh": [
+              48,
+              61,
+              31,
+              90
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "b31f3c1b9f4de011774ed614896ecba79d63292ed9b8349ff8999d82573d0ba9",
+      "native_frame_sha256": "5996d76d1053904ff8d92e02412e523f4d691576725176bba3474897dc64da50",
+      "native_authored_baseline_sha256": "30247355fe40ed7651c19d17cdbc84fa449b95fa69d4275c2b7f64a68fe75002",
+      "native_capture_rect": [
+        419,
+        282,
+        361,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0133",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "reply_sha256": "524a5f8b681f3f8a8cff33774f46b836cf97fab8428e8abcb1afff733da17fa4",
+      "rating": "pick",
+      "reason": "Wide clear square beside dark sealed diagonal hatch gives strong open-versus-closed pair.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            110,
+            66,
+            45,
+            49
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2205,
+            "bbox_xywh": [
+              110,
+              66,
+              45,
+              49
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 336,
+            "bbox_xywh": [
+              91,
+              48,
+              84,
+              4
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "24c0f93af50022317ac97ce3d6fb5ec8912a5240d4e27875d7602aec30be20f3",
+      "native_frame_sha256": "0fadc2668057d2153d8df1dcc744c9cb0f68db2933f1ca2bee2473f8df79ca2e",
+      "native_authored_baseline_sha256": "29769e717583f7d6a4a378534e1b2d548ff57cba4a60878f07df3db942990e2c",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0134",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "reply_sha256": "fb43214fd5ca06f20945aa86b13689c741e8fafe380503f565bb83dcb86456c4",
+      "rating": "parts",
+      "reason": "False dark recess dominates; extract abraded right seat and horizontal sill assembly.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "81994ff07a25a580744aef4474f614b8c3a8050e1ce1d9da4dd52b91f14ee91b",
+      "native_frame_sha256": "3393ed3e9c36a03abd55187d421e4010a6c24ae9c2d40a6ec7c5877986bb69fe",
+      "native_authored_baseline_sha256": "83a5823db49f3d4cde2fc80feab54edac3b2168aa306731b01af162200c9f16f",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0135",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "reply_sha256": "73b5bbff5169144dd84f737ea375f36fd3368275a3bdf8e186a3cee526d2b10e",
+      "rating": "pick",
+      "reason": "Large real rectangular mouth framed by closed side rooms; continuous deck reads coherently.",
+      "syntax_normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            104,
+            67,
+            55,
+            69
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3795,
+            "bbox_xywh": [
+              104,
+              67,
+              55,
+              69
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 156,
+            "bbox_xywh": [
+              90,
+              44,
+              84,
+              2
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "e532f049c99ac05fb1c92c279399d6a7bcd8c6ef2a5f70c30099d9d7e6e571d2",
+      "native_frame_sha256": "9177916af4355b21ebe3a76a20c18e36d2006c95023049a1bf252daa3fe87265",
+      "native_authored_baseline_sha256": "cb9c50a84e8491fb5a8caa1917d72c5536aa77f716887a3b3c3b11b1b920ecdb",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0136",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "reply_sha256": "4f2f11efe16a7498d33e8e0cc578e2f1565a396514bbf240a12fc8718ea74180",
+      "rating": "pick",
+      "reason": "Useful broad bay with asymmetric open sidecar and ribbed sealed hatch opposite.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            119,
+            72,
+            32,
+            63
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            0.97,
+            0.97
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2620,
+            "bbox_xywh": [
+              111,
+              64,
+              48,
+              71
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 1833,
+            "bbox_xywh": [
+              191,
+              75,
+              39,
+              47
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "713cbc98d40e48ea9a7bcf99b588a7b5e2ec3b5008e6ea583a91740a34c75726",
+      "native_frame_sha256": "0812a4201c18c04c768b6095a74a697fb13e33613133ede6e9d08feaa9d400ea",
+      "native_authored_baseline_sha256": "c0b8888577e6b71c8b7bf7aa94724e31e94f874e43e62dce8c7bb466fe3a566f",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0137",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "reply_sha256": "f1fec9ce7388b28f4db9a650dcdb05ced633cb151ee7b461d47421ae99335732",
+      "rating": "pick",
+      "reason": "Fractured silver knees and layered raised sill give the broad frame weight without centered symmetry.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            98,
+            66,
+            56,
+            65
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3947,
+            "bbox_xywh": [
+              96,
+              66,
+              61,
+              66
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 771,
+            "bbox_xywh": [
+              18,
+              67,
+              38,
+              26
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 763,
+            "bbox_xywh": [
+              18,
+              95,
+              38,
+              21
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 646,
+            "bbox_xywh": [
+              18,
+              48,
+              38,
+              17
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "b2f8ec6964619abaf415f70ef30b09b47b28f37d9b7a708566a3419e19975b25",
+      "native_frame_sha256": "d2500cca2dd889b8be49ddd125c0de535b6c1f1efe3b40a0099fac376989c91f",
+      "native_authored_baseline_sha256": "33ae1aaca2fe4742165e4b0c877cc5204a24cb1578e420cc8edbe3cbe19c4271",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0138",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "reply_sha256": "43740ddd4989f68fc7b482d87a05117385a6d0ba5b94f14fe4fd0f7c0d276464",
+      "rating": "pick",
+      "reason": "Large side aperture and diagonal prop make a readable maintenance facade.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            112,
+            56,
+            51,
+            73
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3723,
+            "bbox_xywh": [
+              112,
+              56,
+              51,
+              73
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 2680,
+            "bbox_xywh": [
+              24,
+              42,
+              40,
+              67
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 296,
+            "bbox_xywh": [
+              98,
+              38,
+              74,
+              4
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 100,
+            "bbox_xywh": [
+              210,
+              113,
+              25,
+              4
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "96a8c162e0d6500993c977af0e1a87a9d9b6fae25b27e64ad8ad9c850668f5d6",
+      "native_frame_sha256": "210ad70fb1f3b135a73feaa780d3c6978be768f19e7594d1fb3daa3e7114d0ce",
+      "native_authored_baseline_sha256": "3bf4f00a90daa67a9d423c8a0b297c79b5dccd82dd479116f2838a7822a106e8",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0139",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "reply_sha256": "73f4df87bf1c43dccee27dbe79c7efc5abbe9461cf1ce21f936e2ca7051b0434",
+      "rating": "pick",
+      "reason": "Low transom and warm metal gasket are distinct from tall narrow inventory.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            102,
+            87,
+            53,
+            47
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2491,
+            "bbox_xywh": [
+              102,
+              87,
+              53,
+              47
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 1034,
+            "bbox_xywh": [
+              27,
+              88,
+              23,
+              45
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 828,
+            "bbox_xywh": [
+              92,
+              78,
+              73,
+              59
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "fc228d07d3412e55fb5d605c1b54a26b58dff5651856b6caf137dcaf96147ddd",
+      "native_frame_sha256": "b36a09476378dec66bf3ef21bf9d68dcc5d0dcd0bc66998b9bfccb8fbe5689ba",
+      "native_authored_baseline_sha256": "d5fc7360aa66f6c05e472a4fb62e69c9662ee7478ef977d99a66673e834d4367",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0140",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "reply_sha256": "1d4304dfd80a778f2177ee4b52333e1fc750b31fd7fac81601a13ad5d735be94",
+      "rating": "pick",
+      "reason": "Asymmetric service lockers around a very tall slot with clear floor and overhang.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            110,
+            59,
+            32,
+            69
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2210,
+            "bbox_xywh": [
+              109,
+              59,
+              34,
+              69
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "cdff7b84ece251b5362fdf48c7c7d908b3689e51ca50dc4b5a1cd48498452b0f",
+      "native_frame_sha256": "cee047e3665bcda9d8ecf63fdb3ac072ab4f9f3a76112c34a32e997ed5c00f37",
+      "native_authored_baseline_sha256": "ff3d88edac232786c83bff21aaad6b3546ccc82afcbb68cd7ac03b627d8b55a2",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0141",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "2380588e6d972d40583ebd82b83224df687af68f9bd73635263853e4b06ac18f",
+      "rating": "parts",
+      "reason": "Three dark glazed panels read as closed doors; useful occluded counterpart only.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "d3986435e64add9e4715397d4aabecd61e06c3ab0789644f1ea896fb38542dac",
+      "native_frame_sha256": "6ca53795c5e0b75c89c2df3b2b7becab8fc4dacb8538c64a6c59ad990d44c626",
+      "native_authored_baseline_sha256": "77ff3316420ae2d58b84bf0ae4d4a4f47f8a586a7bbfd0858b78d097223c8ded",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0142",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "386d250ac33735974c434c91ea2085dcb693c1cf9c05ce006c264ef97e608ba9",
+      "rating": "pick",
+      "reason": "Deep open right-edge bay under two small lights; still separated from central mouth by a jamb.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            110,
+            65,
+            50,
+            71
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 4320,
+            "bbox_xywh": [
+              200,
+              43,
+              56,
+              94
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 3550,
+            "bbox_xywh": [
+              110,
+              65,
+              50,
+              71
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": [
+            {
+              "y0": 43,
+              "y1_inclusive": 131,
+              "nonzero_at_y1_next": 4
+            }
+          ]
+        }
+      },
+      "source_plane_sha256": "b8232edbf9c5cf1cd8c51576b290c5a42e29123f9ee90c4d374e4e15396fdc4c",
+      "native_frame_sha256": "4b467d39fc57aab3996b1a246b260fca6973c271f5a4d97c257c2308c6a9452e",
+      "native_authored_baseline_sha256": "338f44e3dd67d2753a39662bb72d999fc1b9005c259405ef0cc5c892f58f6bce",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0143",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "reply_sha256": "bc268c5c415d57b6051270027476a08c24f3be24d13cf4efae9dcc4c94a89dd2",
+      "rating": "pick",
+      "reason": "Left diagonal glazing sets off the right opening and clear reinforced sill.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            140,
+            72,
+            44,
+            58
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            0.98,
+            0.98
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3050,
+            "bbox_xywh": [
+              133,
+              65,
+              58,
+              67
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "cafc3594e3c43ba750b588ed67ce8996f1b699e43198d7e49cf35276760dafc8",
+      "native_frame_sha256": "5f965e7547766693eba23e32c17eaa9bac9b28d12d5f9616f60815a0ebd1f900",
+      "native_authored_baseline_sha256": "858f7e1dfa490ee1a6f28b29788b2593b7090e86e8d54b5d6a31398fa400382c",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0144",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "reply_sha256": "accdfe3ccfffe1d2465ffd444e89890665373431aeb72f4e91c5e5be81e4774d",
+      "rating": "parts",
+      "reason": "Bright-tile controls and dark glass useful closed kit; rendered center isn't a passage.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [
+          {
+            "zeros": 5604,
+            "bbox_xywh": [
+              0,
+              0,
+              256,
+              151
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 595,
+            "bbox_xywh": [
+              68,
+              43,
+              7,
+              85
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 170,
+            "bbox_xywh": [
+              186,
+              43,
+              2,
+              85
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "c5745feab7d84484b435293ad1acf4cf1dd7ba7e5c93c35fb83680e94518bfee",
+      "native_frame_sha256": "cf34c3c2c4c376203f6a8299568a947d80cfee975b35ddd798a2b382506f37d7",
+      "native_authored_baseline_sha256": "0c80c61c3d12373af5822c7aa89c7f1bef569785517cf9bc299d342c1777c9b0",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0145",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "reply_sha256": "685f5271534da706658aefbef9c49019bf27bd9508e1f947fe5820bbd42c05bb",
+      "rating": "pick",
+      "reason": "Stepped low-headroom frame with bright clean wings and subtle isolated warm seam.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            104,
+            75,
+            45,
+            65
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2933,
+            "bbox_xywh": [
+              104,
+              73,
+              45,
+              67
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 356,
+            "bbox_xywh": [
+              84,
+              48,
+              89,
+              4
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "928c6f8096a4b5a07351cacdabefacf4fc4db471ffff83d1f7cef2cf3f8ce8f9",
+      "native_frame_sha256": "7c49f1188d098ef6301ee649c5b8e1c79bdbd43eda781a0371250fc089ffa96b",
+      "native_authored_baseline_sha256": "4aa98c2a736c336d19fec13f1b4deb88f5a9f0c57810d611492053363cf68e95",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0146",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "reply_sha256": "1f6ff20ea609cb65768b82c49b517e44d2e2e461535ac477581078d656bf10f3",
+      "rating": "pick",
+      "reason": "Teal square windows and copper guides make convincing bright instrument-bay surround.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            106,
+            68,
+            44,
+            77
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3388,
+            "bbox_xywh": [
+              106,
+              68,
+              44,
+              77
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "f138b132264ba6589cfd749f494c47afd2a963303001435cf2f28ca5660dad6c",
+      "native_frame_sha256": "23a51819c66ab4de7a37c63085954cc1aa4699afcdebf5ba2b5296406d674fd0",
+      "native_authored_baseline_sha256": "e15b21089555ac45bc1baa54cbbe8b6e608710d56df3e665f279465d35b2ecae",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0147",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "reply_sha256": "3dd445b6172fa0639e945475cccf2f862d7e9711d3f5f55d9126e1a8919c776a",
+      "rating": "pick",
+      "reason": "Wide work wall with left observation windows and a smaller separate open socket on the right.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            105,
+            68,
+            46,
+            70
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3220,
+            "bbox_xywh": [
+              105,
+              68,
+              46,
+              70
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 546,
+            "bbox_xywh": [
+              205,
+              83,
+              21,
+              26
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "0148c22734728151c8d8ac016cac1385327bcabebf31df745a164975955eb2c3",
+      "native_frame_sha256": "0e7105565c1750600a413dd3bcda61b78af6533c3f77f4b302d6142b35060e6f",
+      "native_authored_baseline_sha256": "8af3bd2731d57b88752b8253fd50955f76241c05e60fc46fd8277c7e0dd4c689",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0148",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "reply_sha256": "e3a8c7578857b5f7500aad4a38c80553fabcc2832ac1e8931d07d275136c7178",
+      "rating": "pick",
+      "reason": "Broad triptych with bright over-sill and cyan low access panels; good framing scale.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [
+          {
+            "zeros": 4611,
+            "bbox_xywh": [
+              90,
+              56,
+              64,
+              73
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "c1b44364dcafc1a71b016b11d66abed92d1e3e6b3e550955248d045aae830bc0",
+      "native_frame_sha256": "20d5b35ed4112ada5683ed167d8cbcc2a68c8a1c4f909c7ab70efc8291de1c7b",
+      "native_authored_baseline_sha256": "a4698d8de1531c8feae87b7249b0c11ebeeb67157b8a30c2b34b35949c7b7ed0",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0149",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "reply_sha256": "eb25b749da9b7599f578dd6ef94a311dfbd4028355aab2739654e693d9e69e41",
+      "rating": "pick",
+      "reason": "Rust-lined central opening alongside genuinely distinct hardware and glass panel bays.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            98,
+            75,
+            60,
+            54
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3240,
+            "bbox_xywh": [
+              98,
+              75,
+              60,
+              54
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 126,
+            "bbox_xywh": [
+              97,
+              131,
+              63,
+              2
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "ce426b8477a1ea0af0084ab15af104630ce7a0f7350580839a4e83f5c9d650a4",
+      "native_frame_sha256": "4a2547afcc8ad1badb49b7e41044d57d1f0a50d643bb28878a797a28c89adf19",
+      "native_authored_baseline_sha256": "8a7a5297376420e2920df0fc8536e9d03971b34768906c2e6cc430b06fc22ab5",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0150",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "reply_sha256": "69b84410d4c914a3bbe3c9619bf5ec76d16fb0626099bf5ceb6c66b4b158ce6b",
+      "rating": "pick",
+      "reason": "Strong broad mouth with clear reinforced crown; left glass and right bench read separately.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            96,
+            69,
+            65,
+            72
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 4680,
+            "bbox_xywh": [
+              96,
+              69,
+              65,
+              72
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "ae99594b523091531afe2f82891ff533fc2bba9ddebad494549bdf40cae4a273",
+      "native_frame_sha256": "9eb7b188e7d2a810ba07c28ed32959d653683c2d710d8987438ffa6683fc7f01",
+      "native_authored_baseline_sha256": "38239d952f7dc038734f734b67ba16e573ee1669dba8e92e59fda16ab686bcba",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0151",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "reply_sha256": "57dbd86a0a2159c1f07733b8f2a5d53158fdcf32c98c29983a5f5b6e9fa658d6",
+      "rating": "pick",
+      "reason": "Largest guarded opening of the cohort with notably clean machined sill and white stock.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            94,
+            45,
+            70,
+            81
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 5795,
+            "bbox_xywh": [
+              94,
+              44,
+              70,
+              84
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "fa14cd2a323cf750504f3b6b76495f364310325f36a7aef3d70eece2e0932578",
+      "native_frame_sha256": "b49689fa0fe1e83dab15edb9fa285d823f02f17d01ad6b48d3b6ed6929f23187",
+      "native_authored_baseline_sha256": "cc9bffc0696d752186dfcde927d1f21c76df6c4356ca1b601b51a3122747191f",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0152",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "227c97466a8bc9a28d5a583ac1621c5690d1ed2ba53eece70ffd9852fdc92777",
+      "rating": "parts",
+      "reason": "Strong teal and angular skins, but no useful left exposed passage under edge check.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "cd3adc5159d31236297cc4e7de080f7c271bb6411e5c24d4977a15601788b0f5",
+      "native_frame_sha256": "bfcdef4fb119bf9774b5a1d80b8f021c0285ae6baa4f6b9891c5b6b5c760b8ef",
+      "native_authored_baseline_sha256": "2f6c9b38afac55292f29fdc38a0ed3f36fc4d66f561988e15844ec41711c6620",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0153",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "6dda1f0983d2ce7eb199eb42b241529d198ff0537990da86065fc1d0a14bad45",
+      "rating": "pick",
+      "reason": "Open central and auxiliary slit alongside sealed diagonal brace; not a side join.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            108,
+            58,
+            50,
+            88
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 4436,
+            "bbox_xywh": [
+              105,
+              58,
+              56,
+              88
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 4096,
+            "bbox_xywh": [
+              0,
+              0,
+              256,
+              16
+            ],
+            "canvas_edge": true
+          },
+          {
+            "zeros": 2592,
+            "bbox_xywh": [
+              195,
+              58,
+              44,
+              87
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "36f7525dfeeb37c2ef7288ca781e05c6dd573861d44198f08e7678a695c24796",
+      "native_frame_sha256": "196c990d26d494f1dd8428d45e41b02a9ebdce188e00e96ffc57822f271976aa",
+      "native_authored_baseline_sha256": "1bdd2643865cbac3d469fc8d0c88ac06769468b217cf4b1226f9e53c637c15b1",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0154",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "reply_sha256": "c62284afb55e9137ff212f5574ff562a3a556760d99e2243587e0cfb6384a180",
+      "rating": "parts",
+      "reason": "Unique green recessed door stock, but central frame is visually isolated by all-edge border.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            106,
+            66,
+            49,
+            64
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3136,
+            "bbox_xywh": [
+              106,
+              66,
+              49,
+              64
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 108,
+            "bbox_xywh": [
+              103,
+              133,
+              54,
+              2
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "c38b71d7a1b04e161e1fb2059e5596ec146706da990f8c1a93fb52d9297afd36",
+      "native_frame_sha256": "c5e11efcecf0f3ac3003977cdd0dbcf9ebb29f3a1173772cceddd8e15c4a40fa",
+      "native_authored_baseline_sha256": "a786e36d6064f916071a0975656028b4b6c4c3ffd00b559cfde90db776c96cc5",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0155",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "reply_sha256": "e2f18ca3e4fa7448f3702b5b44810959bfd1e78b7e2af539231139e59c506953",
+      "rating": "pick",
+      "reason": "Tall bright glass inserts with dark center and separate right utility cassette.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            105,
+            70,
+            44,
+            56
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2476,
+            "bbox_xywh": [
+              105,
+              70,
+              44,
+              58
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "0dfc859dbeac610765806d810748707d6a50435d05c0eacd9bfa9743961b1e62",
+      "native_frame_sha256": "1e9467acd5189890e55109335bf8ddbfc37b1da6cd5d94711f9ee5978d733424",
+      "native_authored_baseline_sha256": "f3ecb9493457728ff3fce6e4d0d0ff32b5bb15048ab853db1b18cfd5b8cf12e8",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0156",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "reply_sha256": "38b9edfeed216d17cbbc3f06b3ce71611a2353255685e4ba2bb95e0309d34aac",
+      "rating": "pick",
+      "reason": "Clean broad open mouth, isolated side door and replaceable-looking orange cassette.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            92,
+            55,
+            72,
+            71
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 5190,
+            "bbox_xywh": [
+              92,
+              53,
+              72,
+              74
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "b322ed088372312e3f0cd36c2a2e662686bf227ce9567ca5f93e5087578a3737",
+      "native_frame_sha256": "d7b29d9345fb552d2e2c99f0b77a32cc1eb7bdff48e43ba75bab537e36bfad24",
+      "native_authored_baseline_sha256": "a4c684ea392fb0974fcc1e05b7253059a26c40198d5c1eec428415c80bd6c211",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0157",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "reply_sha256": "3e846bd1299d02817724b42320fbc2d6398046506f88920da5f03eca872648f6",
+      "rating": "pick",
+      "reason": "Monochrome high-tech wings and dark central opening; strong restrained alternative to the warm kits.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            106,
+            79,
+            49,
+            65
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3189,
+            "bbox_xywh": [
+              105,
+              79,
+              51,
+              65
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "868402eede96224551f1f0e7aac7c569083577777d0d1e6db525996b566b0885",
+      "native_frame_sha256": "0c3c584e696423c90fcd649c9c48ce99787c93ce5534da88bb66ccdc4ec1694e",
+      "native_authored_baseline_sha256": "be78444f238ba293b04afc9c8a1fedf24fe644d67908d2327c9f5bee7536687f",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0158",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "reply_sha256": "58e3952a20fb59d0b9f5878632c9b4928cfef2408d1a05b2fb1e1d517d63ad2b",
+      "rating": "parts",
+      "reason": "Busy compact instrument surround, dark nested center and conspicuous orange utility tray; use parts.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            123,
+            78,
+            23,
+            44
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1124,
+            "bbox_xywh": [
+              112,
+              67,
+              45,
+              62
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 1012,
+            "bbox_xywh": [
+              123,
+              78,
+              23,
+              44
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 576,
+            "bbox_xywh": [
+              119,
+              30,
+              32,
+              18
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "5abc82e6bd36e4a2ff3cc6014aa6340853714009e78ffe1d6084e99308138e99",
+      "native_frame_sha256": "e4a269c8fdee540c422ac42fd3a75b695cf831eb19f27cea2574d18f2c4ee525",
+      "native_authored_baseline_sha256": "c7f7c3fa209474069d741e9fb45054b3939d9f093d74dd72ecd3df5ed2daca8e",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0159",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "reply_sha256": "aa61c11d43b8709ad6709b0194477501b9b429c3da3b569d73dcc1988560f08e",
+      "rating": "parts",
+      "reason": "Dark painted closure contrasts with glazing and raised silver mount; use as closed control.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "6febf849c61b071d386ba40a33a13afd9b65f6a116d243c5d13334ba5feda023",
+      "native_frame_sha256": "24c331352f5245aa5fec9ec1ea53baa33d77c159e0cc55ca128721c8f52397a7",
+      "native_authored_baseline_sha256": "3f82af50c459c01bd88f18144b387470ae74d7df52a9aee3152950ea868fbd65",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0160",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "reply_sha256": "057f2fc1b903453f7757d0ae5e3767848d72cb7fd33f4528d070ff51c7471c45",
+      "rating": "pick",
+      "reason": "Excellent blue instrument wall with concentrated warm transom and clear center.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            106,
+            69,
+            45,
+            57
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 2609,
+            "bbox_xywh": [
+              106,
+              69,
+              46,
+              58
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "bd436fb9687e4d9c2e9ce096caaaacfee8a7a42be1e403894c445d34197a3c1a",
+      "native_frame_sha256": "91427bb63b75e9a4efa294fb9fc9d6ce708f52027c20d631cae70fc177b2d84d",
+      "native_authored_baseline_sha256": "d96bf7d3bb8abab6c5c808f45b0f9ce671f54f1b877c712a34903b17dbafd7e5",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0161",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "reply_sha256": "8160ad1d131ac076708edadee6573db7a6d5ee4bd9f675ebf12d49b80d5946e7",
+      "rating": "pick",
+      "reason": "Cold rounded teal window and pale overhead grille make distinct three-bay framing.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            113,
+            82,
+            39,
+            47
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 1833,
+            "bbox_xywh": [
+              113,
+              82,
+              39,
+              47
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 441,
+            "bbox_xywh": [
+              108,
+              77,
+              49,
+              52
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 117,
+            "bbox_xywh": [
+              113,
+              130,
+              39,
+              3
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "a2f8854216922d6245067f8b5c6e1d564fc7e3d98d1fe53c23a84f4b962a1893",
+      "native_frame_sha256": "75ed738371c0266ca3b4a847fa4b0541d42a67f58a9c3ff67a4b71aeafeac137",
+      "native_authored_baseline_sha256": "b1c0daf740189b6bff685c25a2d3b7e7dd0c559e104b9a1ea16ee91cdf252ef9",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0162",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "reply_sha256": "e8986a0cd3040bd3fee6454575ed5a552bd4c3b1ccf7bc3dd7823f876f6ab1b0",
+      "rating": "pick",
+      "reason": "Deep broad pass-through silhouette, strong cyan side window, warm clamps and open auxiliary seat.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            99,
+            46,
+            61,
+            76
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 4750,
+            "bbox_xywh": [
+              99,
+              46,
+              61,
+              78
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 300,
+            "bbox_xywh": [
+              218,
+              47,
+              6,
+              50
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 250,
+            "bbox_xywh": [
+              185,
+              47,
+              5,
+              50
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "9cf6e3521c41faa5ba54a644b9b8f33fbf51ddc5719042142e218e6bec3d80b5",
+      "native_frame_sha256": "96fe2359ad7ee4126bc5b27a76e0c4ae9ff856ca2ecaeeccee7194f5daef3e34",
+      "native_authored_baseline_sha256": "ce40b131bcd648b0e7c4ea0f85368e68ae3869f2651e9fed1bcde7a822668494",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0163",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "983ec5908e37f4040003a88db0942ec8293604760e6ddd72a12167987fbbb65d",
+      "rating": "parts",
+      "reason": "Framed lattice and braced side panel make useful closed-bulkhead stock; not an open join.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "b213338fead21f01ed359527c4116c46c561502a393fc3ec28a25d08bfa47bb9",
+      "native_frame_sha256": "a3e47aaba77bb3c2c7b370b1cc93e0f20c76f1f511858566f4501510e446c9f2",
+      "native_authored_baseline_sha256": "62af7206b849fa26bd60e6225ad976d347b71fc8ae7a46da3c4fdac1e2b673a1",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0164",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "f78f699fe1abf45343af139ce5fb3cd20ef6b535b7b236acfb688ed59924ef61",
+      "rating": "pick",
+      "reason": "Broad central mouth and independently right-edge-clear instrument bay; central void is not connected to it.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            110,
+            60,
+            61,
+            66
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            0.95,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 4040,
+            "bbox_xywh": [
+              110,
+              60,
+              61,
+              71
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 1924,
+            "bbox_xywh": [
+              198,
+              33,
+              58,
+              86
+            ],
+            "canvas_edge": true
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": [
+            {
+              "y0": 33,
+              "y1_inclusive": 118,
+              "nonzero_at_y1_next": 4
+            }
+          ]
+        }
+      },
+      "source_plane_sha256": "cb75971717f07efeebcf7441f87b6ba663cf7411879f4fce47036dbb48b56fd4",
+      "native_frame_sha256": "e73d92b2e0f0895aa0969a8dfbdb5bb9ac56723d0600edc7f4b0eea70120fc84",
+      "native_authored_baseline_sha256": "74e8d79c5652a54b12f4952725b6de625435264cc9f3986a3ea076022ebd2d09",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0165",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "reply_sha256": "106ab71c773e2b286dc58ed3477734adb8acf4260ae5dfbea49bf3c3bc3d594f",
+      "rating": "pick",
+      "reason": "Clear tall opening set into raw white cladding, with flaked lower corner and detachable-looking sill.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            97,
+            56,
+            58,
+            81
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            0.99,
+            0.99
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 4716,
+            "bbox_xywh": [
+              92,
+              56,
+              68,
+              81
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "ad6439c5bd524ed57b581dc2929bbc489c377c02f9c851866e2c0f620130ca01",
+      "native_frame_sha256": "54e37eebe48f91454b55971d6c1525f4e668f783617e4d7ec0dace66b465c406",
+      "native_authored_baseline_sha256": "38f481b0da19614e9f601729a12cb5a9046f9272ec967d018df173332701373d",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0166",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "reply_sha256": "1565d59cf31084908d9c238d4b88c9eb7c74a135930fcaedf0d8c38bc379ef55",
+      "rating": "pick",
+      "reason": "Wide squat opening with two clean blue grilles and stepped warm transom.",
+      "syntax_normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            93,
+            64,
+            71,
+            66
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            0.92,
+            0.92
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 5508,
+            "bbox_xywh": [
+              84,
+              64,
+              89,
+              66
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "7fefd2d47f42075ca1773b14c139dba4e62fd24b4697669b871ecfaacb9afbae",
+      "native_frame_sha256": "00ce86cd67d9d103e905d939c9da638351e0d679de153557e828d7fcd8b35cb5",
+      "native_authored_baseline_sha256": "e5cb85f2837c197920ba36e0af8712a641e3f7b90217d58d5f9c6b6e307f9b7c",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0167",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "reply_sha256": "203afb9ffcfa570a4bb3738736350fa72326e0414c7387f784a1a1aa192c4f76",
+      "rating": "pick",
+      "reason": "Offset cool recessed boxes and narrow amber lamps preserve clean opening silhouette.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            104,
+            62,
+            51,
+            69
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3519,
+            "bbox_xywh": [
+              104,
+              62,
+              51,
+              69
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "a3b6bf2bd68420e7e9ec41f32a6794a5b3fab43c5d4f028593af4490b40e5770",
+      "native_frame_sha256": "b92b62d17c03141450bd5ce091fc37b82e02bf2655fab697a10c34349e7438bd",
+      "native_authored_baseline_sha256": "a5d2ef64425a20552127a67732ae1dfb9176eaa169dd1faed59db77f8028fb7a",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0168",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "reply_sha256": "ad5af25044eab7d8325d4081b2d7e065f29aafa3154467ed5434356c168ecf66",
+      "rating": "parts",
+      "reason": "Dark center is painted, with fine symmetric vents better used as side stock.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "d4a7d592e86b9f45588cf691462ea393b7c46fcad4d429330ec7b39bb97b66af",
+      "native_frame_sha256": "2fe369699b0d43f0d109ecba403486531cf2ca11f4f3a970c951d243f2eea1d2",
+      "native_authored_baseline_sha256": "8c17ae62d849a50f9da71928ce2307c6f39410ba35449b00a6ebc72fc15be187",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0169",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "reply_sha256": "0ae028ebd4956fe265740bee18e1354b8960197abdf727185f485a152c952f03",
+      "rating": "pick",
+      "reason": "Independently legible secondary right opening and warm damaged fasteners on main frame.",
+      "syntax_normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            89,
+            62,
+            54,
+            66
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            0.93,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 3634,
+            "bbox_xywh": [
+              89,
+              57,
+              54,
+              71
+            ],
+            "canvas_edge": false
+          },
+          {
+            "zeros": 390,
+            "bbox_xywh": [
+              207,
+              78,
+              16,
+              27
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "b5974cf958bcc42c94d5d94d513ef1c95dfb371f1a4310e916054da8f94f4843",
+      "native_frame_sha256": "41fe9a93b6ef70271507d3d36d10933495b33febe08ed67578b71c205992ad5d",
+      "native_authored_baseline_sha256": "c0d8b4e5af83c07eabca59f551ef522ab98eff957b7d136e2381c1511bf859a9",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0170",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "reply_sha256": "152d3555a7a0269b27b5b6dbc35c7cb19a487a1b889b5647c4a118b35e70dfe0",
+      "rating": "parts",
+      "reason": "Wide side-glass kit and strong back wall; orange hanging tips interrupt the central gap.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [
+          {
+            "zeros": 2521,
+            "bbox_xywh": [
+              103,
+              68,
+              41,
+              67
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "11b6bd5c7d6d841e99755bdf27eaf9d04a455b0f6cdef17302fb8ad4173b12b6",
+      "native_frame_sha256": "f92af00313126c12806aa4648986581392b037856a5c47af2b4aede48c42ef02",
+      "native_authored_baseline_sha256": "124469901b3f60d953420812dc98e3915bacdcc1f39de83a8b132b2f511f5756",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0171",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "reply_sha256": "ce75314ad0e12b1ec3c626d75f1e96db65adc187116f589e5f808636d37eb464",
+      "rating": "pick",
+      "reason": "Broad layered cap with open center and a white detached-looking prop boxed at right.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": {
+          "rect_xywh": [
+            105,
+            67,
+            47,
+            79
+          ],
+          "nonzero_neighbors_top_sill_left_right": [
+            1.0,
+            1.0,
+            0.97,
+            0.97
+          ]
+        },
+        "holes": [
+          {
+            "zeros": 4067,
+            "bbox_xywh": [
+              96,
+              63,
+              65,
+              83
+            ],
+            "canvas_edge": false
+          }
+        ],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "9f5f35e679950d300bd00ae32597613666a034801383d3dce7a538e762003330",
+      "native_frame_sha256": "033540e95a15171b9c58ace13b4cc8ce6811351809ab57093c5ea9b75a4d8812",
+      "native_authored_baseline_sha256": "57a65b0f37996edadea25ab47d790ebb7e4f83b49dbd88c9f56a4b409d0a4def",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0172",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "reply_sha256": "969703ee1d0a3ffd4413ed691aa12320afcc5724a72bbd0cecf1626552151332",
+      "rating": "parts",
+      "reason": "Dark filled center under warm grille; excellent tight closed counterpart, not a clear portal.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "3fd29c2c6e7dc36d3936cf07a158fc95b228c138a0650bc61343b548cd11b36d",
+      "native_frame_sha256": "dd67f208167b8b24905532338348ef322b4d31e8db495bdb3e8ba33eb5c80337",
+      "native_authored_baseline_sha256": "7e404c86c993fcf5b8bbafed94113da83659f9d7037149f4d9b922c9a1fb2062",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0173",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "reply_sha256": "e1f63f12b117049d982714673499325adb726a9568213c591e5fa82470288c2f",
+      "rating": "parts",
+      "reason": "Three opaque charcoal recesses with coherent heavy silver posts; useful structure art only.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "805f698fd36827db25057bc01ad574f4c133e0d3ccd30a78eb6d13fecded4736",
+      "native_frame_sha256": "15ac8443c55215b7537620015b7df2a08ca18487a786439bae6b71a1e3e565d9",
+      "native_authored_baseline_sha256": "9f35348a4849ab6f9d8e7b78d2d14e7f705d98dc3d41a5932f30fbef8bc165ec",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0174",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "8c8d970258b3d4b94c84b12fb89789d6c81a74efad9c50761dc6b1fd4358477a",
+      "rating": "parts",
+      "reason": "Cool side instruments and slim orange service strip; no actual left opening.",
+      "syntax_normalizations": [
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "b0e361f1fd5761e4a335b16426d8ccc032aaafe4df354676fa75a85fa0408f6b",
+      "native_frame_sha256": "f1bf426195ec237345c57494fa5b9cf1f7c7b02ed462c1ace3719aeba2d3ab3f",
+      "native_authored_baseline_sha256": "16fc7a815c32c8ac20d48ed15bcb71701d1d665821bf0acc565ee6faa6d6220a",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0175",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "reply_sha256": "8699c484cbbf0587e76c2ec4d1dd4d9230c3337a2c8c649e7ed9ab7638a6709b",
+      "rating": "visual hold",
+      "reason": "Prominent cyan chevron resembles a drawn directional arrow and dominates the window; not a clean donor without editing.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "0928407cbe20a6d2308b5a3e69228152ef07027bf60a915d91f74ef93d9a02c7",
+      "native_frame_sha256": "450e1a2d332d922b3f52e69c3c21c193e21b4c340d6aad1f2300af0f577e36fa",
+      "native_authored_baseline_sha256": "2539ee6e37b807297ce15686a1afdb7de20e3e9f6ff51fad40c61715a4e01882",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    },
+    {
+      "id": "SK-T-0176",
+      "size": "256x160",
+      "family": "Cast portal",
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "reply_sha256": "77112234ae7c6f2ee1b9260212396415d33e948bdb8791d8ddbc99e1e0a9dcf5",
+      "rating": "parts",
+      "reason": "Finely rusted top brackets; thin filled center and big exterior margin make the full panel harder to join.",
+      "syntax_normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "geometry": {
+        "guarded_clear_rect": null,
+        "holes": [],
+        "edge4": {
+          "left": [],
+          "right": []
+        }
+      },
+      "source_plane_sha256": "dedbf23906f91fd84b0921453d1d2717f11a208eb3efb8c4bca9daac961b1f86",
+      "native_frame_sha256": "e47bd3884b0c30826bd9f190fec747761df2b9dc054eb0fe60a81e0ed9ab1a2e",
+      "native_authored_baseline_sha256": "21a27dbd140ee35d13cd03c0ef95339daabcd3eb96210149bc24c52f37bf74db",
+      "native_capture_rect": [
+        166,
+        282,
+        867,
+        542
+      ],
+      "native_renderer": "NVIDIA GeForce GTX 1650 SUPER"
+    }
+  ]
+}
