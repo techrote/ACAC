@@ -1,0 +1,12 @@
+[
+  {
+    "label": "RootLining",
+    "file": "RootLining.u16",
+    "material": 195,
+    "reference_count": 16,
+    "count_water": 0,
+    "stops": [],
+    "cut": false,
+    "sha256": "38038e7f408ec298cc8c8625cff54ca591225ad1703802b0609df12270dd4a9d"
+  }
+]
