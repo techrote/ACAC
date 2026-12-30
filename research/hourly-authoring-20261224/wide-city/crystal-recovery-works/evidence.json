@@ -1,0 +1,300 @@
+{
+  "scene": "Crystal Recovery Works",
+  "hold_for_merge": true,
+  "parent_checkpoint": "Crystal Exchange",
+  "parent_play_sha256": "754f33016bc41e21a4a6251d09821c3f0537e85dc0ca905c34c9ea3ba27c1f8b",
+  "play_sha256": "5523913c666384b6b64b33e6a8d0cae7fb7bedb947237495d1b81d94aad7a532",
+  "bounded_air_replacements": 25716,
+  "guard": [
+    1136,
+    165,
+    336,
+    275
+  ],
+  "geometry": {
+    "floor_rect": [
+      1136,
+      432,
+      336,
+      6
+    ],
+    "feed_origins": [
+      1160,
+      1326
+    ],
+    "hopper_charge": 1664,
+    "collector_seed": 48,
+    "collector_mouth_y": 328,
+    "not_actor_traversal": true
+  },
+  "existing_equipment": "same one Valve at 688,297,2,22; no setup addition or actor moves",
+  "runtime": {
+    "scope": "pinned archive on DevRig, not current main",
+    "engine": "Godot 4.7.stable.official.5b4e0cb0f / Rapier2D v0.35.2",
+    "gui_engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "actual_console_launcher_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+    "runtime_scene_source_sha256": "5fd290286d57250337775792d6e6818739f6a1ce54e6297c82c0c7163eacea3b",
+    "historical_source_archive_pin_sha256": "0f3e3d4736324d475547d09d6531fb3b2fd8f8fb0f3f0145e71609ccf299eca0"
+  },
+  "authored_actor_count": 6,
+  "authored_actor_spawn_changes": 0,
+  "headless_native": {
+    "actors": 6,
+    "initial": {
+      "arms": [
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "3c2260f9f8acf555cac0ff4195471f95a0598c5434acb06c675980623f93246f"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "arms": [
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "3c2260f9f8acf555cac0ff4195471f95a0598c5434acb06c675980623f93246f"
+    },
+    "reset": {
+      "arms": [
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "3c2260f9f8acf555cac0ff4195471f95a0598c5434acb06c675980623f93246f"
+    },
+    "restored": true,
+    "saved": true,
+    "t128": {
+      "arms": [
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 528,
+          "source": 648,
+          "tube": 488
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "region_hash": "de309f036f38b133c5582bb27d600775cb2e4687bf2d9bc36a2c840efef01670"
+    },
+    "t384": {
+      "arms": [
+        {
+          "crystal": 524,
+          "outside": 0,
+          "recv": 763,
+          "source": 384,
+          "tube": 41
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "e92dbda5466bdb0ff474f52248d4e4d0f1c22d8bc8f1d74beb0df9626b5f3cf5",
+      "region_hash": "38bb341e44b5311028f6874a9686b6fff0333d915540a947d66be5b1debb3d8b"
+    },
+    "ticks": [
+      128,
+      256
+    ],
+    "valve_count": 1
+  },
+  "classic_native": {
+    "actors": 6,
+    "initial": {
+      "arms": [
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "3c2260f9f8acf555cac0ff4195471f95a0598c5434acb06c675980623f93246f"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "arms": [
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "3c2260f9f8acf555cac0ff4195471f95a0598c5434acb06c675980623f93246f"
+    },
+    "reset": {
+      "arms": [
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "3c2260f9f8acf555cac0ff4195471f95a0598c5434acb06c675980623f93246f"
+    },
+    "restored": true,
+    "saved": true,
+    "t128": {
+      "arms": [
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 540,
+          "source": 646,
+          "tube": 478
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "region_hash": "66f4ba25948db66b236b8fb45ff60a53cc670247c6f770c25752e85b9df0a5c4"
+    },
+    "t384": {
+      "arms": [
+        {
+          "crystal": 527,
+          "outside": 0,
+          "recv": 761,
+          "source": 384,
+          "tube": 40
+        },
+        {
+          "crystal": 48,
+          "outside": 0,
+          "recv": 0,
+          "source": 1664,
+          "tube": 0
+        }
+      ],
+      "floor": 336,
+      "gate_cells": 44,
+      "previous_region_hash": "e92dbda5466bdb0ff474f52248d4e4d0f1c22d8bc8f1d74beb0df9626b5f3cf5",
+      "region_hash": "2488d8fde1a7baea1461c80f7e8a1f98265c945471bd0fab71873db844535985"
+    },
+    "ticks": [
+      128,
+      256
+    ],
+    "valve_count": 1
+  },
+  "classic_capture_lease_utc": {
+    "released": "2026-12-30T07:23:07.1058128Z",
+    "ready": "2026-12-30T07:22:27.3292794Z",
+    "acquired": "2026-12-30T07:22:27.3338791Z"
+  },
+  "classic_capture_sha256": {
+    "01-connected-overview": "7638f15d7504afb8e3d8941823c5e1668fff95b147fdc1e80c83ee7d02174fde",
+    "02-collector-start": "e6cc3c9ae5c2550f02b29b63ebbf6806303e945d119a7d56607f050b2e19ed18",
+    "03-fed-collector": "5bc653b79ca0238c7d8cc2317767c28aed9c32b25f864ecd34fe34c75da5ee30",
+    "04-product": "1d1120d6e16ae61ad64d6022e81839ec3bcb5e94a051a6cf5d6007535574b44e"
+  },
+  "reconstruction_sha256": "5523913c666384b6b64b33e6a8d0cae7fb7bedb947237495d1b81d94aad7a532",
+  "native_variation": "Both paths independently passed, exact initial/reopened/reset states agree; at t384 headless Quartz524 vs Classic527. No exact in-motion pixel parity claim.",
+  "notes": "Finite feed solution transports down a real gravity tube to the new seeded collector. Matched sealed physical throat prevents contact. Both arms conserve measured solution+Quartz; previous tank initial and reset hashes preserved. This is a separate feed charge, not extraction from earlier tanks; no actor traversal, automatic plate actuation, structural load or current-main/Vulkan claim."
+}
