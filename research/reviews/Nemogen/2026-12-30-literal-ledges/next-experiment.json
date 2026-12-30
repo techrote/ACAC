@@ -1,0 +1,253 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "started_utc": "2026-12-30T09:27:10+00:00",
+  "deadline_utc": "2026-12-30T13:22:10+00:00",
+  "pause_seconds": 20,
+  "planned_total": 256,
+  "arms": "literal exact ledge and opening vs same with 4-column tongue",
+  "success_criterion": "Keep 70/70 empty, 30/30 metal floor, no host encroachment, any immediately inward metal. Separate deeper metric beyond authored tongue: at least five consecutive inward columns each with metal among the three floor rows, plus visually inspect actual body connection. Not a continuous load-path or traversal claim.",
+  "plans": [
+    {
+      "lane": "panels-nested-anchors",
+      "plan_sha256": "d7941f94245025261bf31a18b1bb4e2c3e7b7e1cb18111d274b5c28c8f9c7c84",
+      "count": 128,
+      "first_matched_pair": [
+        {
+          "id": "nemo-hour-0924-P-01-baseline",
+          "width": 96,
+          "height": 64,
+          "seed": 86230000,
+          "category": "panel",
+          "mode": "nested",
+          "cue": "anchors",
+          "prompt": "Design flush maintenance distributor with angled mounting wings for Greenglass wet containment decks. Appearance: oily blackened steel and pale glazing; favor this small material group: 27 Coal 28 Metal 35 Glass 62 Steel Plate. Keep the background subdued, no colored floodlights. Host owns the outer 4 cells on all four sides. Keep them empty. Draw one rectangular backing patch, a clear mid-scale mechanism and a few fasteners near the backing corners. Keep a quiet band on the right quarter of the backing for adjacent panels. A repeatable wall patch, not a full room; maximum working bounds x=4..91, y=4..59. No lettering or people. Preserve an internal straight left joint inside the authored bay. Leave every pixel x=4..13, y=40..46 empty, and seat it over a continuous solid metal ledge across the same x range at y=47..49. Join this internal ledge to the body immediately at x=14. Do not paint the host-owned border or deck. The ledge is inside the allowed bay, not the host deck. Do not leave the whole edge blank. The two literal reference operations define the internal ledge and reserved opening: [{\"material\":62,\"shape\":{\"rectangle\":[4,47,13,49]}},{\"material\":0,\"shape\":{\"rectangle\":[4,40,13,46]}}]. Include the ledge before other details; apply the exact Empty opening rectangle last. Attach the ledge to the authored body.",
+          "guide": "Output only a complete JSON array of nested painter operations, one 96x64 orthographic side elevation; x right, y down. Literal format example, not a shape to copy: {\"material\":62,\"shape\":{\"rectangle\":[8,12,24,20]}}. Rectangle x0,y0,x1,y1 inclusive; disc x,y,radius; polygon is a list of integer coordinate pairs. Prefer rectangles, with a few discs or polygons. Integers only, entirely in bounds, later operations win. Use 12 to 22 operations. One big silhouette, one mid-scale mechanism, a few contrasting detail marks. Use no prose, fences, words, perspective, flat icons, or decorative scribble. Recognized palette: 0 Empty/erase, 1 Wall, 7 Wood, 9 Ice, 13 Stone, 16 Oil, 23 Salt, 27 Coal, 28 Metal, 29 Rust, 30 Cement, 31 Concrete, 35 Glass, 42 Mossy Cobblestone, 43 Red Brick, 57 Industrial Brick, 58 Reinforced Concrete, 62 Steel Plate, 64 Corrugated Steel, 66 Steel Grating, 97 Moss Wall. Close the array.",
+          "theme": "Greenglass wet containment decks",
+          "subject": "flush maintenance distributor with angled mounting wings",
+          "intended_anchor_pixels": [
+            [
+              12,
+              9
+            ],
+            [
+              83,
+              9
+            ],
+            [
+              12,
+              54
+            ],
+            [
+              83,
+              54
+            ]
+          ],
+          "host_mask": {
+            "type": "protect_border",
+            "border": 4,
+            "host_material": 0
+          },
+          "source_study": "nemotron-native-review-20261228-1532",
+          "use_hint": "native Workbench visual review still required; honor host mask when compositing",
+          "pair": 1,
+          "arm": "baseline",
+          "seam_side": "left",
+          "opening": [
+            4,
+            40,
+            13,
+            46
+          ],
+          "floor": [
+            4,
+            47,
+            13,
+            49
+          ],
+          "staggered": false
+        },
+        {
+          "id": "nemo-hour-0924-P-01-profile",
+          "width": 96,
+          "height": 64,
+          "seed": 86230000,
+          "category": "panel",
+          "mode": "nested",
+          "cue": "anchors",
+          "prompt": "Design flush maintenance distributor with angled mounting wings for Greenglass wet containment decks. Appearance: oily blackened steel and pale glazing; favor this small material group: 27 Coal 28 Metal 35 Glass 62 Steel Plate. Keep the background subdued, no colored floodlights. Host owns the outer 4 cells on all four sides. Keep them empty. Draw one rectangular backing patch, a clear mid-scale mechanism and a few fasteners near the backing corners. Keep a quiet band on the right quarter of the backing for adjacent panels. A repeatable wall patch, not a full room; maximum working bounds x=4..91, y=4..59. No lettering or people. Preserve an internal straight left joint inside the authored bay. Leave every pixel x=4..13, y=40..46 empty, and seat it over a continuous solid metal ledge across the same x range at y=47..49. Join this internal ledge to the body immediately at x=14. Do not paint the host-owned border or deck. The ledge is inside the allowed bay, not the host deck. Do not leave the whole edge blank. The two literal reference operations define the internal ledge and reserved opening: [{\"material\":62,\"shape\":{\"rectangle\":[4,47,13,49]}},{\"material\":0,\"shape\":{\"rectangle\":[4,40,13,46]}}]. Include the ledge before other details; apply the exact Empty opening rectangle last. Attach the ledge to the authored body. Add exactly this structural tongue directly adjoining the ledge, before trim: {\"material\":62,\"shape\":{\"rectangle\":[14,47,17,49]}}. Continue the metal support into the main mechanism beyond this four-column tongue; do not leave an isolated lip or cover its seven-row opening.",
+          "guide": "Output only a complete JSON array of nested painter operations, one 96x64 orthographic side elevation; x right, y down. Literal format example, not a shape to copy: {\"material\":62,\"shape\":{\"rectangle\":[8,12,24,20]}}. Rectangle x0,y0,x1,y1 inclusive; disc x,y,radius; polygon is a list of integer coordinate pairs. Prefer rectangles, with a few discs or polygons. Integers only, entirely in bounds, later operations win. Use 12 to 22 operations. One big silhouette, one mid-scale mechanism, a few contrasting detail marks. Use no prose, fences, words, perspective, flat icons, or decorative scribble. Recognized palette: 0 Empty/erase, 1 Wall, 7 Wood, 9 Ice, 13 Stone, 16 Oil, 23 Salt, 27 Coal, 28 Metal, 29 Rust, 30 Cement, 31 Concrete, 35 Glass, 42 Mossy Cobblestone, 43 Red Brick, 57 Industrial Brick, 58 Reinforced Concrete, 62 Steel Plate, 64 Corrugated Steel, 66 Steel Grating, 97 Moss Wall. Close the array.",
+          "theme": "Greenglass wet containment decks",
+          "subject": "flush maintenance distributor with angled mounting wings",
+          "intended_anchor_pixels": [
+            [
+              12,
+              9
+            ],
+            [
+              83,
+              9
+            ],
+            [
+              12,
+              54
+            ],
+            [
+              83,
+              54
+            ]
+          ],
+          "host_mask": {
+            "type": "protect_border",
+            "border": 4,
+            "host_material": 0
+          },
+          "source_study": "nemotron-native-review-20261228-1532",
+          "use_hint": "native Workbench visual review still required; honor host mask when compositing",
+          "pair": 1,
+          "arm": "profile",
+          "seam_side": "left",
+          "opening": [
+            4,
+            40,
+            13,
+            46
+          ],
+          "floor": [
+            4,
+            47,
+            13,
+            49
+          ],
+          "staggered": false
+        }
+      ]
+    },
+    {
+      "lane": "retrofits-nested-anchors",
+      "plan_sha256": "ce82f45cf0e2934e4126f7b92f47f1fae88a64f3f6ed23368f35dba8b4c8a377",
+      "count": 128,
+      "first_matched_pair": [
+        {
+          "id": "nemo-hour-0924-R-01-baseline",
+          "width": 128,
+          "height": 96,
+          "seed": 86330000,
+          "category": "retrofit",
+          "mode": "nested",
+          "cue": "anchors",
+          "prompt": "Design three-fin counterflow heat exchanger for Greenglass wet containment decks. Appearance: aged moss against mineral-streaked concrete; favor this small material group: 97 Moss Wall 42 Mossy Cobblestone 58 Reinforced Concrete 28 Metal. Keep the background subdued, no colored floodlights. Retrofit only the right machinery bay, x=75..117, y=7..81. The host already owns the deck at y=82..85; it supplies a landing pad beneath x=79..88. Make the lowest solid mounting foot touch that pad from above at y=81. Do not draw any deck, landing, post, room, or material outside the machinery bay. The opposite side is clear passage owned by the host. Never paint or erase it. No lettering or people. Preserve an internal straight right joint inside the authored bay. Leave every pixel x=108..117, y=72..78 empty, and seat it over a continuous solid metal ledge across the same x range at y=79..81. Join this internal ledge to the body immediately at x=107. Do not paint the host-owned border or deck. The ledge is inside the allowed bay, not the host deck. Do not leave the whole edge blank. The two literal reference operations define the internal ledge and reserved opening: [{\"material\":62,\"shape\":{\"rectangle\":[108,79,117,81]}},{\"material\":0,\"shape\":{\"rectangle\":[108,72,117,78]}}]. Include the ledge before other details; apply the exact Empty opening rectangle last. Attach the ledge to the authored body.",
+          "guide": "Output only a complete JSON array of nested painter operations, one 128x96 orthographic side elevation; x right, y down. Literal format example, not a shape to copy: {\"material\":62,\"shape\":{\"rectangle\":[77,76,84,80]}}. Rectangle x0,y0,x1,y1 inclusive; disc x,y,radius; polygon is a list of integer coordinate pairs. Prefer rectangles, with a few discs or polygons. Integers only, entirely in bounds, later operations win. Use 12 to 22 operations. One big silhouette, one mid-scale mechanism, a few contrasting detail marks. Use no prose, fences, words, perspective, flat icons, or decorative scribble. Recognized palette: 0 Empty/erase, 1 Wall, 7 Wood, 9 Ice, 13 Stone, 16 Oil, 23 Salt, 27 Coal, 28 Metal, 29 Rust, 30 Cement, 31 Concrete, 35 Glass, 42 Mossy Cobblestone, 43 Red Brick, 57 Industrial Brick, 58 Reinforced Concrete, 62 Steel Plate, 64 Corrugated Steel, 66 Steel Grating, 97 Moss Wall. Close the array.",
+          "theme": "Greenglass wet containment decks",
+          "subject": "three-fin counterflow heat exchanger",
+          "intended_anchor_pixels": [
+            [
+              79,
+              81
+            ],
+            [
+              88,
+              81
+            ]
+          ],
+          "host_mask": {
+            "type": "allow_rect_then_overlay_host",
+            "allow_rect": [
+              75,
+              7,
+              117,
+              81
+            ],
+            "deck_rows": [
+              82,
+              85
+            ],
+            "deck_material": 58,
+            "foot_band": [
+              79,
+              88,
+              81
+            ]
+          },
+          "source_study": "nemotron-native-review-20261228-1532",
+          "use_hint": "native Workbench visual review still required; honor host mask when compositing",
+          "pair": 1,
+          "arm": "baseline",
+          "seam_side": "right",
+          "opening": [
+            108,
+            72,
+            117,
+            78
+          ],
+          "floor": [
+            108,
+            79,
+            117,
+            81
+          ],
+          "staggered": false
+        },
+        {
+          "id": "nemo-hour-0924-R-01-profile",
+          "width": 128,
+          "height": 96,
+          "seed": 86330000,
+          "category": "retrofit",
+          "mode": "nested",
+          "cue": "anchors",
+          "prompt": "Design three-fin counterflow heat exchanger for Greenglass wet containment decks. Appearance: aged moss against mineral-streaked concrete; favor this small material group: 97 Moss Wall 42 Mossy Cobblestone 58 Reinforced Concrete 28 Metal. Keep the background subdued, no colored floodlights. Retrofit only the right machinery bay, x=75..117, y=7..81. The host already owns the deck at y=82..85; it supplies a landing pad beneath x=79..88. Make the lowest solid mounting foot touch that pad from above at y=81. Do not draw any deck, landing, post, room, or material outside the machinery bay. The opposite side is clear passage owned by the host. Never paint or erase it. No lettering or people. Preserve an internal straight right joint inside the authored bay. Leave every pixel x=108..117, y=72..78 empty, and seat it over a continuous solid metal ledge across the same x range at y=79..81. Join this internal ledge to the body immediately at x=107. Do not paint the host-owned border or deck. The ledge is inside the allowed bay, not the host deck. Do not leave the whole edge blank. The two literal reference operations define the internal ledge and reserved opening: [{\"material\":62,\"shape\":{\"rectangle\":[108,79,117,81]}},{\"material\":0,\"shape\":{\"rectangle\":[108,72,117,78]}}]. Include the ledge before other details; apply the exact Empty opening rectangle last. Attach the ledge to the authored body. Add exactly this structural tongue directly adjoining the ledge, before trim: {\"material\":62,\"shape\":{\"rectangle\":[104,79,107,81]}}. Continue the metal support into the main mechanism beyond this four-column tongue; do not leave an isolated lip or cover its seven-row opening.",
+          "guide": "Output only a complete JSON array of nested painter operations, one 128x96 orthographic side elevation; x right, y down. Literal format example, not a shape to copy: {\"material\":62,\"shape\":{\"rectangle\":[77,76,84,80]}}. Rectangle x0,y0,x1,y1 inclusive; disc x,y,radius; polygon is a list of integer coordinate pairs. Prefer rectangles, with a few discs or polygons. Integers only, entirely in bounds, later operations win. Use 12 to 22 operations. One big silhouette, one mid-scale mechanism, a few contrasting detail marks. Use no prose, fences, words, perspective, flat icons, or decorative scribble. Recognized palette: 0 Empty/erase, 1 Wall, 7 Wood, 9 Ice, 13 Stone, 16 Oil, 23 Salt, 27 Coal, 28 Metal, 29 Rust, 30 Cement, 31 Concrete, 35 Glass, 42 Mossy Cobblestone, 43 Red Brick, 57 Industrial Brick, 58 Reinforced Concrete, 62 Steel Plate, 64 Corrugated Steel, 66 Steel Grating, 97 Moss Wall. Close the array.",
+          "theme": "Greenglass wet containment decks",
+          "subject": "three-fin counterflow heat exchanger",
+          "intended_anchor_pixels": [
+            [
+              79,
+              81
+            ],
+            [
+              88,
+              81
+            ]
+          ],
+          "host_mask": {
+            "type": "allow_rect_then_overlay_host",
+            "allow_rect": [
+              75,
+              7,
+              117,
+              81
+            ],
+            "deck_rows": [
+              82,
+              85
+            ],
+            "deck_material": 58,
+            "foot_band": [
+              79,
+              88,
+              81
+            ]
+          },
+          "source_study": "nemotron-native-review-20261228-1532",
+          "use_hint": "native Workbench visual review still required; honor host mask when compositing",
+          "pair": 1,
+          "arm": "profile",
+          "seam_side": "right",
+          "opening": [
+            108,
+            72,
+            117,
+            78
+          ],
+          "floor": [
+            108,
+            79,
+            117,
+            81
+          ],
+          "staggered": false
+        }
+      ]
+    }
+  ]
+}

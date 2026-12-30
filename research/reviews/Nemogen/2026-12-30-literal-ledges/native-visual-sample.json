@@ -1,0 +1,777 @@
+{
+  "scope": "Purposive stratified sample of 12 strict matched pairs; all eight Classic captures visually inspected. Not representative yield, not native playability, no implicit owner approval.",
+  "verified_boards": 8,
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  },
+  "counts": {
+    "pick": 4,
+    "parts": 19,
+    "hold": 1
+  },
+  "cases": [
+    {
+      "job_id": "nemo-hour-0524-P-41-baseline",
+      "blind_id": "blind-227ff1691",
+      "board_id": "profile-board-001",
+      "raw_pixel": [
+        77,
+        51,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        51,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true
+      },
+      "capture_png_sha256": "57d7052ef63257a53f6747180f5d8eb7f3250b9a96086dc3da87e247dd7116f7",
+      "native_admission_sha256": "9845c858433b497482c7fcdf55070d051c7937d462bb1dd4a4025efd4d931166",
+      "visual_decision": "pick",
+      "reason": "Layered dark grille, horizontal relief and useful metal ledge, coherent panel."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-41-profile",
+      "blind_id": "blind-0da70261f",
+      "board_id": "profile-board-001",
+      "raw_pixel": [
+        77,
+        219,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        219,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true
+      },
+      "capture_png_sha256": "57d7052ef63257a53f6747180f5d8eb7f3250b9a96086dc3da87e247dd7116f7",
+      "native_admission_sha256": "9845c858433b497482c7fcdf55070d051c7937d462bb1dd4a4025efd4d931166",
+      "visual_decision": "pick",
+      "reason": "Similar strong layered grille; literal cutout preserved at left beneath rough rim."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-61-baseline",
+      "blind_id": "blind-33d4a32ed",
+      "board_id": "profile-board-001",
+      "raw_pixel": [
+        61,
+        371,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        371,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true
+      },
+      "capture_png_sha256": "57d7052ef63257a53f6747180f5d8eb7f3250b9a96086dc3da87e247dd7116f7",
+      "native_admission_sha256": "9845c858433b497482c7fcdf55070d051c7937d462bb1dd4a4025efd4d931166",
+      "visual_decision": "parts",
+      "reason": "Centered gauge-like square in broad brick frame; useful as wall inset, visually generic."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-61-profile",
+      "blind_id": "blind-87674c83c",
+      "board_id": "profile-board-002",
+      "raw_pixel": [
+        61,
+        35,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        35,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 0,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false
+      },
+      "capture_png_sha256": "fe5f07732df88821e6b431809243eae7087f7d3507cb9e972b5bacee31ea7558",
+      "native_admission_sha256": "5cd78d81d50a319464f39fcfe0992e541e69e0a8bc7cc102a3241eff6a8b596b",
+      "visual_decision": "parts",
+      "reason": "Same centered inset, isolated narrow metal ledge fails connection."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-02-baseline",
+      "blind_id": "blind-fc3b356f4",
+      "board_id": "profile-board-002",
+      "raw_pixel": [
+        77,
+        219,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        219,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 0,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false
+      },
+      "capture_png_sha256": "fe5f07732df88821e6b431809243eae7087f7d3507cb9e972b5bacee31ea7558",
+      "native_admission_sha256": "5cd78d81d50a319464f39fcfe0992e541e69e0a8bc7cc102a3241eff6a8b596b",
+      "visual_decision": "parts",
+      "reason": "Sparse scattered studs within black frame; blocked opening and weak mechanism."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-02-profile",
+      "blind_id": "blind-7d49e42b6",
+      "board_id": "profile-board-002",
+      "raw_pixel": [
+        77,
+        387,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        387,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true
+      },
+      "capture_png_sha256": "fe5f07732df88821e6b431809243eae7087f7d3507cb9e972b5bacee31ea7558",
+      "native_admission_sha256": "5cd78d81d50a319464f39fcfe0992e541e69e0a8bc7cc102a3241eff6a8b596b",
+      "visual_decision": "pick",
+      "reason": "Strong cyan sightglass strip and readable segmented metal surround; opening visible but not a route proof."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-12-baseline",
+      "blind_id": "blind-2f1447c3e",
+      "board_id": "profile-board-003",
+      "raw_pixel": [
+        61,
+        35,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        35,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 0,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false
+      },
+      "capture_png_sha256": "9618782792af410c4f485eda25370af3e43cfe991e5899a482d7fe0fadf2971f",
+      "native_admission_sha256": "ec0a40926d80ed5759dc47649d5d6498418f0e9a7f31958e1d0a04c07d6af520",
+      "visual_decision": "parts",
+      "reason": "Wide plain aggregate backing, central brick/steel patch reads as cladding rather than machinery."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-12-profile",
+      "blind_id": "blind-25770ddc9",
+      "board_id": "profile-board-003",
+      "raw_pixel": [
+        61,
+        203,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        203,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true
+      },
+      "capture_png_sha256": "9618782792af410c4f485eda25370af3e43cfe991e5899a482d7fe0fadf2971f",
+      "native_admission_sha256": "ec0a40926d80ed5759dc47649d5d6498418f0e9a7f31958e1d0a04c07d6af520",
+      "visual_decision": "parts",
+      "reason": "Ledge touches only one inward metal column; same sparse inset, weak physical attachment."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-64-baseline",
+      "blind_id": "blind-e1677d593",
+      "board_id": "profile-board-003",
+      "raw_pixel": [
+        61,
+        371,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        371,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 0,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false
+      },
+      "capture_png_sha256": "9618782792af410c4f485eda25370af3e43cfe991e5899a482d7fe0fadf2971f",
+      "native_admission_sha256": "ec0a40926d80ed5759dc47649d5d6498418f0e9a7f31958e1d0a04c07d6af520",
+      "visual_decision": "pick",
+      "reason": "Layered wide heater or shutter plate between rust brick frames; aperture is blocked, panel only."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-64-profile",
+      "blind_id": "blind-5586fa729",
+      "board_id": "profile-board-004",
+      "raw_pixel": [
+        61,
+        35,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        35,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 28,
+        "floor_cells": 30,
+        "inward_join_rows": 0,
+        "outside_host_cells": 2,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false
+      },
+      "capture_png_sha256": "e6f7f6b33f42220fab09a857abed1fa343b7daa0863020dd7934e7c3ac208184",
+      "native_admission_sha256": "ed7f5c095b6930a7b30ef6aa29b64b8648f8ac92399d0f0ccc556714faeb6aad",
+      "visual_decision": "hold",
+      "reason": "Broken edge with tiny detached orange specks and almost blank repetitive brick face."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-18-baseline",
+      "blind_id": "blind-c0124085e",
+      "board_id": "profile-board-004",
+      "raw_pixel": [
+        77,
+        219,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        219,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 0,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false
+      },
+      "capture_png_sha256": "e6f7f6b33f42220fab09a857abed1fa343b7daa0863020dd7934e7c3ac208184",
+      "native_admission_sha256": "ed7f5c095b6930a7b30ef6aa29b64b8648f8ac92399d0f0ccc556714faeb6aad",
+      "visual_decision": "parts",
+      "reason": "Sloping row of steel plates inside repeated brick field, usable trim, not effective opening."
+    },
+    {
+      "job_id": "nemo-hour-0524-P-18-profile",
+      "blind_id": "blind-e373c377d",
+      "board_id": "profile-board-004",
+      "raw_pixel": [
+        77,
+        387,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        387,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 0,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false
+      },
+      "capture_png_sha256": "e6f7f6b33f42220fab09a857abed1fa343b7daa0863020dd7934e7c3ac208184",
+      "native_admission_sha256": "ed7f5c095b6930a7b30ef6aa29b64b8648f8ac92399d0f0ccc556714faeb6aad",
+      "visual_decision": "parts",
+      "reason": "Tiny central pale strip within generic brick skin, detached ledge."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-25-baseline",
+      "blind_id": "blind-5feb40a85",
+      "board_id": "profile-board-005",
+      "raw_pixel": [
+        77,
+        51,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        51,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true,
+        "mount_foot_cells": 10
+      },
+      "capture_png_sha256": "9da2420915b31680c989bc5e6007baabccacc81da605c18115fb676b0ec14043",
+      "native_admission_sha256": "c91a0c4e4199ff0a22c00f2d403ae107f79a44f50083dfdc4f8b68438a43d8bd",
+      "visual_decision": "parts",
+      "reason": "Tiny cyan block in generic vertical housing; exact local profile but not distinct machinery."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-25-profile",
+      "blind_id": "blind-111aac5ea",
+      "board_id": "profile-board-005",
+      "raw_pixel": [
+        77,
+        219,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        219,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true,
+        "mount_foot_cells": 10
+      },
+      "capture_png_sha256": "9da2420915b31680c989bc5e6007baabccacc81da605c18115fb676b0ec14043",
+      "native_admission_sha256": "c91a0c4e4199ff0a22c00f2d403ae107f79a44f50083dfdc4f8b68438a43d8bd",
+      "visual_decision": "parts",
+      "reason": "Same housing with visible narrow ledge, little new detail."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-13-baseline",
+      "blind_id": "blind-5d9d80ffe",
+      "board_id": "profile-board-005",
+      "raw_pixel": [
+        61,
+        371,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        371,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 1,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true,
+        "mount_foot_cells": 10
+      },
+      "capture_png_sha256": "9da2420915b31680c989bc5e6007baabccacc81da605c18115fb676b0ec14043",
+      "native_admission_sha256": "c91a0c4e4199ff0a22c00f2d403ae107f79a44f50083dfdc4f8b68438a43d8bd",
+      "visual_decision": "parts",
+      "reason": "Broad rust horizontal stripe, more like wall trim than two-foot plinth."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-13-profile",
+      "blind_id": "blind-9cd95b144",
+      "board_id": "profile-board-006",
+      "raw_pixel": [
+        61,
+        35,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        35,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 0,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false,
+        "mount_foot_cells": 6
+      },
+      "capture_png_sha256": "fd5636b445e9a6b7d1d76bcf6c73c1578d18cb720849a9322ae4a277a5aa4398",
+      "native_admission_sha256": "7e41675ac9ef11ff24a468063b4c7d79f6e4dce468a778a8f702695f0d84afd3",
+      "visual_decision": "parts",
+      "reason": "Large plate cheeks and rust inset; floor isolated, not mount-ready."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-01-baseline",
+      "blind_id": "blind-f8a86ca7c",
+      "board_id": "profile-board-006",
+      "raw_pixel": [
+        77,
+        219,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        219,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 0,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false,
+        "mount_foot_cells": 10
+      },
+      "capture_png_sha256": "fd5636b445e9a6b7d1d76bcf6c73c1578d18cb720849a9322ae4a277a5aa4398",
+      "native_admission_sha256": "7e41675ac9ef11ff24a468063b4c7d79f6e4dce468a778a8f702695f0d84afd3",
+      "visual_decision": "parts",
+      "reason": "Small frame and cold square with tall blank area; blocked aperture."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-01-profile",
+      "blind_id": "blind-5e792076c",
+      "board_id": "profile-board-006",
+      "raw_pixel": [
+        77,
+        387,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        387,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true,
+        "mount_foot_cells": 10
+      },
+      "capture_png_sha256": "fd5636b445e9a6b7d1d76bcf6c73c1578d18cb720849a9322ae4a277a5aa4398",
+      "native_admission_sha256": "7e41675ac9ef11ff24a468063b4c7d79f6e4dce468a778a8f702695f0d84afd3",
+      "visual_decision": "parts",
+      "reason": "Slender three-band housing and lower attached lip; potentially useful mount component."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-04-baseline",
+      "blind_id": "blind-0ce7119ab",
+      "board_id": "profile-board-007",
+      "raw_pixel": [
+        61,
+        35,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        35,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 0,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 0,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false,
+        "mount_foot_cells": 0
+      },
+      "capture_png_sha256": "2813d6a592bc9ca45d0dd6ce0e2fa57195932d51b1f4e3297f823ae9bc734d71",
+      "native_admission_sha256": "0dcb6026af03a16f400f22d572508f0147310f8fcc90332fb574eaa760916c6c",
+      "visual_decision": "parts",
+      "reason": "Generic repeated masonry and pale stripe; not recognizable cryostat."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-04-profile",
+      "blind_id": "blind-570dbb019",
+      "board_id": "profile-board-007",
+      "raw_pixel": [
+        61,
+        203,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        203,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 3,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": true,
+        "mount_foot_cells": 10
+      },
+      "capture_png_sha256": "2813d6a592bc9ca45d0dd6ce0e2fa57195932d51b1f4e3297f823ae9bc734d71",
+      "native_admission_sha256": "0dcb6026af03a16f400f22d572508f0147310f8fcc90332fb574eaa760916c6c",
+      "visual_decision": "parts",
+      "reason": "Readable layered side plate with cut lower lip, but plain brick field dominates."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-37-baseline",
+      "blind_id": "blind-306a5c8dd",
+      "board_id": "profile-board-007",
+      "raw_pixel": [
+        77,
+        387,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        387,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 0,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 0,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false,
+        "mount_foot_cells": 0
+      },
+      "capture_png_sha256": "2813d6a592bc9ca45d0dd6ce0e2fa57195932d51b1f4e3297f823ae9bc734d71",
+      "native_admission_sha256": "0dcb6026af03a16f400f22d572508f0147310f8fcc90332fb574eaa760916c6c",
+      "visual_decision": "parts",
+      "reason": "Narrow rust/grille upright; useful trim only; insufficient body join."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-37-profile",
+      "blind_id": "blind-2416e4a57",
+      "board_id": "profile-board-008",
+      "raw_pixel": [
+        77,
+        51,
+        96,
+        64
+      ],
+      "composite_pixel": [
+        329,
+        51,
+        96,
+        64
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 0,
+        "outside_host_cells": 32,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false,
+        "mount_foot_cells": 0
+      },
+      "capture_png_sha256": "bb04e6557b945bb8479ab405960f38dc21eeb7fd0f23bdb16e052860bb8cbc19",
+      "native_admission_sha256": "22c6be18436bf3e78c69508753dcb4c58141039a2d97e4c6ef69155eac4be319",
+      "visual_decision": "parts",
+      "reason": "Same upright plus floating/host-overlap ledge; composite masks spill, not compliance."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-16-baseline",
+      "blind_id": "blind-5b93e25fd",
+      "board_id": "profile-board-008",
+      "raw_pixel": [
+        61,
+        203,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        203,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 0,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 2,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false,
+        "mount_foot_cells": 10
+      },
+      "capture_png_sha256": "bb04e6557b945bb8479ab405960f38dc21eeb7fd0f23bdb16e052860bb8cbc19",
+      "native_admission_sha256": "22c6be18436bf3e78c69508753dcb4c58141039a2d97e4c6ef69155eac4be319",
+      "visual_decision": "parts",
+      "reason": "Large steel-and-brick panel at top and dense lower masonry; blocked opening."
+    },
+    {
+      "job_id": "nemo-hour-0524-R-16-profile",
+      "blind_id": "blind-9b0c81498",
+      "board_id": "profile-board-008",
+      "raw_pixel": [
+        61,
+        371,
+        128,
+        96
+      ],
+      "composite_pixel": [
+        313,
+        371,
+        128,
+        96
+      ],
+      "raw_metrics": {
+        "clear_cells": 70,
+        "opening_cells": 70,
+        "metal_floor_cells": 30,
+        "floor_cells": 30,
+        "inward_join_rows": 0,
+        "outside_host_cells": 0,
+        "floor_in_host_owned_cells": 0,
+        "profile_pass": false,
+        "mount_foot_cells": 0
+      },
+      "capture_png_sha256": "bb04e6557b945bb8479ab405960f38dc21eeb7fd0f23bdb16e052860bb8cbc19",
+      "native_admission_sha256": "22c6be18436bf3e78c69508753dcb4c58141039a2d97e4c6ef69155eac4be319",
+      "visual_decision": "parts",
+      "reason": "Plain grey backing with central pale strip, detached lower ledge."
+    }
+  ]
+}
