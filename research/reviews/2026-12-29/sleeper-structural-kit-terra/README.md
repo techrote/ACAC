@@ -67,3 +67,18 @@ No evidence of load-bearing or traversal in this batch. Authoring recommendation
 - Transfer beams, second cohort: #1190 101×62 aperture above uninterrupted Reinforced Concrete, #1188 54×64 above Steel Grating, #1203 75×52 above Metal. #1217 101×22 segmented shutter slot on grating, #1231 actual 37×47 right pocket. Two measured 4-deep side candidates (#1159 and #1183) are external gutters/seams; 51/86 fully occupied. #1155 outside disc and #1200 reversed rectangle are technical holds.
 
 All workers used isolated native captures, alternating leases with useful CPU geometry and visual assessment. No new generation, raw images/material planes, traversal, load-bearing or playability claim. Treat these as editable structural donors and verify host-connected geometry separately.
+
+## Sixth Terra review — 30 December 04:05 UTC
+
+352 additional unique SK-T receipts in 1233–1408 and 1585–1760, 342 actual pinned Classic Workbench renders individually visually assessed. 264 picks, 78 parts, zero visual holds, ten technical holds; 1,463,792 historical tokens. Cumulative **1,760/2,112 reconciled**, 1,715 native ratings, 1,157 picks, 555 parts, three visual holds, 45 technical holds; 352 remain (1761–2112).
+
+| Family | Native | Picks | Parts | Technical | Guarded interior air |
+|---|---:|---:|---:|---:|---:|
+| Isolated brace 1233–1320 | 87 | 61 | 26 | 1 | 8 |
+| Isolated brace 1321–1408 | 85 | 72 | 13 | 3 | 11 |
+| Breakaway landing 1585–1672 | 85 | 64 | 21 | 3 | 7 |
+| Breakaway landing 1673–1760 | 85 | 67 | 18 | 3 | 12 |
+
+- Isolated braces: #1309 genuinely separated tapered geometry, #1315 16×52 literal air aperture, #1287 shaped arm and green hex sleeve; #1365 articulated lever stops before receiver, #1377 bright truss and green glazing, #1390 24×36 on Reinforced Concrete sill, #1379 25×32 on Slate. Most edge bands are peripheral gutters.
+- Breakaway landings: #1606 wall-mounted cantilever, #1611 isolated low seat, #1669 50×35 framed opening, #1692 31×82 framed shaft, #1702 34×51 frame, #1712 54×16 guard; #1740 tall X-brace and #1745 independent tri-braced mount. No route, load-bearing, or physics claim.
+- Technical holds retained, rather than repaired or guessed: invalid palette IDs, malformed JSON, op budget, duplicate field and out-of-bounds disc. Four isolated workers alternated actual native capture under the existing GPU lease while performing useful CPU geometry and visual review. No generation or raw image publication.
