@@ -1,0 +1,256 @@
+{
+  "source_baseline": "99a6e61cbfdb48e1791b1c85b5880beddc2a4b4b",
+  "native_windows_dll_sha256": "2ec0125d1b861655e391c9e75f7edeebac981959dd9e56a5ebb9123f2e6d0447",
+  "render_backend": "Godot 4.7.stable 5b4e0cb0f OpenGL Compatibility / GTX 1650 SUPER",
+  "parity": "Exact headless and graphical crop hashes and results; exact whole 512x512 authored-state reset",
+  "bays": [
+    "selective",
+    "solid-sealed",
+    "open-apertures"
+  ],
+  "receipts": {
+    "label": "Counterflow",
+    "input_sha256": "2a3963bf3b70d1a11935b69e7b20e13153253bda57477db5b5f1bb0fe521dd0c",
+    "initial_full_material_sha256": "238b5828a467512ab44bf560353247edd5bc6241ff72aeb10933e41255388baa",
+    "reset_full_material_sha256": "238b5828a467512ab44bf560353247edd5bc6241ff72aeb10933e41255388baa",
+    "reads": [
+      {
+        "crop_sha256": "c458acb5a32aa784c1f3b716e5d061ebf501aca176da3f7c4271df54b5178ea2",
+        "sand_in_catch": [
+          0,
+          0,
+          0
+        ],
+        "sieve": [
+          170,
+          0,
+          0
+        ],
+        "smoke_in_plenum": [
+          0,
+          0,
+          0
+        ],
+        "tick": 0,
+        "vent": [
+          130,
+          0,
+          0
+        ],
+        "water_in_catch": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "crop_sha256": "daafa0ce1f42d3536898cd2a1a0116670fc1d50c3bfa2a9e75ea344dacaea461",
+        "sand_in_catch": [
+          0,
+          0,
+          0
+        ],
+        "sieve": [
+          170,
+          0,
+          0
+        ],
+        "smoke_in_plenum": [
+          8,
+          0,
+          38
+        ],
+        "tick": 8,
+        "vent": [
+          130,
+          0,
+          0
+        ],
+        "water_in_catch": [
+          0,
+          0,
+          154
+        ]
+      },
+      {
+        "crop_sha256": "b5b93cef07d41ad678ef02649a172a79e52ff36f8b009f776d166dda817cfdfc",
+        "sand_in_catch": [
+          94,
+          0,
+          207
+        ],
+        "sieve": [
+          170,
+          0,
+          0
+        ],
+        "smoke_in_plenum": [
+          167,
+          0,
+          190
+        ],
+        "tick": 24,
+        "vent": [
+          130,
+          0,
+          0
+        ],
+        "water_in_catch": [
+          0,
+          0,
+          177
+        ]
+      },
+      {
+        "crop_sha256": "160412fec5c61f226781af3ba3ddd33ae1a982d23b59ea9b630e33322c3197fe",
+        "sand_in_catch": [
+          207,
+          0,
+          207
+        ],
+        "sieve": [
+          170,
+          0,
+          0
+        ],
+        "smoke_in_plenum": [
+          190,
+          0,
+          190
+        ],
+        "tick": 48,
+        "vent": [
+          130,
+          0,
+          0
+        ],
+        "water_in_catch": [
+          0,
+          0,
+          174
+        ]
+      },
+      {
+        "crop_sha256": "7e3e8aa35bf2800c72b5c1921faa727cbb059d2e4f8ea05a8b43d2b7e7083899",
+        "sand_in_catch": [
+          207,
+          0,
+          207
+        ],
+        "sieve": [
+          170,
+          0,
+          0
+        ],
+        "smoke_in_plenum": [
+          190,
+          0,
+          190
+        ],
+        "tick": 96,
+        "vent": [
+          130,
+          0,
+          0
+        ],
+        "water_in_catch": [
+          0,
+          0,
+          222
+        ]
+      },
+      {
+        "crop_sha256": "9ed5f1c6d03487213a7ff16f8d4cdcd82b7a98178b7c6489ab2c4651f3cbdc30",
+        "sand_in_catch": [
+          207,
+          0,
+          207
+        ],
+        "sieve": [
+          170,
+          0,
+          0
+        ],
+        "smoke_in_plenum": [
+          190,
+          0,
+          188
+        ],
+        "tick": 160,
+        "vent": [
+          130,
+          0,
+          0
+        ],
+        "water_in_catch": [
+          0,
+          0,
+          205
+        ]
+      }
+    ],
+    "reset": {
+      "crop_sha256": "c458acb5a32aa784c1f3b716e5d061ebf501aca176da3f7c4271df54b5178ea2",
+      "sand_in_catch": [
+        0,
+        0,
+        0
+      ],
+      "sieve": [
+        170,
+        0,
+        0
+      ],
+      "smoke_in_plenum": [
+        0,
+        0,
+        0
+      ],
+      "tick": 0,
+      "vent": [
+        130,
+        0,
+        0
+      ],
+      "water_in_catch": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "capture_hashes": {
+    "0": {
+      "sha256": "b9045c62d7af5460de1a011b23a5d3cca06aecfe6e80eec04d5dabc7c695a2bf",
+      "size_bytes": 118538,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "24": {
+      "sha256": "d07ae2865904472fb0491115d6d36caaea01b35cdaa77ed0833cccee338daf07",
+      "size_bytes": 125536,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "96": {
+      "sha256": "6d3817363a8fd04ad2fbefffdb3dc912ad617de885bb13d65b2331a0677475ac",
+      "size_bytes": 121681,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "160": {
+      "sha256": "3002ee53533cee0571b2c2c8820595e8cc6bcb69fd2cd53cf6c762f158ced33b",
+      "size_bytes": 121464,
+      "dimensions": [
+        1440,
+        900
+      ]
+    }
+  }
+}
