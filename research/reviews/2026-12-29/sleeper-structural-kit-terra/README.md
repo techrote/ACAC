@@ -32,3 +32,22 @@ The reviews support reusable structural appearance and editable aperture donors,
 - Top hanger: 66/87 entirely painted; zero of sixteen requested side accesses pass the minimal band. All eight intentionally severed removable-panel variants have internal connected Empty ≥100 cells. #0745 rounded twin tendons, #0772 asymmetric lift cage, #0751 rollers; actual voids #0708 (963), #0752 (716+154), #0773 (42×18), #0774 (22×26). Technical 0780 unsupported material155.
 
 Across all three, apparent motifs are often opaque recesses or glazing, not literal playable air. Separate cosmetic donor shells from authored bearing and passage geometry. Require verified host-connected inland air and supporting floor in the seam recipe. The measurements certify exact material geometry in restored donor captures, not load-bearing, collision or traversal.
+
+
+## Fourth Terra review — 30 December 02:05 UTC
+
+352 more distinct source receipts (four disjoint cohorts); 342 pinned native Classic Workbench frames individually inspected, 243 picks, 99 parts, zero visual holds, ten technical holds. Verified usage 1,500,203 tokens. Cumulative **1,144/2,112 reconciled**, 1,114 native ratings, 703 picks, 408 parts, 3 visual holds, 30 technical holds; 968 remain. These records are not SS-T or ST-T.
+
+| Family and exact range | Native | Picks | Parts | Technical | Guarded internal air |
+|---|---:|---:|---:|---:|---:|
+| Boxed crossover 0441–0528 | 84 | 55 | 29 | 4 | 26 |
+| Repair portal 0617–0704 | 86 | 56 | 30 | 2 | 17 |
+| Top hanger 0793–0880 | 86 | 60 | 26 | 2 | 12 |
+| Knee-braced span 0881–0968 | 86 | 72 | 14 | 2 | 7 |
+
+- Crossovers: no 24-pixel deep edge; only two of 15 valid explicit side-access requests achieve 12-pixel depth and height, both right portrait. #0472 has a 23-pixel minimum depth and full 12/12 metallic immediate sill but an internal jamb closes it. #0501 67×41 and #0499 49×52 interior apertures; #0464 rounded shell. Technical #0451/#0474 budget, #0471 palette85, #0473 inverted rectangle.
+- Repair portals: no four-column side-edge band; #0655 27×84 interior above full Steel Grating sill, #0664 31×39 and #0686 36×20 with Metal sills. #0694 59×68 but 53 Coal plus six air beneath it. Six of eight removable-panel requests yielded guarded air; four of sixteen side access requests yielded internal air only. #0665/#0704 glazing. Technical #0623/#0625 out-of-canvas discs.
+- Top hangers: 0/16 directional-access requests meet the minimal edge test; 55/86 completely painted. Six of eight severed-panel variants (six of seven rendered) produce guarded real cavities. #0840 35×22 displaced plate, #0873 33×26 cross-brace, #0833 14×49 shaft, #0860 tension-web silhouette, #0877 pulleys. Technical #0794 disc and #0818 palette85.
+- Knee brackets: 60/86 fully painted. #0958 has both side bands only at depth four; true full-height air extends 6px left and 4px right. #0904 separated plate/footings, #0906 36×20 interior and sill, #0926 angled partial frames, #0931 fractured glazing, #0961 16×25 slot. Technical #0935 out-of-canvas disc, #0953 palette155.
+
+No evidence of load-bearing or traversal in this batch. Authoring recommendation: keep structural skins as editable donors; reserve verified host-connected, full-depth air and actual load geometry in the target map. A shiny immediate sill does not establish an inland pathway. All four workers performed native visual review with isolated captures sharing the existing lease; useful assessment overlapped lease waits.
