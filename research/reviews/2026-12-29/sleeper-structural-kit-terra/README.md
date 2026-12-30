@@ -82,3 +82,22 @@ All workers used isolated native captures, alternating leases with useful CPU ge
 - Isolated braces: #1309 genuinely separated tapered geometry, #1315 16×52 literal air aperture, #1287 shaped arm and green hex sleeve; #1365 articulated lever stops before receiver, #1377 bright truss and green glazing, #1390 24×36 on Reinforced Concrete sill, #1379 25×32 on Slate. Most edge bands are peripheral gutters.
 - Breakaway landings: #1606 wall-mounted cantilever, #1611 isolated low seat, #1669 50×35 framed opening, #1692 31×82 framed shaft, #1702 34×51 frame, #1712 54×16 guard; #1740 tall X-brace and #1745 independent tri-braced mount. No route, load-bearing, or physics claim.
 - Technical holds retained, rather than repaired or guessed: invalid palette IDs, malformed JSON, op budget, duplicate field and out-of-bounds disc. Four isolated workers alternated actual native capture under the existing GPU lease while performing useful CPU geometry and visual review. No generation or raw image publication.
+
+## Seventh Terra review — 30 December 05:05 UTC (batch complete)
+
+Final 352 exact unique SK-T receipts (1761–2112): 340 actual pinned Classic Workbench native renders individually reviewed, 267 picks, 73 parts, no new visual holds, 12 technical holds; 1,472,204 historical tokens.
+
+**Final cumulative 2,112/2,112 reconciled: 2,055 native ratings, 1,424 picks, 628 parts-only, 3 visual holds, 57 technical holds. No outstanding IDs in this exact sleeper structural-kit run.**
+
+| Family | Native | Picks | Parts | Technical | Guarded interior air |
+|---|---:|---:|---:|---:|---:|
+| Shutter trays 1761–1848 | 86 | 65 | 21 | 2 | 20 |
+| Shutter trays 1849–1936 | 85 | 74 | 11 | 3 | 22 |
+| Rupture joints 1937–2024 | 85 | 66 | 19 | 3 | 9 |
+| Rupture joints 2025–2112 | 84 | 62 | 22 | 4 | 12 |
+
+- Shutters: #1822 literal 71×44 air on Rust sill; #1816 56×45 on Metal; #1824 55×45 on Slate. #1927 99×57 aperture below slatted shutter, continuous ID66 sill; #1931 53×58 on ID49. #1833 raised shutter with independent housing, #1894 three distinct mechanisms. None had a measured depth-four side connection; many remain completely painted.
+- Ruptures: #2023 16×101 literal opening on Slate; #1995 31×38 and #1940 23×31 on Steel Grating; #2038 48×49 and #2032 13×74 shaft. #1958 asymmetric detached panels, #1971 fractured brace, #2040 exceptionally clear isolated lower seat, #2061 separate tall units, #2112 jagged pale cut line. Exterior four-column gutters are not open interior routes.
+- Across the complete run, strong structural donors often preserve distinctive articulation, staggered supports and negative-space details, but a nice façade is not evidence of a usable portal or actual load. Use verified empty geometry and physically supported sill/contact at map placement, not an outline or color cue. Keep parts-only assets available for remix; unsupported operations are technical holds, not aesthetic rejects. No load-bearing, traversal or physical behavior claim.
+
+The four reviewers used disjoint reservations and took turns with actual native capture under the existing shared lease; useful CPU geometry and rating continued between capture slots. No new generations or raw captures published. Reconcile newer completed Terra batches before selecting additional review work.
