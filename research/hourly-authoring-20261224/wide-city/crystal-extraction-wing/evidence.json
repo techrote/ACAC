@@ -1,0 +1,411 @@
+{
+  "scene": "Crystal Extraction Wing",
+  "hold_for_merge": true,
+  "parent_checkpoint": "Crystal Recovery Works",
+  "parent_play_sha256": "5523913c666384b6b64b33e6a8d0cae7fb7bedb947237495d1b81d94aad7a532",
+  "play_sha256": "513934003a0c60455de3a7667c1222b54b9e7a8fb3336536771a2bfaaa85d6a7",
+  "reconstruction_sha256": "513934003a0c60455de3a7667c1222b54b9e7a8fb3336536771a2bfaaa85d6a7",
+  "matched_control_play_sha256": "e0451d875462d4859e31460592cd99e69a160d49022bcc44ae361b6d4b3155aa",
+  "guard": [
+    1394,
+    165,
+    416,
+    275
+  ],
+  "touched_cells": 17496,
+  "formerly_empty_cells": 17126,
+  "prior_nonempty_changed": 370,
+  "geometry": {
+    "continuous_floor_rect": [
+      1136,
+      432,
+      674,
+      6
+    ],
+    "new_service_deck_extension": 338,
+    "existing_upstream_source_rect": [
+      1330,
+      238,
+      64,
+      26
+    ],
+    "new_solution_charge": 0,
+    "sealed_control_plate": [
+      1394,
+      250,
+      4,
+      19,
+      71
+    ],
+    "new_receiver_rect": [
+      1482,
+      347,
+      108,
+      50
+    ],
+    "new_quartz_seed_rect": [
+      1494,
+      347,
+      6,
+      8
+    ],
+    "not_actor_traversal": true
+  },
+  "heads": {
+    "original_pin": {
+      "scope": "pinned archive on DevRig, not current main",
+      "engine": "Godot 4.7.stable.official.5b4e0cb0f / Rapier2D v0.35.2",
+      "gui_engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "actual_console_launcher_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+      "native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+      "runtime_scene_source_sha256": "5fd290286d57250337775792d6e6818739f6a1ce54e6297c82c0c7163eacea3b",
+      "historical_source_archive_pin_sha256": "0f3e3d4736324d475547d09d6531fb3b2fd8f8fb0f3f0145e71609ccf299eca0"
+    },
+    "actual_native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+    "actual_console_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "actual_gui_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8"
+  },
+  "headless_native": {
+    "actors": 6,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "5b0c396d5059a1e0115a27df1bb0fa5d1a66b8eaf6e5bc7af089904ed80be105"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "5b0c396d5059a1e0115a27df1bb0fa5d1a66b8eaf6e5bc7af089904ed80be105"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "5b0c396d5059a1e0115a27df1bb0fa5d1a66b8eaf6e5bc7af089904ed80be105"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": false,
+    "t128": {
+      "counts": {
+        "duct": 169,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1495,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "region_hash": "0566515ceae947cfc145d1ef4545baea70cc915a4b8673e8cce227710b681245"
+    },
+    "t512": {
+      "counts": {
+        "duct": 279,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1385,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "bd4441118ceb510af979d71bdbe4124b8df88ae3803e4827f35d025a0ed76ddd",
+      "region_hash": "b9cd396bec2f9ddbc02452ec5e8840513fcef64b9a02e2e65e4672ca89afded0"
+    },
+    "t896": {
+      "counts": {
+        "duct": 356,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 51,
+        "new_solution": 1,
+        "old_receiver": 48,
+        "right_source": 1304,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "06c6ebb8e639dcc3cab7b65df4ea5088764298e3a82e926920588cc9e2b5bfcb",
+      "region_hash": "6f23c23855a88c4d9bda249aa05c4f66511a98d088db3673cd36f6e065dc8fe4"
+    },
+    "ticks": [
+      128,
+      384,
+      384
+    ],
+    "valve_count": 1
+  },
+  "headless_sealed_control": {
+    "actors": 6,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "a68255c993c00deb24e8cedae4f5a65292b18038058191839b2d5646449766ea"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "a68255c993c00deb24e8cedae4f5a65292b18038058191839b2d5646449766ea"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "a68255c993c00deb24e8cedae4f5a65292b18038058191839b2d5646449766ea"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": true,
+    "t128": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "region_hash": "0a956b2544df9cd5c037f36887f99aa561bfce04d6954d4d9c6f006ea57c9fba"
+    },
+    "t512": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "bd4441118ceb510af979d71bdbe4124b8df88ae3803e4827f35d025a0ed76ddd",
+      "region_hash": "076ab4d41208fc45da086aad28ac5736057e3b6daa350ad2798a7105b254df8b"
+    },
+    "t896": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "06c6ebb8e639dcc3cab7b65df4ea5088764298e3a82e926920588cc9e2b5bfcb",
+      "region_hash": "e36065b58e3e62468f310e0354c3616999e4f1decf4641d12be821b733288716"
+    },
+    "ticks": [
+      128,
+      384,
+      384
+    ],
+    "valve_count": 1
+  },
+  "classic_native": {
+    "actors": 6,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "5b0c396d5059a1e0115a27df1bb0fa5d1a66b8eaf6e5bc7af089904ed80be105"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "5b0c396d5059a1e0115a27df1bb0fa5d1a66b8eaf6e5bc7af089904ed80be105"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "5b0c396d5059a1e0115a27df1bb0fa5d1a66b8eaf6e5bc7af089904ed80be105"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": false,
+    "t128": {
+      "counts": {
+        "duct": 169,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1495,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "region_hash": "0566515ceae947cfc145d1ef4545baea70cc915a4b8673e8cce227710b681245"
+    },
+    "t512": {
+      "counts": {
+        "duct": 279,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1385,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "bd4441118ceb510af979d71bdbe4124b8df88ae3803e4827f35d025a0ed76ddd",
+      "region_hash": "b9cd396bec2f9ddbc02452ec5e8840513fcef64b9a02e2e65e4672ca89afded0"
+    },
+    "t896": {
+      "counts": {
+        "duct": 356,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 51,
+        "new_solution": 1,
+        "old_receiver": 48,
+        "right_source": 1304,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "06c6ebb8e639dcc3cab7b65df4ea5088764298e3a82e926920588cc9e2b5bfcb",
+      "region_hash": "6f23c23855a88c4d9bda249aa05c4f66511a98d088db3673cd36f6e065dc8fe4"
+    },
+    "ticks": [
+      128,
+      384,
+      384
+    ],
+    "valve_count": 1
+  },
+  "classic_capture_lease_utc": {
+    "released": "2026-12-30T09:25:19.8022543Z",
+    "acquired": "2026-12-30T09:24:06.6502107Z",
+    "ready": "2026-12-30T09:24:06.6447130Z"
+  },
+  "classic_capture_sha256": {
+    "01-connected-overview": "dec504b462238924d85309dbdb4defaacb0300eec397c3939b69d8bcb280a5c3",
+    "02-extraction-start": "2add34fcceb443291185474e1c206f241af64c155e5b4860dbe42e0e5cc95f42",
+    "03-extraction-flow": "a8440ade4e0edbd57e26d28899af6e3d91c83fe1c30bbd2cbd5541a1d329eeb6",
+    "04-product": "02a6e98bd0fa149dbcc12cd0b86f078e8f51f714cfa32fb7af1ef686c415e1fb",
+    "05-final": "8a10dc65fedbc91fc99bbd572cfad02393a22ad7dd38d1778359e1307d20c27d"
+  },
+  "notes": "Existing sealed hopper charge physically drains through a stepped duct into a new seeded receiver. No fresh Solution was placed; 48 Quartz seed only. Both open execution modes demonstrated native transport/reaction, sealed control did not. Duct is slow and most extracted stock remains in duct, not a rapid complete conversion. Conservation is occupied Crystal Solution+Quartz cells. No structural load, actor traversal, automatic gate or current-main/Vulkan claim."
+}
