@@ -1,0 +1,331 @@
+{
+  "source_baseline": "99a6e61cbfdb48e1791b1c85b5880beddc2a4b4b",
+  "native_windows_dll_sha256": "2ec0125d1b861655e391c9e75f7edeebac981959dd9e56a5ebb9123f2e6d0447",
+  "render_backend": "Godot 4.7.stable 5b4e0cb0f OpenGL Compatibility / GTX 1650 SUPER",
+  "parity": "Exact headless and graphical crop hashes, cut readback and full reset; native cut receipt changed 200 cells",
+  "bays": [
+    "hot formed plate cut and drain opened",
+    "hot formed plate intact and drain opened",
+    "cold bloom cut and drain opened; cold solid jacket stays"
+  ],
+  "receipts": {
+    "label": "SteelRelease",
+    "input_sha256": "09b5938e4558f175bb00e87baceab7e05142669fe49168e48339612edf5ec4bd",
+    "initial_full_material_sha256": "5e0a298e0cd450e479c0ac956b8245d3198b7434b28f826aedf7a70cc2e711f9",
+    "reset_full_material_sha256": "5e0a298e0cd450e479c0ac956b8245d3198b7434b28f826aedf7a70cc2e711f9",
+    "reads": [
+      {
+        "bloom": [
+          68,
+          68,
+          68
+        ],
+        "coal_below_screen": [
+          0,
+          0,
+          0
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "8a154a53f36d381bab4df3e59b276d5fe63b8a96566f31a844da49ffee89cf79",
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          0,
+          0,
+          0
+        ],
+        "tick": 0
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          68
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "6f0ee2ebe7499d3d2467dadb27876ba36bbfd671f0c4d7bc62e1a48dcabfacce",
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          68,
+          68,
+          0
+        ],
+        "tick": 96
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          68
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "ffcf8bd25df806a902f9df326724e3893c10067a790924c72dea4c4ee281e5b1",
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          68,
+          68,
+          0
+        ],
+        "tick": 160
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          447,
+          0,
+          0
+        ],
+        "crop_sha256": "f993b22094496747e6ba8fafd770804f3ca553eebf504fc6fcb9b1e6954788be",
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          145,
+          191,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 240
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          449,
+          0,
+          0
+        ],
+        "crop_sha256": "30f607ff6ee071a2c23b5362067dc49b96471d6638a10e15a9745e3c36743528",
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          154,
+          201,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 320
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          479,
+          0,
+          0
+        ],
+        "crop_sha256": "6fce304447405eb111647a9ea9ef3ecb870c90572249c8ddf7ac885d88c3f7e8",
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          155,
+          204,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 480
+      }
+    ],
+    "releases": [
+      {
+        "after": {
+          "bloom": [
+            0,
+            0,
+            28
+          ],
+          "coal_below_screen": [
+            744,
+            744,
+            744
+          ],
+          "coal_receiver": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "29c9e47ea8e799bb7de04a9c6df766b28138086f66be6bf6307dcf8d97d52691",
+          "lava": [
+            204,
+            204,
+            0
+          ],
+          "lava_receiver": [
+            0,
+            0,
+            0
+          ],
+          "steel": [
+            28,
+            68,
+            0
+          ],
+          "tick": 160
+        },
+        "erased_count": 200,
+        "tick": 160
+      }
+    ],
+    "reset": {
+      "bloom": [
+        68,
+        68,
+        68
+      ],
+      "coal_below_screen": [
+        0,
+        0,
+        0
+      ],
+      "coal_receiver": [
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "8a154a53f36d381bab4df3e59b276d5fe63b8a96566f31a844da49ffee89cf79",
+      "lava": [
+        204,
+        204,
+        0
+      ],
+      "lava_receiver": [
+        0,
+        0,
+        0
+      ],
+      "steel": [
+        0,
+        0,
+        0
+      ],
+      "tick": 0
+    }
+  },
+  "capture_hashes": {
+    "0": {
+      "sha256": "60b05bec1c0ceb76a666fd621bc527f869a8a2469e7e8afd3432e90bae195bef",
+      "size_bytes": 158593,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "160": {
+      "sha256": "37d1510476c8e9a6d5bc21951882e0317dfedbbb7f329cbd1cf5582ed9550d82",
+      "size_bytes": 159780,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "240": {
+      "sha256": "b51cbe477fd7e5b5f005498b0b3c9957e55b2042ebf5be7bd6e24a274d2b05d7",
+      "size_bytes": 190941,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "480": {
+      "sha256": "91e8e088223c2d4d63af74a37c392d09cdee7498ab99c4aeadd86ff4bf2d077b",
+      "size_bytes": 219628,
+      "dimensions": [
+        1440,
+        900
+      ]
+    }
+  }
+}
