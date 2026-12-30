@@ -1,0 +1,88 @@
+{
+  "scene": "Fairwater Witness Sump",
+  "scope": "Scripted Workbench erase brush on the actual live Play plane, not actor action or traversal. Restore start exercised.",
+  "parent_play_sha256": "f956e95f39819853a998e15430e9482f766ffd5bd49c6f5374d5f674510333b7",
+  "candidate_play_sha256": "39f6b5c6ff194a3344199fba7aae273945ecd8d27f50d9d2e1ca423649fae01e",
+  "guard": [
+    7910,
+    192,
+    57,
+    75
+  ],
+  "additions": 1180,
+  "added_water_cells": 216,
+  "authored_actor_count": 6,
+  "authored_actor_spawn_changes": 0,
+  "headless": {
+    "initial": {
+      "hash": "9b7702aec75df43419477c294176413eb9d521dd06c8e6f26f713558ce168b06",
+      "lower": 0,
+      "plug": 21,
+      "upper": 216
+    },
+    "opened": {
+      "hash": "a8b7c00e90f8ce430ae2524fd3f77635438d3e6040a29a6e7758977e322829b7",
+      "lower": 222,
+      "plug": 0,
+      "upper": 17
+    },
+    "passed": true,
+    "reset": {
+      "hash": "9b7702aec75df43419477c294176413eb9d521dd06c8e6f26f713558ce168b06",
+      "lower": 0,
+      "plug": 21,
+      "upper": 216
+    },
+    "sealed": {
+      "hash": "9b7702aec75df43419477c294176413eb9d521dd06c8e6f26f713558ce168b06",
+      "lower": 0,
+      "plug": 21,
+      "upper": 216
+    },
+    "ticks": [
+      64,
+      96
+    ]
+  },
+  "classic": {
+    "initial": {
+      "hash": "9b7702aec75df43419477c294176413eb9d521dd06c8e6f26f713558ce168b06",
+      "lower": 0,
+      "plug": 21,
+      "upper": 216
+    },
+    "opened": {
+      "hash": "f15b1b8f094c0828e0345b14d2c0328167d32ed47c280d6c09329050576c4b2f",
+      "lower": 227,
+      "plug": 0,
+      "upper": 17
+    },
+    "passed": true,
+    "reset": {
+      "hash": "9b7702aec75df43419477c294176413eb9d521dd06c8e6f26f713558ce168b06",
+      "lower": 0,
+      "plug": 21,
+      "upper": 216
+    },
+    "sealed": {
+      "hash": "9b7702aec75df43419477c294176413eb9d521dd06c8e6f26f713558ce168b06",
+      "lower": 0,
+      "plug": 21,
+      "upper": 216
+    },
+    "ticks": [
+      64,
+      96
+    ]
+  },
+  "classic_capture_lease_utc": {
+    "released": "2026-12-30T01:27:29.6639510Z",
+    "ready": "2026-12-30T01:26:59.0837251Z",
+    "acquired": "2026-12-30T01:26:59.0873106Z"
+  },
+  "classic_capture_sha256": {
+    "01-sealed": "5db4e3ce0fc314193225894508660caa4a6f1320c05ddd6f88993db2216e009c",
+    "02-opened": "ef510e0db134d6b15f008707f8199c3dde84b64b4f595284accf1ef42582ae43",
+    "03-reset": "d23384fc3273afe0e3f00d06e5634b923d6e68d05f02a3e3876b1e16964b40e8"
+  }
+}
