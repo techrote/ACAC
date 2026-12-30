@@ -51,3 +51,19 @@ Across all three, apparent motifs are often opaque recesses or glazing, not lite
 - Knee brackets: 60/86 fully painted. #0958 has both side bands only at depth four; true full-height air extends 6px left and 4px right. #0904 separated plate/footings, #0906 36×20 interior and sill, #0926 angled partial frames, #0931 fractured glazing, #0961 16×25 slot. Technical #0935 out-of-canvas disc, #0953 palette155.
 
 No evidence of load-bearing or traversal in this batch. Authoring recommendation: keep structural skins as editable donors; reserve verified host-connected, full-depth air and actual load geometry in the target map. A shiny immediate sill does not establish an inland pathway. All four workers performed native visual review with isolated captures sharing the existing lease; useful assessment overlapped lease waits.
+
+## Fifth Terra review — 30 December 03:05 UTC
+
+264 additional unique SK-T receipts (0969–1232), 259 actual pinned Classic Workbench captures individually inspected. 190 picks, 69 parts, zero visual holds, five unrendered technical holds; 1,126,625 historical tokens. Cumulative **1,408/2,112 reconciled**, 1,373 native ratings, 893 picks, 477 parts, 3 visual holds, 35 technical holds; 704 remain. Exact remaining ranges 1233–1408 and 1585–2112.
+
+| Family | Native | Picks | Parts | Technical | Guarded interior air |
+|---|---:|---:|---:|---:|---:|
+| Knee-braced spans 0969–1056 | 86 | 71 | 15 | 2 | 9 |
+| Transfer beams 1057–1144 | 87 | 54 | 33 | 1 | 26 |
+| Transfer beams 1145–1232 | 86 | 65 | 21 | 2 | 24 |
+
+- Knee braces: #1016 actual 40×55 guarded aperture with continuous ID27 sill, #1038 34×48 on ID28, #1049 35×26 on ID66; side walls blocked. Only #1011 has a measured side-band pass (76 rows, eight pixels inward); an exterior pocket, not a through-route. 60/86 fully painted. #0995/#1000 unsupported material155.
+- Transfer beams, first cohort: #1115 74×52 opening on continuous material66 sill with a secondary aperture; #1118 74×43 on material49; #1134 48×42 on material13. #1102 interior void has a mostly empty immediate lower row and is not a supported sill. Zero measured side-band connections. #1111 malformed JSON.
+- Transfer beams, second cohort: #1190 101×62 aperture above uninterrupted Reinforced Concrete, #1188 54×64 above Steel Grating, #1203 75×52 above Metal. #1217 101×22 segmented shutter slot on grating, #1231 actual 37×47 right pocket. Two measured 4-deep side candidates (#1159 and #1183) are external gutters/seams; 51/86 fully occupied. #1155 outside disc and #1200 reversed rectangle are technical holds.
+
+All workers used isolated native captures, alternating leases with useful CPU geometry and visual assessment. No new generation, raw images/material planes, traversal, load-bearing or playability claim. Treat these as editable structural donors and verify host-connected geometry separately.
