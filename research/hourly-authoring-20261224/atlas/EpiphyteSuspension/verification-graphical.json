@@ -1,0 +1,680 @@
+{
+  "status": "graphical_material_parity",
+  "engine_source_pin": "8d24de345fb70859bb09fbfa2bc53853f54634f4",
+  "committed_windows_native_lfs_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "committed_rapier_windows_lfs_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+  "renderer": "OpenGL API 3.3.0 NVIDIA 616.92 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce GTX 1650 SUPER",
+  "runtime": "Godot 4.7 native Workbench",
+  "exact_comparison": "224 named count/extent comparisons; full material ID reset verified, not wide visual-state byte equivalence",
+  "cases": {
+    "intact": {
+      "authored_sha256": "5fbcc404f63d6b00c633138d5d4adc608a4749ccd9971fefa36d3b6b492165de",
+      "case": "intact",
+      "cut_applied": false,
+      "initial_and_reset_material_sha256": "19ba9251320a3ed7776e6882d00785af3aa105a72782d4e75a7b17e3f11fd65f",
+      "rows": [
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 1,
+          "feed_cells": 2,
+          "live_y_extent": [
+            80,
+            80
+          ],
+          "material_sha256": "19ba9251320a3ed7776e6882d00785af3aa105a72782d4e75a7b17e3f11fd65f",
+          "original_host_wood_cells": 384,
+          "tick": 0,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 419,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "528d6ac633136e9624449da7b256ec3c1050e76fdc977bb57416bae5d5e97057",
+          "original_host_wood_cells": 384,
+          "tick": 128,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 444,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "d327ecd9dcdf82c494a9341fc99ee1b6814fbcee909ba7f14a27ca54ade3e92d",
+          "original_host_wood_cells": 384,
+          "tick": 512,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 444,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "d327ecd9dcdf82c494a9341fc99ee1b6814fbcee909ba7f14a27ca54ade3e92d",
+          "original_host_wood_cells": 384,
+          "tick": 1024,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 444,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "d327ecd9dcdf82c494a9341fc99ee1b6814fbcee909ba7f14a27ca54ade3e92d",
+          "original_host_wood_cells": 384,
+          "tick": 1025,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 444,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "d327ecd9dcdf82c494a9341fc99ee1b6814fbcee909ba7f14a27ca54ade3e92d",
+          "original_host_wood_cells": 384,
+          "tick": 1280,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 444,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "d327ecd9dcdf82c494a9341fc99ee1b6814fbcee909ba7f14a27ca54ade3e92d",
+          "original_host_wood_cells": 384,
+          "tick": 1536,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 444,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "d327ecd9dcdf82c494a9341fc99ee1b6814fbcee909ba7f14a27ca54ade3e92d",
+          "original_host_wood_cells": 384,
+          "tick": 2048,
+          "waste_cells": 2,
+          "wood_cells": 384
+        }
+      ]
+    },
+    "cut": {
+      "authored_sha256": "5fbcc404f63d6b00c633138d5d4adc608a4749ccd9971fefa36d3b6b492165de",
+      "case": "cut",
+      "cut_applied": true,
+      "initial_and_reset_material_sha256": "19ba9251320a3ed7776e6882d00785af3aa105a72782d4e75a7b17e3f11fd65f",
+      "rows": [
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 1,
+          "feed_cells": 2,
+          "live_y_extent": [
+            80,
+            80
+          ],
+          "material_sha256": "19ba9251320a3ed7776e6882d00785af3aa105a72782d4e75a7b17e3f11fd65f",
+          "original_host_wood_cells": 384,
+          "tick": 0,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 419,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "528d6ac633136e9624449da7b256ec3c1050e76fdc977bb57416bae5d5e97057",
+          "original_host_wood_cells": 384,
+          "tick": 128,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 444,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "d327ecd9dcdf82c494a9341fc99ee1b6814fbcee909ba7f14a27ca54ade3e92d",
+          "original_host_wood_cells": 384,
+          "tick": 512,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 444,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            137
+          ],
+          "material_sha256": "d327ecd9dcdf82c494a9341fc99ee1b6814fbcee909ba7f14a27ca54ade3e92d",
+          "original_host_wood_cells": 384,
+          "tick": 1024,
+          "waste_cells": 2,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 1,
+          "epiphyte_cells": 446,
+          "feed_cells": 0,
+          "live_y_extent": [
+            79,
+            137
+          ],
+          "material_sha256": "2d600f7fff83ca5878e89dba19c6c3a0a816aab0f96a16850d354caa4ccd0cbe",
+          "original_host_wood_cells": 0,
+          "tick": 1025,
+          "waste_cells": 2,
+          "wood_cells": 1
+        },
+        {
+          "dust_cells": 291,
+          "epiphyte_cells": 0,
+          "feed_cells": 0,
+          "live_y_extent": null,
+          "material_sha256": "9e71b8b68db0cf53b59e309eda482ccb7603fb28fc0ccacc515d8a480f2e93cc",
+          "original_host_wood_cells": 0,
+          "tick": 1280,
+          "waste_cells": 2,
+          "wood_cells": 157
+        },
+        {
+          "dust_cells": 291,
+          "epiphyte_cells": 0,
+          "feed_cells": 0,
+          "live_y_extent": null,
+          "material_sha256": "c82e3a56aea50b66852696ad27bebc8db904317fc551b5a55fc90234b1199785",
+          "original_host_wood_cells": 0,
+          "tick": 1536,
+          "waste_cells": 2,
+          "wood_cells": 157
+        },
+        {
+          "dust_cells": 291,
+          "epiphyte_cells": 0,
+          "feed_cells": 0,
+          "live_y_extent": null,
+          "material_sha256": "c82e3a56aea50b66852696ad27bebc8db904317fc551b5a55fc90234b1199785",
+          "original_host_wood_cells": 0,
+          "tick": 2048,
+          "waste_cells": 2,
+          "wood_cells": 157
+        }
+      ]
+    },
+    "no_feed": {
+      "authored_sha256": "bb03c96053175190d3ec9d38feaeead2bc93434db5e0ea96dfbc11c6bc77e235",
+      "case": "no_feed",
+      "cut_applied": false,
+      "initial_and_reset_material_sha256": "7d70102755dcc31a429900d8ae868cfecc56f74f3fd4b1fd23860115b21d7160",
+      "rows": [
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 1,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            80
+          ],
+          "material_sha256": "7d70102755dcc31a429900d8ae868cfecc56f74f3fd4b1fd23860115b21d7160",
+          "original_host_wood_cells": 384,
+          "tick": 0,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 191,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            108
+          ],
+          "material_sha256": "6a0ce9f19486015bbf074d1699167257cac9ea0a76cbf3c85b319c703ebf77a4",
+          "original_host_wood_cells": 384,
+          "tick": 128,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 191,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            108
+          ],
+          "material_sha256": "6a0ce9f19486015bbf074d1699167257cac9ea0a76cbf3c85b319c703ebf77a4",
+          "original_host_wood_cells": 384,
+          "tick": 512,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 191,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            108
+          ],
+          "material_sha256": "6a0ce9f19486015bbf074d1699167257cac9ea0a76cbf3c85b319c703ebf77a4",
+          "original_host_wood_cells": 384,
+          "tick": 1024,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 191,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            108
+          ],
+          "material_sha256": "6a0ce9f19486015bbf074d1699167257cac9ea0a76cbf3c85b319c703ebf77a4",
+          "original_host_wood_cells": 384,
+          "tick": 1025,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 191,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            108
+          ],
+          "material_sha256": "6a0ce9f19486015bbf074d1699167257cac9ea0a76cbf3c85b319c703ebf77a4",
+          "original_host_wood_cells": 384,
+          "tick": 1280,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 191,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            108
+          ],
+          "material_sha256": "6a0ce9f19486015bbf074d1699167257cac9ea0a76cbf3c85b319c703ebf77a4",
+          "original_host_wood_cells": 384,
+          "tick": 1536,
+          "waste_cells": 0,
+          "wood_cells": 384
+        },
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 191,
+          "feed_cells": 0,
+          "live_y_extent": [
+            80,
+            108
+          ],
+          "material_sha256": "6a0ce9f19486015bbf074d1699167257cac9ea0a76cbf3c85b319c703ebf77a4",
+          "original_host_wood_cells": 384,
+          "tick": 2048,
+          "waste_cells": 0,
+          "wood_cells": 384
+        }
+      ]
+    },
+    "no_host": {
+      "authored_sha256": "6e10b6944921e522b9b959dd807a58673e3f3baaf2dcdd7a23413cc5ab9f7185",
+      "case": "no_host",
+      "cut_applied": false,
+      "initial_and_reset_material_sha256": "9642add55900fe24be55b2e7b0ed424ff6f197abbf3aa8e406901a2bc36dd212",
+      "rows": [
+        {
+          "dust_cells": 0,
+          "epiphyte_cells": 1,
+          "feed_cells": 2,
+          "live_y_extent": [
+            80,
+            80
+          ],
+          "material_sha256": "9642add55900fe24be55b2e7b0ed424ff6f197abbf3aa8e406901a2bc36dd212",
+          "original_host_wood_cells": 0,
+          "tick": 0,
+          "waste_cells": 0,
+          "wood_cells": 0
+        },
+        {
+          "dust_cells": 3,
+          "epiphyte_cells": 0,
+          "feed_cells": 1,
+          "live_y_extent": null,
+          "material_sha256": "08cb9c709f69cb03111cdf3cfc18fd4bc38ae60d33b8db7fa91cfc95d492ebf1",
+          "original_host_wood_cells": 0,
+          "tick": 128,
+          "waste_cells": 1,
+          "wood_cells": 7
+        },
+        {
+          "dust_cells": 3,
+          "epiphyte_cells": 0,
+          "feed_cells": 1,
+          "live_y_extent": null,
+          "material_sha256": "c87d240c4df23e95e9b3d8a98603b40a748d8c649f081579b594b2fd1d3078db",
+          "original_host_wood_cells": 0,
+          "tick": 512,
+          "waste_cells": 1,
+          "wood_cells": 7
+        },
+        {
+          "dust_cells": 3,
+          "epiphyte_cells": 0,
+          "feed_cells": 1,
+          "live_y_extent": null,
+          "material_sha256": "c87d240c4df23e95e9b3d8a98603b40a748d8c649f081579b594b2fd1d3078db",
+          "original_host_wood_cells": 0,
+          "tick": 1024,
+          "waste_cells": 1,
+          "wood_cells": 7
+        },
+        {
+          "dust_cells": 3,
+          "epiphyte_cells": 0,
+          "feed_cells": 1,
+          "live_y_extent": null,
+          "material_sha256": "c87d240c4df23e95e9b3d8a98603b40a748d8c649f081579b594b2fd1d3078db",
+          "original_host_wood_cells": 0,
+          "tick": 1025,
+          "waste_cells": 1,
+          "wood_cells": 7
+        },
+        {
+          "dust_cells": 3,
+          "epiphyte_cells": 0,
+          "feed_cells": 1,
+          "live_y_extent": null,
+          "material_sha256": "c87d240c4df23e95e9b3d8a98603b40a748d8c649f081579b594b2fd1d3078db",
+          "original_host_wood_cells": 0,
+          "tick": 1280,
+          "waste_cells": 1,
+          "wood_cells": 7
+        },
+        {
+          "dust_cells": 3,
+          "epiphyte_cells": 0,
+          "feed_cells": 1,
+          "live_y_extent": null,
+          "material_sha256": "c87d240c4df23e95e9b3d8a98603b40a748d8c649f081579b594b2fd1d3078db",
+          "original_host_wood_cells": 0,
+          "tick": 1536,
+          "waste_cells": 1,
+          "wood_cells": 7
+        },
+        {
+          "dust_cells": 3,
+          "epiphyte_cells": 0,
+          "feed_cells": 1,
+          "live_y_extent": null,
+          "material_sha256": "c87d240c4df23e95e9b3d8a98603b40a748d8c649f081579b594b2fd1d3078db",
+          "original_host_wood_cells": 0,
+          "tick": 2048,
+          "waste_cells": 1,
+          "wood_cells": 7
+        }
+      ]
+    }
+  },
+  "frame_receipts": [
+    {
+      "case": "intact",
+      "tick": 0,
+      "frame_sha256": "3d656be9052f99fb87bbd0bfab565b5d55eeeef82b40ccbf730fc7413eb43f94",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "intact",
+      "tick": 128,
+      "frame_sha256": "f1c8a093cb7aa19a53688fd1b3f76590b39765b885d296dbf7576da10275a330",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "intact",
+      "tick": 1024,
+      "frame_sha256": "732e0343a9a904cb0deba34d5aea82b15c65219cb48980bef00b5357bb04fc85",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "intact",
+      "tick": 1025,
+      "frame_sha256": "e8eeefe780ae127edf8f296416f1a2c99b9755de71f5bcf5f9ca8e66125f1b8c",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "intact",
+      "tick": 1280,
+      "frame_sha256": "462c4bc38f8b062b67663839449b2b506c6ae62a64533199c19272ee424202bd",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "intact",
+      "tick": 2048,
+      "frame_sha256": "cee5e1757475e5a50ec7654efa7c7309cfbb5f0065b158068755f64b99d2d506",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "cut",
+      "tick": 0,
+      "frame_sha256": "3509ff27f49334eb66c498749a0c94aee21d91649fbda387918d7a784cc87b53",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "cut",
+      "tick": 128,
+      "frame_sha256": "877fe7c768ee4728f7952cf5e8db3cadd717a3f0564fb4b0a41997831fb346d9",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "cut",
+      "tick": 1024,
+      "frame_sha256": "b351aaf84147ea4237c854e47beadabe638d5edf9cac013d619823240b17a515",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "cut",
+      "tick": 1025,
+      "frame_sha256": "b8cd1049b5e3b0549f0697a2541e690c511bf6bf64bbefce0100ab9ae67f2cfd",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "cut",
+      "tick": 1280,
+      "frame_sha256": "16b3a636b901cc6aa8b5acd0425214c092952505043e271f92feb05087db75e0",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "cut",
+      "tick": 2048,
+      "frame_sha256": "485e871f19b8d4db19ffcc236e770ee769a9756af740c15bb8267c7724efb71f",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_feed",
+      "tick": 0,
+      "frame_sha256": "75f0aa327ec785772495cf988d43268d6a24d981ad8ec9fef97499b84461d0ff",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_feed",
+      "tick": 128,
+      "frame_sha256": "e16d0be943ed2a2a52c13969f19deacdbb359ba7649b106dfa696aa02744668c",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_feed",
+      "tick": 1024,
+      "frame_sha256": "e3de15b668e3c8888655da880ef5d7093c2b048cedf9e431e9452191aa371bd0",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_feed",
+      "tick": 1025,
+      "frame_sha256": "038907c64ca14e6102325e4dce769c7bb56d2dd0dfe2e4a2eb8a3fd9c1ef007a",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_feed",
+      "tick": 1280,
+      "frame_sha256": "8e01ce576691e91cca88073c553fec873d4c2d666997c39b76d8c505288590a7",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_feed",
+      "tick": 2048,
+      "frame_sha256": "c4c1afdaa18190a9e7d09676b759949af5d7debd954e518a31fb2ff99867bfb1",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_host",
+      "tick": 0,
+      "frame_sha256": "9f4135ee861ae43a8fdd41bb4222499a5ab9bb5ffae6858c4c9820bcb36d35b8",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_host",
+      "tick": 128,
+      "frame_sha256": "27181ef1c871771dc4b4e4f501c9c5ea5c831a2f3ba40ad4e8b56b5e0b6cd4e0",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_host",
+      "tick": 1024,
+      "frame_sha256": "0bee5f0c03e0cfb984e06b7cd7615f575c50059f021d6b3c4004148c7617cf05",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_host",
+      "tick": 1025,
+      "frame_sha256": "f8d4b5bc55a353918662e6c0fb46c17555dfaff6cd5ee6cdb281058c9b569320",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_host",
+      "tick": 1280,
+      "frame_sha256": "cbdfc74acd12a1c20d1c9bb76c520dbb560839ad87b318156b7d0be936a047fc",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "case": "no_host",
+      "tick": 2048,
+      "frame_sha256": "a90999d414dae9c92a488f131db8cad1a71d7e78f9ca2ccc03136b529f5fce8b",
+      "dimensions": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "headless_differences": []
+}
