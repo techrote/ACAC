@@ -1,0 +1,26 @@
+# Wide City — east under-pillar transfer deck
+
+31 December. This advances the **already admitted east maintenance ascent** (`d6b3d9520e14e405fa89cced7ddad8cbd9bb0da4bf30a10ed28bc338223cdf7e`, 8192×512) to the next east district. The candidate is `9051d17af521ba1d948e1ea77572b71a6ace6730fb621b8b2a73389c5bac3162`. Preserve all six original actors and original actor starts, 870 source setup edit stamps, 105 existing rear rectangles and all earlier Play cells. A single 60×5 steel transfer deck x6450–6509, y300–304 occupies precisely 300 formerly empty cells. It lies under the pre-existing vertical machinery pillar at x6481 and above the ordinary lower floor y323. The existing west upper platform and east roof stay untouched. It is a raised alternative local traversal of the machinery throat, **not** yet a connection to the higher east roof; all prior lower routes remain usable.
+
+## Actual matched native movement
+
+Pinned prior Matterworks Godot 4.7/Rapier2D 0.35.2 runtime; exact identities in `evidence.json`. Candidate and unchanged stock both load actual named layered Workbench starts and validate original actors/edits/rear data. A witness-only local Acrobat #4 spawn (6130,305) is located above the preceding proven lower passage, descends normally, and uses normal actor action submissions. It is not saved in either editable baseline. Both upper arms use precisely the same ordinary W-direction actions, pressed/released double-jump timing, and stage/window rules. No teleport, physical impulse injection, runtime edits or modification to other actors.
+
+| Stage | Actual grounded candidate position |
+|---|---|
+| Prior west lower launch window | t163 (6393.03,318.11) |
+| Raised transfer deck | t212 (6481.90,292.49) |
+| Crossed existing pillar beneath its overhead body | t224 (6502.92,294.42) |
+| East lower landing after deck exit | t258 (6564.25,312.80) |
+| Returned under deck to prior lower lane | t351 (6433.86,317.26) |
+
+Candidate upper completes all five native marks, exit 0 and 690 accepted normal submissions. Exact unchanged stock upper reaches the identical launch window at t163, but by t314 its actor is grounded at (6471.00,317.20), never reaches upper transfer contact, phase1/exit3. The separate normal no-jump lower arms both reach exactly (6600.95,318.38) at t282, exit0, with identical sampled trajectories. This demonstrates the lower path remains independent of the added upper crossing. The grounded observations are actual collision/actor state, not claims of stable rest on every spot or whole-city completion.
+
+### Exploratory limits retained
+
+The first broader idea added two narrow eastern climbing pads in addition to the deck. Two normal approaches launched too late and genuinely contacted the deck underside or side. A revised normal launch at x6393 cleared it and crossed beneath the pillar, but the optional next roof ascent contacted a narrow pad side and failed. Those 110 climbing cells are explicitly **excluded** from the final candidate. The qualified stage is the useful under-pillar crossing and descent/return; the higher roof connection needs a distinct, less cramped solution later. Candidate earlier failures are retained as local evidence and sanitized summaries only, not patched into the map. Static transfer support aesthetics may still need deliberate framing; no structural stress certification is asserted.
+
+## Reproduce
+
+Run `python make.py PRIOR_EAST_ASCENT_FIXTURE` with a private directory supplying `candidate.play`, `candidate-setup.json`, and `frame-recipe.json` from the previously published east-maintenance-ascent recipe. The generator guards actual parent floor, roof and pillar geometry, exact parent SHA and all added cells originally empty. It leaves existing rear and actor data unchanged and produces candidate and stock Play starts privately. Use the exact previously pinned runtime and supplied `route.gd` via Godot console headless Compatibility + Dummy audio, `CLASP_RENDER=0`, `WIDE_FIXTURE=THIS_FIXTURE`, `WIDE_ARM=candidate|stock`, `WIDE_ROUTE=upper|lower`, isolated `CLASP_WIDE_PROOF` and user-data directories. The four output folders are `candidate-upper`, `stock-upper`, `candidate-lower`, `stock-lower` with `native.log` and `gallery.json`. Candidate upper and both lower cases exit0; stock upper must exit3. `python verify.py FIXTURE RUNTIME --receipt evidence.json` checks full-map byte differences, exact unchanged rear geometry, runtime, original actor setup and all four native matched receipts. Optional actual zoom via `CLASP_RENDER=1` and an available private shared GPU lease; no foreground input. Omit `--visual` if unavailable. No raw maps, images, saves, profiles or private log files are published.
+Actual private static Workbench render passed on DevRig with the shared GPU lease, 1440×900 NVIDIA GTX1650 SUPER Compatibility, source Play hash verified. At ordinary zoom the single raised transfer deck and unobstructed lower lane are clear. The deck is deliberately visually floating; it has no authored brackets and must not be described as aesthetically finished. The existing overhead pillar and two higher machinery roofs remain visible and intact. Native movement evidence above is headless, not graphical or human-controlled. Source-only receipt includes the private screenshot hash, not the pixels.
