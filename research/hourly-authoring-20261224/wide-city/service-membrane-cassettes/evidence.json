@@ -1,0 +1,223 @@
+{
+  "schema": "wide-service-membrane-native-v1",
+  "recipe": {
+    "schema": "wide-service-membrane-cassettes-v1",
+    "parent_sha256": "a5357c4937964c3b7885421ee615c3366cfb4495cab662f4ee8239a0369b935d",
+    "prior_frame_sha256": "40f2d233aca542b2729358f25ece409c16379e92e350f224229628705355f420",
+    "target_sha256": "27b4c6d243df79388c254db48c483665a8e5f031b4c0b6f0d6845b1fdf41dd72",
+    "frame_sha256": "ddacec8d586725d9531f4b35376ea007ec422f56fdf34bd56da2dcbd36eb1d09",
+    "rects": [
+      [
+        5804,
+        252,
+        44,
+        3,
+        62
+      ],
+      [
+        5804,
+        255,
+        2,
+        43,
+        62
+      ],
+      [
+        5846,
+        255,
+        2,
+        43,
+        62
+      ],
+      [
+        5804,
+        298,
+        44,
+        2,
+        62
+      ],
+      [
+        5806,
+        274,
+        40,
+        1,
+        107
+      ],
+      [
+        5853,
+        252,
+        44,
+        3,
+        62
+      ],
+      [
+        5853,
+        255,
+        2,
+        43,
+        62
+      ],
+      [
+        5895,
+        255,
+        2,
+        43,
+        62
+      ],
+      [
+        5853,
+        298,
+        44,
+        2,
+        62
+      ],
+      [
+        5855,
+        274,
+        40,
+        1,
+        107
+      ],
+      [
+        5806,
+        260,
+        40,
+        10,
+        3
+      ]
+    ],
+    "added_scripted": [
+      [
+        5806,
+        256,
+        40,
+        3,
+        50
+      ],
+      [
+        5855,
+        256,
+        40,
+        3,
+        50
+      ],
+      [
+        5810,
+        282,
+        32,
+        1,
+        49
+      ],
+      [
+        5859,
+        282,
+        32,
+        1,
+        49
+      ],
+      [
+        5810,
+        294,
+        32,
+        2,
+        49
+      ],
+      [
+        5859,
+        294,
+        32,
+        2,
+        49
+      ]
+    ],
+    "added_effects": [
+      [
+        5808,
+        257,
+        8,
+        1,
+        64
+      ],
+      [
+        5857,
+        257,
+        8,
+        1,
+        64
+      ]
+    ]
+  },
+  "runtime": {
+    "Godot_v4.7-stable_win64_console.exe": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "godot/scripts/main.gd": "8802e4635c2530393a8eadd7f23c90c2388b75fcc85c9f41dbf83d8dc80064d9",
+    "godot/scripts/workbench_setup.gd": "9c4db9e9bea6be45fed85938afa09320cff7542f25c499538f09c64b097414fb",
+    "godot/scripts/player_acrobat_controller.gd": "9cf4d6a65a9c8d7ee1c94179c53aaaf4e118662b52e4ad9469c78deef3fb04a7",
+    "godot/scripts/depth/workbench_layer_document.gd": "20ed6a68ac993b4bb2e81b3ea2b85e783a545680d7cc046c1af1b9ed35c1a4bb",
+    "godot/scripts/depth/workbench_strata_controller.gd": "f634733b83fba2bcbf39c709d5a0cf126558627b4173013dc0c03a26c111a320",
+    "godot/addons/cybersand_native/bin/cybersand_native.windows.x86_64.dll": "2ec0125d1b861655e391c9e75f7edeebac981959dd9e56a5ebb9123f2e6d0447"
+  },
+  "native": {
+    "actors": 6,
+    "edits": 870,
+    "full_saved_play_sha256": "27b4c6d243df79388c254db48c483665a8e5f031b4c0b6f0d6845b1fdf41dd72",
+    "initial_and_reset_sha256": "9277ee5e36c57dbc2a5007d6e99510ea4703a76b884317ac6f8327f0affa5506",
+    "passed": true,
+    "rear_count": 236,
+    "reset_equal": true,
+    "samples": [
+      {
+        "left_board": 40,
+        "left_catch_paste": 0,
+        "left_catch_water": 0,
+        "left_paste": 0,
+        "left_water": 400,
+        "right_board": 40,
+        "right_catch_paste": 0,
+        "right_catch_water": 0,
+        "right_paste": 0,
+        "right_water": 0,
+        "tick": 0
+      },
+      {
+        "left_board": 21,
+        "left_catch_paste": 19,
+        "left_catch_water": 477,
+        "left_paste": 19,
+        "left_water": 512,
+        "right_board": 40,
+        "right_catch_paste": 0,
+        "right_catch_water": 0,
+        "right_paste": 0,
+        "right_water": 0,
+        "tick": 32
+      },
+      {
+        "left_board": 3,
+        "left_catch_paste": 37,
+        "left_catch_water": 418,
+        "left_paste": 37,
+        "left_water": 421,
+        "right_board": 40,
+        "right_catch_paste": 0,
+        "right_catch_water": 0,
+        "right_paste": 0,
+        "right_water": 0,
+        "tick": 128
+      },
+      {
+        "left_board": 1,
+        "left_catch_paste": 39,
+        "left_catch_water": 414,
+        "left_paste": 39,
+        "left_water": 415,
+        "right_board": 40,
+        "right_catch_paste": 0,
+        "right_catch_water": 0,
+        "right_paste": 0,
+        "right_water": 0,
+        "tick": 256
+      }
+    ]
+  },
+  "prior_recipe_blob": "72220dabc05be390a5feee238e0411e33be2c64b",
+  "qualification": "native CPU-headless, exact full authored save/reopen and local native material reset, no graphics or route"
+}
