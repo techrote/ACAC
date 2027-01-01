@@ -1,0 +1,739 @@
+{
+  "renderer": "Native Workbench OpenGL Compatibility NVIDIA GTX 1650 SUPER, driver 616.92",
+  "godot": "4.7.stable.official.5b4e0cb0f",
+  "rapier": "2D 0.35.2",
+  "lease": "lease_start_utc=2027-01-01T04:39:48.8862785Z lease_end_utc=2027-01-01T04:40:24.3842575Z exit=0",
+  "receipts": [
+    {
+      "authored_sha256": "ca48020bef1c322037c673e6570722c42c12ebdbefe6c9d550cd5a7f311c7e70",
+      "case": "fungus_wood",
+      "initial_and_reset_material_sha256": "a43fb803ce2304306d2dc1844c10d1019e96b612352a78191d685a2573606e36",
+      "rows": [
+        {
+          "fungus": 1,
+          "fungus_xy": [
+            [
+              253,
+              258
+            ]
+          ],
+          "material_sha256": "a43fb803ce2304306d2dc1844c10d1019e96b612352a78191d685a2573606e36",
+          "stock_wall": 0,
+          "stock_wood": 179,
+          "tick": 0,
+          "wall": 95,
+          "wood": 179
+        },
+        {
+          "fungus": 28,
+          "fungus_xy": [
+            [
+              250,
+              255
+            ],
+            [
+              251,
+              255
+            ],
+            [
+              251,
+              256
+            ],
+            [
+              252,
+              256
+            ],
+            [
+              253,
+              256
+            ],
+            [
+              254,
+              256
+            ],
+            [
+              251,
+              257
+            ],
+            [
+              252,
+              257
+            ],
+            [
+              253,
+              257
+            ],
+            [
+              254,
+              257
+            ],
+            [
+              255,
+              257
+            ],
+            [
+              251,
+              258
+            ],
+            [
+              252,
+              258
+            ],
+            [
+              253,
+              258
+            ],
+            [
+              254,
+              258
+            ],
+            [
+              255,
+              258
+            ],
+            [
+              256,
+              258
+            ],
+            [
+              252,
+              259
+            ],
+            [
+              253,
+              259
+            ],
+            [
+              254,
+              259
+            ],
+            [
+              255,
+              259
+            ],
+            [
+              256,
+              259
+            ],
+            [
+              254,
+              260
+            ],
+            [
+              255,
+              260
+            ],
+            [
+              253,
+              261
+            ],
+            [
+              255,
+              261
+            ],
+            [
+              256,
+              261
+            ],
+            [
+              254,
+              262
+            ]
+          ],
+          "material_sha256": "f3d3a51277f269dbb8ba90a1c14341d1ea6306db3661d4f71a0186b53092f542",
+          "stock_wall": 0,
+          "stock_wood": 152,
+          "tick": 16,
+          "wall": 95,
+          "wood": 152
+        },
+        {
+          "fungus": 30,
+          "fungus_xy": [
+            [
+              250,
+              255
+            ],
+            [
+              251,
+              255
+            ],
+            [
+              251,
+              256
+            ],
+            [
+              252,
+              256
+            ],
+            [
+              253,
+              256
+            ],
+            [
+              254,
+              256
+            ],
+            [
+              255,
+              256
+            ],
+            [
+              251,
+              257
+            ],
+            [
+              252,
+              257
+            ],
+            [
+              253,
+              257
+            ],
+            [
+              254,
+              257
+            ],
+            [
+              255,
+              257
+            ],
+            [
+              251,
+              258
+            ],
+            [
+              252,
+              258
+            ],
+            [
+              253,
+              258
+            ],
+            [
+              254,
+              258
+            ],
+            [
+              255,
+              258
+            ],
+            [
+              256,
+              258
+            ],
+            [
+              252,
+              259
+            ],
+            [
+              253,
+              259
+            ],
+            [
+              254,
+              259
+            ],
+            [
+              255,
+              259
+            ],
+            [
+              256,
+              259
+            ],
+            [
+              253,
+              260
+            ],
+            [
+              254,
+              260
+            ],
+            [
+              255,
+              260
+            ],
+            [
+              253,
+              261
+            ],
+            [
+              255,
+              261
+            ],
+            [
+              256,
+              261
+            ],
+            [
+              254,
+              262
+            ]
+          ],
+          "material_sha256": "d1fbad4de650987d50c61636317097e0d4bccda15890750a541824a06213618c",
+          "stock_wall": 0,
+          "stock_wood": 150,
+          "tick": 64,
+          "wall": 95,
+          "wood": 150
+        },
+        {
+          "fungus": 30,
+          "fungus_xy": [
+            [
+              250,
+              255
+            ],
+            [
+              251,
+              255
+            ],
+            [
+              251,
+              256
+            ],
+            [
+              252,
+              256
+            ],
+            [
+              253,
+              256
+            ],
+            [
+              254,
+              256
+            ],
+            [
+              255,
+              256
+            ],
+            [
+              251,
+              257
+            ],
+            [
+              252,
+              257
+            ],
+            [
+              253,
+              257
+            ],
+            [
+              254,
+              257
+            ],
+            [
+              255,
+              257
+            ],
+            [
+              251,
+              258
+            ],
+            [
+              252,
+              258
+            ],
+            [
+              253,
+              258
+            ],
+            [
+              254,
+              258
+            ],
+            [
+              255,
+              258
+            ],
+            [
+              256,
+              258
+            ],
+            [
+              252,
+              259
+            ],
+            [
+              253,
+              259
+            ],
+            [
+              254,
+              259
+            ],
+            [
+              255,
+              259
+            ],
+            [
+              256,
+              259
+            ],
+            [
+              253,
+              260
+            ],
+            [
+              254,
+              260
+            ],
+            [
+              255,
+              260
+            ],
+            [
+              253,
+              261
+            ],
+            [
+              255,
+              261
+            ],
+            [
+              256,
+              261
+            ],
+            [
+              254,
+              262
+            ]
+          ],
+          "material_sha256": "d1fbad4de650987d50c61636317097e0d4bccda15890750a541824a06213618c",
+          "stock_wall": 0,
+          "stock_wood": 150,
+          "tick": 128,
+          "wall": 95,
+          "wood": 150
+        }
+      ]
+    },
+    {
+      "authored_sha256": "ccb95d01ebf215320a390d772ca0875f22310a86342022ddf49fdeb936b999a1",
+      "case": "fungus_wall",
+      "initial_and_reset_material_sha256": "e61c2fcdb5c1d1725d7e2a34e4541314961c4d0d76bb6b7c943902428f1e0e22",
+      "rows": [
+        {
+          "fungus": 1,
+          "fungus_xy": [
+            [
+              253,
+              258
+            ]
+          ],
+          "material_sha256": "e61c2fcdb5c1d1725d7e2a34e4541314961c4d0d76bb6b7c943902428f1e0e22",
+          "stock_wall": 179,
+          "stock_wood": 0,
+          "tick": 0,
+          "wall": 274,
+          "wood": 0
+        },
+        {
+          "fungus": 1,
+          "fungus_xy": [
+            [
+              253,
+              258
+            ]
+          ],
+          "material_sha256": "e61c2fcdb5c1d1725d7e2a34e4541314961c4d0d76bb6b7c943902428f1e0e22",
+          "stock_wall": 179,
+          "stock_wood": 0,
+          "tick": 16,
+          "wall": 274,
+          "wood": 0
+        },
+        {
+          "fungus": 1,
+          "fungus_xy": [
+            [
+              253,
+              258
+            ]
+          ],
+          "material_sha256": "e61c2fcdb5c1d1725d7e2a34e4541314961c4d0d76bb6b7c943902428f1e0e22",
+          "stock_wall": 179,
+          "stock_wood": 0,
+          "tick": 64,
+          "wall": 274,
+          "wood": 0
+        },
+        {
+          "fungus": 1,
+          "fungus_xy": [
+            [
+              253,
+              258
+            ]
+          ],
+          "material_sha256": "e61c2fcdb5c1d1725d7e2a34e4541314961c4d0d76bb6b7c943902428f1e0e22",
+          "stock_wall": 179,
+          "stock_wood": 0,
+          "tick": 128,
+          "wall": 274,
+          "wood": 0
+        }
+      ]
+    },
+    {
+      "authored_sha256": "ec0b3e583e58cdca993b05c0f600ae96bb5f415bca13a94a061a60aaa9b88dba",
+      "case": "wood_empty",
+      "initial_and_reset_material_sha256": "6bf774f1fea4843ea525e75075c0a9921b2a4a00b766237c4e7e9fecbc06b3c3",
+      "rows": [
+        {
+          "fungus": 0,
+          "fungus_xy": [],
+          "material_sha256": "6bf774f1fea4843ea525e75075c0a9921b2a4a00b766237c4e7e9fecbc06b3c3",
+          "stock_wall": 0,
+          "stock_wood": 180,
+          "tick": 0,
+          "wall": 95,
+          "wood": 180
+        },
+        {
+          "fungus": 0,
+          "fungus_xy": [],
+          "material_sha256": "6bf774f1fea4843ea525e75075c0a9921b2a4a00b766237c4e7e9fecbc06b3c3",
+          "stock_wall": 0,
+          "stock_wood": 180,
+          "tick": 16,
+          "wall": 95,
+          "wood": 180
+        },
+        {
+          "fungus": 0,
+          "fungus_xy": [],
+          "material_sha256": "6bf774f1fea4843ea525e75075c0a9921b2a4a00b766237c4e7e9fecbc06b3c3",
+          "stock_wall": 0,
+          "stock_wood": 180,
+          "tick": 64,
+          "wall": 95,
+          "wood": 180
+        },
+        {
+          "fungus": 0,
+          "fungus_xy": [],
+          "material_sha256": "6bf774f1fea4843ea525e75075c0a9921b2a4a00b766237c4e7e9fecbc06b3c3",
+          "stock_wall": 0,
+          "stock_wood": 180,
+          "tick": 128,
+          "wall": 95,
+          "wood": 180
+        }
+      ]
+    }
+  ],
+  "headless": [
+    {
+      "case": "fungus_wood",
+      "tick": 0,
+      "fungus": 1,
+      "hash": "131371a5a9653ebf",
+      "wall": 95,
+      "wood": 179
+    },
+    {
+      "case": "fungus_wood",
+      "tick": 16,
+      "fungus": 28,
+      "hash": "125d61163e993edf",
+      "wall": 95,
+      "wood": 152
+    },
+    {
+      "case": "fungus_wood",
+      "tick": 64,
+      "fungus": 30,
+      "hash": "ed9abf45be268829",
+      "wall": 95,
+      "wood": 150
+    },
+    {
+      "case": "fungus_wood",
+      "tick": 128,
+      "fungus": 30,
+      "hash": "c169a34765148669",
+      "wall": 95,
+      "wood": 150
+    },
+    {
+      "case": "fungus_wall",
+      "tick": 0,
+      "fungus": 1,
+      "hash": "408a68fde965c184",
+      "wall": 274,
+      "wood": 0
+    },
+    {
+      "case": "fungus_wall",
+      "tick": 16,
+      "fungus": 1,
+      "hash": "1b46b8e0ff9f5a20",
+      "wall": 274,
+      "wood": 0
+    },
+    {
+      "case": "fungus_wall",
+      "tick": 64,
+      "fungus": 1,
+      "hash": "508ed869477bac30",
+      "wall": 274,
+      "wood": 0
+    },
+    {
+      "case": "fungus_wall",
+      "tick": 128,
+      "fungus": 1,
+      "hash": "de9b6623823788f0",
+      "wall": 274,
+      "wood": 0
+    },
+    {
+      "case": "wood_empty",
+      "tick": 0,
+      "fungus": 0,
+      "hash": "fff689c1260ef9d8",
+      "wall": 95,
+      "wood": 180
+    },
+    {
+      "case": "wood_empty",
+      "tick": 16,
+      "fungus": 0,
+      "hash": "c1bc878a3bccadb5",
+      "wall": 95,
+      "wood": 180
+    },
+    {
+      "case": "wood_empty",
+      "tick": 64,
+      "fungus": 0,
+      "hash": "fae50a4032e064a5",
+      "wall": 95,
+      "wood": 180
+    },
+    {
+      "case": "wood_empty",
+      "tick": 128,
+      "fungus": 0,
+      "hash": "1ffa88f0702cace5",
+      "wall": 95,
+      "wood": 180
+    }
+  ],
+  "count_parity_rows": 12,
+  "frames": {
+    "fungus_wood-t0000.png": {
+      "sha256": "d152d8aa2bc7cbdc89e43804ed2eafd24fe081a934cb334bf18222854a047c31",
+      "bytes": 81334,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "fungus_wood-t0016.png": {
+      "sha256": "372192dfc78c72c0ec684f68b07c99ae85c6312ec73e050adbcd9c5bde224e0f",
+      "bytes": 81703,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "fungus_wood-t0064.png": {
+      "sha256": "6eabef02ec13c72e5f0029d365362452e8ce75dbdae815abdf2453dbd9eeb9d6",
+      "bytes": 81671,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "fungus_wood-t0128.png": {
+      "sha256": "b6560941e397ddf681b4f6e4e8fe2c2cada8b99c5a60dc510844706cddaa39cb",
+      "bytes": 81589,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "fungus_wall-t0000.png": {
+      "sha256": "d74740ef37bf2366e939f6f95078ed9d3635b61e2bf3bce504468dc7948db7a8",
+      "bytes": 81487,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "fungus_wall-t0016.png": {
+      "sha256": "399c70159ca158dbea93c2199d27e2fe2d6c3e5f672994d92e7ea962cdf7d840",
+      "bytes": 81381,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "fungus_wall-t0064.png": {
+      "sha256": "ec4293ae7856637f6d40ccde4b131b98f57406dd6eaed9538857d36b592a244e",
+      "bytes": 81350,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "fungus_wall-t0128.png": {
+      "sha256": "1104da5969f8086da9bb6464002e2f97f2907383ad5c9753d426479f8f0cf0d0",
+      "bytes": 81393,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "wood_empty-t0000.png": {
+      "sha256": "af3295b3a643ecf7281f7c658a522d283c8053f84bf0f3e9eb388a86861da328",
+      "bytes": 81606,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "wood_empty-t0016.png": {
+      "sha256": "0ae205e0d8a26d1e02519dfe11abf8dd0ef008239daae08f7ee1bdfe955d0fc0",
+      "bytes": 81467,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "wood_empty-t0064.png": {
+      "sha256": "0aeadff5d2ee304b6de384521722c2bb02aed7bf814ff5d67f9252cad8e0a63a",
+      "bytes": 81403,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "wood_empty-t0128.png": {
+      "sha256": "e178559d19eca3b5da3524ff59cdd0aa1743d183905afcbcd1d708eb4847d8d3",
+      "bytes": 81513,
+      "dimensions": [
+        1440,
+        900
+      ]
+    }
+  },
+  "status": "native_render_verified",
+  "case_count": 3,
+  "frames_count": 12,
+  "scope": "Fictional game simulation only; no passage, physical integrity or real-world biology claims.",
+  "source": {
+    "prior_atlas_head": "179739a556e84446f90e1466fb34346630d2ed78",
+    "package_commit": "cca90f792582099047a5809de7c142fdd81883b1",
+    "embedded_native_source_commit": "4a45d2381a54532edbcf67304cd76afaf795ad81",
+    "embedded_native_source_tree": "14436285883b55ee3358b162c730d48ef6ea3f0c",
+    "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+    "godot_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22"
+  }
+}
