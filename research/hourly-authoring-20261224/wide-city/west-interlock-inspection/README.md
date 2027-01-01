@@ -1,0 +1,15 @@
+# Wide City — West Interlock inspection passage
+
+An actual reversible access passage for the existing Valve 1 at x688, not another east ramp or catwalk. The previous West Service Interlock proved its material shutter toggled but did not test a piloted crossing. This continuation places a high steel 46×4 service canopy above the east approach, adds non-colliding rear stanchions/lighting, and removes two observed low-jamb snags (three by three cells each at x658–660 and x719–721, y317–319). The floor y320 and the gate's full 2×22 aperture are untouched. The previous parent is the complete East Service Link plane b32748ef...; 184 air→steel and 18 steel→air cells are the only material changes. Retain all six original actor definitions, 870 setup edits, equipment entries, and previous 211 scripted/effect rectangles; append 17 cues (228 total).
+
+Use the Acrobat from the existing western deck. With the shutter closed it blocks ordinary walking; use Water / Equipment Valve 1 to open. Walk east through the inspection bay and turn west to return. Reclose only once clear. The witness stages the existing Acrobat instance 4 at x628, y310 only after native named save/reopen, never changes the saved authored spawn, and uses ordinary horizontal action submissions. No jump, pose override, boost, or actor swap.
+
+## Native result
+
+Pinned Matterworks Godot 4.7/Rapier2D 0.35.2, isolated DevRig headless. Seven runtime pins verified. A first canopy-only run retained the low sills: the closed gate physically blocked the Acrobat at x684.42, opening removed all 44 gate cells, and east arrival succeeded, but westward return stalled the native grounded actor around x726.50 through tick 1400. It did not claim completion.
+
+The corrective candidate trimmed exactly the 18 low sill cells on either side. At tick 110, closed gate stopped x682.83. Native equipment then opened all 44 cells. East inspection arrival x751.73 at tick 404, west clear return x639.33 at tick 528, then reclosed gate restored all 44 material cells. Both native worlds had the same six actor IDs, 870 edits, 228 presentation rectangles and original gate specification. The positive had 1,339 accepted normal action submissions and exit 0; retained-sill control exit 3. Timing reflects one native scripted run, not a benchmark or human playthrough. No graphical/GPU qualification.
+
+## Regenerate and test
+
+Use the private predecessor fixture from East Service Link (candidate.play, candidate-setup.json, candidate-frame.json). Run make.py PREDECESSOR_DIRECTORY from this recipe. In a separate copied recipe directory use the same command with --retain-sills for the observed canopy-only control. This flag otherwise leaves material edits identical. Run the existing isolated pinned Workbench runner run.ps1 candidate upper (do not pass -Render), then verify.py RUNTIME_DIRECTORY PREDECESSOR_DIRECTORY NEGATIVE_DIRECTORY. The verifier compares every material byte, exact old setup and rear prefix, native gate samples, crossing marks and seven runtime pins. Raw maps, full logs, profiles and captures remain private; this archive includes only source recipe, native witness, and scoped receipt.
