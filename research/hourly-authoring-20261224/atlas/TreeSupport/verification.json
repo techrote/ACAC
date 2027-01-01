@@ -1,0 +1,659 @@
+{
+  "renderer": "Native Workbench OpenGL Compatibility NVIDIA GTX 1650 SUPER driver 616.92",
+  "godot": "4.7.stable.official.5b4e0cb0f",
+  "rapier": "2D 0.35.2",
+  "lease": {
+    "start": "2027-01-01T08:48:58.2625554Z",
+    "end": "2027-01-01T08:50:33.4079355Z",
+    "exit": 0,
+    "unswitched_isolated_desktop": true
+  },
+  "receipts": [
+    {
+      "authored_sha256": "e396b961ed99c175ccc6fd8ad017af6e04c8ce23f738573668a9b26ee4b2337d",
+      "case": "oak_soil",
+      "initial_and_reset_material_sha256": "705812c6c658de8e33691acac1f0ffd99b93159fbe276b17b8ec22cffa6f551e",
+      "rows": [
+        {
+          "counts": {
+            "0": 257655,
+            "1": 648,
+            "167": 1,
+            "56": 3840
+          },
+          "material_sha256": "705812c6c658de8e33691acac1f0ffd99b93159fbe276b17b8ec22cffa6f551e",
+          "tick": 0,
+          "tree_bounds": [
+            256,
+            339,
+            256,
+            339
+          ]
+        },
+        {
+          "counts": {
+            "0": 257157,
+            "1": 648,
+            "14": 2,
+            "167": 802,
+            "56": 3535
+          },
+          "material_sha256": "59803f021fff3bbecd91715b6aa42ab173f121c3bd726c436ddc0a3f69669a86",
+          "tick": 128,
+          "tree_bounds": [
+            243,
+            310,
+            274,
+            363
+          ]
+        },
+        {
+          "counts": {
+            "0": 256701,
+            "1": 648,
+            "14": 2,
+            "167": 1258,
+            "56": 3535
+          },
+          "material_sha256": "623fc55c62a066a96eb251be958de54dde71555a1134c14a977eeb6d2b46e00d",
+          "tick": 256,
+          "tree_bounds": [
+            243,
+            289,
+            274,
+            363
+          ]
+        },
+        {
+          "counts": {
+            "0": 255926,
+            "1": 648,
+            "14": 2,
+            "167": 2033,
+            "56": 3535
+          },
+          "material_sha256": "1e468d0cdc9985aa5c6de0620b910228b313d3a4b79291a7db37f912aeeb46fd",
+          "tick": 512,
+          "tree_bounds": [
+            243,
+            240,
+            274,
+            363
+          ]
+        }
+      ]
+    },
+    {
+      "authored_sha256": "7712aad926934a8652db9c34cf656f6a8906173f7d63c2cdf0c51bb3389f8790",
+      "case": "spire_soil",
+      "initial_and_reset_material_sha256": "3fcdce3de0044bf4fa51436a0bcad1c4681ee0f8c3fc16b19e9bd94d63b80b3a",
+      "rows": [
+        {
+          "counts": {
+            "0": 257655,
+            "1": 648,
+            "168": 1,
+            "56": 3840
+          },
+          "material_sha256": "3fcdce3de0044bf4fa51436a0bcad1c4681ee0f8c3fc16b19e9bd94d63b80b3a",
+          "tick": 0,
+          "tree_bounds": [
+            256,
+            339,
+            256,
+            339
+          ]
+        },
+        {
+          "counts": {
+            "0": 257201,
+            "1": 648,
+            "14": 2,
+            "168": 758,
+            "56": 3535
+          },
+          "material_sha256": "4a1b7b6c96ffcaf5ccc717f785181a5ce1632926df8f993e0a9acce45293f039",
+          "tick": 128,
+          "tree_bounds": [
+            243,
+            303,
+            274,
+            363
+          ]
+        },
+        {
+          "counts": {
+            "0": 256777,
+            "1": 648,
+            "14": 2,
+            "168": 1182,
+            "56": 3535
+          },
+          "material_sha256": "7d881551eb71ffc12e39343de595ca0e3918a15d6ed0037bd7b17cbdbd61b90f",
+          "tick": 256,
+          "tree_bounds": [
+            243,
+            270,
+            274,
+            363
+          ]
+        },
+        {
+          "counts": {
+            "0": 256084,
+            "1": 648,
+            "14": 2,
+            "168": 1875,
+            "56": 3535
+          },
+          "material_sha256": "adf500aba26961de45e34914fcba46aa21585b798be78313d463ca8999cf331f",
+          "tick": 512,
+          "tree_bounds": [
+            237,
+            220,
+            274,
+            363
+          ]
+        }
+      ]
+    },
+    {
+      "authored_sha256": "f30337cda84db6133eb953e53bff9ebb00aeac3a7c4bab5a31885a7e35979f7c",
+      "case": "oak_wall",
+      "initial_and_reset_material_sha256": "fdb51be7276eb1cf174bedace044357c0d9e1c3c988f4612524c6a19b5ccaf70",
+      "rows": [
+        {
+          "counts": {
+            "0": 257655,
+            "1": 4488,
+            "167": 1
+          },
+          "material_sha256": "fdb51be7276eb1cf174bedace044357c0d9e1c3c988f4612524c6a19b5ccaf70",
+          "tick": 0,
+          "tree_bounds": [
+            256,
+            339,
+            256,
+            339
+          ]
+        },
+        {
+          "counts": {
+            "0": 257465,
+            "1": 4488,
+            "167": 191
+          },
+          "material_sha256": "6eecd3763dd567ed7f79bb7c6f9267a9e7d5620f9263bd6b62b77c9f3c86df9c",
+          "tick": 128,
+          "tree_bounds": [
+            245,
+            323,
+            267,
+            339
+          ]
+        },
+        {
+          "counts": {
+            "0": 257465,
+            "1": 4488,
+            "167": 191
+          },
+          "material_sha256": "6eecd3763dd567ed7f79bb7c6f9267a9e7d5620f9263bd6b62b77c9f3c86df9c",
+          "tick": 256,
+          "tree_bounds": [
+            245,
+            323,
+            267,
+            339
+          ]
+        },
+        {
+          "counts": {
+            "0": 257465,
+            "1": 4488,
+            "167": 191
+          },
+          "material_sha256": "6eecd3763dd567ed7f79bb7c6f9267a9e7d5620f9263bd6b62b77c9f3c86df9c",
+          "tick": 512,
+          "tree_bounds": [
+            245,
+            323,
+            267,
+            339
+          ]
+        }
+      ]
+    },
+    {
+      "authored_sha256": "f240de891856a30aed2bf1a1b2ce281225c97242404f4ffde234c79a27c49059",
+      "case": "spire_wall",
+      "initial_and_reset_material_sha256": "19e1690e11690570c60c86829cd67faa7996efae23410463011f33055abc149e",
+      "rows": [
+        {
+          "counts": {
+            "0": 257655,
+            "1": 4488,
+            "168": 1
+          },
+          "material_sha256": "19e1690e11690570c60c86829cd67faa7996efae23410463011f33055abc149e",
+          "tick": 0,
+          "tree_bounds": [
+            256,
+            339,
+            256,
+            339
+          ]
+        },
+        {
+          "counts": {
+            "0": 257509,
+            "1": 4488,
+            "168": 147
+          },
+          "material_sha256": "1de021fd7cafef63b2a4e49ad7932fa133225bc80c1c3d39f81b7664d48beb64",
+          "tick": 128,
+          "tree_bounds": [
+            249,
+            322,
+            263,
+            339
+          ]
+        },
+        {
+          "counts": {
+            "0": 257509,
+            "1": 4488,
+            "168": 147
+          },
+          "material_sha256": "1de021fd7cafef63b2a4e49ad7932fa133225bc80c1c3d39f81b7664d48beb64",
+          "tick": 256,
+          "tree_bounds": [
+            249,
+            322,
+            263,
+            339
+          ]
+        },
+        {
+          "counts": {
+            "0": 257509,
+            "1": 4488,
+            "168": 147
+          },
+          "material_sha256": "1de021fd7cafef63b2a4e49ad7932fa133225bc80c1c3d39f81b7664d48beb64",
+          "tick": 512,
+          "tree_bounds": [
+            249,
+            322,
+            263,
+            339
+          ]
+        }
+      ]
+    }
+  ],
+  "headless": [
+    {
+      "case": "oak_soil",
+      "tick": 0,
+      "counts": {
+        "0": 257655,
+        "1": 648,
+        "167": 1,
+        "56": 3840
+      },
+      "hash": "8f670bba39915c5c"
+    },
+    {
+      "case": "oak_soil",
+      "tick": 128,
+      "counts": {
+        "0": 257157,
+        "1": 648,
+        "14": 2,
+        "167": 802,
+        "56": 3535
+      },
+      "hash": "d1f8fc658cde32d5"
+    },
+    {
+      "case": "oak_soil",
+      "tick": 256,
+      "counts": {
+        "0": 256701,
+        "1": 648,
+        "14": 2,
+        "167": 1258,
+        "56": 3535
+      },
+      "hash": "420bd9068cbbe58a"
+    },
+    {
+      "case": "oak_soil",
+      "tick": 512,
+      "counts": {
+        "0": 255926,
+        "1": 648,
+        "14": 2,
+        "167": 2033,
+        "56": 3535
+      },
+      "hash": "6d8f9308aeebb586"
+    },
+    {
+      "case": "oak_soil",
+      "tick": 1024,
+      "counts": {
+        "0": 254193,
+        "1": 648,
+        "14": 2,
+        "167": 3766,
+        "56": 3535
+      },
+      "hash": "a499ba2a8840ce1b"
+    },
+    {
+      "case": "spire_soil",
+      "tick": 0,
+      "counts": {
+        "0": 257655,
+        "1": 648,
+        "168": 1,
+        "56": 3840
+      },
+      "hash": "df47a6911440cb03"
+    },
+    {
+      "case": "spire_soil",
+      "tick": 128,
+      "counts": {
+        "0": 257201,
+        "1": 648,
+        "14": 2,
+        "168": 758,
+        "56": 3535
+      },
+      "hash": "03fce74ff979ea31"
+    },
+    {
+      "case": "spire_soil",
+      "tick": 256,
+      "counts": {
+        "0": 256777,
+        "1": 648,
+        "14": 2,
+        "168": 1182,
+        "56": 3535
+      },
+      "hash": "c8e5261006f03b70"
+    },
+    {
+      "case": "spire_soil",
+      "tick": 512,
+      "counts": {
+        "0": 256084,
+        "1": 648,
+        "14": 2,
+        "168": 1875,
+        "56": 3535
+      },
+      "hash": "47a275539b0bf38c"
+    },
+    {
+      "case": "spire_soil",
+      "tick": 1024,
+      "counts": {
+        "0": 254285,
+        "1": 648,
+        "14": 2,
+        "168": 3674,
+        "56": 3535
+      },
+      "hash": "f1bc84eaba9055a7"
+    },
+    {
+      "case": "oak_wall",
+      "tick": 0,
+      "counts": {
+        "0": 257655,
+        "1": 4488,
+        "167": 1
+      },
+      "hash": "2745d38270f76dc8"
+    },
+    {
+      "case": "oak_wall",
+      "tick": 128,
+      "counts": {
+        "0": 257465,
+        "1": 4488,
+        "167": 191
+      },
+      "hash": "6cd61f0e97db4e5b"
+    },
+    {
+      "case": "oak_wall",
+      "tick": 256,
+      "counts": {
+        "0": 257465,
+        "1": 4488,
+        "167": 191
+      },
+      "hash": "e2ca7f60bf6504df"
+    },
+    {
+      "case": "oak_wall",
+      "tick": 512,
+      "counts": {
+        "0": 257465,
+        "1": 4488,
+        "167": 191
+      },
+      "hash": "9d30e1a895abfe3c"
+    },
+    {
+      "case": "oak_wall",
+      "tick": 1024,
+      "counts": {
+        "0": 257465,
+        "1": 4488,
+        "167": 191
+      },
+      "hash": "098ff9be2f531a9e"
+    },
+    {
+      "case": "spire_wall",
+      "tick": 0,
+      "counts": {
+        "0": 257655,
+        "1": 4488,
+        "168": 1
+      },
+      "hash": "e40570aca05f0bb7"
+    },
+    {
+      "case": "spire_wall",
+      "tick": 128,
+      "counts": {
+        "0": 257509,
+        "1": 4488,
+        "168": 147
+      },
+      "hash": "c4a11f7903bc58f4"
+    },
+    {
+      "case": "spire_wall",
+      "tick": 256,
+      "counts": {
+        "0": 257509,
+        "1": 4488,
+        "168": 147
+      },
+      "hash": "6d689d5824c74441"
+    },
+    {
+      "case": "spire_wall",
+      "tick": 512,
+      "counts": {
+        "0": 257509,
+        "1": 4488,
+        "168": 147
+      },
+      "hash": "1bacb2da11003aca"
+    },
+    {
+      "case": "spire_wall",
+      "tick": 1024,
+      "counts": {
+        "0": 257509,
+        "1": 4488,
+        "168": 147
+      },
+      "hash": "bcf729ca04a93e7c"
+    }
+  ],
+  "count_parity_rows": 16,
+  "frames": {
+    "oak_soil-t0000.png": {
+      "sha256": "1a7e4eb1be4861e1068d8612c65b1313e780fcb38ae40226435ae32b3555b015",
+      "bytes": 97548,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "oak_soil-t0128.png": {
+      "sha256": "4a32eb7620fad6a875d79cff9c4320b9cbdb57c216ca17573293c08262a11cdb",
+      "bytes": 99067,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "oak_soil-t0256.png": {
+      "sha256": "95c6da1790b7dc44dcaf41e63a123c9a25ea3497581f44bb5945aec7e6354d6e",
+      "bytes": 100513,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "oak_soil-t0512.png": {
+      "sha256": "5acacae678da69b6e8aa38c6f0f2259761e6033fd84876cec11bda5c77f10c45",
+      "bytes": 102769,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "spire_soil-t0000.png": {
+      "sha256": "ee237018736bfe8c71e32d7c996ac5b26ab19e5c3f66551d92b853e684a46200",
+      "bytes": 97310,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "spire_soil-t0128.png": {
+      "sha256": "51f9dc011199f19ae9e480fb63bff4f9b832f894dcfd0eb91e03cd070c7460ed",
+      "bytes": 98884,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "spire_soil-t0256.png": {
+      "sha256": "9fe70babaa233071af6afd3164d193ce38e6b9c97928e299204c983371cc1130",
+      "bytes": 100240,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "spire_soil-t0512.png": {
+      "sha256": "b570c41426eb03e5521c787d28c0ae45a6cc78412a966d7fdf4d17d4ba37d05e",
+      "bytes": 102053,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "oak_wall-t0000.png": {
+      "sha256": "a7c740e7f528cd9585763896178a75887395c0031bb4aa27b1e69248dbc1e24f",
+      "bytes": 92097,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "oak_wall-t0128.png": {
+      "sha256": "edf49e66591f47947297c37b17f37dcd864ae74c0dd00bae4f24110a279c2fc1",
+      "bytes": 92675,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "oak_wall-t0256.png": {
+      "sha256": "bb7f3fe75487bea0cf2ba14e4e192ab0ba279ffc7bd010635a2f1d076f33f817",
+      "bytes": 92848,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "oak_wall-t0512.png": {
+      "sha256": "837fe0f99f6047da3924aa544fafca0b434669ae5f8168a9a3f77b7309e98c4b",
+      "bytes": 92782,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "spire_wall-t0000.png": {
+      "sha256": "51cd5ffd87db052a8106a75b4cd040f27135eb2162b64d79d1578fdbaf046d57",
+      "bytes": 91802,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "spire_wall-t0128.png": {
+      "sha256": "6432a09c3733b76f87083c9c8cd12022440a56ebe81aacbacb2008f87c8d57dd",
+      "bytes": 92818,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "spire_wall-t0256.png": {
+      "sha256": "bc2ea8cbfc29639b67eaf0eb15ec6a99e4b658b89e4db278f5b1ebb7c1f74e78",
+      "bytes": 92721,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "spire_wall-t0512.png": {
+      "sha256": "cd0b08eac1947f7d614fa96660af00ef203b448e1b41ea2aebe9490e9f6febea",
+      "bytes": 92736,
+      "dimensions": [
+        1440,
+        900
+      ]
+    }
+  },
+  "status": "native_render_verified",
+  "case_count": 4,
+  "frames_count": 16,
+  "scope": "Fictional game simulation; no absent-support claim (wall grows initially), no physical timber/felling or real-world biology claim.",
+  "source": {
+    "prior_atlas_head": "8458d2b087cfb6e0cbfcc81f0424ade6b6481d8c",
+    "package_commit": "cca90f792582099047a5809de7c142fdd81883b1",
+    "embedded_native_source_commit": "4a45d2381a54532edbcf67304cd76afaf795ad81",
+    "embedded_native_source_tree": "14436285883b55ee3358b162c730d48ef6ea3f0c",
+    "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+    "godot_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22"
+  }
+}
