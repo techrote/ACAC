@@ -1,0 +1,2090 @@
+{
+  "scope": "salt-choir-terra-joinery-20261228-2344/terra; Grow Ladder Terraces 256x160",
+  "expected": 78,
+  "ratings": {
+    "P": 59,
+    "S": 19
+  },
+  "technical_holds": [],
+  "verified_index_sha256": "e53953331b8f1562926c11211c291cf7d30f73d8fed83599112034b277bc2e70",
+  "source_plan_sha256": "14bfba2662603583f6120984caa7b02d260dfc48255166ec615cbf2e5f531da4",
+  "report_sha256": "274b6dc151a42d4f7dc29bff62186ba905b85cfba4be0334f7aa83386e90d3d4",
+  "rows": [
+    {
+      "source_id": "SC-T-0007",
+      "kind": "matched_join",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-04",
+      "visual": "P",
+      "reason": "Tall teal glazing sits over a clear rising service spine; best right-side landing donor.",
+      "geometry": "R y=104..133; sill 134; recess pass; next-six clear/floor 6/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          104,
+          133,
+          134
+        ],
+        "exact": true,
+        "deep": true,
+        "clear_columns_next_six": 6,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "663e279c7f95aaecec4b6e41337568ac7a647e7366f6a18c357783613214a92e",
+      "plane_sha256": "b8b6d7b9b58b534d76a9167fcc6135cf049bca79752deef55474b03986dd682f",
+      "png_sha256": "5d8476f37453eec66490ef18e7725045d7afb64e9aa9bf4038c6ec7318f6c92a"
+    },
+    {
+      "source_id": "SC-T-0008",
+      "kind": "matched_join",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-04",
+      "visual": "P",
+      "reason": "Six stepped ledges read cleanly beneath the white header; compact interior circulation donor.",
+      "geometry": "L y=104..133; sill 134; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          104,
+          133,
+          134
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "f74ef25aa1876913d13bf74b2af97a403047b23bb12b05303f8597c07276adf5",
+      "plane_sha256": "b8a7a47cb2d02446066495ed4e78d9e98ef015f78510c7cff76a048d1ba7d3f9",
+      "png_sha256": "bb07fe75d5a182c2474bdcfa653b8ce8b5ffc21c6615237f283014097cdf2261"
+    },
+    {
+      "source_id": "SC-T-0015",
+      "kind": "intact_open_pair",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-08",
+      "visual": "S",
+      "reason": "Useful valve deck and white lattice feet, but the blue hatch backdrop overpowers the silhouette.",
+      "geometry": "intact patch exact; 36,356 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "4eb8f4828237f982ceb4eeaf6ce0ff12fb5e805957b9fae6661c9da64dd66183",
+      "plane_sha256": "0aac13ec0d7d8d32b16aef0771d203da42280851b24f9d59cb9789ca5df4bed9",
+      "png_sha256": "21d41025896b9cabd2b5fef3e1e294072ca8f957e012dfa1b4e917f39fb80f82"
+    },
+    {
+      "source_id": "SC-T-0016",
+      "kind": "intact_open_pair",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-08",
+      "visual": "P",
+      "reason": "Crisp beveled shell and open central doorway make a readable inspection room.",
+      "geometry": "opened patch exact; 36,356 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "ad7389af6b0321c4023c163d047df825d297fd29b0735b3437766c48c262c7ff",
+      "plane_sha256": "962e7cddfe20b3a30fce2291be780c1dda450c5ac5e7d2bf1aaa3915a6f0d86d",
+      "png_sha256": "82c32ee7ad418576afb77867f68c16e4f1fc4eb07b8a4bff08ebcbf01b7456d2"
+    },
+    {
+      "source_id": "SC-T-0023",
+      "kind": "layer_donor",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-12",
+      "visual": "P",
+      "reason": "Inset teal ports and tapered braced shell make a useful freestanding valve cassette.",
+      "geometry": "attached near rear detail; fully inset",
+      "geometry_evidence": {
+        "role": "attached near rear detail",
+        "opaque_cells": 19867,
+        "touches_border": false
+      },
+      "reply_sha256": "b2e4239195c5201c3dcde08c073c84f36024dfc339e13369a46f1687b16d9fcf",
+      "plane_sha256": "612330ca0648b80de2f70878cd240c991ad3ab12ec0ff96472ba0ab26042d53b",
+      "png_sha256": "b4907816d0b746542c48d7075dcc14dc1fb2e3f35d58c403ee179db16a7c83d4"
+    },
+    {
+      "source_id": "SC-T-0024",
+      "kind": "layer_donor",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-12",
+      "visual": "P",
+      "reason": "Repeating white bends climb toward a distinctive round handwheel; strong pipe assembly.",
+      "geometry": "freestanding foreground machine; fully inset",
+      "geometry_evidence": {
+        "role": "freestanding foreground machine",
+        "opaque_cells": 19093,
+        "touches_border": false
+      },
+      "reply_sha256": "7de438bcf65d8573312bb8a37befd16a86c9c84089903b70ba75c43d61f28bed",
+      "plane_sha256": "782d4768cf2379028df5996002105b988cf929ff0e1fcf930c5990f4a46a3c2c",
+      "png_sha256": "ca8721bd7f0aa3ac8c8c4eedb541f4e674ee642ff7125072af9a3a12a4807da8"
+    },
+    {
+      "source_id": "SC-T-0029",
+      "kind": "matched_join",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-03",
+      "visual": "P",
+      "reason": "Orange spillway posts descend into a warm timber transition with different bay heights.",
+      "geometry": "R y=82..125; sill 126; recess pass; next-six clear/floor 0/5",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          82,
+          125,
+          126
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 5
+      },
+      "reply_sha256": "9a0fb34a111a99ffb186589a70353599b5e1a20488daea3caf1c926eafe89b60",
+      "plane_sha256": "e7684016653db75936a311d72181a614a61e10153df471d0c5855f5e218c2802",
+      "png_sha256": "1c851b81b12f79a1231116b79c6d43a7b6439ecd8235343d13da9f2379e43bef"
+    },
+    {
+      "source_id": "SC-T-0030",
+      "kind": "matched_join",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-03",
+      "visual": "P",
+      "reason": "Square bay turns around a coherent stepped pipe and connected side landing.",
+      "geometry": "L y=82..125; sill 126; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          82,
+          125,
+          126
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "c05103eec6868743d4964a3fe8c95c79c40c1b0626df8ee16eaab02bda5c6085",
+      "plane_sha256": "f10b2c55a3ba3530e30a556f9b691293aea59149b9db4a376f61388462a8cccf",
+      "png_sha256": "58ab3401b1589fc87ac3255b820bcf565ff61d69a5b97f5b03e24cbe4e11e050"
+    },
+    {
+      "source_id": "SC-T-0037",
+      "kind": "matched_join",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-07",
+      "visual": "P",
+      "reason": "Stepped overhead profile and white X-stanchions clearly separate work bays.",
+      "geometry": "R y=105..134; sill 135; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          105,
+          134,
+          135
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "d16d3a0455ca424e844cbefa2e68943c011841221d24389765f3e1472f3abf42",
+      "plane_sha256": "adf3e91e2e8087e2d2174c2fd991a9ddc34070362ba680014985402fbdae887a",
+      "png_sha256": "30238c421205343e185eaa163eabadf270b56449b6f279bad5c6f27b0b2af761"
+    },
+    {
+      "source_id": "SC-T-0038",
+      "kind": "matched_join",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-07",
+      "visual": "S",
+      "reason": "Frame and lattice were usable, but the three identically weighted bays need one focal machine.",
+      "geometry": "L y=105..134; sill 135; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          105,
+          134,
+          135
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "80e92a27cef54693617be1a509aa7d808e25c8536847743dc7bc80caeea304e1",
+      "plane_sha256": "e8a0c97e27ad39d20f0fba6db01460f1a90dd17a4b8ec7f109261c5a049359aa",
+      "png_sha256": "d239e361d596096a1b67c4f2bacaa2447fdb0d07345d64d624e5da008b61a9cc"
+    },
+    {
+      "source_id": "SC-T-0045",
+      "kind": "layer_donor",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-11",
+      "visual": "P",
+      "reason": "Orange dogleg shell around a white crossed brace and visible return duct; strong inset donor.",
+      "geometry": "attached near rear detail; fully inset",
+      "geometry_evidence": {
+        "role": "attached near rear detail",
+        "opaque_cells": 21032,
+        "touches_border": false
+      },
+      "reply_sha256": "60de529f0242db5d6088e65717647a08aea9392f0d4f243b756b457e469d3cae",
+      "plane_sha256": "a76d0c345160c605b621c65a360872ca52cfd34ddc8377e402476df7b51e4116",
+      "png_sha256": "126515449f197a77d47994d191ea36634790dbf87a0656cfa8b6a1a1f98e5a71"
+    },
+    {
+      "source_id": "SC-T-0046",
+      "kind": "layer_donor",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-11",
+      "visual": "P",
+      "reason": "Sawtooth edge and wrapped orange stair profile make a convincing flank donor.",
+      "geometry": "freestanding foreground machine; fully inset",
+      "geometry_evidence": {
+        "role": "freestanding foreground machine",
+        "opaque_cells": 15531,
+        "touches_border": false
+      },
+      "reply_sha256": "2e315ba9a17ad19312d987dec7a938849dc14c98297d14555d710545c8b15721",
+      "plane_sha256": "51a9395c92a47f41ec7294dd55a09108732c5bfa948a2f62cbedd565b343423b",
+      "png_sha256": "795e278681d3ce0343687514d3c74e3a0b537520a1f585f13e271d3489cf1871"
+    },
+    {
+      "source_id": "SC-T-0051",
+      "kind": "matched_join",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-02",
+      "visual": "P",
+      "reason": "Mullioned cyan window clusters under a finely stepped roof give it building character.",
+      "geometry": "R y=96..131; sill 132; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          96,
+          131,
+          132
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "bcd46aee9eacf29f3fba1caa4c11be88ab5071a4896b274a5587d55d44a88039",
+      "plane_sha256": "feeff2faabbe84e1497792731a4a48865ce1b8814007edfa40d64ee655be31d1",
+      "png_sha256": "d1c9c825e80616bdca0105bb702473ef12dd5f7bbc422e01b3923355a9a5239d"
+    },
+    {
+      "source_id": "SC-T-0052",
+      "kind": "matched_join",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-02",
+      "visual": "P",
+      "reason": "Bright vertical mullions and orange side piers read as a large root-well window frame.",
+      "geometry": "L y=96..131; sill 132; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          96,
+          131,
+          132
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "a57d37ab1db42ae074b4b8031499caf9ebfb4ee3a79774a3f66e1b457294b97e",
+      "plane_sha256": "b922e1cc071cb14933d98ce1379584116bbe359e4535d4d90a7d1242b723caef",
+      "png_sha256": "e0256acc5723beb3178c76bf016a58c2cd7f898e1cfdfa0497333ff746f53854"
+    },
+    {
+      "source_id": "SC-T-0059",
+      "kind": "matched_join",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-06",
+      "visual": "S",
+      "reason": "Teal window is useful separately; shallow gray shelves otherwise look like a flat elevation.",
+      "geometry": "R y=78..121; sill 122; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          78,
+          121,
+          122
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "031ff635d9f6fba5a8f8e9855379e9f67ee9f762db055c71827317704375fa69",
+      "plane_sha256": "485a3944be85cef86c746337fcb3253898d2adbde28feeedb283a2a174db7792",
+      "png_sha256": "2d101619e8e99cd8ab4faf1bce4d1d8488de62cb25f97367d490d43474802468"
+    },
+    {
+      "source_id": "SC-T-0060",
+      "kind": "matched_join",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-06",
+      "visual": "P",
+      "reason": "Cyan hanging vessels beneath staggered supports give the frame a strong planted-workshop rhythm.",
+      "geometry": "L y=78..121; sill 122; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          78,
+          121,
+          122
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "edc784732d8021c3af738580b80ee4be54a73a7143afb50e58bd5bd3a5d952cc",
+      "plane_sha256": "311e5918c599b73c0f03210ed99e049007fcfef728656848fac880eddd6072bd",
+      "png_sha256": "9571692b232f351fdf4d9d7599514197ef467e4ef6563462fc945c031226693d"
+    },
+    {
+      "source_id": "SC-T-0067",
+      "kind": "intact_open_pair",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-10",
+      "visual": "P",
+      "reason": "Narrow upright mullions and tall open center make a strong portal silhouette with useful trim.",
+      "geometry": "intact patch exact; 28,490 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "31466837213e112a38513e1533ac565f6757957ff518c631bac21286ebb14014",
+      "plane_sha256": "c8d74ac6cd5e81f2a3681b8e32c329bee41c5e093b0513a8d7a59c777b972c80",
+      "png_sha256": "965c118f0cd48f3fbc5c848f568e2f357a11fb3cecb00f9fa36a3901d51f9b8e"
+    },
+    {
+      "source_id": "SC-T-0068",
+      "kind": "intact_open_pair",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-10",
+      "visual": "P",
+      "reason": "Sloped stone access and oversized teal panes make an asymmetric fa\u00e7ade donor.",
+      "geometry": "opened patch exact; 28,490 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "bd8db07b3852c6f0935755d743524c7df2ec9bf7f247104945ad5fd3e21f75af",
+      "plane_sha256": "abf1bbe0dc6401788ebb94498deb5a374d8bd74953ff822e39babea41e4ffa6a",
+      "png_sha256": "8a53ac52a35a6aef617e55891e0050be8e3b9af337a5a54b6eb131711d8c4db9"
+    },
+    {
+      "source_id": "SC-T-0073",
+      "kind": "matched_join",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-01",
+      "visual": "S",
+      "reason": "Rust support grid and shelf fungi are coherent but have near-identical rectangular bays.",
+      "geometry": "R y=108..137; sill 138; recess pass; next-six clear/floor 0/2",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          108,
+          137,
+          138
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 2
+      },
+      "reply_sha256": "8f8ed47a01efb200fc6448e8c8b85de7976292567851ac2d7b3506307d36372f",
+      "plane_sha256": "cac791a739de9d46ba09f423f3ae7649f59fb7748ca4e506b31876fdc25fd194",
+      "png_sha256": "37d53e6b544a35e7e71605de24cf946dbc1af73abeefed6847c63993194d71d7"
+    },
+    {
+      "source_id": "SC-T-0074",
+      "kind": "matched_join",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-01",
+      "visual": "P",
+      "reason": "Grouped green fungi in different shelf positions and real vertical breaks give it texture.",
+      "geometry": "L y=108..137; sill 138; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          108,
+          137,
+          138
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "464b6670a2e0a289834a7a38344934c034f30195380885d9874884b58ef7ce71",
+      "plane_sha256": "72ef17ddbea9d7d45af47ccaa0a45d0cc94b44b9a08980156d6243d834604b83",
+      "png_sha256": "b307384c176a4932a29937e573cc4cbed5810637912be10e0cc4be66f2962734"
+    },
+    {
+      "source_id": "SC-T-0081",
+      "kind": "matched_join",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-05",
+      "visual": "S",
+      "reason": "Diagonal braces and small pale mushrooms are reusable; enclosure reads as one repetitive box.",
+      "geometry": "R y=93..128; sill 129; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          93,
+          128,
+          129
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "9f8cc1eba15aed8bbb51bd34a500d5cb9188fd539355b716e231d8bb10cbf18b",
+      "plane_sha256": "ca08f33ab7240f8b8558d806701844efbdc76b1c010f9e68b60e82fd2eb17cf6",
+      "png_sha256": "c7a38d856f17be04a46109ed597a4620789dd33ce7622d1d93471e25c67c4cdf"
+    },
+    {
+      "source_id": "SC-T-0082",
+      "kind": "matched_join",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-05",
+      "visual": "P",
+      "reason": "Gabled edge, small lamps and sparse mushroom accents distinguish three maintenance bays.",
+      "geometry": "L y=93..128; sill 129; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          93,
+          128,
+          129
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "106a951066a50515087e786bd6b9d58f653a28a411cd2ad4aacb89fc7a8e3619",
+      "plane_sha256": "056b335c8ec6aa527b2fc436f42bb8fd2ede63ce51c1eb0151182f81b8e3ec87",
+      "png_sha256": "f82a7defebdd38dfbd1607f51f5a0158fa3f191d8b37deef85f15fdd61fa2570"
+    },
+    {
+      "source_id": "SC-T-0089",
+      "kind": "intact_open_pair",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-09",
+      "visual": "P",
+      "reason": "Stepped planted shelves and light triangulation have a strong glasshouse interior hierarchy.",
+      "geometry": "intact patch exact; 31,901 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "51a9588e0801bfef925f08c0aa5c18fcc42c73a6bf606def14e20ad862422951",
+      "plane_sha256": "aa0bc8012eaecc8f4cfbb02ae2ed830dd8b6531fdf2d6dc77fbd4ae0d76b3c93",
+      "png_sha256": "b0dea29c7a6dc1210c5250290cc5dc92720b76548449241833cac1ddec437b88"
+    },
+    {
+      "source_id": "SC-T-0090",
+      "kind": "intact_open_pair",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-09",
+      "visual": "P",
+      "reason": "Small plants against an actual square void and a separate scaffold wall make useful internal pieces.",
+      "geometry": "opened patch exact; 31,901 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "7ab26f303892d4ae1826aec309955187c63084578c54ea3f8b820af82a86f622",
+      "plane_sha256": "bf9f6c5bdb09fd190118c3f3bd1b7d413e2d5f59eb878cb915d75663dc05ecbf",
+      "png_sha256": "9a898eb79baa2d8baa0daf1fbd7510d541fec67495a2407d059e54a1dbcbf934"
+    },
+    {
+      "source_id": "SC-T-0103",
+      "kind": "matched_join",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-04",
+      "visual": "P",
+      "reason": "Alternating tall louver screens and small teal plate openings make a believable wet fa\u00e7ade.",
+      "geometry": "R y=104..133; sill 134; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          104,
+          133,
+          134
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "d6f3a45949c7173e7f664a9ac9d9ca2b779fa1a45051f98da311831d7ab16238",
+      "plane_sha256": "4f2e22d3f017ad8459073e1a800f06a2c2a3844870aad0be9b72f133e94a73e7",
+      "png_sha256": "81c403655d913aed342ee504dd23328694f788f53f43d07b292077e36984ba6e"
+    },
+    {
+      "source_id": "SC-T-0104",
+      "kind": "matched_join",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-04",
+      "visual": "S",
+      "reason": "Good grilles and lower jambs, but both levels flatten into dense evenly spaced panels.",
+      "geometry": "L y=104..133; sill 134; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          104,
+          133,
+          134
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "dd907edb5994dcf62b2738a2486a7da972485d15cc9a5d0984a6eeeb9e2f235c",
+      "plane_sha256": "576af6c9048ccc51412a2ed34554dfecd9ceedcda79f7a49e7be0860921f0dcc",
+      "png_sha256": "8f8c4a62c48614946a8bca60ade02446453079c34aee659a9a65addb77632964"
+    },
+    {
+      "source_id": "SC-T-0111",
+      "kind": "intact_open_pair",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-08",
+      "visual": "P",
+      "reason": "Readable switchback, vent bank and small orange tool cabinet under a clean bulkhead.",
+      "geometry": "intact patch exact; 32,189 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "1900309974b5ec7904e9bbc72b5ce4bdac0d90961ff0c6ef2da114d77e7dfc9f",
+      "plane_sha256": "b5db73887e7bcbd734c37079dd58751cd6eb1fe1b16376d83f909ca397e3a627",
+      "png_sha256": "dfd517c8573c0a5735939c8e4ccb861346271a9dd0e900835efc1f8e7014b02a"
+    },
+    {
+      "source_id": "SC-T-0112",
+      "kind": "intact_open_pair",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-08",
+      "visual": "P",
+      "reason": "Rust slope meets a layered white service core; strong put-together broken-edge donor.",
+      "geometry": "opened patch exact; 32,189 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "b95ae765d103dbc3ff7004a4c7439d0ac587defbeeae7ce0735f78558414abad",
+      "plane_sha256": "ebda326988ce115f27c8c8122fa5098d26afc204ef08e35f41b16573c18e926f",
+      "png_sha256": "924fad6e21a49f65d8b29ed7024a8cac2a669fecf05dd3cb694e8e8a2f659ba1"
+    },
+    {
+      "source_id": "SC-T-0119",
+      "kind": "layer_donor",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-12",
+      "visual": "P",
+      "reason": "Light trusses and curved roof expose the wet landing and bridge edge without backdrop noise.",
+      "geometry": "attached near rear detail; fully inset",
+      "geometry_evidence": {
+        "role": "attached near rear detail",
+        "opaque_cells": 21544,
+        "touches_border": false
+      },
+      "reply_sha256": "6e80818de0ff401c6ad8456e27b1bf4379c6ab9110cf2e90e43657d36b8e43b3",
+      "plane_sha256": "c72c7038cdea33ff2feda75652826a91f58e2260fedf44d90d18cd3eba28417c",
+      "png_sha256": "fb34fc5423240f8e2fdb445227d408a83bece7514350c1397901413e8924ed7c"
+    },
+    {
+      "source_id": "SC-T-0120",
+      "kind": "layer_donor",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-12",
+      "visual": "P",
+      "reason": "Stepped orange-white silhouette and stacked vents form an excellent side-of-building strip.",
+      "geometry": "freestanding foreground machine; fully inset",
+      "geometry_evidence": {
+        "role": "freestanding foreground machine",
+        "opaque_cells": 15830,
+        "touches_border": false
+      },
+      "reply_sha256": "2d5e4d72363ec290bddf8f7bbdfd22eb5627acf64c772796417309163c4072ef",
+      "plane_sha256": "5fe30c4e2d043c69a99f79e42e38f04c314a13c7bbae9ef0c474d133b6a0fd25",
+      "png_sha256": "eed37daddd5561923b680818b90bbf7da256a33e80f0bf8409859b9afe9764d0"
+    },
+    {
+      "source_id": "SC-T-0125",
+      "kind": "matched_join",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-03",
+      "visual": "S",
+      "reason": "Glazing over three orange half-trusses reads as a fa\u00e7ade piece rather than clear deck space.",
+      "geometry": "R y=82..125; sill 126; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          82,
+          125,
+          126
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "1586f24f48a8b8269808cc9ea616dd9a1f7b4cd236a8e7ab26ad5ba3c8c464f0",
+      "plane_sha256": "4642cebce669b5414d9785201540d879f4d22480aa788e224423c5a4d5127b4c",
+      "png_sha256": "d5ecb34924f57f8741ad87555b4d86a9f0a819c702851926f7ad30fbe5552bd3"
+    },
+    {
+      "source_id": "SC-T-0126",
+      "kind": "matched_join",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-03",
+      "visual": "P",
+      "reason": "Orange uprights frame contrasting diagonal braces and differentiated teal windows.",
+      "geometry": "L y=82..125; sill 126; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          82,
+          125,
+          126
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "a871c0839758f30ab1690b8cfe229f7c5cdc22a1e49b272c2257a21b83487f5a",
+      "plane_sha256": "bd54434fe9de1444be5d6f23b9e30ea2052d54b2983f05f492193c89ebff0d99",
+      "png_sha256": "341af78452fd220a07daaf7fa91c4bc53a4d0b1dff32b89ade15f3063916bf28"
+    },
+    {
+      "source_id": "SC-T-0133",
+      "kind": "matched_join",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-07",
+      "visual": "S",
+      "reason": "Useful top clerestory and hanging rust bridge details; panel rhythm overtakes the voids.",
+      "geometry": "R y=105..134; sill 135; recess pass; next-six clear/floor 5/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          105,
+          134,
+          135
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 5,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "e0d3f4be3175304965a2d730f05de4c9efead4bdd50de0cf03a303484ee2e682",
+      "plane_sha256": "b33418556cdd359fc7b257ed7e630f0ca1b262debe3b83b01469a2aef0688d28",
+      "png_sha256": "36f3cd0b9c4c911c11d6a30cdf3134c3a6effb1a934adae1364d8a95f58d2236"
+    },
+    {
+      "source_id": "SC-T-0134",
+      "kind": "matched_join",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-07",
+      "visual": "S",
+      "reason": "Clean white columns and chain couplings, but the oversized gray void leaves much unauthored.",
+      "geometry": "L y=105..134; sill 135; recess pass; next-six clear/floor 0/0",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          105,
+          134,
+          135
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 0
+      },
+      "reply_sha256": "aa0ebbbacf88a9db28882f59108c09c1725b788c241309121448996c45cb9a68",
+      "plane_sha256": "5e57abb0e4f2c56add9c1926f8216d34de0f2dde618c59a8a0bf4522aaaadd4b",
+      "png_sha256": "e88304e81d975dfed64902e21277f15c8cab0d4e8776e3cf7ec81f2e8e9c1088"
+    },
+    {
+      "source_id": "SC-T-0141",
+      "kind": "layer_donor",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-11",
+      "visual": "P",
+      "reason": "Domed center tower and fine outer white braces make a distinctive reusable edge assembly.",
+      "geometry": "attached near rear detail; fully inset",
+      "geometry_evidence": {
+        "role": "attached near rear detail",
+        "opaque_cells": 16065,
+        "touches_border": false
+      },
+      "reply_sha256": "c49962fd2b46dfcc20835cb74fc108c79f58b1bd8297d7288ed5874edf3be33f",
+      "plane_sha256": "4fb49399c22abf9abbc0ff414698932ed885587f8c8cf4e8410221369256b434",
+      "png_sha256": "aa77099392b3b4e1749d80a1f3965182aa03df5f9da19260a5d0c3275b7c8227"
+    },
+    {
+      "source_id": "SC-T-0142",
+      "kind": "layer_donor",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-11",
+      "visual": "P",
+      "reason": "Offset towers and orange cog couplings give this exposed trellis a memorable silhouette.",
+      "geometry": "freestanding foreground machine; fully inset",
+      "geometry_evidence": {
+        "role": "freestanding foreground machine",
+        "opaque_cells": 19148,
+        "touches_border": false
+      },
+      "reply_sha256": "4fe5de2d1ed2d084b3c4fa367ddc4651cb20b8031c3f3d52411e34b44b3d787e",
+      "plane_sha256": "c52c29d118aab20d29933120cb3533b37375b5ce60a9560993988542256e0efc",
+      "png_sha256": "8a3999663b8d91bd4bf0e5bbdbf0ef556125e199e8ea2ac6f7c3b2082f32308f"
+    },
+    {
+      "source_id": "SC-T-0147",
+      "kind": "matched_join",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-02",
+      "visual": "P",
+      "reason": "A descending glazed roofline and large rusty crosses show the terraced cistern immediately.",
+      "geometry": "R y=96..131; sill 132; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          96,
+          131,
+          132
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "3f2119faa35a4307812190a536c5f0684ba2874a1b59412d2bc24fb50d0e391d",
+      "plane_sha256": "38b25a1157b2b5380c613e2024911bb418d0128fe6076535d843544e1c9cfa09",
+      "png_sha256": "c6d3a83c71ebb7a41a3c33e2a92e8f92329c34280ef7de09ceb01fbbcc399db8"
+    },
+    {
+      "source_id": "SC-T-0148",
+      "kind": "matched_join",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-02",
+      "visual": "P",
+      "reason": "Two emphatic nested teal tanks and smaller pipe bay inside a solid warm frame.",
+      "geometry": "L y=96..131; sill 132; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          96,
+          131,
+          132
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "32af6fd79ccca3bc14bc32acfab97daca26bb7480fe4b36b3e7c25bdb07cab41",
+      "plane_sha256": "0569276de99c734d54e60ad4424a292fe43cbbd9c81a4436d153f3c15a00a785",
+      "png_sha256": "48c847afe9399b348bea270e39714e3dd97f01441273b6ffbf450855f685f26d"
+    },
+    {
+      "source_id": "SC-T-0155",
+      "kind": "matched_join",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-06",
+      "visual": "S",
+      "reason": "Large central cyan grilles are useful; the side screens repeat without clear structure.",
+      "geometry": "R y=78..121; sill 122; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          78,
+          121,
+          122
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "93159e48d960d72c9076a9070d3ac09f49fa63f770f2affdb6bea666028a8ffe",
+      "plane_sha256": "5b6bbc364ce7d43d68bfaa8b9ef33541a51fb969eeb39f56db5a71884e5bf083",
+      "png_sha256": "02b857a19cf3de3e4a9b7328455437f58f02741852ef33f2e3a5845caeb472b6"
+    },
+    {
+      "source_id": "SC-T-0156",
+      "kind": "matched_join",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-06",
+      "visual": "P",
+      "reason": "Long overhead white runners and staggered teal outlets read as one low utility envelope.",
+      "geometry": "L y=78..121; sill 122; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          78,
+          121,
+          122
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "2a4f5d3e12e9de52cfe7ffd2d33bfc71c2909c14a8ed83e43dc1d13b18fe61b6",
+      "plane_sha256": "a3824ff41a7a1b323a3d18265f0134b141b091608eb7828a5226bd1179816f67",
+      "png_sha256": "12fbb437c3c0d629264f98e63503d44bd4fb4fe101d0b4cc600100d87afc47d6"
+    },
+    {
+      "source_id": "SC-T-0163",
+      "kind": "intact_open_pair",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-10",
+      "visual": "P",
+      "reason": "Uneven equipment zones divided by bold white diagonals and warm ladder mounts.",
+      "geometry": "intact patch exact; 29,500 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "059b5f98fd03ab75a8e2ee5dd834c67f3b591edaa36545f2e4d574b34cfa6c64",
+      "plane_sha256": "3aa6478b585fa461b726c5fb3fdd3b21f04870a9e348f0a8d28c17d16512f121",
+      "png_sha256": "6790e2de600a0dcbaae4e29b572421ebb1ae3154fd1c56ceffa8eb5679805a46"
+    },
+    {
+      "source_id": "SC-T-0164",
+      "kind": "intact_open_pair",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-10",
+      "visual": "P",
+      "reason": "Exterior taper, empty central slot and stacked teal wells give the room strong asymmetry.",
+      "geometry": "opened patch exact; 29,500 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "63513591905bc1aa7a51284b7c5d25bc7e1b3d97da8ccec8a8a6a3d4d4470c80",
+      "plane_sha256": "3371183d6dca581a39ec2f6828599cd08ef6aef76ff84817a79746f2afe14231",
+      "png_sha256": "1d2ddb3eb23f12e13c2051a52836bfe5db24da00d0cbb0c8f284c7450d00a085"
+    },
+    {
+      "source_id": "SC-T-0169",
+      "kind": "matched_join",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-01",
+      "visual": "P",
+      "reason": "Suspended white conduit and sloped lower footing leave negative space for three lit valves.",
+      "geometry": "R y=108..137; sill 138; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          108,
+          137,
+          138
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "bddffafc9888162078337fe1b34c078babbf19815fdb57b0400a78920476487f",
+      "plane_sha256": "b81dba8801f7eca428e80b26d7f18d9b893fe790af292f8dde656d720cfa1a42",
+      "png_sha256": "8531d9aeff2f24f714d2361884f8e4bdcc951ea85d62c3b1e6f95c20fc60c938"
+    },
+    {
+      "source_id": "SC-T-0170",
+      "kind": "matched_join",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-01",
+      "visual": "P",
+      "reason": "Nested orange steel beams funnel the eye towards the low sluice opening.",
+      "geometry": "L y=108..137; sill 138; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          108,
+          137,
+          138
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "b7c40ac134bb3d3e47bb21c5773c97f38bc1c8f57e632042c6aa766d9cf5c775",
+      "plane_sha256": "b6c9b3266b5e83aa0ca8cbcdf464d149629812df5c5eaaf0cd0d6c080eeb66a8",
+      "png_sha256": "93e3bd7611877ba05d41c200c50bcdb28d10378f7e9301d845a25f14474ba454"
+    },
+    {
+      "source_id": "SC-T-0177",
+      "kind": "matched_join",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-05",
+      "visual": "P",
+      "reason": "Offset stair shelves, deep teal aperture and vertical rust manifold make distinct focal areas.",
+      "geometry": "R y=93..128; sill 129; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          93,
+          128,
+          129
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "e5f04eaaeaf06cace38278ad28e575bc7b43c707a4e1cac9c512616223506617",
+      "plane_sha256": "12ff1db7ef3d2a639ae19807412aaf5c4dcb81589cc5943a9f16bbff2c3f021e",
+      "png_sha256": "23ffb9db90ca9099f3cb3e992859a6cad2d9fbc0b77cb2116ca844139994d803"
+    },
+    {
+      "source_id": "SC-T-0178",
+      "kind": "matched_join",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-05",
+      "visual": "S",
+      "reason": "Three rust-lined circuits and useful access frame, though the repeated cells feel diagrammatic.",
+      "geometry": "L y=93..128; sill 129; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          93,
+          128,
+          129
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "6c60b2bd2b08ad97d41c62bfa7f9f5eced0972ed31294655d9c48504f9f7467d",
+      "plane_sha256": "86f547b10325ea6cdbc1b01aca240c526a388b88e0d5769212886cda5121d8c0",
+      "png_sha256": "19e7851bbb5a2c7e4324ebe0cdfe0e424e92ea0d04a6613bfb31b9b21b8272c3"
+    },
+    {
+      "source_id": "SC-T-0185",
+      "kind": "intact_open_pair",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-09",
+      "visual": "P",
+      "reason": "Central pale silo and offset bracing make a clear industrial silhouette.",
+      "geometry": "intact patch exact; 26,147 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "4ec8e2f39b2e521e8712ee315354fa8e2303360d854bb7d377159ffefd6f85d0",
+      "plane_sha256": "bb17a9550000f6725704855df1fd7d0a44a870b8067e65f732b369088fe39ae2",
+      "png_sha256": "bd25924af793dac0430736710938c0de1f1511d91f5093e1f51c9f0c99639e88"
+    },
+    {
+      "source_id": "SC-T-0186",
+      "kind": "intact_open_pair",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-09",
+      "visual": "S",
+      "reason": "Thin stacked stripes and strong stair detail are salvageable; no compelling shared wall geometry.",
+      "geometry": "opened patch exact; 26,147 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "ccf31c74a34afa6129a54fa1c2624400d03aa3ae35a7b231e7b80cf596b2b62f",
+      "plane_sha256": "f0212cbffb50e03245cefcbd193f6901cf2db3796b797c075dfc05d82b497fc2",
+      "png_sha256": "b8196056c1308caa704be59ce17c9e503f55d5962abeb4e84b12d4dde64ec3a1"
+    },
+    {
+      "source_id": "SC-T-0199",
+      "kind": "matched_join",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-04",
+      "visual": "P",
+      "reason": "Multiple offsets and thin green sprouts across staggered dark shelves read as a weathered walkup.",
+      "geometry": "R y=104..133; sill 134; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          104,
+          133,
+          134
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "1df71d059bb2f54f795acdf546e2087a09d2be029b5f8ed121b064c49bf95c4e",
+      "plane_sha256": "fc6b3440feac23dc8055b74466ef09916d10c12f5341b91b9707ac00d32006c0",
+      "png_sha256": "488ed4ab7e950e83f17e22880146a86e7f5b16897a8b938057969229d424aecc"
+    },
+    {
+      "source_id": "SC-T-0200",
+      "kind": "matched_join",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-04",
+      "visual": "S",
+      "reason": "Small apertures and tray lamps could be cropped; near-identical bays flatten the surrounding wall.",
+      "geometry": "L y=104..133; sill 134; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          104,
+          133,
+          134
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "fe6d70cf26598d60e8d9c8891b00a07a0ba556d087c2ceda941f9bad9b2431a9",
+      "plane_sha256": "ca0de2e7f8cd01f2787ae7e2b1b945d605902a8ae48c39c19950b383dade0d33",
+      "png_sha256": "8a76629fafe8a51571bd020dae2e966278924e961c30da001d05a1747938257a"
+    },
+    {
+      "source_id": "SC-T-0207",
+      "kind": "intact_open_pair",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-08",
+      "visual": "S",
+      "reason": "Weathering and left stair framing are useful, but the decorative exterior dominates the interior action.",
+      "geometry": "intact patch exact; 36,605 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "42b15ec7051fd51fdc6f16f5eb67ada43f97cfaeee71fe4cef9a5a74f09e09c7",
+      "plane_sha256": "add3e22c0874085269eed0c964b318fe9257b4611521bbcfaec6d775fc3852b2",
+      "png_sha256": "c88a3d8ad558d7bf1055e2d4beebd8f77b52ceca852d3373f4b9966cb4cfda21"
+    },
+    {
+      "source_id": "SC-T-0208",
+      "kind": "intact_open_pair",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-08",
+      "visual": "P",
+      "reason": "Bright symmetric X-panels bracket an unmistakable empty square inside a chamfered shell.",
+      "geometry": "opened patch exact; 36,605 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "612b71054dced2ea9d642c6a5c13ef3330e2259506c299183090b17c1ac24aec",
+      "plane_sha256": "ad0d357b6cbbb977a02fa0d5c8e6555ae96e0781c1e99f74b07201e08faca08d",
+      "png_sha256": "cf7e7cbdb72af910a313faba995eac2ea0b0ee6ef8d1623a4b9b840fa7c330ec"
+    },
+    {
+      "source_id": "SC-T-0215",
+      "kind": "layer_donor",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-12",
+      "visual": "P",
+      "reason": "Narrow green tendrils against orange and stacked white equipment make a good inset fixture.",
+      "geometry": "attached near rear detail; touches edge",
+      "geometry_evidence": {
+        "role": "attached near rear detail",
+        "opaque_cells": 40960,
+        "touches_border": true
+      },
+      "reply_sha256": "723e3b44973d6cc4106c276c7f8e0817c45e8767762d11f0c79e8157ca60e5b3",
+      "plane_sha256": "946a1bddc87baffe2aa0b7b1b1df5ce51a51940107a488a172b87e3283ece40d",
+      "png_sha256": "e3122a1897da1dcc02d7e96dd30458b5149825d534c7379594b5d0bab93ba109"
+    },
+    {
+      "source_id": "SC-T-0216",
+      "kind": "layer_donor",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-12",
+      "visual": "P",
+      "reason": "Three tiny living sprouts break the peaked white cornice and rust lattice; standout planter fa\u00e7ade.",
+      "geometry": "freestanding foreground machine; fully inset",
+      "geometry_evidence": {
+        "role": "freestanding foreground machine",
+        "opaque_cells": 18774,
+        "touches_border": false
+      },
+      "reply_sha256": "8c5d4642d6a016760bbd48d6f8f28e94c5130f985ef1c4cf04200cfbd5ab92b9",
+      "plane_sha256": "edf67f6130a0e6e20a0976c5956aa68935d9212783694632ab13c9d904639119",
+      "png_sha256": "a8030995db89e02cbe723a7f6024f3ad19fb7f439e7dacb414f8072db949f264"
+    },
+    {
+      "source_id": "SC-T-0221",
+      "kind": "matched_join",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-03",
+      "visual": "S",
+      "reason": "Offset drains and rust sleeves are viable crops, but flat gray fill obscures left versus right depth.",
+      "geometry": "R y=82..125; sill 126; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          82,
+          125,
+          126
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "d686cefe930a841e3c615ee28718120d977301b02ee14d62e1586270c58f5104",
+      "plane_sha256": "af4b96e4dbd0668b841910d0bb8f57c950bcc046833b65817f30b7ee8f2ce102",
+      "png_sha256": "96d165acc887084167ed1d6fed226b3eb6ebb3b3364fc6d1108d74d6f6c9c3f7"
+    },
+    {
+      "source_id": "SC-T-0222",
+      "kind": "matched_join",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-03",
+      "visual": "P",
+      "reason": "Warm timber-trimmed machinery and distinct teal inspection ports make an immediately usable room fragment.",
+      "geometry": "L y=82..125; sill 126; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          82,
+          125,
+          126
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "c4f38c5e3580e6d333f9c891ce7683ef109fe015161140d4d04442615d512b8d",
+      "plane_sha256": "af00f303cd2f910c750380bf7ee5024683434378896668bd2130922590e544e6",
+      "png_sha256": "e35004c6ae6f895d79ccebea48b3b75bd6c64033bf4ed7a0ad3a699ccb2234cb"
+    },
+    {
+      "source_id": "SC-T-0229",
+      "kind": "matched_join",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-07",
+      "visual": "P",
+      "reason": "Broad X-braced truss contrasts an asymmetrical lowering root/drain base.",
+      "geometry": "R y=105..134; sill 135; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          105,
+          134,
+          135
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "0016b6b2cfe23f64db038aa366beed199afd00328b93818b89c57e322f446c45",
+      "plane_sha256": "955744c0e509146702de9aab498456ea91528463d2c8b23d04145bfd85d83fa1",
+      "png_sha256": "0713c0638e7aeebe260a7e762fea9040d1243b85b8b5476445cd638e697e82db"
+    },
+    {
+      "source_id": "SC-T-0230",
+      "kind": "matched_join",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-07",
+      "visual": "P",
+      "reason": "Pale heavy roof beam, narrow stepped room bands and isolated teal ports are coherent.",
+      "geometry": "L y=105..134; sill 135; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          105,
+          134,
+          135
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "2531eaa3024930c2803608aacf975fbc554bade418622f308e8bc348d287db77",
+      "plane_sha256": "5aa4f03338a12420209e8cddcbd87cc87e42ceaba3af958b88696d8e761ceb72",
+      "png_sha256": "b6f7a3dcec95499c0eaab5c4afa4aa6390c755c59e684d485553522279b16a2f"
+    },
+    {
+      "source_id": "SC-T-0237",
+      "kind": "layer_donor",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-11",
+      "visual": "P",
+      "reason": "Vertical scored white frame and stacked orange service trays make a freestanding strong inset.",
+      "geometry": "attached near rear detail; fully inset",
+      "geometry_evidence": {
+        "role": "attached near rear detail",
+        "opaque_cells": 18342,
+        "touches_border": false
+      },
+      "reply_sha256": "0195422d9568b888ff7c1f05f35aaaeb80fa976f03331d9956764601b7f419bc",
+      "plane_sha256": "a5239883a0f5d0aa1d91c624a341d44b2c39a553ff39ea1808cf4f072fa95039",
+      "png_sha256": "36a39ef9c95a9502c09a8d8ad4fcdd154f52b87079d4d96b122a0f8991cc5bcb"
+    },
+    {
+      "source_id": "SC-T-0238",
+      "kind": "layer_donor",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-11",
+      "visual": "P",
+      "reason": "Tapered housing geometry wraps a quiet central chamber; useful exposed machinery profile.",
+      "geometry": "freestanding foreground machine; fully inset",
+      "geometry_evidence": {
+        "role": "freestanding foreground machine",
+        "opaque_cells": 19402,
+        "touches_border": false
+      },
+      "reply_sha256": "acadd63a87e828bd6da49ecc2c19d7fd784552b8ffae9cbf351ff7cadf7cec69",
+      "plane_sha256": "0feaa97c762418c58f28e5d9756f184c70af71544354ca8684a7a95f9c7bae86",
+      "png_sha256": "20df39b28262443c829e0c2a438c32460e61b7fb8ce9ca57513f9eb9233b6b00"
+    },
+    {
+      "source_id": "SC-T-0243",
+      "kind": "matched_join",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-02",
+      "visual": "S",
+      "reason": "Four identical teal-window rack units look manufactured, better cut as one repeatable module.",
+      "geometry": "R y=96..131; sill 132; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          96,
+          131,
+          132
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "c80bdb88524c8f26bf701c531420c3e814bbea195a1af56db9134da0e1c0441b",
+      "plane_sha256": "ad942ef3d394b094789c491d256492e2b22b71c41c19e01c0277098fdaba81bc",
+      "png_sha256": "797e93885622fb782ad9ceb73c32ea435e558ca856146a9a0fb6e8ccf6320c06"
+    },
+    {
+      "source_id": "SC-T-0244",
+      "kind": "matched_join",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-02",
+      "visual": "S",
+      "reason": "Sparse rust shelves and narrow right cyan strip are salvageable; much of the panel reads grey.",
+      "geometry": "L y=96..131; sill 132; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          96,
+          131,
+          132
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "45c92ec9906b28cc3e9b8e85a32c2f1ab46d26c636fb34e6b7fd2cf91620d241",
+      "plane_sha256": "d64d4851d15ff32dd10954b7181aafeb15d87bc2cf817f2eee52c254aa8647da",
+      "png_sha256": "a1ab5b272181ebd9221ffe27dbeaf467ed4049c6267f126f6945356c67c03448"
+    },
+    {
+      "source_id": "SC-T-0251",
+      "kind": "matched_join",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-06",
+      "visual": "P",
+      "reason": "Uneven wilted rack contents under a cyan clerestory give rhythm to the narrow tall bays.",
+      "geometry": "R y=78..121; sill 122; recess pass; next-six clear/floor 0/5",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          78,
+          121,
+          122
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 5
+      },
+      "reply_sha256": "2b3e79fc44a28b239ef9a3858b04026ee4cd94766d83871cee6508dc5c780d88",
+      "plane_sha256": "ce62046f0045a13891920c0ab4abd0559f5a5e13670c9ddb63c89774284c5817",
+      "png_sha256": "c9177f5e578cabedea5f0aa892e424e8ef3c2f1fd24afa15b1cb5c9bb5798a24"
+    },
+    {
+      "source_id": "SC-T-0252",
+      "kind": "matched_join",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-06",
+      "visual": "P",
+      "reason": "White stair and varied asymmetric workings turn the four rack divisions into believable spaces.",
+      "geometry": "L y=78..121; sill 122; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          78,
+          121,
+          122
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "0bb74584889eb2468a2cfc98380c5428f22e92755cf1fb9fc8f3988c1ee4af9b",
+      "plane_sha256": "b21a1624d59989a80f8b5d5d6ec7c460f3f1f413081f11a042ae7ae99330d22b",
+      "png_sha256": "659030e3c7aadd46024713c00a99daae98f6200b495fe176e750b74f9d9d6039"
+    },
+    {
+      "source_id": "SC-T-0259",
+      "kind": "intact_open_pair",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-10",
+      "visual": "P",
+      "reason": "Central raised gate, greenhouse windows and elaborate A-braces feel like a strong service frontage.",
+      "geometry": "intact patch exact; 36,057 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "5e328dcc4f3ee04833a668c0372a833f93925a2b819ee7230a766c9652dffa01",
+      "plane_sha256": "cef379c1564f093c7fd0ac19f84683b0f617e84889a1f13e65d820fad2f802a0",
+      "png_sha256": "459ced1c121899d8b943c14668804f6a2f76f2255e2f362ed73f55bcd701562a"
+    },
+    {
+      "source_id": "SC-T-0260",
+      "kind": "intact_open_pair",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-10",
+      "visual": "S",
+      "reason": "Wide pale plate and useful central breach, but hatched field takes away isolated readability.",
+      "geometry": "opened patch exact; 36,057 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "84f1e156c2ac1b83ce6eaaeb89fde1b2ab1c18c31b8665808f325f43ed3ec35f",
+      "plane_sha256": "bf2c40d8e7be282b6502b1c7e03022708e14332bac4639afc32bcd8bd72cd1af",
+      "png_sha256": "259a59f4e43e8babae2176dc8a6d52b331b12f9bb5f65b6dcc474c792c199ce3"
+    },
+    {
+      "source_id": "SC-T-0265",
+      "kind": "matched_join",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-01",
+      "visual": "P",
+      "reason": "Descending narrow uprights against the bright right-hand glass make a readable freight incline.",
+      "geometry": "R y=108..137; sill 138; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          108,
+          137,
+          138
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "0ce0485e576229b5a6195b47251de2a4363a3c6f06a536a26190244c6710b01f",
+      "plane_sha256": "4dc77252dfd8ed0bdd5ec16ee53311a7307854921e4a82e3d709273d5e11d80e",
+      "png_sha256": "d2ce87eb8fb5b851374c0943839b71449e60d7c4bc050e0cd460040c80442320"
+    },
+    {
+      "source_id": "SC-T-0266",
+      "kind": "matched_join",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-01",
+      "visual": "P",
+      "reason": "Stepped orange wheels trace the loading floor below a stacked jade terminal window.",
+      "geometry": "L y=108..137; sill 138; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          108,
+          137,
+          138
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "5360125559829da0f9246e5b7290d96523a1272eab0901b82fb6a125550e8c7f",
+      "plane_sha256": "b444339e68f0dfdf52cb2d4d9e90afb4f49acfef22c820c87e3f94950b9d088c",
+      "png_sha256": "dcea78ce52543d2d55b47f004f60e7fab99c9e37b139bc6001c1f935b0c6b550"
+    },
+    {
+      "source_id": "SC-T-0273",
+      "kind": "matched_join",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-05",
+      "visual": "P",
+      "reason": "Rust horizontal rails and cross-level service stalls make a distinctive two-storey fragment.",
+      "geometry": "R y=93..128; sill 129; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          93,
+          128,
+          129
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "01976726b5d87748d3d8a736df57eb7040a6632fadbc14d068f0c7dfd0b32091",
+      "plane_sha256": "82ab2b6f862577bdef021b8f80c5c379029075ddbef3725a68d91654c16c71f2",
+      "png_sha256": "7ba6af3d302cfb61be4b6d55bc90450327f4f9c2b8c3a4f28183313c2acb28a1"
+    },
+    {
+      "source_id": "SC-T-0274",
+      "kind": "matched_join",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-05",
+      "visual": "P",
+      "reason": "Each bay reads differently, with a cyan cabinet, ladders and angled braces under clipped corners.",
+      "geometry": "L y=93..128; sill 129; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          93,
+          128,
+          129
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "08410629dd1ed5a4cd48ed91491df7f6e6d684cf20334d76685b804e9f3763be",
+      "plane_sha256": "51ffbb5ff8ef106a725b846cf3f851df67fdedc006cae2cc1ae109f14d96d1c0",
+      "png_sha256": "be289e4f022274611041d59ac1f50a3a19a49f3b2fdf01c95717f4f9a34a162f"
+    },
+    {
+      "source_id": "SC-T-0281",
+      "kind": "intact_open_pair",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-09",
+      "visual": "P",
+      "reason": "Clear independent lower passage and top two dense instrument bays in a believable heavy enclosure.",
+      "geometry": "intact patch exact; 31,191 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "efdb7c8010629846d2a0c0c458a2bede89cdb9b9a786f7b2b5a55391877042f3",
+      "plane_sha256": "b63ef903fa42e9c452c858f1e3d08d9a765afd30c7905ae231f479e01e2a044f",
+      "png_sha256": "f92a7af68e404cd4fb535a28620458ba4e921ddd5c7bdd60f095f099ef0e7da9"
+    },
+    {
+      "source_id": "SC-T-0282",
+      "kind": "intact_open_pair",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-09",
+      "visual": "P",
+      "reason": "Exposed white tension rods and oversized orange uprights give the open frontage a bold profile.",
+      "geometry": "opened patch exact; 31,191 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "9637be340d0c0e7c368878844b6909cbaccb82d17a3f90861a60609ca818e7a8",
+      "plane_sha256": "c6bc41210201cd103dfb9be971a3ef0adcf8cbbeaeb767b8876c699a5d692bde",
+      "png_sha256": "4d60e2f8b44bee9076cbab6ae3f93ed1de265d3ea2c55bcf9191d5c1a88a0f24"
+    },
+    {
+      "source_id": "SC-T-0295",
+      "kind": "matched_join",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-04",
+      "visual": "P",
+      "reason": "Slim white stair rises across dark panes and stops beside a conspicuous lit ceramic shaft.",
+      "geometry": "R y=104..133; sill 134; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "right",
+        "opening": [
+          104,
+          133,
+          134
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "6408370a16ec74c07fc4f33d8747dd5124753e12b014b80c18c134d3a2695fa1",
+      "plane_sha256": "492dbc5be03430da7fd7254538f7980f7ba899c9144443d4bb4965d70bee0bfa",
+      "png_sha256": "061bc2e5f173f9766443d597b86b21d7dd9dccb8d8e0a3eb53c6724bc8b002b8"
+    },
+    {
+      "source_id": "SC-T-0296",
+      "kind": "matched_join",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-04",
+      "visual": "S",
+      "reason": "Three repeatable ceramic bays remain useful but take up much of the frame as uniform boxes.",
+      "geometry": "L y=104..133; sill 134; recess pass; next-six clear/floor 0/6",
+      "geometry_evidence": {
+        "side": "left",
+        "opening": [
+          104,
+          133,
+          134
+        ],
+        "exact": true,
+        "deep": false,
+        "clear_columns_next_six": 0,
+        "floor_columns_next_six": 6
+      },
+      "reply_sha256": "022ac3574a2378668b7d1d80a5715c54104cd7ca1bfb69bb7d69a067a2d327ba",
+      "plane_sha256": "a22883ebad29f8930ecaf8a5fbddedc0ac3c0f6f16dd6e1fafab2a76f6058778",
+      "png_sha256": "406e8e746843fc7605fabe95a2d27131d243c6cbfa52529cea550b1214a37a0a"
+    },
+    {
+      "source_id": "SC-T-0303",
+      "kind": "intact_open_pair",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-08",
+      "visual": "P",
+      "reason": "White twin towers rise around a lower braced void; a striking larger silhouette study.",
+      "geometry": "intact patch exact; 31,728 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "intact",
+        "exact": true
+      },
+      "reply_sha256": "4c10ca2b90459ddcdf5c71de62525e016a5084eb46f4f1fb9a99cb2128612a03",
+      "plane_sha256": "8a5ad62f7e8964cc2879f716e8a03957a44735be281032ca6e541cc3fe79b567",
+      "png_sha256": "7d0f4ae462f53081a9af2c1c5d39587c79edfb02c4afe1c05cff9732e0f3da85"
+    },
+    {
+      "source_id": "SC-T-0304",
+      "kind": "intact_open_pair",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-08",
+      "visual": "P",
+      "reason": "Open central slot framed by chipped ceramic zigzag and shadowed trellis; good aperture composition.",
+      "geometry": "opened patch exact; 31,728 exterior ID changes across pair",
+      "geometry_evidence": {
+        "patch": [
+          118,
+          72,
+          139,
+          93
+        ],
+        "condition": "opened",
+        "exact": true
+      },
+      "reply_sha256": "0a947a0e7805715f8eab088438281c106809a46a882b0a747a3bea7189e6686e",
+      "plane_sha256": "0f36862cd4606c2cf39147a22cd40873817dcb31bf0df5415c6dc7db3f339bbd",
+      "png_sha256": "53affba06cc1b791551ecde37680ee3febd46553cf094624c10d329a464d4360"
+    },
+    {
+      "source_id": "SC-T-0311",
+      "kind": "layer_donor",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-12",
+      "visual": "P",
+      "reason": "Small icy trusses, multiple terraced decks and square brace feet produce a convincing prefab donor.",
+      "geometry": "attached near rear detail; fully inset",
+      "geometry_evidence": {
+        "role": "attached near rear detail",
+        "opaque_cells": 17888,
+        "touches_border": false
+      },
+      "reply_sha256": "664f3e96039a27bfe3c80be5eb5a78d277c36ad9bc92875f8b41351fa8a04c33",
+      "plane_sha256": "31f8511c82aa0ca6584f20e7ee90b0bde5d089de181e0b93e125a00caaecc3e3",
+      "png_sha256": "2287dcdffbc11952b5390bd65fef12722ef136ad2a28249a1966d4bcfc074496"
+    },
+    {
+      "source_id": "SC-T-0312",
+      "kind": "layer_donor",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-12",
+      "visual": "P",
+      "reason": "Off-center tower and battered stepped flank sit convincingly on the continuous striped plinth.",
+      "geometry": "freestanding foreground machine; fully inset",
+      "geometry_evidence": {
+        "role": "freestanding foreground machine",
+        "opaque_cells": 18826,
+        "touches_border": false
+      },
+      "reply_sha256": "a23f83bac0f2c0708de00b3419504d125d7dae2d6dddcc8aad9e758992801022",
+      "plane_sha256": "1482a2a3a8d95c3e64be1ba98d626f2acd387f0a6c15eaf00be08ded817fce92",
+      "png_sha256": "9dd59fbc301f3239f9513cebb497fd73eeb887861726928f96175a6963a128f7"
+    }
+  ],
+  "pairs": {
+    "SC-1-01-04": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0007",
+        "sc-t-0008"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-01-08": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0015",
+        "sc-t-0016"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 36356,
+      "outside_occupancy_changes": 11469,
+      "outside_occupancy_iou": 0.7166469018677735
+    },
+    "SC-1-02-03": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0029",
+        "sc-t-0030"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-02-07": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0037",
+        "sc-t-0038"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-03-02": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0051",
+        "sc-t-0052"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-03-06": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0059",
+        "sc-t-0060"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-03-10": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0067",
+        "sc-t-0068"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 28490,
+      "outside_occupancy_changes": 9134,
+      "outside_occupancy_iou": 0.7035089427727464
+    },
+    "SC-1-04-01": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0073",
+        "sc-t-0074"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-04-05": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0081",
+        "sc-t-0082"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-04-09": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0089",
+        "sc-t-0090"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 31901,
+      "outside_occupancy_changes": 0,
+      "outside_occupancy_iou": 1.0
+    },
+    "SC-1-05-04": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0103",
+        "sc-t-0104"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-05-08": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0111",
+        "sc-t-0112"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 32189,
+      "outside_occupancy_changes": 12400,
+      "outside_occupancy_iou": 0.6460075937080705
+    },
+    "SC-1-06-03": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0125",
+        "sc-t-0126"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-06-07": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0133",
+        "sc-t-0134"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-07-02": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0147",
+        "sc-t-0148"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-07-06": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0155",
+        "sc-t-0156"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-07-10": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0163",
+        "sc-t-0164"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 29500,
+      "outside_occupancy_changes": 6479,
+      "outside_occupancy_iou": 0.8006154793045084
+    },
+    "SC-1-08-01": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0169",
+        "sc-t-0170"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-08-05": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0177",
+        "sc-t-0178"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-08-09": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0185",
+        "sc-t-0186"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 26147,
+      "outside_occupancy_changes": 3782,
+      "outside_occupancy_iou": 0.8826267767363913
+    },
+    "SC-1-09-04": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0199",
+        "sc-t-0200"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-09-08": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0207",
+        "sc-t-0208"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 36605,
+      "outside_occupancy_changes": 10338,
+      "outside_occupancy_iou": 0.7445893863029943
+    },
+    "SC-1-10-03": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0221",
+        "sc-t-0222"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-10-07": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0229",
+        "sc-t-0230"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-11-02": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0243",
+        "sc-t-0244"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-11-06": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0251",
+        "sc-t-0252"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-11-10": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0259",
+        "sc-t-0260"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 36057,
+      "outside_occupancy_changes": 12666,
+      "outside_occupancy_iou": 0.687073821523866
+    },
+    "SC-1-12-01": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0265",
+        "sc-t-0266"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-12-05": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0273",
+        "sc-t-0274"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-12-09": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0281",
+        "sc-t-0282"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 31191,
+      "outside_occupancy_changes": 5560,
+      "outside_occupancy_iou": 0.8403216542217117
+    },
+    "SC-1-13-04": {
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0295",
+        "sc-t-0296"
+      ],
+      "complete": true,
+      "exact": true,
+      "both_deep": false
+    },
+    "SC-1-13-08": {
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0303",
+        "sc-t-0304"
+      ],
+      "complete": true,
+      "exact": true,
+      "outside_material_changes": 31728,
+      "outside_occupancy_changes": 0,
+      "outside_occupancy_iou": 1.0
+    }
+  }
+}

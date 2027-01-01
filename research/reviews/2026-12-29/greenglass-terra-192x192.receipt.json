@@ -1,0 +1,1359 @@
+{
+  "scope": "salt-choir-terra-joinery-20261228-2344/terra; Greenglass Containment Decks 192x192",
+  "expected": 78,
+  "ratings": {
+    "P": 59,
+    "S": 19
+  },
+  "technical_holds": [],
+  "verified_index_sha256": "e0f4059f89cc164118a8bc5609b15282927b1322b298e251e191de91d0ba47e3",
+  "source_plan_sha256": "3d95d699f64efeecf980f5ba9b9190140b846d1342ede66b14af648aa168787f",
+  "report_sha256": "2f2a134002cc10f8f1db6ccded25f77f8c3fd9fb2a77c0d37065b527d304cd4b",
+  "pairs": [
+    {
+      "pair": "SC-2-01-03",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0317",
+        "sc-t-0318"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-01-07",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0325",
+        "sc-t-0326"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-02-02",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0339",
+        "sc-t-0340"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-02-06",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0347",
+        "sc-t-0348"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-02-10",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0355",
+        "sc-t-0356"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 26273,
+      "exterior_mask_iou": 0.91424
+    },
+    {
+      "pair": "SC-2-03-01",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0361",
+        "sc-t-0362"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-03-05",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0369",
+        "sc-t-0370"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-03-09",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0377",
+        "sc-t-0378"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 26201,
+      "exterior_mask_iou": 0.94913
+    },
+    {
+      "pair": "SC-2-04-04",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0391",
+        "sc-t-0392"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-04-08",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0399",
+        "sc-t-0400"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 26286,
+      "exterior_mask_iou": 1.0
+    },
+    {
+      "pair": "SC-2-05-03",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0413",
+        "sc-t-0414"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-05-07",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0421",
+        "sc-t-0422"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-06-02",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0435",
+        "sc-t-0436"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-06-06",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0443",
+        "sc-t-0444"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-06-10",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0451",
+        "sc-t-0452"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 30539,
+      "exterior_mask_iou": 0.77254
+    },
+    {
+      "pair": "SC-2-07-01",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0457",
+        "sc-t-0458"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-07-05",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0465",
+        "sc-t-0466"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-07-09",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0473",
+        "sc-t-0474"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 32971,
+      "exterior_mask_iou": 0.77955
+    },
+    {
+      "pair": "SC-2-08-04",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0487",
+        "sc-t-0488"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-08-08",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0495",
+        "sc-t-0496"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 25154,
+      "exterior_mask_iou": 0.89793
+    },
+    {
+      "pair": "SC-2-09-03",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0509",
+        "sc-t-0510"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-09-07",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0517",
+        "sc-t-0518"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-10-02",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0531",
+        "sc-t-0532"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-10-06",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0539",
+        "sc-t-0540"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-10-10",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0547",
+        "sc-t-0548"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 33185,
+      "exterior_mask_iou": 0.81295
+    },
+    {
+      "pair": "SC-2-11-01",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0553",
+        "sc-t-0554"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-11-05",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0561",
+        "sc-t-0562"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-11-09",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0569",
+        "sc-t-0570"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 30327,
+      "exterior_mask_iou": 0.79973
+    },
+    {
+      "pair": "SC-2-12-04",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0583",
+        "sc-t-0584"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-12-08",
+      "kind": "intact_open_pair",
+      "ids": [
+        "sc-t-0591",
+        "sc-t-0592"
+      ],
+      "both_patch_exact": true,
+      "exterior_material_diffs": 26813,
+      "exterior_mask_iou": 1.0
+    },
+    {
+      "pair": "SC-2-13-03",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0605",
+        "sc-t-0606"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    },
+    {
+      "pair": "SC-2-13-07",
+      "kind": "matched_join",
+      "ids": [
+        "sc-t-0613",
+        "sc-t-0614"
+      ],
+      "exact_short": true,
+      "both_inland": false
+    }
+  ],
+  "rows": [
+    {
+      "source_id": "SC-T-0317",
+      "kind": "matched_join",
+      "family": "armored octagonal viewport",
+      "pair": "SC-2-01-03",
+      "visual": "P",
+      "reason": "Layered teal octagon in a convincing iron and rust maintenance frame",
+      "geometry": "R y=114..157, sill 158; edge exact; extra 6 fail",
+      "reply_sha256": "607cf7efd6c0325a4fd49a9e64742dce552607a9a22141daf5f6e68399d9e35d",
+      "plane_sha256": "9c7a34245da288a3e6fff182f4adc71a7a1792f0b852bb5e97aa7ff41584c393",
+      "png_sha256": "bca1d4911966bd7ac35fdc02d5b7b151d5cadc75b4b9c38b744b3fe80c3254c6",
+      "admitted_baseline_sha256": "3be19eaa18474a327d0aee2eeaba089de8b113182eb30f47b1147d2ad47ffc69"
+    },
+    {
+      "source_id": "SC-T-0318",
+      "kind": "matched_join",
+      "family": "armored octagonal viewport",
+      "pair": "SC-2-01-03",
+      "visual": "P",
+      "reason": "Tall cyan pressure window and orange side cells balance the wide room",
+      "geometry": "L y=114..157, sill 158; edge exact; extra 6 fail",
+      "reply_sha256": "170a62e7bd6dd6e8f012ea47743ad328f6ba082e605d11d4130983df5b021dce",
+      "plane_sha256": "827290e272005e2f6c54d45b28ea9b15c578a5a0586f3629da21a53b7a05e380",
+      "png_sha256": "07e5087e4cef94ca0f46212cf8ae9709efc91ef74f6c038c2b930e0e7ed2281a",
+      "admitted_baseline_sha256": "7b84f5868fc9831884d796e0c3e07e3e0e9e0664e7c8ca3a35a54acee9a8ac52"
+    },
+    {
+      "source_id": "SC-T-0325",
+      "kind": "matched_join",
+      "family": "armored octagonal viewport",
+      "pair": "SC-2-01-07",
+      "visual": "S",
+      "reason": "Nested viewport reads but enclosure is a nearly uniform fa\u00e7ade",
+      "geometry": "R y=137..166, sill 167; edge exact; extra 6 fail",
+      "reply_sha256": "7ee65f71924edfe7c07178a8b494517ce15572231c88f2c49d46d44dec3cdcf7",
+      "plane_sha256": "3942448a48a3baed1958331d9435fbd454ab58c4d8ed536dbd50fdf380ed4cbb",
+      "png_sha256": "2b7949945e8d128cf02fd1ba6052eb2fd83726219c6d1ab2b76fa93688022d00",
+      "admitted_baseline_sha256": "cda64e2b6b9da8888bd31df86ec6d00c87d985448934069c3dba23bc91d43709"
+    },
+    {
+      "source_id": "SC-T-0326",
+      "kind": "matched_join",
+      "family": "armored octagonal viewport",
+      "pair": "SC-2-01-07",
+      "visual": "P",
+      "reason": "Bright compact glass leads a stacked three-floor chamber with restrained diagonals",
+      "geometry": "L y=137..166, sill 167; edge exact; extra 6 fail",
+      "reply_sha256": "35e016999e05e1db534675196d31980d8f4453469524e76ac6135894649bbd2a",
+      "plane_sha256": "11cd54dec4c700bbdb8d52eeb47301edf431e0400b34d0f274d0815f31559075",
+      "png_sha256": "833cd1e6afaec27f43ab3377afeb6e38ecbed8fd5a3f058b011f1498b69e4b23",
+      "admitted_baseline_sha256": "82c9f2bf89c9f0ac1cf04df2d6611c7fec4575774bf338fd81acf16ba10eb47c"
+    },
+    {
+      "source_id": "SC-T-0333",
+      "kind": "layer_donor",
+      "family": "armored octagonal viewport",
+      "pair": "SC-2-01-11",
+      "visual": "P",
+      "reason": "Asymmetric floating armored hatch, necked sockets and a readable dark center",
+      "geometry": "Layer donor, 15,455 occupied cells, bounds [24, 29, 181, 166]",
+      "reply_sha256": "6ce931182a038501baf8257ce6b260df6696bc0544699d126135ef183db7101c",
+      "plane_sha256": "ee1907d4f8dd39d3c21a1afa870e0d9bea662cb8d8af798c53d30a625ba8d59f",
+      "png_sha256": "8a4f80984b89127356c089e453057f51b5ad92927ff9da9688119473ee3bd6c9",
+      "admitted_baseline_sha256": "257ff9f4220d4ff0a5502fff0ba315d980ceef0e9deaa24d0f37ee69fc2ca098"
+    },
+    {
+      "source_id": "SC-T-0334",
+      "kind": "layer_donor",
+      "family": "armored octagonal viewport",
+      "pair": "SC-2-01-11",
+      "visual": "P",
+      "reason": "Standalone silver capsule carries a useful crown-to-foot mounting silhouette",
+      "geometry": "Layer donor, 18,441 occupied cells, bounds [24, 8, 164, 181]",
+      "reply_sha256": "33285ff1dc5fa324ff7ae0695cf67846fb4832efa679380df90f86e18abeb7a1",
+      "plane_sha256": "694dd4bc4a3ad5c4add944265f1dcae69d2e1a50d2967404ddd24a17270b6de8",
+      "png_sha256": "b584a6d9aca05aa3bf015441fa63d75a1bfbd71be2ee60d8ef014ba55bb9ce1b",
+      "admitted_baseline_sha256": "85bb10f8b9d608f92b30a21a07a697f61960da09c517ae65d71dac53d96f8085"
+    },
+    {
+      "source_id": "SC-T-0339",
+      "kind": "matched_join",
+      "family": "mismatched pressure vestibules",
+      "pair": "SC-2-02-02",
+      "visual": "S",
+      "reason": "Square X windows and copper drums read as interchangeable grid fragments",
+      "geometry": "R y=128..163, sill 164; edge exact; extra 6 fail",
+      "reply_sha256": "838681442c37a0c3e8b6ca23bfb683ffcc5ba3379b36ad149f04f19541d4acda",
+      "plane_sha256": "1219b4061ee8e4909207be98d847a0df4ddb294af122d1a897287f447d1581a3",
+      "png_sha256": "b0af7d79a3f3eb598f2b2d6f8e685b91fc06a13a0af8b1236894067de66ceeb3",
+      "admitted_baseline_sha256": "bf252264aa58edc5a1cdce4ba92eb3cbb01887e524ca860e3636b1bdce003e90"
+    },
+    {
+      "source_id": "SC-T-0340",
+      "kind": "matched_join",
+      "family": "mismatched pressure vestibules",
+      "pair": "SC-2-02-02",
+      "visual": "P",
+      "reason": "Offset diagonal bracing and lit pressure cells break the repetition; left recess continues inland",
+      "geometry": "L y=128..163, sill 164; edge exact; extra 6 pass",
+      "reply_sha256": "eb52f6c454bb803db4f8d7d722f08a5ea1ebcfe653fb0b2b5e1808bb787f45d1",
+      "plane_sha256": "6dc8bf3e47e75bdfe969b385a1f793534ac5a197235b6424c7b3de8abb25c454",
+      "png_sha256": "4249179c4f4accaac0f01b20da7b58e897e2c585a1cbc1638860237c45651459",
+      "admitted_baseline_sha256": "186bcf5b24ccf8c0c7bc67e8b849e2486293ffe8a77deb5a2939ff896125afdc"
+    },
+    {
+      "source_id": "SC-T-0347",
+      "kind": "matched_join",
+      "family": "mismatched pressure vestibules",
+      "pair": "SC-2-02-06",
+      "visual": "S",
+      "reason": "Strong crossing braces but elongated blank bays outnumber usable detail",
+      "geometry": "R y=110..153, sill 154; edge exact; extra 6 fail",
+      "reply_sha256": "97320b3c6015c1438cb5e362feeaaa86762b274c56ef44929c244fbff1427a44",
+      "plane_sha256": "dd01f8b5c099cfeadaa0aab0b22683a4608cfffde93cf68d830b2d44baccc978",
+      "png_sha256": "487fc76dc97d0a4072faec1b949e150fabab275fa6b3c30788d67dfb300c3947",
+      "admitted_baseline_sha256": "a2e0cf7ab7850efbde9179d6ecc8deda3b5915e7880fdf60fb67e64ad3a0c14b"
+    },
+    {
+      "source_id": "SC-T-0348",
+      "kind": "matched_join",
+      "family": "mismatched pressure vestibules",
+      "pair": "SC-2-02-06",
+      "visual": "P",
+      "reason": "Pale grille row and offset teal instruments give unmistakable two-deck rhythm",
+      "geometry": "L y=110..153, sill 154; edge exact; extra 6 fail",
+      "reply_sha256": "b0bd34dbe82495e0305f24b647eb7a3eb00f3a4617774ccdc5e638797434adcb",
+      "plane_sha256": "f7ed655ee70e56d3a08f9ec8d8fa7ad97c1e8272a93cd9b2d12dc2941c219c4a",
+      "png_sha256": "0d2ba68a52046c276c15333c6fdd9d00d817d44497612ecc49edc4e26215e144",
+      "admitted_baseline_sha256": "5194a5abe4fb51f0902eb5895b38366863927f90e85fb7025c104e4f3e696772"
+    },
+    {
+      "source_id": "SC-T-0355",
+      "kind": "intact_open_pair",
+      "family": "mismatched pressure vestibules",
+      "pair": "SC-2-02-10",
+      "visual": "P",
+      "reason": "Tight pressure stack has a useful clipped outer frame and braced panel",
+      "geometry": "intact: exact patch, 26,273 exterior changes",
+      "reply_sha256": "a1d27b2597d4c431d3d6642935a18989d7dd7631cf5b6650c2fa879c5288972f",
+      "plane_sha256": "10edf1bcfc1213ac9a1cf6e8fb4b79631ff53396118eeebf796d910a1321e322",
+      "png_sha256": "e7f32994d0aa34b8b78a4e33fd0c530f0d5510f2dbd939df32846018a38263ab",
+      "admitted_baseline_sha256": "524ca92390ba3f84b3eddefdedef2c748af26b9d9d179a826bed31b6ee8dbf82"
+    },
+    {
+      "source_id": "SC-T-0356",
+      "kind": "intact_open_pair",
+      "family": "mismatched pressure vestibules",
+      "pair": "SC-2-02-10",
+      "visual": "P",
+      "reason": "Open central void reads cleanly within an otherwise detailed service frame",
+      "geometry": "opened: exact patch, 26,273 exterior changes",
+      "reply_sha256": "36d54bc3ce91bd81941e4e1bfe9ba9d8c02067e6e4e67ad41e9624073a8d5054",
+      "plane_sha256": "be16f5d40cccb699e178456621c0eed133d287f5567c1e507958eca78c4e1847",
+      "png_sha256": "d4c747844d46a76ab0a5a0d5913f2d08b22734d4093a95df50670f911ac405dc",
+      "admitted_baseline_sha256": "6b710e48a5df862bb10443092e613d83877abe7a272298b5e12fb4ea346fc37f"
+    },
+    {
+      "source_id": "SC-T-0361",
+      "kind": "matched_join",
+      "family": "segmented sealed specimen pods",
+      "pair": "SC-2-03-01",
+      "visual": "P",
+      "reason": "Three slender nested specimen capsules feel deeply seated in the frame",
+      "geometry": "R y=140..169, sill 170; edge exact; extra 6 fail",
+      "reply_sha256": "368b69d67c8f58c35d41dddbb9c293ba7283ee0c3681c6b3ee68bbfad7bd687d",
+      "plane_sha256": "874fa1cfb89d27700281bd500eede9dc195e4a6ef240cbbbb93da484920167fe",
+      "png_sha256": "3a6b8a2182a067541ba2765ac47cce7abe0349d43018aae98305d4f1ae08f838",
+      "admitted_baseline_sha256": "b417b1bf514d1a955b907da61c00fb8bfca03832bf7c2186eeb4966a46cf261f"
+    },
+    {
+      "source_id": "SC-T-0362",
+      "kind": "matched_join",
+      "family": "segmented sealed specimen pods",
+      "pair": "SC-2-03-01",
+      "visual": "S",
+      "reason": "Eight cloned dark panes make useful small cells but a monotonous wall",
+      "geometry": "L y=140..169, sill 170; edge exact; extra 6 fail",
+      "reply_sha256": "1640558550c054f7efb7e5c843fa809ea02fc73b4fc90c3eca098d1a0fd22646",
+      "plane_sha256": "e5e4de7e61b47acf90c55d2324180ad2bc3bb8c6e27e015e3ecc63b2f1bb8412",
+      "png_sha256": "945340aef90cb1e83416458d4f67138f40e67d222d0f860f74cd90e903cb25c7",
+      "admitted_baseline_sha256": "1aeac731e2a62ebef00fea78b5549640f6af45ac8bc8b2aed20d93141b70d3bc"
+    },
+    {
+      "source_id": "SC-T-0369",
+      "kind": "matched_join",
+      "family": "segmented sealed specimen pods",
+      "pair": "SC-2-03-05",
+      "visual": "P",
+      "reason": "Four teal globes under aligned sightlights make a legible modular rack",
+      "geometry": "R y=125..160, sill 161; edge exact; extra 6 fail",
+      "reply_sha256": "193c43c7afaedd75f4e73a6b8f9609fae5605031966addf0201ae595ae647e53",
+      "plane_sha256": "47d9025c799ff9185e9db89f0f84a9cb98e4c89b7a47befabb32d1c6174eac8e",
+      "png_sha256": "45f3b36adf45cdee360fbc8db3b86c3af46f721d31f14f27dd8538b2b6e54966",
+      "admitted_baseline_sha256": "b57a595dd07b6047bed60d29942b98422a9a74fdad304746e1ea15f69d0a48b3"
+    },
+    {
+      "source_id": "SC-T-0370",
+      "kind": "matched_join",
+      "family": "segmented sealed specimen pods",
+      "pair": "SC-2-03-05",
+      "visual": "P",
+      "reason": "Offset tall pressure vessels leaving a dark third bay are stronger than a repeated grid",
+      "geometry": "L y=125..160, sill 161; edge exact; extra 6 fail",
+      "reply_sha256": "82183d3451a60a5feec1fe2963ef261f6ed5a431201f036e9e6d70e4969f5b3b",
+      "plane_sha256": "cd7e1539870e18bcba1142291a1db095f5a5cae5d62a6b3968c62a8d3660bd12",
+      "png_sha256": "d86df78718427bd7f9b2e87e7f16cd7f73438f269771586dc3b62c46276a5481",
+      "admitted_baseline_sha256": "fa58270c4c7e364bbb1b67ac5c41aef927af88b115f0ba13c37555dc59afa5fb"
+    },
+    {
+      "source_id": "SC-T-0377",
+      "kind": "intact_open_pair",
+      "family": "segmented sealed specimen pods",
+      "pair": "SC-2-03-09",
+      "visual": "S",
+      "reason": "Small central silver cassette and shelves are good parts; box symmetry dominates",
+      "geometry": "intact: exact patch, 26,201 exterior changes",
+      "reply_sha256": "6cc4ff7d646e1d7aef075e7b8894039caa09d1b0a0bfedb1bd9bccee666ea51b",
+      "plane_sha256": "cc66640c5064bf6b1bf2032e9446fae1157dc8212887aa927cb756ce4a4e6aac",
+      "png_sha256": "5b0ab7a72cf0ae780f14ba2ce1ad769fe27ff62b0e4269998f526c032536be97",
+      "admitted_baseline_sha256": "4679869f937299e978be95a5e5537fb43e850848eb7e9f5bf317e16400e0dd2b"
+    },
+    {
+      "source_id": "SC-T-0378",
+      "kind": "intact_open_pair",
+      "family": "segmented sealed specimen pods",
+      "pair": "SC-2-03-09",
+      "visual": "P",
+      "reason": "Dark central punched opening and tall side vials read cleanly",
+      "geometry": "opened: exact patch, 26,201 exterior changes",
+      "reply_sha256": "707c2a8a94504a6dfbe8f3669b88030ae7fce7a581d1890d4252eb597d58e890",
+      "plane_sha256": "ad3d8e968f74695257bd8e320d5a062af8ebbabf0547f4b8befbb438f79f00a9",
+      "png_sha256": "aaf72d50be7b32260480659e5d86383d5b2312d7ec92a12bd6db01675d62452d",
+      "admitted_baseline_sha256": "d455e03bed629a0abf973f86164b1aa4b38cb8134f4e98a04e9ac1eaf3d92a12"
+    },
+    {
+      "source_id": "SC-T-0391",
+      "kind": "matched_join",
+      "family": "suspended process sphere",
+      "pair": "SC-2-04-04",
+      "visual": "P",
+      "reason": "Broad copper ribs frame a suspended teal sphere without burying the hanging hardware",
+      "geometry": "R y=136..165, sill 166; edge exact; extra 6 fail",
+      "reply_sha256": "27059a1c10212d54514390153b89981d48e03b8fd6dfd0cdcc15b7532012421d",
+      "plane_sha256": "c80097104ef3d7676ec9317b7087598067738b5fb5d24e530f9d336831ae4891",
+      "png_sha256": "2dc9c234f48dd13bfe8b588339954c2656dc0958282050970bdb0e60ee73d5df",
+      "admitted_baseline_sha256": "7068a3050b170c3fab5b5682b723f11aa7ba3d85189269ff682f8af06f0c6d34"
+    },
+    {
+      "source_id": "SC-T-0392",
+      "kind": "matched_join",
+      "family": "suspended process sphere",
+      "pair": "SC-2-04-04",
+      "visual": "P",
+      "reason": "Oversized amber suspension ring and split teal sphere make an immediate landmark",
+      "geometry": "L y=136..165, sill 166; edge exact; extra 6 fail",
+      "reply_sha256": "7695d77b90e9e751c12ff85ceb172cb1c2604cb94e49596547d1eaa002ec48ae",
+      "plane_sha256": "9e59b06cea28bf24b81c71d31001162b2d208b3a9aeaed749c03862bba9039f7",
+      "png_sha256": "686817b3a00fe8a66e8de8b649e9737d2f40cc7813e3f0544a39e8ef6564e919",
+      "admitted_baseline_sha256": "c4c00edc1a1b01606cd69e91e1ee74902b53ab51562389814500ee61019b6a1e"
+    },
+    {
+      "source_id": "SC-T-0399",
+      "kind": "intact_open_pair",
+      "family": "suspended process sphere",
+      "pair": "SC-2-04-08",
+      "visual": "P",
+      "reason": "Small floating globe above pedestal gives a useful strong silhouette",
+      "geometry": "intact: exact patch, 26,286 exterior changes",
+      "reply_sha256": "b780a005fc991b44f271c84418d48ce39fe0b4dff193934f671b2bca63f0831f",
+      "plane_sha256": "efdd139fb9d2eee8b3081393dc87cdd417ca9129654faf41d5173d13183c6d50",
+      "png_sha256": "09d900b7e63937575c80ea0ec5f55218644a1ff6738dce7814ccc175ccf40ab0",
+      "admitted_baseline_sha256": "4661bf8ce1a7a174c94a2a81d4bfecd52709eae6f3dc92e84381afa0c62413ad"
+    },
+    {
+      "source_id": "SC-T-0400",
+      "kind": "intact_open_pair",
+      "family": "suspended process sphere",
+      "pair": "SC-2-04-08",
+      "visual": "S",
+      "reason": "One black void and crossed braces remain useful, but the subject scatters into the rust",
+      "geometry": "opened: exact patch, 26,286 exterior changes",
+      "reply_sha256": "4115c22c5bb0b631766ec7f13eea30fb642e2d038f7ab83e951714264ec134d5",
+      "plane_sha256": "c0c2567d451097dfb86191db9d1a6fd8c4dc59265f6b9e13252a2e4358a52e6a",
+      "png_sha256": "c567e119a3ea15120f6d1b604a9a559e6039b293fa56191d069ee6607ef24665",
+      "admitted_baseline_sha256": "a11330ac8762553a7bab0ff934652cb4bca288444218313c51912dca8a34feab"
+    },
+    {
+      "source_id": "SC-T-0407",
+      "kind": "layer_donor",
+      "family": "suspended process sphere",
+      "pair": "SC-2-04-12",
+      "visual": "P",
+      "reason": "Independent teal instrument rig with pale footings and side breaks",
+      "geometry": "Layer donor, 19,905 occupied cells, bounds [28, 22, 165, 185]",
+      "reply_sha256": "951fe3313ec8b8cfc3786a61b66b59a7171237d09d095cdb9a46d92fecfc83ee",
+      "plane_sha256": "656b082ad19146348d912ddd08443a05aa8b646f1f415a8462d69ba7593d515b",
+      "png_sha256": "b43fad965e2090dc0648d7c5662747a285531e3054f02f1323d3aee6aae0f778",
+      "admitted_baseline_sha256": "4a134e474dd58a05bc282465cc8878b63b62a257c73f93b48eaa04ec42f135a0"
+    },
+    {
+      "source_id": "SC-T-0408",
+      "kind": "layer_donor",
+      "family": "suspended process sphere",
+      "pair": "SC-2-04-12",
+      "visual": "P",
+      "reason": "Freestanding teal radial gauge on heavy orange supports; strong portable asset",
+      "geometry": "Layer donor, 13,091 occupied cells, bounds [27, 11, 164, 184]",
+      "reply_sha256": "2ceed8509a4be1652fed7f1a6ed276a3cfea47ada316ca09eefd166c4d5cfe76",
+      "plane_sha256": "9ef4dc2ad9c995fd31dbeb7bb894b3eb6447ad31bb812fabab696e955f36aa15",
+      "png_sha256": "f055f81d63595e1eafd507b30fb8c57ccbe96a7fa56d7fe6c305b83f9a070f46",
+      "admitted_baseline_sha256": "ee24bed3790ccacc1a11697eba85a9eccb919bd9460a4d8c01f107c0a4d76390"
+    },
+    {
+      "source_id": "SC-T-0413",
+      "kind": "matched_join",
+      "family": "ceramic decontamination bay",
+      "pair": "SC-2-05-03",
+      "visual": "S",
+      "reason": "Bright ceramic stripe and aqua windows read but repetitive across the full span",
+      "geometry": "R y=114..157, sill 158; edge exact; extra 6 fail",
+      "reply_sha256": "e67419d11f79c36d1145c882ebd6500b21991cda61bf94e839b2ee326a7b166e",
+      "plane_sha256": "b7a0543faeec178608ee5188070ef67323da7fec9063da6fa123cd88244cb26f",
+      "png_sha256": "a5d49c4adfc5227d292c10a35321c0a4682468292c3b0167db17a3951f02ddaf",
+      "admitted_baseline_sha256": "87f7bacf31680f1ff9628e255345647b1f25f441223ef52c0132860cb2c78ea9"
+    },
+    {
+      "source_id": "SC-T-0414",
+      "kind": "matched_join",
+      "family": "ceramic decontamination bay",
+      "pair": "SC-2-05-03",
+      "visual": "P",
+      "reason": "Deep dark glazing over four different mint valve glyphs and solid ceramic base",
+      "geometry": "L y=114..157, sill 158; edge exact; extra 6 fail",
+      "reply_sha256": "facf3e30cb21624566d78396630f7ced486ae4f822b5fbbce6fddd68096aeeb6",
+      "plane_sha256": "ee4688ddd061e14b2499aa1065c5b7aea06c558591e95a481b7b7378b2227912",
+      "png_sha256": "f44d53fef62f2fdf8435b26a1cc97269071ea9f1b9bb106c686a15de5d287c17",
+      "admitted_baseline_sha256": "b8d2412949aa07d4fdfc0b85d58abc961476f4017c98aa8ca0660ac148a719dc"
+    },
+    {
+      "source_id": "SC-T-0421",
+      "kind": "matched_join",
+      "family": "ceramic decontamination bay",
+      "pair": "SC-2-05-07",
+      "visual": "P",
+      "reason": "Asymmetric stepped doors and broad ceramic gate carry more room character",
+      "geometry": "R y=137..166, sill 167; edge exact; extra 6 fail",
+      "reply_sha256": "45956caf18cbb67bbdc81c6cf53ea6350e6bfddab4ebb975ce07d821c798d67c",
+      "plane_sha256": "32eb7d47ddd13ad5b2244d5b5ba24da8a11da26b7ed8b5df907d808a8afc0776",
+      "png_sha256": "0bdddcaa1463b25c941348a498d30f47cabf9dd368e7d5339c69ba0db5167304",
+      "admitted_baseline_sha256": "b5196539710a770f64f2d4b8588e741d115fbb1c7158f84dede12f97ce5c3426"
+    },
+    {
+      "source_id": "SC-T-0422",
+      "kind": "matched_join",
+      "family": "ceramic decontamination bay",
+      "pair": "SC-2-05-07",
+      "visual": "P",
+      "reason": "Rust uprights clearly distinguish upper inspection lights and lower purification banks",
+      "geometry": "L y=137..166, sill 167; edge exact; extra 6 fail",
+      "reply_sha256": "fe7d81be2293bbced7fc0de05434c26d970341782e8669358a58d247c91fd00b",
+      "plane_sha256": "5900daac80625c3cd6e62542fc288121f9e8dc6aa638710828964e9b2c6c8083",
+      "png_sha256": "e3a7be55828e9cba4692499b0244c84210a93f86dd281cc18f9816a540aa8e76",
+      "admitted_baseline_sha256": "589ec8d3f51e41e6c1be9210969bce24cfea7840b17cc6e241038b1d44003860"
+    },
+    {
+      "source_id": "SC-T-0429",
+      "kind": "layer_donor",
+      "family": "ceramic decontamination bay",
+      "pair": "SC-2-05-11",
+      "visual": "P",
+      "reason": "Compact multi-panel decontamination housing with projecting connections",
+      "geometry": "Layer donor, 16,563 occupied cells, bounds [26, 33, 167, 180]",
+      "reply_sha256": "0cd2d1d93677f5e5e855944c232a62e61695774bfa561b753b7efc59e3da19c6",
+      "plane_sha256": "8feca1195d69310f3897b66d029ffe10fe653f3365935e476be6e1f401edfc61",
+      "png_sha256": "b8d47c08833885d7cab3fb3ca90f294cef6eaf4e6a490c373b5da86c3d6c7a00",
+      "admitted_baseline_sha256": "9a02efad73eddb558de166c160c7494e71966b0f46a25534ef0b9b9c17bbd4d0"
+    },
+    {
+      "source_id": "SC-T-0430",
+      "kind": "layer_donor",
+      "family": "ceramic decontamination bay",
+      "pair": "SC-2-05-11",
+      "visual": "P",
+      "reason": "Two-tier freestanding chamber has a distinct oval glass cap and heavy base",
+      "geometry": "Layer donor, 18,235 occupied cells, bounds [28, 16, 175, 184]",
+      "reply_sha256": "77d5d8df54e8d73a0f95300b5b475790ad3e4f4d2a2744f15c301799d9805a1c",
+      "plane_sha256": "1994cd684e36163c69aa2992857e837ea5406d1712488b7dd5a9c3456d59a15b",
+      "png_sha256": "20ab8ae3f4bb123696e41af7439e2d5929392a7e3e621c8b4eaa4147a5af7bf1",
+      "admitted_baseline_sha256": "2cf8b764f815782287ee82ff44ccc4ca129d603850e881da044a0d386d4c3183"
+    },
+    {
+      "source_id": "SC-T-0435",
+      "kind": "matched_join",
+      "family": "steel containment tray",
+      "pair": "SC-2-06-02",
+      "visual": "S",
+      "reason": "Service shelves read but repeating bright panes flatten the tall grid",
+      "geometry": "R y=128..163, sill 164; edge exact; extra 6 fail",
+      "reply_sha256": "15a8e91027ac0bc3a7601381a33dd77de85d1569a9b3a1d0d36aeb75abf5f477",
+      "plane_sha256": "0905ab23d58640ab7b30b85175c40ecaa403cd122a041444ec8faaa2366f331a",
+      "png_sha256": "e98239b859ccf22eb42e9d77833b1b7310a4c383cd8258e78feea21dd559ca7f",
+      "admitted_baseline_sha256": "3385eea3d307f3058880140b3a33b61342875f2784ac75ac8f462bbe677e2534"
+    },
+    {
+      "source_id": "SC-T-0436",
+      "kind": "matched_join",
+      "family": "steel containment tray",
+      "pair": "SC-2-06-02",
+      "visual": "P",
+      "reason": "Sparse pair of cabinets with clear leg and undertray silhouettes",
+      "geometry": "L y=128..163, sill 164; edge exact; extra 6 fail",
+      "reply_sha256": "5061e34202e816a110f097ebe564d41ac8c857c048100c5adff0ff89204c1229",
+      "plane_sha256": "22d30718892aba799983cf5f235a93363ef42068fefa00e9669b40d4a89ca521",
+      "png_sha256": "e84a7062e49f85ed75f05f23ea88905fccaf0d5ac72ac55dce3eafc673c3b979",
+      "admitted_baseline_sha256": "89bc80fba5be10406674c7663fe04dc293b583dd2bb894e08b94d071c2ec4e82"
+    },
+    {
+      "source_id": "SC-T-0443",
+      "kind": "matched_join",
+      "family": "steel containment tray",
+      "pair": "SC-2-06-06",
+      "visual": "P",
+      "reason": "Paired slender containment cabinets and exposed diagonal braces make a coherent bank",
+      "geometry": "R y=110..153, sill 154; edge exact; extra 6 fail",
+      "reply_sha256": "f69ead7ebf24e8d3b21ce21fd8d03bf084c6b4e457c86de2d8de1e93131b25a3",
+      "plane_sha256": "5b4e2f2f386aec954a79268b0a03842a661987bccb421032dd0f79fe03924c0a",
+      "png_sha256": "abb6c2dd234ac5b41aafe96a8e724b1f25c888a925b6c3bc5c25276d86f6011a",
+      "admitted_baseline_sha256": "8d8dba00d09c3e590c7d6cc0158d47a637429a09a977877e5ecf42d52aca6871"
+    },
+    {
+      "source_id": "SC-T-0444",
+      "kind": "matched_join",
+      "family": "steel containment tray",
+      "pair": "SC-2-06-06",
+      "visual": "S",
+      "reason": "Three stacks of dark panes are flat until the bottom X-braced structural tier",
+      "geometry": "L y=110..153, sill 154; edge exact; extra 6 fail",
+      "reply_sha256": "7cde16279c352573845130dfce3c8d5c049b8c11ff174da280c2d2c26c663b6d",
+      "plane_sha256": "45919e87082a0245f44cf998a0ba7b84baef21fafb80884a4c6f198273ab82fa",
+      "png_sha256": "96e3737af9dc2b0f4a9855751dfcf511ef8c3c93a0bb0dada22d67147582c78c",
+      "admitted_baseline_sha256": "5d188de67b5fee0306eeacfb281e22fde8f3f89381c571fee109cfa985478a1d"
+    },
+    {
+      "source_id": "SC-T-0451",
+      "kind": "intact_open_pair",
+      "family": "steel containment tray",
+      "pair": "SC-2-06-10",
+      "visual": "P",
+      "reason": "Contrasting rust diagonals lead to a central lifting saddle around offset cells",
+      "geometry": "intact: exact patch, 30,539 exterior changes",
+      "reply_sha256": "d9d5314289ca72fb238fdd9cdea552b1fbcb50008088d42f26c43623e7bf3d2d",
+      "plane_sha256": "39fafe2b952888d53bb364066f895dc82b985792bdd8b072ed627744c2c601bf",
+      "png_sha256": "ca288562f1e19f534f9e6ef83602e6800a3c49543800fa147987ba89d3bd76b1",
+      "admitted_baseline_sha256": "8fe2008838bcdd10585b35a0b560103dd7ce8fc5a926927e47f3a623997afe56"
+    },
+    {
+      "source_id": "SC-T-0452",
+      "kind": "intact_open_pair",
+      "family": "steel containment tray",
+      "pair": "SC-2-06-10",
+      "visual": "S",
+      "reason": "White open panel reads but surrounding flat gridded trays are good only as parts",
+      "geometry": "opened: exact patch, 30,539 exterior changes",
+      "reply_sha256": "6a3e5ed37e835425284c898c5113f42d1e5a2521fd80474aba516c1a311bf55b",
+      "plane_sha256": "1b33bf1981c2ecc979cebf1b0190a60f3f6b463ffeb10af3ba4eaf8067daf66b",
+      "png_sha256": "aafb45c429adc0d8397983b6867d436ca28ab68ef48cb146b2edb1aba7cd2089",
+      "admitted_baseline_sha256": "b8c8391796b355d7df34465af72764ae24b3cab4b1eb461ba02a992d2bfa2007"
+    },
+    {
+      "source_id": "SC-T-0457",
+      "kind": "matched_join",
+      "family": "branched green coolant header",
+      "pair": "SC-2-07-01",
+      "visual": "P",
+      "reason": "Teal horizontal header drops into increasingly varied valves held by dark frames",
+      "geometry": "R y=140..169, sill 170; edge exact; extra 6 fail",
+      "reply_sha256": "279ee90d9515f0827cadd4aebd7cfee734233d75b85f129314a4a74614a1ce2c",
+      "plane_sha256": "2f566168da74e1aaa507db6c5d47392580e1f26550b2dd923e30008ad3226092",
+      "png_sha256": "4d849872ddb0fe71aa6bbbcc8c07704b93fe068eb1971ff65708bc421a206cec",
+      "admitted_baseline_sha256": "4da9841d7bf7f3d837d0bf8d98d62a1f75ac6ae6c434d9c298cbda07ba4c5506"
+    },
+    {
+      "source_id": "SC-T-0458",
+      "kind": "matched_join",
+      "family": "branched green coolant header",
+      "pair": "SC-2-07-01",
+      "visual": "P",
+      "reason": "Pale horizontal manifold and individual flexible drops above broad stepped catch deck",
+      "geometry": "L y=140..169, sill 170; edge exact; extra 6 fail",
+      "reply_sha256": "8dfc10a3d1cd85cec17f007d87ba8182cb22f46b4d24a99ae3bd14f3479e5e76",
+      "plane_sha256": "c9021168820ccf46d964ddbd19264ade62f36e19f27313a52145ec43bcfe7c22",
+      "png_sha256": "dafc25d9299758ef9553be6946d3f18252b4fd0a06ea9169b7fea7c4691a788d",
+      "admitted_baseline_sha256": "ff6c6e175d5000e5aeb3024bf25e5d237020db027b4efd05f4b7817a4e3292d4"
+    },
+    {
+      "source_id": "SC-T-0465",
+      "kind": "matched_join",
+      "family": "branched green coolant header",
+      "pair": "SC-2-07-05",
+      "visual": "P",
+      "reason": "Staggered U-shaped coolant route and long lower shelf read across the whole map",
+      "geometry": "R y=125..160, sill 161; edge exact; extra 6 fail",
+      "reply_sha256": "e879362b78f2e1d094783c1d58f76126ebf570a55152dac457fb30bd1b0bc472",
+      "plane_sha256": "d67ec05186b215e6af4913b86f8dd0e2a9e6420c4ff6bbd81acd21b1ef5cf3fa",
+      "png_sha256": "afc04561adc44f596a011e4d9748ab02c74c32ba4dc133e5ce0023e1c7683054",
+      "admitted_baseline_sha256": "ca226559b5f607bd2b45934f16282cfced40af030805ecfd0888741f89c2e968"
+    },
+    {
+      "source_id": "SC-T-0466",
+      "kind": "matched_join",
+      "family": "branched green coolant header",
+      "pair": "SC-2-07-05",
+      "visual": "P",
+      "reason": "Top-mounted valve knobs, black off-axis windows and coherent deep machinery",
+      "geometry": "L y=125..160, sill 161; edge exact; extra 6 fail",
+      "reply_sha256": "db4caf6da43fecc45d32f2f40c8a1f805743602611c1f627ca2058d23d112b7a",
+      "plane_sha256": "e6c6cc5e2bcb73a0a47db8267b31fe8b3d91580f9fa39d9f0d823444e25d9c7e",
+      "png_sha256": "cd015f41f26c3871d5a5a82fb4059ea03f06b755e36053210f4a4df3d7a3f7da",
+      "admitted_baseline_sha256": "188224c8bb685e76f678e41d0ae63456fb88abcd18cc41e3bddf4306d4e735aa"
+    },
+    {
+      "source_id": "SC-T-0473",
+      "kind": "intact_open_pair",
+      "family": "branched green coolant header",
+      "pair": "SC-2-07-09",
+      "visual": "P",
+      "reason": "Coolant fits between exposed structural X braces without losing its turns",
+      "geometry": "intact: exact patch, 32,971 exterior changes",
+      "reply_sha256": "6e6061ff1d8b0d740ef88f10fe587baf5d7804ae107d4dc0467524c88420df53",
+      "plane_sha256": "03b7a326680fab3b78a674ced9c46fb722c43bb6e8f6b5a237da05470fb9cbb2",
+      "png_sha256": "b3bf19c2ebdf8389a614d1476427884641be168b1eb0ef65fde22e21b63d8ad3",
+      "admitted_baseline_sha256": "5a09a00e9d39a660e66910e617997cdc8398739374e6024fc69debd51de3815c"
+    },
+    {
+      "source_id": "SC-T-0474",
+      "kind": "intact_open_pair",
+      "family": "branched green coolant header",
+      "pair": "SC-2-07-09",
+      "visual": "S",
+      "reason": "Strong green cross-header but fragmented wells and flat lower boxes distract",
+      "geometry": "opened: exact patch, 32,971 exterior changes",
+      "reply_sha256": "50b9ab5f99bfb162ca601bddedab3ce4549c9b483a3e2f15aa60674c8287250d",
+      "plane_sha256": "1f127d7d0d9bd347edbf743712478487ec5a628176767cdf4ba874ff946ef5c3",
+      "png_sha256": "e25971931d024b4498dd11926b05b70188e24839575f817498be45fc2db2b10a",
+      "admitted_baseline_sha256": "e51711d1316055822e8ceff192ac0a8c3ae2c3cdd06b6bb1f6021c9c0180ee07"
+    },
+    {
+      "source_id": "SC-T-0487",
+      "kind": "matched_join",
+      "family": "operator sightline over a well",
+      "pair": "SC-2-08-04",
+      "visual": "P",
+      "reason": "Orange X glazing over asymmetrical operator machinery creates a plausible high sightline",
+      "geometry": "R y=136..165, sill 166; edge exact; extra 6 fail",
+      "reply_sha256": "ac8baadee4d07bc3f702775c1c20153c05d435c2632a1d4a23c0732c44bfdf46",
+      "plane_sha256": "dafa366eb61eddae7628cc38bc76b8d9db481423063bb89476d45510025c78ef",
+      "png_sha256": "341f2b103e977e0b15ef2d9aed429af976daa865f4e11cbe016261aef9f0f582",
+      "admitted_baseline_sha256": "ea13787adffcd83c354c798dcd51775a9e4d9f57f723caf8a91aa2c23d617c17"
+    },
+    {
+      "source_id": "SC-T-0488",
+      "kind": "matched_join",
+      "family": "operator sightline over a well",
+      "pair": "SC-2-08-04",
+      "visual": "S",
+      "reason": "Clear central stained-glass door and lower grilles; centered composition feels canned",
+      "geometry": "L y=136..165, sill 166; edge exact; extra 6 fail",
+      "reply_sha256": "534e24ff95e5adb5cd0230adbec8c355796bc5672a199d440087dabaaa2384f7",
+      "plane_sha256": "25b50102477bd2dffbf01e59dea03c8e7feeadce9cf7b781bb2a0914022302c3",
+      "png_sha256": "46ff2ad45a730b2a9fae6f816f4e6218a51e568468c2e841759cf1b26acb845b",
+      "admitted_baseline_sha256": "d51569c31b7fbbdd5cf74df3220ba68de154c33955f93071d227094e945ca574"
+    },
+    {
+      "source_id": "SC-T-0495",
+      "kind": "intact_open_pair",
+      "family": "operator sightline over a well",
+      "pair": "SC-2-08-08",
+      "visual": "S",
+      "reason": "Muted gray stays cohesive but loses the operator-well distinction",
+      "geometry": "intact: exact patch, 25,154 exterior changes",
+      "reply_sha256": "7c521f2cdcfa75da35fef19e6be0d4d25ff29818a1c92f22d560ccbebe10c540",
+      "plane_sha256": "477548fc91558a590cadd5f60238e11f3ab7ce3f1fc0da1ee7f1ace840a63e81",
+      "png_sha256": "3ceb83994b143cf7443701321712423e872768a5892189bc6e66e22bfd4532fe",
+      "admitted_baseline_sha256": "3f7d77050bfd96f16ef60d5c0631a0d9b1d9ced94a20777a786b268f0903a884"
+    },
+    {
+      "source_id": "SC-T-0496",
+      "kind": "intact_open_pair",
+      "family": "operator sightline over a well",
+      "pair": "SC-2-08-08",
+      "visual": "P",
+      "reason": "Open black operator slot within a beveled, well-supported gray bulkhead",
+      "geometry": "opened: exact patch, 25,154 exterior changes",
+      "reply_sha256": "c772222785f671c1288021ea6123d0b35d3f026105a33ec8e53a331f8a0f2bb6",
+      "plane_sha256": "f694fc2f456862645f966f7397a4c451bf55950f38af3755d2959e08605f67cc",
+      "png_sha256": "2428e92eafef7b1da55e1446c034ce118277980546230f86f635c691e66f188f",
+      "admitted_baseline_sha256": "5d223f5a669d88d6acf820974b9a51e75e6a142888788601fc11d3fae8493500"
+    },
+    {
+      "source_id": "SC-T-0503",
+      "kind": "layer_donor",
+      "family": "operator sightline over a well",
+      "pair": "SC-2-08-12",
+      "visual": "P",
+      "reason": "Freestanding multilight station uses paired roof risers and an unmistakable heavy skirt",
+      "geometry": "Layer donor, 16,193 occupied cells, bounds [20, 34, 177, 175]",
+      "reply_sha256": "082cc2241912be825f4aee2af15f572a0b56072334cab933f87c6c8e00c196db",
+      "plane_sha256": "ece3a0d62e8388e37f1fab6e8550d0001bf5a158a3873bef81c6b405aeedb07e",
+      "png_sha256": "f76df33b7d00666d7f1f4ca5733f9752c65c3693939b8c10adbea54c33077848",
+      "admitted_baseline_sha256": "2b265403d0a9a57324cd8b19a8a5ef2cd1953dee5b0b13901fb8d88d5eca3636"
+    },
+    {
+      "source_id": "SC-T-0504",
+      "kind": "layer_donor",
+      "family": "operator sightline over a well",
+      "pair": "SC-2-08-12",
+      "visual": "P",
+      "reason": "Compact panoramic operator module with asymmetrical mounted instruments and exposed feet",
+      "geometry": "Layer donor, 12,764 occupied cells, bounds [27, 52, 169, 184]",
+      "reply_sha256": "c563a774b5f31cd0ac0e79aeff2d0a50dea7418205716dff9df94e21e7d06ec7",
+      "plane_sha256": "6931fb50dcb1bba8029e9dcdbf6043b5e7f8cd11cf00e06133eb3463827c59c8",
+      "png_sha256": "81d798d51a2d47df0e9192a9fb93866fc46438f736b8f04cd1f8a30ac8bca22d",
+      "admitted_baseline_sha256": "ab354b944f49c08c5d859f2928caa821c9799b29c8549cc661d4e50d75fea519"
+    },
+    {
+      "source_id": "SC-T-0509",
+      "kind": "matched_join",
+      "family": "interlocking deck beams",
+      "pair": "SC-2-09-03",
+      "visual": "S",
+      "reason": "Twin stepped teal rows are useful for blocking but read as cloned bank",
+      "geometry": "R y=114..157, sill 158; edge exact; extra 6 fail",
+      "reply_sha256": "cc11096c20acaaee10fad88abc6585da73acf03b714bebdc78a7dfc260abe644",
+      "plane_sha256": "d429dbaef2271e35f106e90ec89dfc17809d638866460f9a9b2831de227163ab",
+      "png_sha256": "eb6e88f46bf79ed95e33431388a8625bd20261adaa5655bb7ac7764dfe90d38c",
+      "admitted_baseline_sha256": "68a758807de7b48ed7a0e071348174860befcd7cf9df3657f351d405ed6e26fd"
+    },
+    {
+      "source_id": "SC-T-0510",
+      "kind": "matched_join",
+      "family": "interlocking deck beams",
+      "pair": "SC-2-09-03",
+      "visual": "P",
+      "reason": "Deep crouched bracing and a hanging orange rail visually carry the deck",
+      "geometry": "L y=114..157, sill 158; edge exact; extra 6 fail",
+      "reply_sha256": "c0dcf1d6d30c97bca37b72c8fb3344610c7b53383cd96f401e4f582e5a91a393",
+      "plane_sha256": "3fb2d89955db494456946d3cb7a7c82a27f2ab146f28992aa6f6047e6398ea4c",
+      "png_sha256": "5d3f8a92276ac1c58407dfcc6909387f423757cac05587c88c7233f33a1175cb",
+      "admitted_baseline_sha256": "0efdca644fb10202f818b5c7b42e20b8f0cbdc8720660464f74842f21c171399"
+    },
+    {
+      "source_id": "SC-T-0517",
+      "kind": "matched_join",
+      "family": "interlocking deck beams",
+      "pair": "SC-2-09-07",
+      "visual": "P",
+      "reason": "Repeated arches end in strong spread feet with contrasting recessed ledges",
+      "geometry": "R y=137..166, sill 167; edge exact; extra 6 fail",
+      "reply_sha256": "1fea1f7d15321401dc81ad00dc12c4e19549a57a7080cd7c5f48a1760d1ea61a",
+      "plane_sha256": "2a41c79e3526fce1ec24898cfb30bad481eb1cbf34d037b4c6751a9692cb4b61",
+      "png_sha256": "942a3f7a871e9d0a8e888046f042288dfc3c2ddb525aaff4cf4578e4f6b4f84c",
+      "admitted_baseline_sha256": "079505dbb097f2883690a60b7bb685be52c7f999d0ae97c02810281f1df76bd7"
+    },
+    {
+      "source_id": "SC-T-0518",
+      "kind": "matched_join",
+      "family": "interlocking deck beams",
+      "pair": "SC-2-09-07",
+      "visual": "P",
+      "reason": "Long upper rust beam and weighted diagonal white supports are structural and subdued",
+      "geometry": "L y=137..166, sill 167; edge exact; extra 6 fail",
+      "reply_sha256": "f000a7a3179275849d9bceffcf055b5cb90b2bebb22e2e935a2d24ea88e3cfcb",
+      "plane_sha256": "7195cbee84f4c2b980d278087a888b0453565e3eca44380c080be1aac2d83878",
+      "png_sha256": "7efd7c28855a0e9473ac83b35d7ee0678813204f2d01d9b18a2944a5e4688cd3",
+      "admitted_baseline_sha256": "b54947b852c9d8a6c67ec4e88202a3de4fc547815b1826bebcade1b058fcee5c"
+    },
+    {
+      "source_id": "SC-T-0525",
+      "kind": "layer_donor",
+      "family": "interlocking deck beams",
+      "pair": "SC-2-09-11",
+      "visual": "P",
+      "reason": "Portable arch housing separates teal phase windows from dark strength members",
+      "geometry": "Layer donor, 19,500 occupied cells, bounds [10, 26, 179, 173]",
+      "reply_sha256": "4cf9c9b526aae1b343697c1e01fae50eb46bea0ff5f33d7ed3968600f80a8a24",
+      "plane_sha256": "1f1d7c4b34cd8ebec79ae61d2d29846977fcac52ac88d6c89226b9f770bb1ab1",
+      "png_sha256": "2d51e2bc4d3e4e2cc63cca43e3935dd8e4f6a02c035c4ac5b4c68280ac9cb83a",
+      "admitted_baseline_sha256": "c7f0badd527f80ec8a4a6be4775acabe0bec543131c5cd5fd496d4423402f9b9"
+    },
+    {
+      "source_id": "SC-T-0526",
+      "kind": "layer_donor",
+      "family": "interlocking deck beams",
+      "pair": "SC-2-09-11",
+      "visual": "P",
+      "reason": "Open-work trestle and suspended teal header leave readable negative space beneath",
+      "geometry": "Layer donor, 14,874 occupied cells, bounds [20, 34, 175, 169]",
+      "reply_sha256": "93cfd5efe61971dcc966ddcef7059502e9f02f784450c74f007214801b27f690",
+      "plane_sha256": "ebd95ab77a8d825c3d0c06d0ba3f5c23929b1be445523877bc19ad8e9ac065a5",
+      "png_sha256": "79fcee83bd97404ce54a780636d86b962a875194a10a2774e3cf402710c250dc",
+      "admitted_baseline_sha256": "07e065bd6f49d9e39b007865619c0024bde34622188007d11b2df4ce387a8a28"
+    },
+    {
+      "source_id": "SC-T-0531",
+      "kind": "matched_join",
+      "family": "recessed bulkhead rail",
+      "pair": "SC-2-10-02",
+      "visual": "P",
+      "reason": "Asymmetric horizontal glazing, gauge rail and thick burnt columns stay coherent",
+      "geometry": "R y=128..163, sill 164; edge exact; extra 6 fail",
+      "reply_sha256": "a7bc7c8f295d12d922af09d84feadd27e99fa0fd96790c0640b794785bcac292",
+      "plane_sha256": "eca7c9ed8b3cef3ba863105a8d319c5f327d48f00d560e281365eccb588cbdc3",
+      "png_sha256": "94b0b6d2f47f63f48febaf9396b55d580829a0f51ab0b5b14a19a884e8174d3d",
+      "admitted_baseline_sha256": "43819b26244f11a1965cf3224588467611c38ab8559940449fb6dc5ce297dbf1"
+    },
+    {
+      "source_id": "SC-T-0532",
+      "kind": "matched_join",
+      "family": "recessed bulkhead rail",
+      "pair": "SC-2-10-02",
+      "visual": "S",
+      "reason": "Bold lower guardrail salvages uniformly repeated twin panes",
+      "geometry": "L y=128..163, sill 164; edge exact; extra 6 fail",
+      "reply_sha256": "bd7a1ffcd4244a81e5a0e45fd4678bc58bf54bd3501a24b4c104539bf0b62002",
+      "plane_sha256": "c976e2cf57e2f7bcc67e5316d3ca3ba3c55db43640523ca2e2fde251eddb25b0",
+      "png_sha256": "b3a85b647eaae9c6c455f500cc193d3f37e32a8135b48d2189848b8e1b305e80",
+      "admitted_baseline_sha256": "eacf05b39aa683a7ac4b6a6fe3eb0cbf700eb1b51eb395b82589980680335e83"
+    },
+    {
+      "source_id": "SC-T-0539",
+      "kind": "matched_join",
+      "family": "recessed bulkhead rail",
+      "pair": "SC-2-10-06",
+      "visual": "P",
+      "reason": "Offset teal vents and dark lower bay give a legible turn; right sill continues inland",
+      "geometry": "R y=110..153, sill 154; edge exact; extra 6 pass",
+      "reply_sha256": "3a641af66ad485042c1100a7856aa7506f721c71dc48416aaf81f0f521cae7a3",
+      "plane_sha256": "34bf6c8ba06dce92b509bfdddbd43f3e377626a2456bd3b03b7aa39456123e51",
+      "png_sha256": "5dae4fc1c79620bc4cfeda892d981f505aa1b47d0e4d056266d702ce2eb3bc68",
+      "admitted_baseline_sha256": "d2db816a5460c54c727863bff2c9f4f57f2981f6c89711f68387f9b18f32b6c5"
+    },
+    {
+      "source_id": "SC-T-0540",
+      "kind": "matched_join",
+      "family": "recessed bulkhead rail",
+      "pair": "SC-2-10-06",
+      "visual": "S",
+      "reason": "Four tight repeated bays lack room character but work as a single railing module",
+      "geometry": "L y=110..153, sill 154; edge exact; extra 6 fail",
+      "reply_sha256": "5e0de5498ed0e904aca862f3d5f2281fb4bf6c55bb2d5f97a3013a8ddeb2afce",
+      "plane_sha256": "fe5ea83d9705854738058e53d68c7685914f316347d3374f4d38945ff1ef5fd5",
+      "png_sha256": "6d789f7031565234700ca6f3fc7d2a36ea7d88f3f57c31f404dd20587ec3884d",
+      "admitted_baseline_sha256": "2705036774774f894d0e1563e54ebcb8b43b468fe76c200d3e42c33cf08877f9"
+    },
+    {
+      "source_id": "SC-T-0547",
+      "kind": "intact_open_pair",
+      "family": "recessed bulkhead rail",
+      "pair": "SC-2-10-10",
+      "visual": "P",
+      "reason": "Dim brick surround highlights a clean recessed gray panel with three useful distinct inserts",
+      "geometry": "intact: exact patch, 33,185 exterior changes",
+      "reply_sha256": "c7c06fdcef00c1531404bf6c7c336cebba2821f5198806666ede8333d421aee0",
+      "plane_sha256": "f3955a46dfc4be4858d16728c3e64e3cbeeb0c3368b036e4ee90e77811ca1813",
+      "png_sha256": "1899eb8bf84574c98a2949c12bb747a02d25a805a77e12225910131b47fcce76",
+      "admitted_baseline_sha256": "1b313e38ddfd9e9d0e929203ed9a8b2bae1dc16f21ae3bbc70d2763222050a7a"
+    },
+    {
+      "source_id": "SC-T-0548",
+      "kind": "intact_open_pair",
+      "family": "recessed bulkhead rail",
+      "pair": "SC-2-10-10",
+      "visual": "P",
+      "reason": "Sharply punched black opening behind asymmetric warm braces is unusually readable",
+      "geometry": "opened: exact patch, 33,185 exterior changes",
+      "reply_sha256": "99a7b3981935440b5adcdab18df0e2a1177500a30b3753b6ff4da776fc413db8",
+      "plane_sha256": "e4ebc9310259ed311a8f13ba7b4e43c6d62e301a6f071a230e404450a53af918",
+      "png_sha256": "29f58cdef6a696e93edb7e719da03a748c5abca34ec279f5a2bc8fba6d30930e",
+      "admitted_baseline_sha256": "2acde3ca1062708fb86f161142300f889b19b71b1fe29870aa0027e2ce81dbee"
+    },
+    {
+      "source_id": "SC-T-0553",
+      "kind": "matched_join",
+      "family": "double door with rubber collar",
+      "pair": "SC-2-11-01",
+      "visual": "P",
+      "reason": "Thin orange collar and twin tall door leaves give a clear architectural focus",
+      "geometry": "R y=140..169, sill 170; edge exact; extra 6 fail",
+      "reply_sha256": "595a0820b19e603ceb9d6734196e4fff7b67b1bfbe6a44838798ac134c9ab3d4",
+      "plane_sha256": "c9a0cb97fcbd14c2be9645f430e59caa084f94dbd71307e7e50478e372887692",
+      "png_sha256": "ce4cb7b5881422796cda67d29fc031062c2b6c5099e29993e9181198466eb23f",
+      "admitted_baseline_sha256": "980941ea2a9cf103fc9fb0711adeba4e45a8bbaf2c4633f2ec82fcd23b1351b9"
+    },
+    {
+      "source_id": "SC-T-0554",
+      "kind": "matched_join",
+      "family": "double door with rubber collar",
+      "pair": "SC-2-11-01",
+      "visual": "P",
+      "reason": "Offset mint glazing and slim right-side pod give a usefully asymmetric assembly",
+      "geometry": "L y=140..169, sill 170; edge exact; extra 6 fail",
+      "reply_sha256": "48791565f39e39647dc05d0ad200bc5411a021a34aae24cdb1a19068b503928a",
+      "plane_sha256": "5be7c305fe0090fa1cca4b76cc9611ca39b72eae81c4b385a7de2d02533f2b2b",
+      "png_sha256": "03a1e780ed6da75c0396274f0146a6b5007c72838c537c27c8b74b3c06e2ae57",
+      "admitted_baseline_sha256": "b7d3caf24ca028db238961333468dd8d513b3ae96b5c94a367ec772c61026e34"
+    },
+    {
+      "source_id": "SC-T-0561",
+      "kind": "matched_join",
+      "family": "double door with rubber collar",
+      "pair": "SC-2-11-05",
+      "visual": "P",
+      "reason": "Skewed window proportions break symmetry around clean dark double doors",
+      "geometry": "R y=125..160, sill 161; edge exact; extra 6 fail",
+      "reply_sha256": "e5375d3456de10de2bd93b6844ee4593a86d7d09b5824926b33b7d52b3adf108",
+      "plane_sha256": "e8917e5d4bbfad1442e849968503c85b43130f7318394be681a96ba46b7883f2",
+      "png_sha256": "c3d8fec956a419514d46dd5dfec9af006ae2797cd7d2560d380da1d366963ec1",
+      "admitted_baseline_sha256": "c424e2e529d6f74d457a4a05877dd83cc44f2ea28261de4a009f38bdf85fdb3d"
+    },
+    {
+      "source_id": "SC-T-0562",
+      "kind": "matched_join",
+      "family": "double door with rubber collar",
+      "pair": "SC-2-11-05",
+      "visual": "S",
+      "reason": "Dense square window grid is coherent but lacks useful doorway or passage emphasis",
+      "geometry": "L y=125..160, sill 161; edge exact; extra 6 fail",
+      "reply_sha256": "08ebb85d94a0881bba1509853153dcd65ee7cfd5b143b4a0360bcbae228275b2",
+      "plane_sha256": "ca2414fdd842baac9c2a1738cdc442bf493becc2db150c24ddf13c1d4c502ff7",
+      "png_sha256": "1853bd44f048e42302cec07ff41429f88ccbdecb3d68b4221b4817f2c53691a0",
+      "admitted_baseline_sha256": "e318f4b5998c2c3c274ca3d0cb4dbefcd36c01461722491bf7a84aeb2b8b9a0b"
+    },
+    {
+      "source_id": "SC-T-0569",
+      "kind": "intact_open_pair",
+      "family": "double door with rubber collar",
+      "pair": "SC-2-11-09",
+      "visual": "P",
+      "reason": "Angular pale halo and deeply inset gasket make an effective pressure gate",
+      "geometry": "intact: exact patch, 30,327 exterior changes",
+      "reply_sha256": "db5d959752dbc8d7e580bdd8ec4060f8191bbe2c1539431bdb4fae40f89e7690",
+      "plane_sha256": "3c9d690000f42719dfc1d42197c31539bb057d6590ea79275e62ce400627c3eb",
+      "png_sha256": "319b66d0de09e95970a5a92b8f9fd434b6b7f4cab602c8c16c672ed03b9698e0",
+      "admitted_baseline_sha256": "b1c2d9e6d7f53d15a70f17bbeecdc219f37d5f64fe1a90f2f5ad9e801311ba25"
+    },
+    {
+      "source_id": "SC-T-0570",
+      "kind": "intact_open_pair",
+      "family": "double door with rubber collar",
+      "pair": "SC-2-11-09",
+      "visual": "P",
+      "reason": "Teal X-braced wings and an open central register sit within a clean mechanical frame",
+      "geometry": "opened: exact patch, 30,327 exterior changes",
+      "reply_sha256": "b7bfba1cb9addb3241a00f84d5699e25df9d47fb2e1ef6c06bf084661eceab76",
+      "plane_sha256": "246a89f2708067c280d43c7f6903fbd5e750c8c26f3a890ef0b45ea4e796dc33",
+      "png_sha256": "aa95ec18364513be84bb1c27dcfb7bd2ae9d33196e737ea1d4c2bfa8fe72f428",
+      "admitted_baseline_sha256": "d563284d61c1662fc434a623ba2c9809c85ae88d71e03b43532e1238f0232b0f"
+    },
+    {
+      "source_id": "SC-T-0583",
+      "kind": "matched_join",
+      "family": "thermal inspection chamber",
+      "pair": "SC-2-12-04",
+      "visual": "P",
+      "reason": "Nested teal rail outlines and amber task heads form a convincing thermal eye",
+      "geometry": "R y=136..165, sill 166; edge exact; extra 6 fail",
+      "reply_sha256": "ee05d336c2b1bbd0fe24456fd5e92bb27380be5c99dd1e6ba2d6be33bf5dcd3e",
+      "plane_sha256": "8f95924f78748a90425b176516272817767f029da710a82450b42eb5594c593b",
+      "png_sha256": "15239c4cb8ec505f7aee1fed858010e78157f537aae06cbd8e381076789bbd64",
+      "admitted_baseline_sha256": "618963d98585454eb887dca87089aabbe64a46aa8e1a301c168a4e7c1579cb44"
+    },
+    {
+      "source_id": "SC-T-0584",
+      "kind": "matched_join",
+      "family": "thermal inspection chamber",
+      "pair": "SC-2-12-04",
+      "visual": "P",
+      "reason": "Three heavy bays carry detailed sensor stacks and round warm corner fixtures",
+      "geometry": "L y=136..165, sill 166; edge exact; extra 6 fail",
+      "reply_sha256": "af6672bf0aca86302abcbf06a28a5261e9ab3182f45a1779c8a29cac07532a72",
+      "plane_sha256": "80e7599a6167806bb7f2ff9bf755a6139078bea13b8f92c2130de290ed52b052",
+      "png_sha256": "ee304b1f9a702393b4b2ef4a3277a8f4f4510301a99adafa65bc0473b06e36f5",
+      "admitted_baseline_sha256": "04a0bc3efd26d97b1bfd40b3d8d37fab06320a6bb69621fe110605d55fc3d217"
+    },
+    {
+      "source_id": "SC-T-0591",
+      "kind": "intact_open_pair",
+      "family": "thermal inspection chamber",
+      "pair": "SC-2-12-08",
+      "visual": "P",
+      "reason": "Leaning rust supports and intake slats make a weight-bearing lid assembly",
+      "geometry": "intact: exact patch, 26,813 exterior changes",
+      "reply_sha256": "1fadb3c9e9605cd45910cce63e29ee51a995ebb92099d1c631b8e207a6e4054f",
+      "plane_sha256": "34ad1ca419922bc49dcb00416c976444c8d5ce399f285f82603a838e32042fbe",
+      "png_sha256": "cfc19b8541967e30385066d2bf669cf045478f0506282ff5e940fb06d8d0c044",
+      "admitted_baseline_sha256": "94209af68894916578b3588b50ad274dd60e0097558737d5d1abc1ed5b428c9f"
+    },
+    {
+      "source_id": "SC-T-0592",
+      "kind": "intact_open_pair",
+      "family": "thermal inspection chamber",
+      "pair": "SC-2-12-08",
+      "visual": "P",
+      "reason": "Deep rectangular black opening has a strong teal inner lip and chamfered surround",
+      "geometry": "opened: exact patch, 26,813 exterior changes",
+      "reply_sha256": "2889aeb0e902a8d245624e25f55397b32cc8815c4deec1faa79ee7ad0eb7057f",
+      "plane_sha256": "380a4c7aa7d317222699a2652edb3581250691a06a993e96780b57bb83fe7683",
+      "png_sha256": "829b54ac66b7ce1e9a88b7b43b328e5e1302777e028dd2f103d4c1b8aa192cb3",
+      "admitted_baseline_sha256": "7e999ec9eb0646f0bb356279e76557b2199bdb07bd8631c3de0976a1592e1a1d"
+    },
+    {
+      "source_id": "SC-T-0599",
+      "kind": "layer_donor",
+      "family": "thermal inspection chamber",
+      "pair": "SC-2-12-12",
+      "visual": "P",
+      "reason": "Isolated stepped thermal cabin with right inspection plate and asymmetrical base",
+      "geometry": "Layer donor, 15,560 occupied cells, bounds [20, 29, 161, 169]",
+      "reply_sha256": "2c0be0610b26283f6ae0f6574aff6ba35b79ee4fa934172051ea349a46c6f2f6",
+      "plane_sha256": "336c514d778c296eabe17cbf92603a46cb950677a9cdb8324d02382b4a4f2bce",
+      "png_sha256": "ab0b3e9a0356884504374674f8b802a06d5b0a59957b5ff623ad647e9d0274ad",
+      "admitted_baseline_sha256": "614fa1c59b8d58c234c5bdd8cf3e982261a147abc431b660cde36669d388e6df"
+    },
+    {
+      "source_id": "SC-T-0600",
+      "kind": "layer_donor",
+      "family": "thermal inspection chamber",
+      "pair": "SC-2-12-12",
+      "visual": "P",
+      "reason": "Low teal gauge on independently readable struts and knuckle fasteners",
+      "geometry": "Layer donor, 17,416 occupied cells, bounds [19, 22, 177, 184]",
+      "reply_sha256": "4ef9cb45fc131b7b9f4a53c9de63f9da6ed80322e8c11bf9136e9bd5f186aa6f",
+      "plane_sha256": "ed6b1f5d6756179eefdfa513ace59edcee5785232fcaf42becf0f7d0eeed64c7",
+      "png_sha256": "7ed8fc776d4732c478831192946912c160c3bd8ecb53db6c1ffd19d39e90ff6f",
+      "admitted_baseline_sha256": "648aead6d44451d1161df2e0fcc707e7a6d4d5f7c54b6864370e07ecc493832f"
+    },
+    {
+      "source_id": "SC-T-0605",
+      "kind": "matched_join",
+      "family": "oxide wet sump window",
+      "pair": "SC-2-13-03",
+      "visual": "P",
+      "reason": "Dense teal line work and burnt lower inspection slot make a plausible control wall",
+      "geometry": "R y=114..157, sill 158; edge exact; extra 6 fail",
+      "reply_sha256": "dc3be608e0b2f231df1208d28e481ad25b4e1981fb4debfcbb71d197e59f91ab",
+      "plane_sha256": "e4cce8b2da15f4bbe1a77a2de8adf3dc8ee728788d0e1bc435e7de640be9c636",
+      "png_sha256": "d5f0c66377f4c5faa63d8b6419f58e2a0551bfc70c6a9c2a58f3885406fcd118",
+      "admitted_baseline_sha256": "bad5f7a78d275c892809357dbae8771ea2b7aa9865e79e0feaee20d3c1f89e87"
+    },
+    {
+      "source_id": "SC-T-0606",
+      "kind": "matched_join",
+      "family": "oxide wet sump window",
+      "pair": "SC-2-13-03",
+      "visual": "S",
+      "reason": "Weathered lintel and dark sump vents are portable, but the broad scene is too uniform",
+      "geometry": "L y=114..157, sill 158; edge exact; extra 6 fail",
+      "reply_sha256": "41ac29a8449b38206a5aa5cc0b4703ab9969e17c7c6522aad50ebb4b7805ef8a",
+      "plane_sha256": "2fde839fbdc4d46a506be4027f6778bd3961e5b7ae486ff78dc033d00da891e7",
+      "png_sha256": "bcaa5b3809782c1ed5a457fb0f0b0f16d5166e597d556d4bd761230526505a58",
+      "admitted_baseline_sha256": "944f02bda7a510359ab26946b625c7fbcd0b4248330fcd5ca12682bce14df53c"
+    },
+    {
+      "source_id": "SC-T-0613",
+      "kind": "matched_join",
+      "family": "oxide wet sump window",
+      "pair": "SC-2-13-07",
+      "visual": "S",
+      "reason": "Bright checker glazing works as a cladding donor rather than a complete wet room",
+      "geometry": "R y=137..166, sill 167; edge exact; extra 6 fail",
+      "reply_sha256": "0a14737f9325cc5cebdd220e5d9e1d1b106eca23d91907df27aa36fa7f0423be",
+      "plane_sha256": "f1e2978bb28f729a3a39944c79d498b5dda0c80ad224bd2d090cb2b27b507081",
+      "png_sha256": "d2cabfa57eccdf918a5095abff435e3ef8a458be130a736f903f4bc0d05a5170",
+      "admitted_baseline_sha256": "dcd8b56b0ee78e840ec0a88c88745de7f3cb4288966c8384c84af180d385ecff"
+    },
+    {
+      "source_id": "SC-T-0614",
+      "kind": "matched_join",
+      "family": "oxide wet sump window",
+      "pair": "SC-2-13-07",
+      "visual": "P",
+      "reason": "Offset green height and a distinctive copper wet-sump insert create useful visual hierarchy",
+      "geometry": "L y=137..166, sill 167; edge exact; extra 6 fail",
+      "reply_sha256": "ef1b43a2c9d42c7761703d2eb25a6e625e0a4674d60ed70a7a28eae1e17f3559",
+      "plane_sha256": "c5e241fbb76c043425941e794e9d5b688b0bbb894efffe5def8c6d6de35b786c",
+      "png_sha256": "a3b581a18f7dbfdc4dd8bcf8b85104989aabf860372db590efffc59bc8701d12",
+      "admitted_baseline_sha256": "20b409ab906605598da943f2d02e38326cbb6864d6fde2a14c14a880aa9a42e5"
+    },
+    {
+      "source_id": "SC-T-0621",
+      "kind": "layer_donor",
+      "family": "oxide wet sump window",
+      "pair": "SC-2-13-11",
+      "visual": "P",
+      "reason": "Freestanding compact sump housing on two small feet with independent side fans",
+      "geometry": "Layer donor, 18,614 occupied cells, bounds [18, 20, 171, 178]",
+      "reply_sha256": "2c60d7ce0151bc71bf9ca61694a36c437528f50d9b9be6391b36a2cf241d0db7",
+      "plane_sha256": "4a5cbe71abc22220e3bb8628c50e03527556a5a63a34358bc1b473d42e568e97",
+      "png_sha256": "75b6f456cb760cc54e66e730c20eb60281c0d05ca38f04b743ceac0baf20cc7c",
+      "admitted_baseline_sha256": "ff9995d500b35a984c1cda8dfe8e89ccc17de47248342cbf162ba06ee4cc417c"
+    },
+    {
+      "source_id": "SC-T-0622",
+      "kind": "layer_donor",
+      "family": "oxide wet sump window",
+      "pair": "SC-2-13-11",
+      "visual": "P",
+      "reason": "Airy white external frame encloses a small dark-orange pump and paired green cells",
+      "geometry": "Layer donor, 12,381 occupied cells, bounds [28, 29, 171, 176]",
+      "reply_sha256": "bc39bd4a0b0709108757d72ff5c21fd1cad02d2e8ee84fc21de73af666836026",
+      "plane_sha256": "50740b238b47322f1cce66d98bb3e59e32cfbe684c5c66d4ea11a5ca6f2399ea",
+      "png_sha256": "8904d2885dbe7a64650919886ccb6dd3a0bae23f15cdb9e3f22e04fcb4a59d26",
+      "admitted_baseline_sha256": "a8c091d5a9dec34c16911f6b23deee8a8d53e6117e7de2199ba257b517931329"
+    }
+  ]
+}
