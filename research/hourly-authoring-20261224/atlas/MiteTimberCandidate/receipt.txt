@@ -1,0 +1,16 @@
+Initialize godot-rust (API v4.7.stable.official, runtime v4.7.stable.official, safeguards balanced)
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[92mPHYSICS ENGINE 2D: Rapier2D v0.35.2[39m[0m
+MITE 7 true 0 {"hash":"b4a3eb34e9007181","mite":1,"wall":95,"wood":20}
+MITE 7 true 16 {"hash":"d1f8008c524a5380","mite":1,"wall":95,"wood":13}
+MITE 7 true 64 {"hash":"5bfaac2acd358de4","mite":1,"wall":95,"wood":0}
+MITE 7 true 128 {"hash":"56a471ec59894dcd","mite":1,"wall":95,"wood":0}
+MITE 1 true 0 {"hash":"9d62e65a08438a19","mite":1,"wall":115,"wood":0}
+MITE 1 true 16 {"hash":"43b17f7841fa2f38","mite":1,"wall":115,"wood":0}
+MITE 1 true 64 {"hash":"9303f5ea810f4794","mite":1,"wall":115,"wood":0}
+MITE 1 true 128 {"hash":"a3c6d754341995c2","mite":1,"wall":115,"wood":0}
+MITE 7 false 0 {"hash":"d27a58090195e2f3","mite":0,"wall":95,"wood":20}
+MITE 7 false 16 {"hash":"06ac7be6b56390de","mite":0,"wall":95,"wood":20}
+MITE 7 false 64 {"hash":"05fdaff4c7aa790e","mite":0,"wall":95,"wood":20}
+MITE 7 false 128 {"hash":"d08cced4b91eda4e","mite":0,"wall":95,"wood":20}
