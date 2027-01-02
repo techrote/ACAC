@@ -1,0 +1,236 @@
+{
+  "qualification": "native_headless_only",
+  "native_render_verified": false,
+  "headless_rows": 12,
+  "artifact_sha256": {
+    "headless_log": "ce2f9cc21dbdbc695dbb5718ddbf3dcc6b6b9ca5554331fe34240acbf98085b6"
+  },
+  "fixture_sha256": {
+    "moss_ledge": "68125c17c9a7438e6494c03ba3b3de370c9a8c74ac114be14d708b8684a746e4",
+    "plain_ledge": "bc0ad45f7d95dac0dbc738c35fcace89a587f97cb8c1f115ea3638d4ad094831",
+    "moss_open": "23fc88f71a3c2b58e49d9bef093f125e1b2cb666a6bbf0d3cba0adc715b92353"
+  },
+  "samples": {
+    "moss_ledge": [
+      {
+        "tick": 0,
+        "counts": {
+          "0": 260544,
+          "1": 1024,
+          "14": 64,
+          "97": 512
+        },
+        "hash": "637e920178f3d680",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 0,
+          "receiver": 0,
+          "spawn": 64,
+          "under_ledge": 0
+        }
+      },
+      {
+        "tick": 32,
+        "counts": {
+          "0": 260544,
+          "1": 1024,
+          "14": 64,
+          "97": 512
+        },
+        "hash": "430e4612843b4112",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 52,
+          "receiver": 0,
+          "spawn": 0,
+          "under_ledge": 0
+        }
+      },
+      {
+        "tick": 96,
+        "counts": {
+          "0": 260544,
+          "1": 1024,
+          "14": 64,
+          "97": 512
+        },
+        "hash": "764bf0d6599e5a1e",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 64,
+          "receiver": 0,
+          "spawn": 0,
+          "under_ledge": 0
+        }
+      },
+      {
+        "tick": 192,
+        "counts": {
+          "0": 260544,
+          "1": 1024,
+          "14": 64,
+          "97": 512
+        },
+        "hash": "66812832ee02807e",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 64,
+          "receiver": 0,
+          "spawn": 0,
+          "under_ledge": 0
+        }
+      }
+    ],
+    "plain_ledge": [
+      {
+        "tick": 0,
+        "counts": {
+          "0": 260544,
+          "1": 1536,
+          "14": 64
+        },
+        "hash": "8ba580aee683e200",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 0,
+          "receiver": 0,
+          "spawn": 64,
+          "under_ledge": 0
+        }
+      },
+      {
+        "tick": 32,
+        "counts": {
+          "0": 260544,
+          "1": 1536,
+          "14": 64
+        },
+        "hash": "8c35f43f75b79292",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 52,
+          "receiver": 0,
+          "spawn": 0,
+          "under_ledge": 0
+        }
+      },
+      {
+        "tick": 96,
+        "counts": {
+          "0": 260544,
+          "1": 1536,
+          "14": 64
+        },
+        "hash": "78b00231e82a009e",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 64,
+          "receiver": 0,
+          "spawn": 0,
+          "under_ledge": 0
+        }
+      },
+      {
+        "tick": 192,
+        "counts": {
+          "0": 260544,
+          "1": 1536,
+          "14": 64
+        },
+        "hash": "730c40eba6f42afe",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 64,
+          "receiver": 0,
+          "spawn": 0,
+          "under_ledge": 0
+        }
+      }
+    ],
+    "moss_open": [
+      {
+        "tick": 0,
+        "counts": {
+          "0": 260544,
+          "1": 1024,
+          "14": 64,
+          "97": 512
+        },
+        "hash": "c66d6650c7a10800",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 0,
+          "receiver": 0,
+          "spawn": 64,
+          "under_ledge": 0
+        }
+      },
+      {
+        "tick": 32,
+        "counts": {
+          "0": 260544,
+          "1": 1024,
+          "14": 64,
+          "97": 512
+        },
+        "hash": "b621fd856abb3392",
+        "zones": {
+          "above_ledge": 64,
+          "ledge_contact": 52,
+          "receiver": 0,
+          "spawn": 0,
+          "under_ledge": 0
+        }
+      },
+      {
+        "tick": 96,
+        "counts": {
+          "0": 260544,
+          "1": 1024,
+          "14": 64,
+          "97": 512
+        },
+        "hash": "e469612f30959e9c",
+        "zones": {
+          "above_ledge": 0,
+          "ledge_contact": 0,
+          "receiver": 0,
+          "spawn": 0,
+          "under_ledge": 64
+        }
+      },
+      {
+        "tick": 192,
+        "counts": {
+          "0": 260544,
+          "1": 1024,
+          "14": 64,
+          "97": 512
+        },
+        "hash": "aa79e8224e2d23f2",
+        "zones": {
+          "above_ledge": 0,
+          "ledge_contact": 0,
+          "receiver": 64,
+          "spawn": 0,
+          "under_ledge": 64
+        }
+      }
+    ]
+  },
+  "roster_native_render_verified_unchanged": 132,
+  "source": {
+    "atlas_base": "b9f9da5b8acb49b7b37f19de594d8853f71983a6",
+    "roster_blob": "c1da87a549dbaf4564363fc807863cd44e349de4",
+    "package_commit": "cca90f792582099047a5809de7c142fdd81883b1",
+    "embedded_native_source_commit": "4a45d2381a54532edbcf67304cd76afaf795ad81",
+    "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+    "godot_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "workers": 1,
+    "extent": [
+      512,
+      512
+    ],
+    "wave_flow": false
+  }
+}
