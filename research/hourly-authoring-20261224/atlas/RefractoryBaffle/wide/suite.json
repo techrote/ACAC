@@ -1,0 +1,12 @@
+[
+  {
+    "label": "BaffleWideDrop",
+    "file": "BaffleWideDrop.u16",
+    "material": 116,
+    "reference_count": 1056,
+    "count_water": 0,
+    "stops": [],
+    "cut": false,
+    "sha256": "4fa3d37151864262e52691bf5dca9e33dc2007eab0afd03cd8114c10204afdcd"
+  }
+]

@@ -1,0 +1,454 @@
+{
+  "total": 456,
+  "native": 450,
+  "counts": {
+    "pick": 382,
+    "situational": 66,
+    "technical hold": 6,
+    "visual hold": 2
+  },
+  "by_lane": {
+    "A": {
+      "total": 144,
+      "native": 143,
+      "counts": {
+        "pick": 131,
+        "situational": 12,
+        "technical hold": 1
+      },
+      "bilateral_4": 65,
+      "bilateral_18": 4,
+      "input_tokens": 58404,
+      "output_tokens": 517021
+    },
+    "B": {
+      "total": 96,
+      "native": 96,
+      "counts": {
+        "pick": 69,
+        "situational": 25,
+        "visual hold": 2
+      },
+      "bilateral_4": 46,
+      "bilateral_18": 2,
+      "input_tokens": 38957,
+      "output_tokens": 367108
+    },
+    "C": {
+      "total": 108,
+      "native": 105,
+      "counts": {
+        "pick": 94,
+        "situational": 11,
+        "technical hold": 3
+      },
+      "bilateral_4": 47,
+      "bilateral_18": 2,
+      "input_tokens": 43942,
+      "output_tokens": 409121
+    },
+    "B-REMAINDER": {
+      "total": 60,
+      "native": 60,
+      "counts": {
+        "pick": 46,
+        "situational": 14
+      },
+      "bilateral_4": 32,
+      "bilateral_18": 3,
+      "input_tokens": 24452,
+      "output_tokens": 232951
+    },
+    "C-REMAINDER": {
+      "total": 48,
+      "native": 46,
+      "counts": {
+        "pick": 42,
+        "situational": 4,
+        "technical hold": 2
+      },
+      "bilateral_4": 21,
+      "bilateral_18": 2,
+      "input_tokens": 19483,
+      "output_tokens": 182416
+    }
+  },
+  "source_plan_sha256": "da2858f601ce5f21a3221b148df190010875bf9b7343c55af5313d30b71d9436",
+  "source_receipt_ledger_sha256": "239629d4c90717e0a30f11ef87d5aeec13fe236ddef47d4201907040d6faebfe",
+  "renderer_pins": [
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+    },
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+    },
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "f52261a1e33549835cf76a7c2635648609488e2f37382c74cf876dfe4eb8ac87"
+    },
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+    },
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "f52261a1e33549835cf76a7c2635648609488e2f37382c74cf876dfe4eb8ac87"
+    }
+  ],
+  "deep_bilateral_candidates": [
+    {
+      "source_id": "gh-prod-terra-03-06-09",
+      "family": "Fern Elevator",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 184,
+          "clear_y1": 207,
+          "support_y": 208,
+          "contiguous_clear_and_supported_inward": 68
+        },
+        {
+          "side": "right",
+          "clear_y0": 97,
+          "clear_y1": 120,
+          "support_y": 121,
+          "contiguous_clear_and_supported_inward": 67
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-03-06-03",
+      "family": "Fern Elevator",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 61,
+          "clear_y1": 84,
+          "support_y": 85,
+          "contiguous_clear_and_supported_inward": 45
+        },
+        {
+          "side": "right",
+          "clear_y0": 87,
+          "clear_y1": 110,
+          "support_y": 111,
+          "contiguous_clear_and_supported_inward": 48
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-17-04-03",
+      "family": "Vine Parapet",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 61,
+          "clear_y1": 84,
+          "support_y": 85,
+          "contiguous_clear_and_supported_inward": 39
+        },
+        {
+          "side": "right",
+          "clear_y0": 87,
+          "clear_y1": 110,
+          "support_y": 111,
+          "contiguous_clear_and_supported_inward": 36
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-23-02-01",
+      "family": "Trellis Interchange",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 78,
+          "clear_y1": 101,
+          "support_y": 102,
+          "contiguous_clear_and_supported_inward": 31
+        },
+        {
+          "side": "right",
+          "clear_y0": 78,
+          "clear_y1": 101,
+          "support_y": 102,
+          "contiguous_clear_and_supported_inward": 31
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-18-08-09",
+      "family": "Broken Test Cells",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 184,
+          "clear_y1": 207,
+          "support_y": 208,
+          "contiguous_clear_and_supported_inward": 54
+        },
+        {
+          "side": "right",
+          "clear_y0": 97,
+          "clear_y1": 120,
+          "support_y": 121,
+          "contiguous_clear_and_supported_inward": 29
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-14-01-09",
+      "family": "Boiler Orchidarium",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 184,
+          "clear_y1": 207,
+          "support_y": 208,
+          "contiguous_clear_and_supported_inward": 39
+        },
+        {
+          "side": "right",
+          "clear_y0": 97,
+          "clear_y1": 120,
+          "support_y": 121,
+          "contiguous_clear_and_supported_inward": 24
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-04-02-01",
+      "family": "Cedar Walk",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 78,
+          "clear_y1": 101,
+          "support_y": 102,
+          "contiguous_clear_and_supported_inward": 23
+        },
+        {
+          "side": "right",
+          "clear_y0": 78,
+          "clear_y1": 101,
+          "support_y": 102,
+          "contiguous_clear_and_supported_inward": 49
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-17-01-09",
+      "family": "Vine Parapet",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 184,
+          "clear_y1": 207,
+          "support_y": 208,
+          "contiguous_clear_and_supported_inward": 22
+        },
+        {
+          "side": "right",
+          "clear_y0": 97,
+          "clear_y1": 120,
+          "support_y": 121,
+          "contiguous_clear_and_supported_inward": 23
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-20-05-05",
+      "family": "Hanging Lens",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 115,
+          "clear_y1": 138,
+          "support_y": 139,
+          "contiguous_clear_and_supported_inward": 26
+        },
+        {
+          "side": "right",
+          "clear_y0": 71,
+          "clear_y1": 94,
+          "support_y": 95,
+          "contiguous_clear_and_supported_inward": 21
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-07-06-03",
+      "family": "Mossy Spillway",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 61,
+          "clear_y1": 84,
+          "support_y": 85,
+          "contiguous_clear_and_supported_inward": 18
+        },
+        {
+          "side": "right",
+          "clear_y0": 87,
+          "clear_y1": 110,
+          "support_y": 111,
+          "contiguous_clear_and_supported_inward": 43
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-14-08-12",
+      "family": "Boiler Orchidarium",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 92,
+          "clear_y1": 115,
+          "support_y": 116,
+          "contiguous_clear_and_supported_inward": 18
+        },
+        {
+          "side": "right",
+          "clear_y0": 92,
+          "clear_y1": 115,
+          "support_y": 116,
+          "contiguous_clear_and_supported_inward": 25
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-23-04-05",
+      "family": "Trellis Interchange",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 115,
+          "clear_y1": 138,
+          "support_y": 139,
+          "contiguous_clear_and_supported_inward": 18
+        },
+        {
+          "side": "right",
+          "clear_y0": 71,
+          "clear_y1": 94,
+          "support_y": 95,
+          "contiguous_clear_and_supported_inward": 18
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-20-02-08",
+      "family": "Hanging Lens",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 207,
+          "clear_y1": 230,
+          "support_y": 231,
+          "contiguous_clear_and_supported_inward": 29
+        },
+        {
+          "side": "right",
+          "clear_y0": 120,
+          "clear_y1": 143,
+          "support_y": 144,
+          "contiguous_clear_and_supported_inward": 18
+        }
+      ],
+      "rating": "pick"
+    }
+  ],
+  "cohort": {
+    "completed": 2303,
+    "reconciled": 2175,
+    "remaining": 128
+  },
+  "by_size": {
+    "128x128": {
+      "pick": 72,
+      "situational": 7,
+      "visual hold": 1
+    },
+    "128x192": {
+      "pick": 30,
+      "situational": 9,
+      "visual hold": 1
+    },
+    "128x256": {
+      "pick": 34,
+      "situational": 6
+    },
+    "192x128": {
+      "situational": 6,
+      "pick": 17,
+      "technical hold": 1
+    },
+    "192x192": {
+      "pick": 36,
+      "situational": 4
+    },
+    "192x256": {
+      "pick": 33,
+      "situational": 6,
+      "technical hold": 1
+    },
+    "256x128": {
+      "pick": 76,
+      "situational": 12
+    },
+    "256x192": {
+      "pick": 10,
+      "technical hold": 1,
+      "situational": 5
+    },
+    "256x256": {
+      "pick": 74,
+      "situational": 11,
+      "technical hold": 3
+    }
+  }
+}

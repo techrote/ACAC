@@ -1,0 +1,15 @@
+[
+  {
+    "id": "service-loops-1226-terra-1076",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 5,
+    "value": {
+      "material": 72.0,
+      "radius": 20.0,
+      "shape": "disc",
+      "x": 32.0,
+      "y": 18.0
+    }
+  }
+]

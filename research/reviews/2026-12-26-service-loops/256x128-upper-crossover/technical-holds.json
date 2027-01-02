@@ -1,0 +1,84 @@
+[
+  {
+    "id": "service-loops-1226-terra-0018",
+    "status": "geometry_refused",
+    "why": "Invalid or outside rectangle/line.",
+    "op": 87,
+    "value": {
+      "material": 114.0,
+      "shape": "rectangle",
+      "x0": 94.0,
+      "x1": 70.0,
+      "y0": 29.0,
+      "y1": 33.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-0068",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 62,
+    "value": {
+      "material": 58.0,
+      "radius": 12.0,
+      "shape": "disc",
+      "x": 11.0,
+      "y": 34.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-0500",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 69,
+    "value": {
+      "material": 27.0,
+      "radius": 10.0,
+      "shape": "disc",
+      "x": 247.0,
+      "y": 23.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-0530",
+    "status": "budget_refused",
+    "why": null,
+    "op": null,
+    "value": null
+  },
+  {
+    "id": "service-loops-1226-terra-0962",
+    "status": "geometry_refused",
+    "why": "Use a material ID from the workbench paint palette.",
+    "op": 1,
+    "value": {
+      "material": "Slate",
+      "shape": "rectangle",
+      "x0": 0.0,
+      "x1": 255.0,
+      "y0": 0.0,
+      "y1": 127.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-1035",
+    "status": "budget_refused",
+    "why": null,
+    "op": null,
+    "value": null
+  },
+  {
+    "id": "service-loops-1226-terra-1498",
+    "status": "geometry_refused",
+    "why": "Invalid or outside rectangle/line.",
+    "op": 37,
+    "value": {
+      "material": 58.0,
+      "shape": "rectangle",
+      "x0": 212.0,
+      "x1": 256.0,
+      "y0": 83.0,
+      "y1": 93.0
+    }
+  }
+]

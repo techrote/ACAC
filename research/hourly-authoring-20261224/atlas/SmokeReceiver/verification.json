@@ -1,0 +1,606 @@
+{
+  "runtime": "Workbench-047a8d743f8f",
+  "render_path": "OpenGL 3.3 Compatibility",
+  "result": {
+    "label": "SmokeReceiver",
+    "input_sha256": "7348c09441c0b189355c5de45169b6585af45910fb6b30d2761c88cafe0985b5",
+    "initial_full_material_sha256": "c901028af54290095813ef322dc4263cc0fd4cc0dea252826ff0435e64a4b462",
+    "reset_full_material_sha256": "c901028af54290095813ef322dc4263cc0fd4cc0dea252826ff0435e64a4b462",
+    "reads": [
+      {
+        "count": 2720,
+        "crop_sha256": "4649102d5384a4f98f2438f62554c5438355da9af6d37baf1905d5aa636aa2f0",
+        "fire": [
+          336,
+          336,
+          336,
+          0
+        ],
+        "oil": [
+          680,
+          680,
+          680,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 0,
+        "upper_fire": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 2720,
+        "crop_sha256": "77328162530e0970a7dcbdce95975edfbf38572a4b6b792a6d48ab7885c66d8b",
+        "fire": [
+          336,
+          336,
+          337,
+          0
+        ],
+        "oil": [
+          680,
+          680,
+          680,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 8,
+        "upper_fire": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 2720,
+        "crop_sha256": "98deca8dfb609fd88ea1f1bc107f8f1f2c7d6c38cd1ca277b5e1af9fb649281d",
+        "fire": [
+          346,
+          341,
+          344,
+          0
+        ],
+        "oil": [
+          680,
+          680,
+          680,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 16,
+        "upper_fire": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 2720,
+        "crop_sha256": "83906278e07eb64e62383a17848591d2e59d76b518c595ec21a759e5c5e7b7bd",
+        "fire": [
+          388,
+          370,
+          376,
+          0
+        ],
+        "oil": [
+          680,
+          680,
+          680,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 32,
+        "upper_fire": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 2720,
+        "crop_sha256": "5c489f8db3876b8409a3cf58cb7d9a8dfce08b45ef13769effe2ed3a458077f9",
+        "fire": [
+          422,
+          405,
+          408,
+          0
+        ],
+        "oil": [
+          680,
+          680,
+          680,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          10,
+          5,
+          8,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 48,
+        "upper_fire": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 2720,
+        "crop_sha256": "953a9261ea9142d2ca97173af56913380a199fbe64ea6c5b5ca82a373ea2ac7d",
+        "fire": [
+          422,
+          427,
+          422,
+          0
+        ],
+        "oil": [
+          680,
+          680,
+          680,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          52,
+          34,
+          40,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 64,
+        "upper_fire": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 2720,
+        "crop_sha256": "289a37e0339aadfde83c01718d2121e37f784f65aa937c5d4167741684ed63ab",
+        "fire": [
+          419,
+          432,
+          417,
+          0
+        ],
+        "oil": [
+          680,
+          680,
+          680,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          138,
+          125,
+          126,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 96,
+        "upper_fire": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          7,
+          4,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 2643,
+        "crop_sha256": "96f436c358e2e2caa9df4a4cb19200e933fcc0d8df4b75517eed4ad274299574",
+        "fire": [
+          426,
+          419,
+          416,
+          0
+        ],
+        "oil": [
+          655,
+          656,
+          652,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          221,
+          221,
+          207,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 128,
+        "upper_fire": [
+          16,
+          13,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          54,
+          52,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 692,
+        "crop_sha256": "f8f3a27ceb6d5589c4ac4b0f00864f77c3a18f3b2b5bec8382ea347540bc20c8",
+        "fire": [
+          341,
+          348,
+          339,
+          0
+        ],
+        "oil": [
+          3,
+          7,
+          2,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          325,
+          328,
+          295,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 208,
+        "upper_fire": [
+          119,
+          114,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          167,
+          162,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      },
+      {
+        "count": 692,
+        "crop_sha256": "8e2057ceb930cec5a47f213c8388b3195eb8ccaba6cc4198bd3b482f25f7e2ae",
+        "fire": [
+          5,
+          18,
+          4,
+          0
+        ],
+        "oil": [
+          3,
+          7,
+          2,
+          680
+        ],
+        "receiver_smoke": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "smoke": [
+          698,
+          754,
+          659,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tick": 416,
+        "upper_fire": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "upper_smoke": [
+          487,
+          508,
+          0,
+          0
+        ],
+        "water": [
+          0,
+          360,
+          360,
+          360
+        ],
+        "water_cells": 1080
+      }
+    ],
+    "reset": {
+      "count": 2720,
+      "crop_sha256": "4649102d5384a4f98f2438f62554c5438355da9af6d37baf1905d5aa636aa2f0",
+      "fire": [
+        336,
+        336,
+        336,
+        0
+      ],
+      "oil": [
+        680,
+        680,
+        680,
+        680
+      ],
+      "receiver_smoke": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "smoke": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "steam": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tick": 0,
+      "upper_fire": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "upper_smoke": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "water": [
+        0,
+        360,
+        360,
+        360
+      ],
+      "water_cells": 1080
+    }
+  }
+}

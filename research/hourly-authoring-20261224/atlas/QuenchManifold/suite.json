@@ -1,0 +1,18 @@
+[
+  {
+    "label": "BasaltManifold",
+    "file": "BasaltManifold.u16",
+    "material": 100,
+    "reference_count": 1568,
+    "count_water": 864,
+    "sha256": "ad002f8717f0857a909a1ba50b2dfcb6fc3d0352dc0c108474eb3d53325e0541"
+  },
+  {
+    "label": "ObsidianManifold",
+    "file": "ObsidianManifold.u16",
+    "material": 101,
+    "reference_count": 1568,
+    "count_water": 864,
+    "sha256": "cbe04cf3f6e2ef19060a9cd03bc7bd0664053b263afcc10ed4ddfa79163fbf33"
+  }
+]

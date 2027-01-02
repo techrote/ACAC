@@ -1,0 +1,23 @@
+{
+  "matched_ticks": 95,
+  "max_delta": {
+    "x": 0.0,
+    "y": 0.0,
+    "vx": 0.0,
+    "vy": 0.0
+  },
+  "ground_or_input_difference": 0,
+  "nodes_exact": true,
+  "finish": [
+    "(5284.666, 294.3479)",
+    "(5284.666, 294.3479)"
+  ],
+  "route_ticks": [
+    164,
+    164
+  ],
+  "ground_samples": [
+    159,
+    159
+  ]
+}

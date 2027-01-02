@@ -1,0 +1,12 @@
+[
+  {
+    "label": "SmokeReceiver",
+    "file": "SmokeReceiver.u16",
+    "material": 16,
+    "reference_count": 2720,
+    "count_water": 1080,
+    "stops": [],
+    "cut": false,
+    "sha256": "7348c09441c0b189355c5de45169b6585af45910fb6b30d2761c88cafe0985b5"
+  }
+]

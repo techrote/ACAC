@@ -1,0 +1,99 @@
+{
+  "selection_base": "8f9f60b1b7b9492ae743d03c2eb04ec8b3e869c1",
+  "source_plan_sha256": "da2858f601ce5f21a3221b148df190010875bf9b7343c55af5313d30b71d9436",
+  "source_receipt_ledger_sha256": "239629d4c90717e0a30f11ef87d5aeec13fe236ddef47d4201907040d6faebfe",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+    "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+  },
+  "ratings": {
+    "pick": 84,
+    "situational": 9,
+    "technical hold": 3
+  },
+  "exact_bilateral_4_cell_count": 55,
+  "deep_bilateral_candidates": [
+    {
+      "id": "gh-prod-terra-20-01-10",
+      "edges": [
+        {
+          "side": "left",
+          "y0": 55,
+          "y1": 78,
+          "floor_y": 79,
+          "clear_supported_depth": 24
+        },
+        {
+          "side": "right",
+          "y0": 55,
+          "y1": 78,
+          "floor_y": 79,
+          "clear_supported_depth": 24
+        }
+      ]
+    },
+    {
+      "id": "gh-prod-terra-03-08-10",
+      "edges": [
+        {
+          "side": "left",
+          "y0": 55,
+          "y1": 78,
+          "floor_y": 79,
+          "clear_supported_depth": 45
+        },
+        {
+          "side": "right",
+          "y0": 55,
+          "y1": 78,
+          "floor_y": 79,
+          "clear_supported_depth": 46
+        }
+      ]
+    },
+    {
+      "id": "gh-prod-terra-12-08-10",
+      "edges": [
+        {
+          "side": "left",
+          "y0": 55,
+          "y1": 78,
+          "floor_y": 79,
+          "clear_supported_depth": 47
+        },
+        {
+          "side": "right",
+          "y0": 55,
+          "y1": 78,
+          "floor_y": 79,
+          "clear_supported_depth": 47
+        }
+      ]
+    },
+    {
+      "id": "gh-prod-terra-23-08-10",
+      "edges": [
+        {
+          "side": "left",
+          "y0": 55,
+          "y1": 78,
+          "floor_y": 79,
+          "clear_supported_depth": 34
+        },
+        {
+          "side": "right",
+          "y0": 55,
+          "y1": 78,
+          "floor_y": 79,
+          "clear_supported_depth": 28
+        }
+      ]
+    }
+  ]
+}

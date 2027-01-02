@@ -1,0 +1,125 @@
+{
+  "total": 95,
+  "native": 90,
+  "counts": {
+    "pick": 78,
+    "technical hold": 5,
+    "situational": 12
+  },
+  "roles": {
+    "breakaway bypass / larger asymmetric junction": {
+      "pick": 19,
+      "bilateral_4": 9,
+      "bilateral_18": 0,
+      "technical hold": 1,
+      "situational": 4
+    },
+    "wet-to-dry crossing / larger asymmetric junction": {
+      "pick": 20,
+      "bilateral_4": 5,
+      "bilateral_18": 0,
+      "situational": 3,
+      "technical hold": 1
+    },
+    "inside-outside transfer / larger asymmetric junction": {
+      "pick": 19,
+      "bilateral_4": 7,
+      "bilateral_18": 1,
+      "situational": 2,
+      "technical hold": 2
+    },
+    "wall-climb spine / larger asymmetric junction": {
+      "pick": 20,
+      "bilateral_4": 9,
+      "bilateral_18": 1,
+      "situational": 3,
+      "technical hold": 1
+    }
+  },
+  "scene_with_bilateral_openings": 30,
+  "scene_with_deep_bilateral_openings": 2,
+  "source_plan_sha256": "da2858f601ce5f21a3221b148df190010875bf9b7343c55af5313d30b71d9436",
+  "source_receipt_ledger_sha256": "239629d4c90717e0a30f11ef87d5aeec13fe236ddef47d4201907040d6faebfe",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+    "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+  },
+  "deep_bilateral_candidates": [
+    [
+      "gh-prod-terra-12-05-09",
+      [
+        {
+          "side": "left",
+          "clear_y0": 184,
+          "clear_y1": 207,
+          "support_y": 208,
+          "contiguous_clear_and_supported_inward": 49
+        },
+        {
+          "side": "right",
+          "clear_y0": 97,
+          "clear_y1": 120,
+          "support_y": 121,
+          "contiguous_clear_and_supported_inward": 23
+        }
+      ]
+    ],
+    [
+      "gh-prod-terra-14-07-09",
+      [
+        {
+          "side": "left",
+          "clear_y0": 184,
+          "clear_y1": 207,
+          "support_y": 208,
+          "contiguous_clear_and_supported_inward": 35
+        },
+        {
+          "side": "right",
+          "clear_y0": 97,
+          "clear_y1": 120,
+          "support_y": 121,
+          "contiguous_clear_and_supported_inward": 24
+        }
+      ]
+    ]
+  ],
+  "technical_holds": [
+    {
+      "id": "gh-prod-terra-03-03-09",
+      "status": "geometry_refused",
+      "why": "Pixel outside canvas.",
+      "op": 21
+    },
+    {
+      "id": "gh-prod-terra-22-04-09",
+      "status": "geometry_refused",
+      "why": "Pixel outside canvas.",
+      "op": 26
+    },
+    {
+      "id": "gh-prod-terra-13-05-09",
+      "status": "geometry_refused",
+      "why": "Pixel outside canvas.",
+      "op": 6
+    },
+    {
+      "id": "gh-prod-terra-14-05-09",
+      "status": "geometry_refused",
+      "why": "Pixel outside canvas.",
+      "op": 22
+    },
+    {
+      "id": "gh-prod-terra-12-07-09",
+      "status": "geometry_refused",
+      "why": "Pixel outside canvas.",
+      "op": 25
+    }
+  ]
+}

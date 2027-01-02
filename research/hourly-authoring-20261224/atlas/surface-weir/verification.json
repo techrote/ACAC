@@ -1,0 +1,127 @@
+{
+  "title": "Surface Weir",
+  "build": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Compatibility / DevRig",
+  "bays": [
+    "low crest/dry",
+    "low crest/wet",
+    "high crest/dry",
+    "high crest/wet"
+  ],
+  "start_sha256": "af86a68b8588034025fb925adea492507f4e770391cae3f83f42db98b66ab3c4",
+  "exact_reset_material_sha256": "9e9af0f3e2115f556b4d1b7d6339f123d9d51d47de555a764fa27c61bb706bd4",
+  "native_render_parity": true,
+  "readbacks": [
+    {
+      "tick": 0,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        1664,
+        0,
+        1664
+      ]
+    },
+    {
+      "tick": 32,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        1664,
+        0,
+        1664
+      ]
+    },
+    {
+      "tick": 80,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        24,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        1664,
+        0,
+        1664
+      ]
+    },
+    {
+      "tick": 144,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        80,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        1664,
+        0,
+        1664
+      ]
+    },
+    {
+      "tick": 256,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        125,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        1664,
+        0,
+        1664
+      ]
+    }
+  ],
+  "frames": {
+    "SurfaceWeir-t00.png": "65d0543e015afe0061b1ba3867cba9e98d27d64920cf425d9042d33d9b8effe2",
+    "SurfaceWeir-t144.png": "f82d69a4d000a54197068b60b1c0534828604edbb9ca9ed8e5e7ea2e8e5f8e54",
+    "SurfaceWeir-t256.png": "5e519c21153c19c19589c23c97922bb6a44a6dfd0e532a5fd547041bae96917f",
+    "SurfaceWeir-t80.png": "1d03f9d197e5ffa3be285f66126fd0ec2ac30b6b603d05ff914fad22c983bed3"
+  }
+}

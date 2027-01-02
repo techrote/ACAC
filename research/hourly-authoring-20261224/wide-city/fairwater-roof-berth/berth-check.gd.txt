@@ -1,0 +1,50 @@
+func check_bay(render:bool)->Dictionary:
+	wb._set_view(Vector2(8046,200),Vector2i(146,220))
+	if not wb.pilot_instance(5):return {"passed":false,"pilot":wb.message}
+	var goals:Array=[Vector2(8172,340),Vector2(8172,240),Vector2(8127,233),Vector2(8097,233),Vector2(8097,242),Vector2(8097,242),Vector2(8097,232),Vector2(8172,240),Vector2(8170,335),Vector2(8172,414)]
+	var mark:Array=[]
+	var trace:Array=[]
+	var t0:int=host.physical_actor_session.tick
+	var last:int=-1
+	var phase:=0
+	var stable:=0
+	var touches:=0
+	var deadline:=Time.get_ticks_msec()+145000
+	var pos:=Vector2.ZERO
+	host.push=true
+	if not wb.toggle_pause():return {}
+	while phase<goals.size() and Time.get_ticks_msec()<deadline:
+		await process_frame
+		var t:int=host.physical_actor_session.tick-t0
+		if t==last:continue
+		last=t
+		if t>1520:break
+		var state:Dictionary=wb.body_state(5)
+		if state.is_empty():continue
+		pos=state.position
+		var velocity:Vector2=state.linear_velocity
+		var target:Vector2=goals[phase]
+		var obs:Dictionary=host.physical_actor_session._view(host.physical_actor_session.slot_for_instance(5),false)
+		var grounded:bool=obs.get("grounded",false)
+		if phase==4:
+			host.command=Vector2(clampf((target.x-pos.x)*.1-velocity.x*0.016,-.45,.45),.43)
+		elif phase==5:
+			host.command=Vector2.ZERO
+		else:
+			host.command=((target-pos)*0.08-velocity*0.015).limit_length(1.0)
+		var along_deck:bool=absf(pos.x-8097.)<4. and absf(pos.y-241.5)<1.8 and velocity.length()<4.
+		var correct:=pos.distance_to(target)<3.8 and velocity.length()<25.0
+		if phase==4 or phase==5:correct=grounded and along_deck
+		if correct:
+			stable+=1
+			if phase==5:touches=maxi(touches,stable)
+			if stable>=(48 if phase==5 else 6):
+				mark.append([phase,t,pos.x,pos.y,grounded,velocity.length()])
+				if phase==5 and render:await snap("01-drifter-parked")
+				phase+=1
+				stable=0
+		else:stable=0
+		if t%5==0:trace.append([t,pos.x,pos.y,phase,grounded,velocity.length()])
+	host.push=false
+	if not wb.toggle_pause() or not await ready():return {}
+	return {"passed":phase==goals.size() and touches>=48,"returned":phase==goals.size(),"marks":mark,"trace":trace,"end":[pos.x,pos.y],"neutral_grounded_ticks":touches}

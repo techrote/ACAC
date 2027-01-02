@@ -1,0 +1,271 @@
+{
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    215,
+    96
+  ],
+  "ticks": [
+    0,
+    8,
+    32,
+    96
+  ],
+  "fixture_adapter": "Workbench 047a8d743f8f",
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "native_captures": 24,
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "SteelPlateDry": {
+      "material": 62,
+      "start_sha256": "409e8eea2e6667dcb96f8ffe2af67d6ec2971564d311e1f0776299b2133d07aa",
+      "reset_material_sha256": "e78ddbdc38a6c1e9d5a8b3ded55ebf250fa181807415cc5e724f74d6e742f0be",
+      "target_cells": [
+        144,
+        144,
+        144,
+        144
+      ],
+      "target_mask_sha256": [
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa",
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa",
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa",
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa"
+      ],
+      "acid_cells": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "acid_below": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "material_crop_sha256": [
+        "1e75708eecdddd4d2d014d1f212fd44664a819aef19ff9690cdefd142b7e0a2e",
+        "1e75708eecdddd4d2d014d1f212fd44664a819aef19ff9690cdefd142b7e0a2e",
+        "1e75708eecdddd4d2d014d1f212fd44664a819aef19ff9690cdefd142b7e0a2e",
+        "1e75708eecdddd4d2d014d1f212fd44664a819aef19ff9690cdefd142b7e0a2e"
+      ],
+      "frame_sha256": [
+        "36ce67d53e7c173e75f92933fd5f01ca3fda9b4c73a69d3aa4fb9c6a3395610c",
+        "96561c33cc1ef0bfa108995c11242e43185054e6a2526b53537e3f1b6809de22",
+        "1c2ce6e0fea3dcded29bc2d00c259c71eb9145317be1c9dc68bea304b7340600",
+        "abfb617e09966b678c096dbc067510fda43da3a48910b2f368558ad7a3a3edbc"
+      ]
+    },
+    "SteelPlateAcid": {
+      "material": 62,
+      "start_sha256": "ef8ebf93a893909e9bd1aba2c2990d668b37b906491c1e610318b4259266a021",
+      "reset_material_sha256": "fdaafc69af5bae8ece78269f6d559dadc9842e666bc5d1728e6075d329332fa5",
+      "target_cells": [
+        144,
+        110,
+        16,
+        7
+      ],
+      "target_mask_sha256": [
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa",
+        "d16460d77926cbf7c1687c4922e76275882d6960f9c725d972f17d3272e971f5",
+        "7ae62118122498f13ff1794c8be20e2086fb0012b5e12703ba44adf604b08b47",
+        "20843e0a9a4784817dfcd37aa3ba6519da637c291b309561a395010ace48f767"
+      ],
+      "acid_cells": [
+        800,
+        800,
+        800,
+        800
+      ],
+      "acid_below": [
+        0,
+        0,
+        61,
+        520
+      ],
+      "material_crop_sha256": [
+        "3256e37252647e1de824c071202b9fe74aaceafbd8a9c387359240b778873c77",
+        "7aa72a9c780c6605c405d4a922713092717808bb8444eb6ec1ace06a4ba38bba",
+        "796b8317d35016d19f02e3dbf10063c62331ab4a1cb51bb85c1439a1d5abe72f",
+        "bc879a47e63274baea3fc8657371a1e37dd6be5f81e7a68bb7e1ff21e6e91432"
+      ],
+      "frame_sha256": [
+        "4d2448762dca49d890b4507010d8a9e05e6ffc20904f224754b908026ae4d0a7",
+        "88958beed9361c75c9063003d8319618c93774ef237e494d38962159db413596",
+        "e0037641654de2a0a2ef7df99e4727e8a2d0d9aaf6001bc593ea70e715378797",
+        "b6fc86fdb8d20fb06bd0dffeb5ff8ced1e56991e26a12ab6c373d29777b9507e"
+      ]
+    },
+    "RustedSteelDry": {
+      "material": 65,
+      "start_sha256": "a7fe954bc9827eb6643e8ec9d7a42cfd3617c69c348bb1d95771365a6c17c892",
+      "reset_material_sha256": "8324a5c697081c6a8f5a247098c8fa13ee6719a9e7113add03f234ec681fd9bd",
+      "target_cells": [
+        144,
+        144,
+        144,
+        144
+      ],
+      "target_mask_sha256": [
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa",
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa",
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa",
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa"
+      ],
+      "acid_cells": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "acid_below": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "material_crop_sha256": [
+        "c848949fc31173b7325c1c707e51f6f95c6ddb1d6fe74afa8414d135f214ce26",
+        "c848949fc31173b7325c1c707e51f6f95c6ddb1d6fe74afa8414d135f214ce26",
+        "c848949fc31173b7325c1c707e51f6f95c6ddb1d6fe74afa8414d135f214ce26",
+        "c848949fc31173b7325c1c707e51f6f95c6ddb1d6fe74afa8414d135f214ce26"
+      ],
+      "frame_sha256": [
+        "72fb3941197822f4313d5b2d103d731b365c31df7e64e92eb64756f1f3676fe8",
+        "6fc7bcd402a286ce502d8c0d34e51074ad24fc0d29142803267ab22fd49934d6",
+        "22368e4abaf1686cf85170f07d8b3daf02607647049f0800b6d2ef93a3df5cf9",
+        "bfae74cd808600c1ce9f3d18a9f174a9e3eb935f876e33355a5ddca0363be08a"
+      ]
+    },
+    "RustedSteelAcid": {
+      "material": 65,
+      "start_sha256": "b12a41791a6b0467f2de257b54995793aaa670bb0d627fa7f606d1bc700b4f57",
+      "reset_material_sha256": "dc5c648f5adb5cdf78016d242c6359eefca52673a271342481cc75b6136d2cf8",
+      "target_cells": [
+        144,
+        110,
+        16,
+        7
+      ],
+      "target_mask_sha256": [
+        "b5cc646dace31bc42d4536e3d63ed550298b199f50ef27a5ddbb9c75d717d3aa",
+        "d16460d77926cbf7c1687c4922e76275882d6960f9c725d972f17d3272e971f5",
+        "7ae62118122498f13ff1794c8be20e2086fb0012b5e12703ba44adf604b08b47",
+        "20843e0a9a4784817dfcd37aa3ba6519da637c291b309561a395010ace48f767"
+      ],
+      "acid_cells": [
+        800,
+        800,
+        800,
+        800
+      ],
+      "acid_below": [
+        0,
+        0,
+        61,
+        520
+      ],
+      "material_crop_sha256": [
+        "f2f4aea3674a2bdb53feaf78cdc934ff41b22e2788bef784bda8048a19516a89",
+        "d99a93aa1325a9f8fc8b949b6b75e161943c3c3740b48a7ed2f0ba744ead1236",
+        "94e5fcca769d45d3b394102ce07863d361fab171a0703bc149fef9177c900e1a",
+        "72d477254a2d78020d10abd3bc3fec1ca072df01eb9309a8a9a74d6377e7f7d7"
+      ],
+      "frame_sha256": [
+        "6fb38edc1ef82dcb5a8d35928ec15201ad7051a5dbd7d87143f1a8a4e42a6823",
+        "53508f077fa7d93770ff5e67dfacabd6d69ce25f6725018872f8329674c50d23",
+        "55e2d1cb32a2678766828ea20e16c91cc1d33268633c0f368687650bcd665984",
+        "f5748c87db4364c4c5760acaee5314693d21f45802fdbf5aaf601892dd38c7b9"
+      ]
+    },
+    "WallControlDry": {
+      "material": 1,
+      "start_sha256": "038993ba380648cad305d40e6d10ebd7a127e22a9c88690d58ddc30a122807b7",
+      "reset_material_sha256": "6a87a855a82f82129346e0e21f6949d159a3b33d527142dc1136ff48f8f2ada1",
+      "target_cells": [
+        1464,
+        1464,
+        1464,
+        1464
+      ],
+      "target_mask_sha256": [
+        "924555037212a5bf8d1514774733dc130f654eb5e9d67d6a8bbe08503d565604",
+        "924555037212a5bf8d1514774733dc130f654eb5e9d67d6a8bbe08503d565604",
+        "924555037212a5bf8d1514774733dc130f654eb5e9d67d6a8bbe08503d565604",
+        "924555037212a5bf8d1514774733dc130f654eb5e9d67d6a8bbe08503d565604"
+      ],
+      "acid_cells": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "acid_below": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "material_crop_sha256": [
+        "733fb2c4fbc7f73908f54870ddfab987125a7cf899a784279c2bb0ddb7f5b87b",
+        "733fb2c4fbc7f73908f54870ddfab987125a7cf899a784279c2bb0ddb7f5b87b",
+        "733fb2c4fbc7f73908f54870ddfab987125a7cf899a784279c2bb0ddb7f5b87b",
+        "733fb2c4fbc7f73908f54870ddfab987125a7cf899a784279c2bb0ddb7f5b87b"
+      ],
+      "frame_sha256": [
+        "fe352e8787b8ca98367b03c793a249760a39e630b1ded80f35327cfafae67959",
+        "e1e7a6a67edadf5163577f3f7e645160634a0474e8da5503631d74e539f00d6e",
+        "edbd5058e97be1bc7029448a66e243706ed13abebfb89fa6c4e5df7373837b82",
+        "d4b146fd986519f83144e6f0d49504c733d451587d81654317d6bf091cdcf74c"
+      ]
+    },
+    "WallControlAcid": {
+      "material": 1,
+      "start_sha256": "695dd42e654ca9ebb244897ce2a98dc4ab33a80b2294b33e12dcc7aacf994d0d",
+      "reset_material_sha256": "4f1878cbd51c1cb48e900c80f554253b99d33375659e201e58d9e660a32e2364",
+      "target_cells": [
+        1464,
+        1464,
+        1464,
+        1464
+      ],
+      "target_mask_sha256": [
+        "924555037212a5bf8d1514774733dc130f654eb5e9d67d6a8bbe08503d565604",
+        "924555037212a5bf8d1514774733dc130f654eb5e9d67d6a8bbe08503d565604",
+        "924555037212a5bf8d1514774733dc130f654eb5e9d67d6a8bbe08503d565604",
+        "924555037212a5bf8d1514774733dc130f654eb5e9d67d6a8bbe08503d565604"
+      ],
+      "acid_cells": [
+        800,
+        800,
+        800,
+        800
+      ],
+      "acid_below": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "material_crop_sha256": [
+        "d0e17b16bd39e2aeb3010119ebc6d5e66478286117a721454dd4c1f1f226154e",
+        "b968893574cadc8337c31338cad7319ef72095f9df82fe918684ada6b465e522",
+        "53c139e597512eefefb467040e782978026fd60bb111153b56f7c44f857c97d5",
+        "19a20c2a002b87df35752a4d9b4040dc8f388c58659db73329f0979a0ab94833"
+      ],
+      "frame_sha256": [
+        "13de875e53306fdf8178fc3992b6a79fc675a2dedf847bc821a8d98ddc98884f",
+        "8bb018663153a7194d18d310751e2d8df3937378e30d6399c8bf7ed7253d9254",
+        "04baaa34056eb3f5a259e69f1e9f63e4952005c003a846b57e940f6b16f551f1",
+        "a8e4bebc3e48ae7ee42a8bcadb9eb260eeeb48b17a6b205905b785e199480408"
+      ]
+    }
+  }
+}

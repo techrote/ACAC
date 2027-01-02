@@ -1,0 +1,792 @@
+{
+  "schema_version": 1,
+  "catalogue_commit": "11c18f71ae1e61cb69148269979dd8d3b6771eae",
+  "entries": {
+    "demon-acac-f206505bb10fe8d3048e": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r31",
+      "artwork_sha256": "a4a8d555d3e8cda01a69fbb34178c076956aa0ff16162ffac9e86327ca73c3aa",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r31"
+    },
+    "demon-acac-930d2f1843f11767688e": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r12",
+      "artwork_sha256": "dd0ce408c3b7bafb567d43c7ec94e68e35ef6ffca9b1adbfe47b0e644d1cad1a",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r12"
+    },
+    "demon-acac-cea18cf588924deb397e": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-192x192-raptor",
+      "artwork_sha256": "77dff34ad2007b88e52fa13fda242f3e1436d3f7ee309798dbe7852735ec4225",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-192x192-raptor"
+    },
+    "demon-acac-46a1cd5cf089a03e19ce": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r27",
+      "artwork_sha256": "2286ad3c65a705d36723bea7590b0e1168f10546d6c4fb45762328f8237b9b2e",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r27"
+    },
+    "demon-acac-f05c486c76fe539e01d9": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r04",
+      "artwork_sha256": "5cbde2d92231db0047d577a7846632dabdf659db9af2eed69548a29c68fdc420",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r04"
+    },
+    "demon-acac-02179a5fd50cfebc1799": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-96x192-gremlin",
+      "artwork_sha256": "ab08811ef92dc2408ebb452adb3b705553cd81d53e827b1a0e8c3f728b369351",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-96x192-gremlin"
+    },
+    "demon-acac-f548005d327b9115ce24": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-48x96-gargoyle",
+      "artwork_sha256": "febdeb689ec54b014ed5502581f4aaaec32dfe84211732dfc115bf6fba212489",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-48x96-gargoyle"
+    },
+    "demon-acac-f3f216ff50ef4a4e77c1": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r11",
+      "artwork_sha256": "3ee6d8cf918bd6f30f142474bc0452953cf2830693bb72012fa04ae922f511df",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r11"
+    },
+    "demon-acac-73d82b78c244728eda00": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-64x128-robot",
+      "artwork_sha256": "fda2406bc058db64571696bd675c584f64aced5ac50d6b5451d7099b60e53d88",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-64x128-robot"
+    },
+    "demon-acac-4fd62dac561f4050faa5": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-96x96-robot",
+      "artwork_sha256": "6cc6aa86c3c2e23bdb2e820e21665e3d02b0553983a15c2829d1b45b5124a4d1",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-96x96-robot"
+    },
+    "demon-acac-0caa778b2770cbb8b02b": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-128x128-dinosaur",
+      "artwork_sha256": "ed194d4b5a9cc499f33e437fc5c30163d30c4b943953cf9bbe89d4773fab8b2d",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-128x128-dinosaur"
+    },
+    "demon-acac-05f346cb20440dce0057": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-64x128-gargoyle",
+      "artwork_sha256": "4390eee8633c34569cdafd781d138af99cc8099e022b0a7fdf8b5ae32a189119",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-64x128-gargoyle"
+    },
+    "demon-acac-a8c92837ba5f6cb71c77": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r06",
+      "artwork_sha256": "95f4f083a66ae04b2d2a55c4becca8f9b571cb742cbeb91b8eca33870d021ce1",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r06"
+    },
+    "demon-acac-cf284956ad0de4844ae6": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r03",
+      "artwork_sha256": "5619a88957996d78ecd59faec23eb4d391c626da5623516c61ac24e5cf56029d",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r03"
+    },
+    "demon-acac-521d606d0dcb551e7150": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r23",
+      "artwork_sha256": "6af580246fef99671d6ba531c27c0b9b7351bbe9a250a30b6fc349cabcc93862",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r23"
+    },
+    "demon-acac-017207771335d8dca538": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-32x64-goblin",
+      "artwork_sha256": "6ab3514ca593656a7d0dfc291db7e9da12a11064de699fd77069651719542f68",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-32x64-goblin"
+    },
+    "demon-acac-a067223ae55122fdf4df": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r33",
+      "artwork_sha256": "bfc0379132c6c601084cce76e209b4bd7824b0ff0453378e7809e035dc27794c",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r33"
+    },
+    "demon-acac-b51706c27f679b7e7216": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-128x128-robot",
+      "artwork_sha256": "86ca5e80b15de4d4109f3b5fa08ed7daa5af3c41b4014914aee023bfaa8dd187",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-128x128-robot"
+    },
+    "art-acac-fcd662a5c33956bd2480e9": {
+      "schema_version": 1,
+      "source_cohort": "acac021",
+      "source_artifact_id": "acac021-fcd662a5c33956bd",
+      "artwork_sha256": "fcd662a5c33956bd2480e966efc76c77b790dedb933ab30f983b7bf06ad6ae32"
+    },
+    "demon-acac-6067739ec8e5e26645db": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-64x128-gremlin",
+      "artwork_sha256": "f27d928cffd4db1e89533cdd79d2a6e6d8f778993ee52060e7a896e9004b7abc",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-64x128-gremlin"
+    },
+    "demon-acac-4dbf56c8a46f5e948c16": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-48x96-raptor",
+      "artwork_sha256": "c442a2f15be55c148e3eb0758b9e6efd1edb44a3e0470d43c1a5be0d4b191c11",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-48x96-raptor"
+    },
+    "demon-acac-b75bce53c2dc61eff629": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-16x32-gremlin",
+      "artwork_sha256": "997f4dd9b6030bc242ece4b90cbfb2b0695599eb22b3c5e87aa88d77ac0615c5",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-16x32-gremlin"
+    },
+    "art-acac-61e88c3a3766390679afbb": {
+      "schema_version": 1,
+      "source_cohort": "acac022",
+      "source_artifact_id": "acac022-61e88c3a37663906",
+      "artwork_sha256": "61e88c3a3766390679afbb6b30360c74dee8b0c09e896f0ca08c76022d3ddd8a"
+    },
+    "demon-acac-9ef726e84427e0441a30": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-32x32-dinosaur",
+      "artwork_sha256": "99544b09095aaf36b2fc6a28758380a80422aca9a13f6ff5df2833d802f39ebe",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-32x32-dinosaur"
+    },
+    "demon-acac-a3fd7c755d89594c8a31": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r22",
+      "artwork_sha256": "93f676d7cb50c102cad76aabcad5a5a4d030a5eccce48034119c9779860414a0",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r22"
+    },
+    "demon-acac-38461d2313ba75c04504": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-96x192-robot",
+      "artwork_sha256": "c9f926f0e13180a28fce596750c829d62dbb0d7d7b9a90d9cd214d101869e5f5",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-96x192-robot"
+    },
+    "art-acac-02e48e7e47aa603170e379": {
+      "schema_version": 1,
+      "source_cohort": "acac022",
+      "source_artifact_id": "acac022-02e48e7e47aa6031",
+      "artwork_sha256": "02e48e7e47aa603170e3793a2d92237f0c56b76fbc0bc734ae808be37c1b14cc"
+    },
+    "demon-acac-1c69e7d2982f9a79863f": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-16x32-goblin",
+      "artwork_sha256": "25ba6b0fa6843c378d4b317c6e63dadf7305a5740182705189d6cdd7dffdcaab",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-16x32-goblin"
+    },
+    "demon-acac-75740ec47552de7715d9": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-64x128-raptor",
+      "artwork_sha256": "7abda46a97e30d7d2dafe47c5d997e69d332591be42d5cbbeed3e98f4617599c",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-64x128-raptor"
+    },
+    "demon-acac-769a1513f1ca1c0226ef": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-32x64-gargoyle",
+      "artwork_sha256": "39a31ba97602188b5dcb81f29c879c9c06bbbf3230bff0b6d8d9fe95d69f9528",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-32x64-gargoyle"
+    },
+    "art-acac-e707eb3d3a0c7a951f03d5": {
+      "schema_version": 1,
+      "source_cohort": "acac021",
+      "source_artifact_id": "acac021-e707eb3d3a0c7a95",
+      "artwork_sha256": "e707eb3d3a0c7a951f03d509611ce11dd3591debef5fd11abc0a74d9439280d2"
+    },
+    "demon-acac-d8ac15b610df7f2b4231": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-48x96-robot",
+      "artwork_sha256": "5d532a49d6ac4cc83156415bfed12f780e684612c5960ab09229b95dc46f3439",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-48x96-robot"
+    },
+    "demon-acac-af84bc40c9f131f51574": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-64x64-goblin",
+      "artwork_sha256": "f298ae07f6033c23645434b2c6408628f1b0c3da1ac1ac3bf8fab1d71fed9453",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-64x64-goblin"
+    },
+    "demon-acac-22cd7f8b52d298a0bc1a": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r08",
+      "artwork_sha256": "1f36080bcfe634a9ea71ed0f55d3d6ed42e8a8fc826c4f3eb85b929d13285f0f",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r08"
+    },
+    "demon-acac-805b70e41832ffcf3be4": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r01",
+      "artwork_sha256": "c97c85444c73b3da4c11bdae0f9349fb85477fc55f6871d42efc2eeed21fdc53",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r01"
+    },
+    "demon-acac-1377c770895a50e934e0": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-96x192-raptor",
+      "artwork_sha256": "c77c79efb2268a515abc5fff29043e5560e58ce80df52869650eefbc3dbe2067",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-96x192-raptor"
+    },
+    "art-acac-cb5e3f9cf636fc0083d6e0": {
+      "schema_version": 1,
+      "source_cohort": "acac027",
+      "source_artifact_id": "acac027-cb5e3f9cf636fc00",
+      "artwork_sha256": "cb5e3f9cf636fc0083d6e009293cd0610d7762057c1b361b3e45dfcc69a6baff"
+    },
+    "demon-acac-2f267c9a7abd576e0973": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-64x64-raptor",
+      "artwork_sha256": "02b09b63db5e6ce3d14942112ac9b8a3fbd4e78fa24e5ea791a41f98f34757f8",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-64x64-raptor"
+    },
+    "art-acac-d1ff0230540c6d7783c8b7": {
+      "schema_version": 1,
+      "source_cohort": "acac029",
+      "source_artifact_id": "acac029-d1ff0230540c6d77",
+      "artwork_sha256": "d1ff0230540c6d7783c8b7676172302094b266289a22244dcb6c04e16f773f95"
+    },
+    "demon-acac-81445f053e3ba6fb8890": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-96x96-goblin",
+      "artwork_sha256": "2d8bd9643521b5a138625bce7027835cc2f13f5f710ecdc9c7ae556e84d41f87",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-96x96-goblin"
+    },
+    "demon-acac-34c48e50c159ae051e3a": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-192x192-dinosaur",
+      "artwork_sha256": "99c0aaae57a56346c861b9fa38d0a58f51bc257ba65b017cc63fe565d4e8f94d",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-192x192-dinosaur"
+    },
+    "demon-acac-5e178ef5c506fa4be947": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r07",
+      "artwork_sha256": "18071da670c450ce635772b5cf51e882c9016f0e7cbffdccf0f6fe6d75a4a05d",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r07"
+    },
+    "art-acac-38494fcbeeba214bc2f143": {
+      "schema_version": 1,
+      "source_cohort": "acac022",
+      "source_artifact_id": "acac022-38494fcbeeba214b",
+      "artwork_sha256": "38494fcbeeba214bc2f1437ee50ad0b5a831f7776a4644846cc22cbb4187201b"
+    },
+    "art-acac-9a5bfb0613ffcc60e083a2": {
+      "schema_version": 1,
+      "source_cohort": "acac022",
+      "source_artifact_id": "acac022-9a5bfb0613ffcc60",
+      "artwork_sha256": "9a5bfb0613ffcc60e083a2f2d7aa6c9ff153406f16fd61d4e6a226112fb4045c"
+    },
+    "demon-acac-6d9ef806e44fe33d7dac": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-16x32-gargoyle",
+      "artwork_sha256": "f3bc74b0fc288235aaf7322d11dedc92e2cdff58212aefe1ee37930ec3d27105",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-16x32-gargoyle"
+    },
+    "demon-acac-8b35fb57b1829391828b": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-32x32-gargoyle",
+      "artwork_sha256": "db4b9949c0cb0366529786a53d30078ce743b8009fca0ca87658b92c08f5ddd5",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-32x32-gargoyle"
+    },
+    "demon-acac-579661f47b0cc3668b33": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-128x128-goblin",
+      "artwork_sha256": "4b06ea8abc1a4b235d631a33d76508a3ebce707675203245be17234417dfcaab",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-128x128-goblin"
+    },
+    "demon-acac-9c81ad29fd6a1567b914": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-32x32-robot",
+      "artwork_sha256": "8a54fac43080cbe8846a6e695b1f6de4726aeb6adbf0c5ba41b0f1e5008fa35a",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-32x32-robot"
+    },
+    "demon-acac-9d2d58825999b168da0c": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-32x64-robot",
+      "artwork_sha256": "8e806fa3b5e9c1062e2357defb65e82642b17ce3244a8f71970d7ded2e071d7a",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-32x64-robot"
+    },
+    "art-acac-f953f01fbfce2ec4fd3ba4": {
+      "schema_version": 1,
+      "source_cohort": "acac017",
+      "source_artifact_id": "acac017-f953f01fbfce2ec4",
+      "artwork_sha256": "f953f01fbfce2ec4fd3ba4f386169b03321fe4afc6b1ff1a8ee799c68de929db"
+    },
+    "demon-acac-d571c2d64638d0253431": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-96x192-dinosaur",
+      "artwork_sha256": "199663837e28939e9a0a5216a5df9eacf5b1be5334e78f512009015b0c4d8801",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-96x192-dinosaur"
+    },
+    "art-acac-55e5790f96b850bb3b4358": {
+      "schema_version": 1,
+      "source_cohort": "acac017",
+      "source_artifact_id": "acac017-55e5790f96b850bb",
+      "artwork_sha256": "55e5790f96b850bb3b4358872a35aa34ebb72d044f6cadf3b79bd95fd5b0cdb2"
+    },
+    "art-acac-cb3e145e94f7e87581822b": {
+      "schema_version": 1,
+      "source_cohort": "acac017",
+      "source_artifact_id": "acac017-cb3e145e94f7e875",
+      "artwork_sha256": "cb3e145e94f7e87581822bb0dfc78ba4cc5de2ee303938841960ae4207d0c5c6"
+    },
+    "art-acac-a1da56fb00a169bcf45e6f": {
+      "schema_version": 1,
+      "source_cohort": "acac017",
+      "source_artifact_id": "acac017-a1da56fb00a169bc",
+      "artwork_sha256": "a1da56fb00a169bcf45e6fa2756e3fdd8547488deabaf20356e73ef3eae13c4e"
+    },
+    "demon-acac-99bb669dfc2660c8c298": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-64x64-gremlin",
+      "artwork_sha256": "851380e2f9ca86701c2e9597beba657cd56874cc9340e6fbdffc25fa536e4a6e",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-64x64-gremlin"
+    },
+    "demon-acac-80c67e6279093f8fed2d": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-96x96-gremlin",
+      "artwork_sha256": "7dea4ffad3e5549b690d3f809b053988fad037ce49dd273d00546177fcf195a8",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-96x96-gremlin"
+    },
+    "art-acac-64c32b238c86af06938d09": {
+      "schema_version": 1,
+      "source_cohort": "acac031",
+      "source_artifact_id": "acac031-64c32b238c86af06",
+      "artwork_sha256": "64c32b238c86af06938d098998b2929ce82771253f963dbcd3db018cc7a5026a"
+    },
+    "demon-acac-f2eedd57165e1e7a1d1a": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-16x32-robot",
+      "artwork_sha256": "b2ec6da6f4804d15a9611ca9be396a9b3b0eeaed777e00b3ce93e4135c8a25cb",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-16x32-robot"
+    },
+    "demon-acac-6aad75db003607593ff8": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-64x64-robot",
+      "artwork_sha256": "667b5b3014c94afd75b58a86ad1846ce09737e82009b7403e4c4d71f57f452ff",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-64x64-robot"
+    },
+    "demon-acac-6c6d0aa4f178a292712f": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-96x96-dinosaur",
+      "artwork_sha256": "16aa990727ff6e2da787c8e3b076d1e1733232fbb28f38fcf9a1016a93d2e0c5",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-96x96-dinosaur"
+    },
+    "art-acac-605720e4915058ee4c48ac": {
+      "schema_version": 1,
+      "source_cohort": "acac017",
+      "source_artifact_id": "acac017-605720e4915058ee",
+      "artwork_sha256": "605720e4915058ee4c48ac08d027dbf2c5fd9491c50799e70e5214ed53cf565c"
+    },
+    "art-acac-2d32edc65cb0f06f29fcf0": {
+      "schema_version": 1,
+      "source_cohort": "acac017",
+      "source_artifact_id": "acac017-2d32edc65cb0f06f",
+      "artwork_sha256": "2d32edc65cb0f06f29fcf02fae596d3391791d8c8aa2f0757704cae07d9dafd4"
+    },
+    "demon-acac-4bb7f5fbce3343677bf0": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-16x32-raptor",
+      "artwork_sha256": "0ce3091088ab206e0b2490fdfe1b6868aaf980870bd024eabd3ea60efecd01d6",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-16x32-raptor"
+    },
+    "demon-acac-947aa44f5bd94d63dbcf": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-128x128-gremlin",
+      "artwork_sha256": "270a17c041930e05a4e6a9206d642e50e4cf26b1079b0ed41d694a5d489ac836",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-128x128-gremlin"
+    },
+    "demon-acac-5ff11da73c7f39c60c41": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-96x192-gargoyle",
+      "artwork_sha256": "f26936de6816580a0de9250a79d3cc581d7e863630741acda9990558ee39449e",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-96x192-gargoyle"
+    },
+    "art-acac-bef489365b6818a093d39d": {
+      "schema_version": 1,
+      "source_cohort": "acac021",
+      "source_artifact_id": "acac021-bef489365b6818a0",
+      "artwork_sha256": "bef489365b6818a093d39d96b933ac78a98e61f09fe07128fd1538bb086a63b3"
+    },
+    "art-acac-d4f0625a04f8e12b588992": {
+      "schema_version": 1,
+      "source_cohort": "acac021",
+      "source_artifact_id": "acac021-d4f0625a04f8e12b",
+      "artwork_sha256": "d4f0625a04f8e12b588992fe6f06260eeb337c606613c9d6fa0977ad690b7e61"
+    },
+    "demon-acac-3d61bc389ab289c12db1": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-128x128-raptor",
+      "artwork_sha256": "a17219c3beb5650a17909f9f3abf20914ab3ec0dbae2291a4861eac4252d3ba5",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-128x128-raptor"
+    },
+    "demon-acac-b59c8f3b44e97a62f6d2": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-32x64-gremlin",
+      "artwork_sha256": "48a2f1128d745536a155bceed3194b1ba93436394192718e01c1baf43ad2beae",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-32x64-gremlin"
+    },
+    "art-acac-bf574021f49b66db394edb": {
+      "schema_version": 1,
+      "source_cohort": "acac021",
+      "source_artifact_id": "acac021-bf574021f49b66db",
+      "artwork_sha256": "bf574021f49b66db394edb60e40257af131957836f67a2dbc6576e0f0d7d1ac5"
+    },
+    "demon-acac-2e613f7350200123c9b4": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-32x32-raptor",
+      "artwork_sha256": "185018c51cf1db9e41d331a4188b981884bd7b981546a3b31ac462127168525a",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-32x32-raptor"
+    },
+    "demon-acac-4cf6bf7b8414c99503d1": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-96x96-gargoyle",
+      "artwork_sha256": "52ad65d20fa02519a15b9b7b123b8a6227d43c0b91c8be4cccef1f8a21471f85",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-96x96-gargoyle"
+    },
+    "demon-acac-164d7d37b615a2a71ebc": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-48x96-dinosaur",
+      "artwork_sha256": "83c4290247537833d8881bb1205411780ba2eb2e98be60c32c4f968dc45734be",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-48x96-dinosaur"
+    },
+    "demon-acac-35f46fcaa2525496c93a": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-16x32-dinosaur",
+      "artwork_sha256": "d173a71be9ba24b50a1008612d4f91ebb68a14282c590938d8c13004613dcd5c",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-16x32-dinosaur"
+    },
+    "demon-acac-308ad579bbca2749c24d": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-64x64-gargoyle",
+      "artwork_sha256": "a978cb14a3623cdf1a56765b30b8495b79c2d564c1c49921e1e70fdc67f2fc12",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-64x64-gargoyle"
+    },
+    "demon-acac-6e52c00206d94a6e1b12": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-96x192-goblin",
+      "artwork_sha256": "d4d71412b4bbb6cfa67bd75a451525cc9eec7ce13ced5c203bc44d8c90c8ec6e",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-96x192-goblin"
+    },
+    "demon-acac-69078d81fa96e3a228b1": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-192x192-gargoyle",
+      "artwork_sha256": "e64ba99887888551e096d4d15ae434a7e235a4aae81b6330ed3d7123b53e27e6",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-192x192-gargoyle"
+    },
+    "demon-acac-8d5f770805c49091b3f2": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r39",
+      "artwork_sha256": "803f05c5531fb22a8978b107142b1b1b178b94e6bd1a701f9246dd5b70edfeb2",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r39"
+    },
+    "demon-acac-573c2bbd690869c88252": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-32x32-goblin",
+      "artwork_sha256": "084dd3a629745f5f7015406b9d45872dae9021516067a1724c15ad6e7b62bc2e",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-32x32-goblin"
+    },
+    "demon-acac-4d020a579a1179d88913": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r17",
+      "artwork_sha256": "6786ea93080b42a6cec046b16695619fa8135f43d2da9b0d05052e4658e01bb9",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r17"
+    },
+    "art-acac-3978f04bf2d183a171de3d": {
+      "schema_version": 1,
+      "source_cohort": "acac022",
+      "source_artifact_id": "acac022-3978f04bf2d183a1",
+      "artwork_sha256": "3978f04bf2d183a171de3d988f39a3c7cf8452f732935417acbbf7bcf7b0a609"
+    },
+    "demon-acac-d65a21cf89dac737d150": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-32x64-dinosaur",
+      "artwork_sha256": "47031d981100e59b78e9cb834e998e871df549188042dcfd7c15a3ae2ebb64cc",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-32x64-dinosaur"
+    },
+    "art-acac-b1133c147697b1cc8bef2f": {
+      "schema_version": 1,
+      "source_cohort": "acac017",
+      "source_artifact_id": "acac017-b1133c147697b1cc",
+      "artwork_sha256": "b1133c147697b1cc8bef2f7e31610c8c30f8b80c10749aef2b8d9c6d46e1c31e"
+    },
+    "demon-acac-0e6f0a54b56be096175e": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-32x32-gremlin",
+      "artwork_sha256": "85f2dc3d2316afa870cf66dbde07d33e25755c36e1a32fea3830af9d3bb420d8",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-32x32-gremlin"
+    },
+    "demon-acac-94a690a6b346b5e464d5": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r37",
+      "artwork_sha256": "46d3fe3207e69e5d5e7441a72ebb2a347900a0e19bede4c151d837d072f747b1",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r37"
+    },
+    "demon-acac-a0731700824e68c23d5f": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-64x128-goblin",
+      "artwork_sha256": "7eaed280eda66b9af4c901563283857fba2a18410dee928eb3a9f38f3ae8ce42",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-64x128-goblin"
+    },
+    "art-acac-b2bd7f98845c513e36f9a8": {
+      "schema_version": 1,
+      "source_cohort": "acac017",
+      "source_artifact_id": "acac017-b2bd7f98845c513e",
+      "artwork_sha256": "b2bd7f98845c513e36f9a87cd60d41b5384222113283c373e402658082604f74"
+    },
+    "demon-acac-65465ee96fa1d375ee23": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-128x128-gargoyle",
+      "artwork_sha256": "b4e49e93e59ad99e429c1ef25c244f87294e8d314daccec0ce8ef9aa5a1cf127",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-128x128-gargoyle"
+    },
+    "demon-acac-50d6d0624876cb7dae7e": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r19",
+      "artwork_sha256": "a2ca3d166e890cec1848b657c01fda2cab94872845d80428bb9171a4ff7ae6e2",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r19"
+    },
+    "art-acac-5e6479ab0558e4b1319dd0": {
+      "schema_version": 1,
+      "source_cohort": "acac024",
+      "source_artifact_id": "acac024-5e6479ab0558e4b1",
+      "artwork_sha256": "5e6479ab0558e4b1319dd0363990a760c92bdd0f36b3f150841df989626a24a6"
+    },
+    "demon-acac-3c70851a1a0b7ddbacad": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-64x64-dinosaur",
+      "artwork_sha256": "75ba5dc951b5278d493ff32f10dc1b7aa8d7987c135fd8269eb3e24031fe39c0",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-64x64-dinosaur"
+    },
+    "demon-acac-54f0d7444016c49bbd61": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-192x192-robot",
+      "artwork_sha256": "9c3cc2bd79d726557c38652edb791c7b2cefdce589916345357cd2f87a6f5403",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-192x192-robot"
+    },
+    "art-acac-d62de9f6e1017471d0f027": {
+      "schema_version": 1,
+      "source_cohort": "acac021",
+      "source_artifact_id": "acac021-d62de9f6e1017471",
+      "artwork_sha256": "d62de9f6e1017471d0f0271409b7811756080b82198325e4e7a67e4a6306987a"
+    },
+    "demon-acac-0425de709e612f0dd209": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r24",
+      "artwork_sha256": "c6639f3c8d7f42b75c83bfbb071d28e2933235e2fd9e9e2ed90251aa10985088",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r24"
+    },
+    "demon-acac-c0bf1c9f59ad30a451dd": {
+      "schema_version": 1,
+      "source_cohort": "Astra top-40 replay",
+      "source_artifact_id": "astra-top40-r13",
+      "artwork_sha256": "fc86bba78e767f07112b02d868e1d503d6a2fe70cb9a503d7530127ed1275150",
+      "source_batch_id": "acac-astra-top40-replay",
+      "source_job_id": "astra-top40-r13"
+    },
+    "demon-acac-5616c8c5e7ecd577557b": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-192x192-gremlin",
+      "artwork_sha256": "b656e07d0a9c1a451c9edf87b9c7333d4c11ebaa09a314fb98600ebb2e36a9c0",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-192x192-gremlin"
+    },
+    "demon-acac-873f99b4b8a3720e83ca": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "portrait-64x128-dinosaur",
+      "artwork_sha256": "78b7952b13b52bdf3ad74a3c0e2237d190370cb0e3a1275e77853b63dac64108",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "portrait-64x128-dinosaur"
+    },
+    "demon-acac-9a7c065a3980852af8e1": {
+      "schema_version": 1,
+      "source_cohort": "ACAC-016",
+      "source_artifact_id": "square-96x96-raptor",
+      "artwork_sha256": "97fb5f541e3b6e203f8f55c76b3b0c01967387d05c10efdf6a3da9f617922e8b",
+      "source_batch_id": "acac016-cap-corrected-v1",
+      "source_job_id": "square-96x96-raptor"
+    },
+    "art-acac-d439b204be7732564a717f": {
+      "schema_version": 1,
+      "source_cohort": "acac026",
+      "source_artifact_id": "acac026-d439b204be773256",
+      "artwork_sha256": "d439b204be7732564a717f6c03e50eda98d7a08db8540acf1df08af588a4068f"
+    },
+    "art-acac034-6fdafae72ed183f6c1196a": {
+      "schema_version": 1,
+      "source_cohort": "ACAC034",
+      "source_artifact_id": "the-tide-clock",
+      "artwork_sha256": "6fdafae72ed183f6c1196a5a42f719d324f42e33aa4674490efc4678c1a2a04a"
+    },
+    "art-acac034-05c4ebeb58de2cb6b1bf62": {
+      "schema_version": 1,
+      "source_cohort": "ACAC034",
+      "source_artifact_id": "gargoyle-gateway",
+      "artwork_sha256": "05c4ebeb58de2cb6b1bf6219dc39fac51e0fbbeb229d74c13c35387e8cb19828"
+    },
+    "art-acac034-1778403d33748e60307f9b": {
+      "schema_version": 1,
+      "source_cohort": "ACAC034",
+      "source_artifact_id": "goblin-switchyard",
+      "artwork_sha256": "1778403d33748e60307f9b6209b40c8336290270375e52303da40643d9ceb71a"
+    },
+    "art-acac034-7dc844492b14f258a38d2c": {
+      "schema_version": 1,
+      "source_cohort": "ACAC034",
+      "source_artifact_id": "under-ice-exchange",
+      "artwork_sha256": "7dc844492b14f258a38d2c374e32ed83df1fac91dcfeeb00bf55aa450c07db10"
+    },
+    "art-acac034-0e03f3a0c4e559f36c568d": {
+      "schema_version": 1,
+      "source_cohort": "ACAC034",
+      "source_artifact_id": "cathedral-of-lenses",
+      "artwork_sha256": "0e03f3a0c4e559f36c568d4544d5daf4cda2de80999728e08707935740227ed4"
+    },
+    "art-acac034-55e27238a5eb70bafaf6f0": {
+      "schema_version": 1,
+      "source_cohort": "ACAC034",
+      "source_artifact_id": "glass-moth",
+      "artwork_sha256": "55e27238a5eb70bafaf6f0cd4db0de765bc551ca96d750b6a3a6d0f0bb0607ee"
+    },
+    "art-acac034-b531dd8250c2f38f210d26": {
+      "schema_version": 1,
+      "source_cohort": "ACAC034",
+      "source_artifact_id": "black-sun-forge",
+      "artwork_sha256": "b531dd8250c2f38f210d264ef9d55445ba66741056029354e13d1e1b2b62a737"
+    }
+  }
+}

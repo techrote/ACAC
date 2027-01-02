@@ -1,0 +1,16 @@
+[
+  {
+    "source_id": "service-loops-1226-terra-1759",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 111,
+        "floor_y": 112,
+        "clear_depth": 8,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  }
+]

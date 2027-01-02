@@ -1,0 +1,79 @@
+{
+  "total": 96,
+  "native": 95,
+  "counts": {
+    "pick": 83,
+    "situational": 12,
+    "technical hold": 1
+  },
+  "roles": {
+    "ascending service switchback / wide station stepping down to the exit": {
+      "pick": 22,
+      "bilateral_4": 8,
+      "bilateral_18": 0,
+      "situational": 2
+    },
+    "high-line double jump / wide station stepping down to the exit": {
+      "situational": 6,
+      "bilateral_4": 4,
+      "bilateral_18": 0,
+      "pick": 17,
+      "technical hold": 1
+    },
+    "inside-outside transfer / wide station stepping down to the exit": {
+      "pick": 21,
+      "bilateral_4": 10,
+      "bilateral_18": 1,
+      "situational": 3
+    },
+    "wall-climb spine / wide station stepping down to the exit": {
+      "pick": 23,
+      "bilateral_4": 7,
+      "bilateral_18": 0,
+      "situational": 1
+    }
+  },
+  "scene_with_bilateral_openings": 29,
+  "scene_with_deep_bilateral_openings": 1,
+  "source_plan_sha256": "da2858f601ce5f21a3221b148df190010875bf9b7343c55af5313d30b71d9436",
+  "source_receipt_ledger_sha256": "239629d4c90717e0a30f11ef87d5aeec13fe236ddef47d4201907040d6faebfe",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+    "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+  },
+  "deep_bilateral_candidates": [
+    [
+      "gh-prod-terra-01-05-03",
+      [
+        {
+          "side": "left",
+          "clear_y0": 61,
+          "clear_y1": 84,
+          "support_y": 85,
+          "contiguous_clear_and_supported_inward": 18
+        },
+        {
+          "side": "right",
+          "clear_y0": 87,
+          "clear_y1": 110,
+          "support_y": 111,
+          "contiguous_clear_and_supported_inward": 44
+        }
+      ]
+    ]
+  ],
+  "technical_holds": [
+    {
+      "id": "gh-prod-terra-21-02-03",
+      "status": "geometry_refused",
+      "why": "Pixel outside canvas.",
+      "op": 46
+    }
+  ]
+}

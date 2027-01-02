@@ -1,0 +1,84 @@
+{
+  "extent": [
+    8192,
+    512
+  ],
+  "play_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "actors": 6,
+  "pilot": 4,
+  "input": "scripted held movement and optional primary tap through ordinary Workbench action gateway",
+  "matched_hop_sampled_ticks": 211,
+  "max_abs_xy_vxy_delta": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ground_or_input_different": 0,
+  "exact_hop_crossing_samples": true,
+  "cases": [
+    {
+      "case": "Stock",
+      "hop": false,
+      "passed": false,
+      "ticks_last_sample": 2000,
+      "start": "(5284.0, 294.0)",
+      "finish": "(5301.716, 294.1944)",
+      "crossings": [],
+      "grounded_samples": 2000,
+      "x_min": 5280.90966796875,
+      "y_range": [
+        284.481811523438,
+        294.760955810547
+      ],
+      "capture_sha256": {
+        "00-approach-decor": "59093775c5544927fbdbf48b970084532a71b4abf1c8bd31fd93874830a1413b",
+        "01-approach-play-only": "42a52fefd753faccf86a66814554777dfc2a133f22da9a2287de0d0a31e2089b",
+        "02-return-decor": "bec40ca13b4448b9c01baaeae87e0e9f57d86def9c296ec9dcedbdeb66b00757",
+        "03-return-play-only": "ee13131852b46c0064603176731f6673e790e741deaaaa202d1fd57b9d1b8fa4"
+      }
+    },
+    {
+      "case": "StockStepHop",
+      "hop": true,
+      "passed": false,
+      "ticks_last_sample": 420,
+      "start": "(5284.0, 294.0)",
+      "finish": "(5287.524, 292.7356)",
+      "crossings": [],
+      "grounded_samples": 420,
+      "x_min": 5280.32421875,
+      "y_range": [
+        290.475372314453,
+        294.007720947266
+      ],
+      "capture_sha256": {
+        "00-approach-decor": "5839c7b2d4022f745ff07867280ace3b836c58b9acf21945278a8b0e40ca91df",
+        "01-approach-play-only": "b4d9b8f5e3348239d4b378f22d91c7adb4dfc76c4555b20fedfd8b4e59d5ddc3",
+        "02-return-decor": "913a08840bdca06d6a1a8251eddddee791cdebca0db5c181eb12b0e6ea83ee85",
+        "03-return-play-only": "243feb80bce1659540e02735e33dd897ee10c682dfcb06108ab4c934d4ead56f"
+      }
+    },
+    {
+      "case": "MountedStepHop",
+      "hop": true,
+      "passed": false,
+      "ticks_last_sample": 420,
+      "start": "(5284.0, 294.0)",
+      "finish": "(5287.524, 292.7356)",
+      "crossings": [],
+      "grounded_samples": 420,
+      "x_min": 5280.32421875,
+      "y_range": [
+        290.475372314453,
+        294.007720947266
+      ],
+      "capture_sha256": {
+        "00-approach-decor": "4d22b75e6453dfaefca42cb358dd4b92993d99d048be0a457d91cb230ab0c6a5",
+        "01-approach-play-only": "72bd14eb8c2e0e8c7b500d77ef2fbbe60153bb0f004045a56dd16d73f3722751",
+        "02-return-decor": "b60735c7c5dc1f8a8d4f1faffea3fba1399b4b42790d1a1fa350f81f09955391",
+        "03-return-play-only": "034f0eaea15f14775b7dff141970f87ec43e1b3608ac783b4006fdaa55534379"
+      }
+    }
+  ]
+}

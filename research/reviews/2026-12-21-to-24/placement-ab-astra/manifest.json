@@ -1,0 +1,69 @@
+{
+  "new_visual_reviews": 94,
+  "visual_dispositions": {
+    "pick": 43,
+    "situational": 42,
+    "hold": 9
+  },
+  "visual_by_kind_variant": {
+    "brush/terse": {
+      "pick": 5,
+      "situational": 18,
+      "hold": 1
+    },
+    "brush/placement-cue": {
+      "situational": 6,
+      "pick": 18
+    },
+    "tile/placement-cue": {
+      "pick": 12,
+      "situational": 6,
+      "hold": 5
+    },
+    "tile/terse": {
+      "situational": 12,
+      "pick": 8,
+      "hold": 3
+    }
+  },
+  "paired_dispositions": {
+    "brush": {
+      "terse_wins": 4,
+      "cue_wins": 17,
+      "tie": 3
+    },
+    "tile": {
+      "cue_wins": 11,
+      "terse_wins": 9,
+      "tie": 3
+    }
+  },
+  "technical_by_kind_variant": {
+    "brush/terse": {
+      "usable": 24
+    },
+    "brush/placement-cue": {
+      "usable": 23,
+      "review_edge_contact": 1
+    },
+    "tile/placement-cue": {
+      "usable": 18,
+      "review_tile_edges_or_holes": 5
+    },
+    "tile/terse": {
+      "usable": 21,
+      "review_tile_edges_or_holes": 2
+    }
+  },
+  "material_pack_sha256": "5e09522642ac945d82f1e202beca81aa4dc96b01665f44cec2cdc0e94a653d44",
+  "render_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  }
+}

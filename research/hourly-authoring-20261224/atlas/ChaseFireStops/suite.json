@@ -1,0 +1,28 @@
+[
+  {
+    "label": "MasonryFireStops",
+    "file": "MasonryFireStops.u16",
+    "material": 7,
+    "reference_count": 3008,
+    "count_water": 0,
+    "stops": [
+      43,
+      44
+    ],
+    "cut": true,
+    "sha256": "8af7edfb5d8f5c76170ad9d80c6457aeefcd6907ab415850d80439ebdb7b80ef"
+  },
+  {
+    "label": "TimberFireStops",
+    "file": "TimberFireStops.u16",
+    "material": 7,
+    "reference_count": 3008,
+    "count_water": 0,
+    "stops": [
+      81,
+      86
+    ],
+    "cut": false,
+    "sha256": "8e4b443edfcc0b8d81999136c14378378f2e2d3f71c8ce92e13b6ba9eab96042"
+  }
+]

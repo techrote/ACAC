@@ -1,0 +1,292 @@
+{
+  "ticks": [
+    0,
+    16,
+    64,
+    144,
+    320
+  ],
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "face_order": [
+    "top",
+    "right",
+    "bottom",
+    "left"
+  ],
+  "native_captures": 20,
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "fixture_adapter": "pinned Workbench 047a8d743f8f",
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "WallTip": {
+      "start_sha256": "ae725846e2f952de8fb2173c44fb2301b081e8f6fb035c47d81ab2aef2c7345f",
+      "reset_material_sha256": "66b5430be902259bfbd49b44c8be8e91fef77f740e7da4062baa04307459e4b3",
+      "substrate": 1,
+      "scar_cells": [
+        0,
+        7,
+        27,
+        55,
+        71
+      ],
+      "tip_cells": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scars_by_face": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          24,
+          3,
+          0,
+          0
+        ],
+        [
+          24,
+          12,
+          19,
+          0
+        ],
+        [
+          24,
+          12,
+          24,
+          11
+        ]
+      ],
+      "material_crop_sha256": [
+        "870a5e5f7eb91fd47cc3b268c62e01eb76a59ec16ca6cec62464cc3415ccae41",
+        "31616ff2140a980298bebbbc9c77b619865bc5879efabf1b14231343e5042c68",
+        "806edadf5ec6bae3ee4131052b43c10a211771d0a258104c18c6e5008d135343",
+        "9b079111e06b186e501fd090b5016acffc8105d13d996552bbb51c0080b99899",
+        "85bacde88ff8ea8a8a30e2526b7953c57b1b5277c07f66658c1f95fecec826e5"
+      ],
+      "frame_sha256": [
+        "40a791ab6737c216e70073e59e8e328aa6a61c8c0eabd5e0e13e2819e25f3398",
+        "b4a606a4029c48b0f72638cee99f546b52f8214e74d8a13cdc82d1b70fd68429",
+        "61dde0e85344955648d73ed9971a536e07bb1188ab61ade9aea62ab87619cb77",
+        "fa1d869eb956f04012fc4606e4ff8e26e993230cbbcd0b76e7d9e3585078e5e9",
+        "b6066359223fab91a439ab07d39ad20a47bbc56afee27793c1cfeffad378b2c1"
+      ]
+    },
+    "GlassTip": {
+      "start_sha256": "f80532ddb5b09b4075b06f26c5aa4247b0a510ae5395a7a9009dcd607869d149",
+      "reset_material_sha256": "7c3c6600ea01a2c84b1e4b79270c4e3c9b63483199ee1015c553f9502318eac6",
+      "substrate": 35,
+      "scar_cells": [
+        0,
+        7,
+        27,
+        55,
+        71
+      ],
+      "tip_cells": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scars_by_face": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          24,
+          3,
+          0,
+          0
+        ],
+        [
+          24,
+          12,
+          19,
+          0
+        ],
+        [
+          24,
+          12,
+          24,
+          11
+        ]
+      ],
+      "material_crop_sha256": [
+        "4491889e0e2dfc3dc223c5743b5736d693f8038ebd0aa3e3b86bf681a4490db0",
+        "8c0a6a89d1feaad8f7111256f100cab34188fb00e26875973cd1679bbd3e996b",
+        "aa59b4a9b2e1abd30bf0731b54a38fe0b85801a573718f7c817126020d2279d1",
+        "bde9c047b46eae9e8e90f3427b62039573b58d64db22bd989f261c19162cebeb",
+        "b1aa621339d0059431ea33a15acde3473e14b34d6dea3e0a55bc647a9cba769e"
+      ],
+      "frame_sha256": [
+        "ecb1d1dbdcdd2730a70b9e660846e6a00c1bf597f5e405659387e3340e40fc0d",
+        "95798826db8cdb7cf557cb4721b3c79f116f2548b16c912ef99e284b82195eef",
+        "fe2d35f91faa51aa50952ace595f69398a0531722b3817f7ce62615bcdf3b48c",
+        "6c53d0f5e512f29fc1a5a9394b5f44bdbc961667ed5b0fb104397e57981f34ce",
+        "5ee3db1b70d042cf165f2d4212e5048ef2cbc0f1b4714341c79eced924dc6808"
+      ]
+    },
+    "FreeTip": {
+      "start_sha256": "b9825c70eca31085c43f2d4d24d594be59d52e850ca6d09d79d512be585421b4",
+      "reset_material_sha256": "eff1707b18fad30643487a98e16e1747e35bf4f363a1e2d93993582e520b6173",
+      "substrate": 0,
+      "scar_cells": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tip_cells": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scars_by_face": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "material_crop_sha256": [
+        "ab91a7481ee4fa3d77e733ae0be52b9eca9c6a584ee6784cdbc419d422196ff5",
+        "ab91a7481ee4fa3d77e733ae0be52b9eca9c6a584ee6784cdbc419d422196ff5",
+        "ab91a7481ee4fa3d77e733ae0be52b9eca9c6a584ee6784cdbc419d422196ff5",
+        "ab91a7481ee4fa3d77e733ae0be52b9eca9c6a584ee6784cdbc419d422196ff5",
+        "ab91a7481ee4fa3d77e733ae0be52b9eca9c6a584ee6784cdbc419d422196ff5"
+      ],
+      "frame_sha256": [
+        "7a6d23cf5e9598599e43130f856ad53e92e484b531cd7fda7a69e0882722b9f5",
+        "fd6df1bb4eaa4cc3b3e6ecbeeb3df88a12ae2042438215c5ce900348081c1b03",
+        "d612872e2cc1add87f80c493d022d499d6b807b2c1a12278c48b9bdd7821a7bc",
+        "4d2edbe0e5ff065ea42e7a3495aece0f992505aca55a8b140f60847f6b556822",
+        "cee713e1d52fa3b4c0ff1c8ad86c90aaf383277484bec4c54940cc883f04b6cb"
+      ]
+    },
+    "WallNoTip": {
+      "start_sha256": "4ed858a1a7cd939055f33e15a60cea63149d033ad2015c13ea4b75a979c04314",
+      "reset_material_sha256": "bf9310470fe1253db72042010fd6bfbaa38c995d0ae036141aaad2e90798bd91",
+      "substrate": 1,
+      "scar_cells": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tip_cells": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scars_by_face": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "material_crop_sha256": [
+        "9f3bff1b1053217754e58cdf2965e4b96469d72aed83ec38ef4dc8577a05ca8b",
+        "9f3bff1b1053217754e58cdf2965e4b96469d72aed83ec38ef4dc8577a05ca8b",
+        "9f3bff1b1053217754e58cdf2965e4b96469d72aed83ec38ef4dc8577a05ca8b",
+        "9f3bff1b1053217754e58cdf2965e4b96469d72aed83ec38ef4dc8577a05ca8b",
+        "9f3bff1b1053217754e58cdf2965e4b96469d72aed83ec38ef4dc8577a05ca8b"
+      ],
+      "frame_sha256": [
+        "c7998154540ad5eca287f094f51bfb188f512bbc199d0e4fe72fb3a3b1014a82",
+        "91dba6927d593bba52013bbe71258446b1e31f611e82adbb69ecdf3be0d676bf",
+        "88771acf2183a12cf057f24fb95c01598b5d6e47c28b6bd3131026862c29ed6d",
+        "a42834f20de0f73f1f85679fb8c57a82732cfb488eddd592d772dfbb6e8df11b",
+        "ba1d4abfb7a24522d75014e905f362fc5d6c46d7834bef66869868d65c5502ff"
+      ]
+    }
+  }
+}

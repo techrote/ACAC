@@ -1,0 +1,26 @@
+[
+  {
+    "label": "MercuryChute",
+    "file": "MercuryChute.u16",
+    "material": 33,
+    "sha256": "4ead18597748f0fc883acf7f3c877b8703598bc016984a6acf0ba3ac96bced35"
+  },
+  {
+    "label": "WaterChute",
+    "file": "WaterChute.u16",
+    "material": 3,
+    "sha256": "4b310b77609e0b7645dffb4a1d71be67fc25338bee43f1dad2616dbbc9d132fd"
+  },
+  {
+    "label": "StoneChute",
+    "file": "StoneChute.u16",
+    "material": 13,
+    "sha256": "b5fcd1c39658d0ec81f249178e2323bff65c92c8cdbeda867671054a904d9e42"
+  },
+  {
+    "label": "WallChute",
+    "file": "WallChute.u16",
+    "material": 1,
+    "sha256": "b2351dec6bd3acc980e2bf54070f80aa58f18a1daca2a13c2a6c2d96f67c6be8"
+  }
+]

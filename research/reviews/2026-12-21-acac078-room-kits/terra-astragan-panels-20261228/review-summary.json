@@ -1,0 +1,238 @@
+{
+  "counts": {
+    "archive_head": "dcb32d76926645011cb9cc8cf4e4d5c2132a5e56",
+    "selected": 122,
+    "excluded": {
+      "edge_or_hole_hold": 15,
+      "previous": 10,
+      "parse_refused": 13
+    },
+    "cases": 14,
+    "prior_components": 67,
+    "kits": {
+      "basalt-spillway": 23,
+      "cable-tunnel": 27,
+      "salt-dock": 26,
+      "stormlock": 22,
+      "tidal-pump": 24
+    },
+    "dimensions": {
+      "96": 32,
+      "128": 29,
+      "48": 36,
+      "64": 25
+    }
+  },
+  "render_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  },
+  "visual_disposition": {
+    "pick": 60,
+    "situational": 51,
+    "hold": 11
+  },
+  "per_kit": {
+    "basalt-spillway": {
+      "pick": 11,
+      "situational": 10,
+      "hold": 2
+    },
+    "cable-tunnel": {
+      "pick": 13,
+      "situational": 12,
+      "hold": 2
+    },
+    "salt-dock": {
+      "pick": 12,
+      "situational": 13,
+      "hold": 1
+    },
+    "stormlock": {
+      "situational": 7,
+      "pick": 14,
+      "hold": 1
+    },
+    "tidal-pump": {
+      "situational": 9,
+      "pick": 10,
+      "hold": 5
+    }
+  },
+  "eligible_unique": 122,
+  "native_boards": 14,
+  "technical_holds": 28,
+  "new_generation_requests": 0,
+  "exact_xy_edge_matches": 122,
+  "prior_reviewed": 10,
+  "historical_input_tokens": 37697,
+  "historical_output_tokens": 192958,
+  "shortlist": [
+    {
+      "id": "078-basalt-spillway-panel-02-production",
+      "kit": "basalt-spillway",
+      "subject": "flush inspection grille at interior access",
+      "size": [
+        128,
+        128
+      ],
+      "reason": "Broad lined grille has clear side returns and stacked louvers without brightening the full face."
+    },
+    {
+      "id": "078-basalt-spillway-panel-10-production",
+      "kit": "basalt-spillway",
+      "subject": "flush inspection grille next to the machinery",
+      "size": [
+        128,
+        128
+      ],
+      "reason": "Asymmetric fan and square grille make a detailed maintenance station on a coherent frame."
+    },
+    {
+      "id": "078-basalt-spillway-panel-29-production",
+      "kit": "basalt-spillway",
+      "subject": "drain mesh blunt-edged opening",
+      "size": [
+        96,
+        96
+      ],
+      "reason": "Firm squarish seat with deep mesh inset; pale wet trim remains localized above and below."
+    },
+    {
+      "id": "078-cable-tunnel-panel-01-production",
+      "kit": "cable-tunnel",
+      "subject": "drain mesh at interior access",
+      "size": [
+        128,
+        128
+      ],
+      "reason": "Mounting rail continues through both edges and the lower diagonal mesh reads as a distinct working recess."
+    },
+    {
+      "id": "078-cable-tunnel-panel-07-production",
+      "kit": "cable-tunnel",
+      "subject": "recessed traction ribs on the wet line",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "A full-height rust-bolted trench has clear ledges and black gaps between traction rungs."
+    },
+    {
+      "id": "078-cable-tunnel-panel-17-production",
+      "kit": "cable-tunnel",
+      "subject": "drain mesh shallow set-in frame",
+      "size": [
+        128,
+        128
+      ],
+      "reason": "Clean standalone diamond crossmesh on a slender seat is legible in a quiet repeat field."
+    },
+    {
+      "id": "078-cable-tunnel-panel-27-production",
+      "kit": "cable-tunnel",
+      "subject": "recessed traction ribs straight uniform run",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "Through-running horizontal trench has regular upright rib cadence between aligned runners."
+    },
+    {
+      "id": "078-salt-dock-panel-06-production",
+      "kit": "salt-dock",
+      "subject": "flush inspection grille on the wet line",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "Clear long black grille between small chalk bands feels flush and has readable wet wear."
+    },
+    {
+      "id": "078-salt-dock-panel-18-production",
+      "kit": "salt-dock",
+      "subject": "flush inspection grille shallow set-in frame",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "Long sharp grille bars sit flush inside a thin warm worn lip and quiet masonry."
+    },
+    {
+      "id": "078-salt-dock-panel-24-production",
+      "kit": "salt-dock",
+      "subject": "load-bearing perforated plate worn service lane",
+      "size": [
+        128,
+        128
+      ],
+      "reason": "Regular round perforations and a dark central slot read as robust stock plate."
+    },
+    {
+      "id": "078-stormlock-panel-17-production",
+      "kit": "stormlock",
+      "subject": "drain mesh shallow set-in frame",
+      "size": [
+        48,
+        48
+      ],
+      "reason": "Simple set-in frame contains a genuinely readable diagonal mesh on dark backing."
+    },
+    {
+      "id": "078-stormlock-panel-24-production",
+      "kit": "stormlock",
+      "subject": "load-bearing perforated plate worn service lane",
+      "size": [
+        128,
+        128
+      ],
+      "reason": "Clearly perforated octagonal plate with convincing wear and a distinct blunt centre slot."
+    },
+    {
+      "id": "078-stormlock-panel-28-production",
+      "kit": "stormlock",
+      "subject": "load-bearing perforated plate straight uniform run",
+      "size": [
+        128,
+        128
+      ],
+      "reason": "Repeatable broad metal band and regular round holes read as structural plate at a glance."
+    },
+    {
+      "id": "078-tidal-pump-panel-09-production",
+      "kit": "tidal-pump",
+      "subject": "drain mesh next to the machinery",
+      "size": [
+        64,
+        64
+      ],
+      "reason": "Straight drain bars and a separate round fitting clearly suggest a machinery assembly."
+    },
+    {
+      "id": "078-tidal-pump-panel-19-production",
+      "kit": "tidal-pump",
+      "subject": "recessed traction ribs shallow set-in frame",
+      "size": [
+        128,
+        128
+      ],
+      "reason": "Three broad, visibly distinct traction treads are housed in a convincing deep recessed unit."
+    },
+    {
+      "id": "078-tidal-pump-panel-28-production",
+      "kit": "tidal-pump",
+      "subject": "load-bearing perforated plate straight uniform run",
+      "size": [
+        48,
+        48
+      ],
+      "reason": "Repeating regular perforations sit in a restrained continuous structural band."
+    }
+  ]
+}

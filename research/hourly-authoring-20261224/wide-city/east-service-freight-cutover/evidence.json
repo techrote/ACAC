@@ -1,0 +1,135 @@
+{
+  "status": "verified isolated native closed approach, live gate edit, outbound and return",
+  "runtime": "DevRig Godot 4.7 / Rapier2D 0.35.2; GTX 1650 SUPER Compatibility captures",
+  "extent": [
+    8192,
+    512
+  ],
+  "original_play_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "parent_play_sha256": "04351a2278d5a35055ece33720de1b9de43b942a4c41d2db9505eb3db0b6d0cc",
+  "candidate_play_sha256": "30b70ec235697d7c88be8fb6501ff85dbeb1ca55dc4d96c3e2f09b69251de022",
+  "changed_play_cells": 17606,
+  "scope_box": [
+    6815,
+    217,
+    335,
+    176
+  ],
+  "old_stop_removed": [
+    6815,
+    317,
+    3,
+    6
+  ],
+  "gate_cut": [
+    6946,
+    279,
+    5,
+    44
+  ],
+  "lintel": [
+    6946,
+    268,
+    5,
+    11
+  ],
+  "native": {
+    "actor": 4,
+    "actors": 6,
+    "closed": {
+      "closed_dwell": 24,
+      "direction": 1.0,
+      "end": [
+        6941.0615234375,
+        318.353240966797
+      ],
+      "jumps": [],
+      "passed": true,
+      "target": 6946.0,
+      "ticks": 268,
+      "x_bounds": [
+        6535.0,
+        6941.50048828125
+      ]
+    },
+    "east": {
+      "closed_dwell": 0,
+      "direction": 1.0,
+      "end": [
+        7105.93212890625,
+        318.6669921875
+      ],
+      "jumps": [],
+      "passed": true,
+      "target": 7105.0,
+      "ticks": 101,
+      "x_bounds": [
+        6941.0615234375,
+        7105.93212890625
+      ]
+    },
+    "operated": {
+      "after": {
+        "divider": 0,
+        "floor": 5,
+        "lintel": 55,
+        "open": 220,
+        "tick": 269
+      },
+      "before": {
+        "divider": 220,
+        "floor": 5,
+        "lintel": 55,
+        "open": 0,
+        "tick": 269
+      },
+      "edit": "completed",
+      "passed": true
+    },
+    "ordinary_inputs": 1634,
+    "passed": true,
+    "play_sha": "30b70ec235697d7c88be8fb6501ff85dbeb1ca55dc4d96c3e2f09b69251de022",
+    "return": {
+      "closed_dwell": 0,
+      "direction": -1.0,
+      "end": [
+        6533.7880859375,
+        319.430969238281
+      ],
+      "jumps": [],
+      "passed": true,
+      "target": 6535.0,
+      "ticks": 349,
+      "x_bounds": [
+        6533.7880859375,
+        7111.68603515625
+      ]
+    },
+    "start": [
+      6535.0,
+      314.0
+    ]
+  },
+  "rendered_gate": {
+    "after": {
+      "divider": 0,
+      "floor": 5,
+      "lintel": 55,
+      "open": 220,
+      "tick": 0
+    },
+    "before": {
+      "divider": 220,
+      "floor": 5,
+      "lintel": 55,
+      "open": 0,
+      "tick": 0
+    },
+    "edit": "completed",
+    "passed": true
+  },
+  "frames": {
+    "00-freight-seal.png": "e446315aca048b155512d386a2786758c6281b0bb35ffdefc13a88290bba65ba",
+    "01-cutover-open.png": "67aa83743f5f6437550d77574e31f1ed7e4325254bf422dcbba9d6b637b7a133"
+  }
+}

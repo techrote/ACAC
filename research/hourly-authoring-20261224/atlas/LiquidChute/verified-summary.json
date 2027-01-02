@@ -1,0 +1,318 @@
+{
+  "source": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 OpenGL Compatibility / GTX 1650 SUPER",
+  "extent": [
+    512,
+    512
+  ],
+  "matched_cases": [
+    {
+      "initial_full_material_sha256": "fd49651b21b7c54cf60bed4611033edaf57eee44b987f7d8b039e3e6c81e23e2",
+      "input_sha256": "4ead18597748f0fc883acf7f3c877b8703598bc016984a6acf0ba3ac96bced35",
+      "label": "MercuryChute",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "b24a534931894a2c5208e06a0f6b2211a0d2e05f25e33e33f79e29eff5471379",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 0
+        },
+        {
+          "count": 0,
+          "crop_sha256": "8c034da3690aa70ef5d2e8802740329d4fabb5f3ff1257cb6ebaedac70bc84e5",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 8
+        },
+        {
+          "count": 0,
+          "crop_sha256": "039deca5e3c970aeea493206de8b65f1b5062aaa47600ece68d5900d86a10b6c",
+          "occupied": 384,
+          "receiver": 148,
+          "tick": 32
+        },
+        {
+          "count": 0,
+          "crop_sha256": "4876d41d73ea7325c64cf7fd7dbd01e820a3efd92da6c6707bed8a60eecc0fc2",
+          "occupied": 384,
+          "receiver": 239,
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "b24a534931894a2c5208e06a0f6b2211a0d2e05f25e33e33f79e29eff5471379",
+        "occupied": 384,
+        "receiver": 0,
+        "tick": 0
+      },
+      "reset_full_material_sha256": "fd49651b21b7c54cf60bed4611033edaf57eee44b987f7d8b039e3e6c81e23e2",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "d55fbd878044d28415fa6c983bb7e8bd42212a1a7cc7e2acf48821ee9456b022"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "c5f66555d28f9e36cc2f1101d832597437f3c2f1ac9a9d1f05d1129547480bc5"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "a4ea01b270a2c5f7be96ea1ae0d6e99d915b99fd26039ba567161f671a8ef0fe"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "990a9dc24627ebde678ebffe32dc148ee76a42835d082c7c01fb154951f4c194"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "a11551b7414d3c6f9f5fcf2f4949ce5ef067e01ed1ad8f6ff00548dfeb37bbd7",
+      "input_sha256": "4b310b77609e0b7645dffb4a1d71be67fc25338bee43f1dad2616dbbc9d132fd",
+      "label": "WaterChute",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "2bce13fec49b01ad44b66fbdaecec109bfc391bde44c4c64c07b6ed9e78d434b",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 0
+        },
+        {
+          "count": 0,
+          "crop_sha256": "0e94ffae94a49583cb84593ea714bb581139e027d322c28c9cf354be97f0da7e",
+          "occupied": 466,
+          "receiver": 156,
+          "tick": 8
+        },
+        {
+          "count": 0,
+          "crop_sha256": "3fe17e663a9d6cf3a8e62513e99e3b7b5bbb240e35aba59a92b735f66b0c5450",
+          "occupied": 480,
+          "receiver": 254,
+          "tick": 32
+        },
+        {
+          "count": 0,
+          "crop_sha256": "7e2b9b9f9dbefdce8e957792051263d964f648fff3fad2b557ea9b0975e882ad",
+          "occupied": 469,
+          "receiver": 386,
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "2bce13fec49b01ad44b66fbdaecec109bfc391bde44c4c64c07b6ed9e78d434b",
+        "occupied": 384,
+        "receiver": 0,
+        "tick": 0
+      },
+      "reset_full_material_sha256": "a11551b7414d3c6f9f5fcf2f4949ce5ef067e01ed1ad8f6ff00548dfeb37bbd7",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "b0d61591cd4dde858da285153865aca9e0aacebd92dc790a0f6bdc0e74bd677d"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "40b03e73014cffb07775f7c1f108a7122509c17ba272a19d97093cb1834a84ff"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "890664964a42f54d1d6facf124d2cd38c5db0f9e9690450e68fac31b8e00e524"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "77d328a6578fd2dd86752ea5825ea5c9750a54bfb162d1c673ec684f377a82d4"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "4c4bd4e4f4719d0a9f8169f327e881b02223896a86c369b69a9fea43ea7801d4",
+      "input_sha256": "b5fcd1c39658d0ec81f249178e2323bff65c92c8cdbeda867671054a904d9e42",
+      "label": "StoneChute",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "bc2dd3bf967e9ab2dc5ba6b6cef00c1910f582bb42e9ce5b43f05f26789a61a9",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 0
+        },
+        {
+          "count": 366,
+          "crop_sha256": "8a9b2bdd3e109cb6d2867caaa7a77e8d114fdf7bbceaeb52db51b9199411de99",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 8
+        },
+        {
+          "count": 312,
+          "crop_sha256": "10da92deb77c6afb8c2dd3d7afaf74a6faefedc48bbb2fe653ca6a415a797a1d",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 32
+        },
+        {
+          "count": 166,
+          "crop_sha256": "faa57adbb854b94f2eaa1cc3a0b583c6260aaa935a255a08012522671e1a6091",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "bc2dd3bf967e9ab2dc5ba6b6cef00c1910f582bb42e9ce5b43f05f26789a61a9",
+        "occupied": 384,
+        "receiver": 0,
+        "tick": 0
+      },
+      "reset_full_material_sha256": "4c4bd4e4f4719d0a9f8169f327e881b02223896a86c369b69a9fea43ea7801d4",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "8f80a2fcd132fde461a7fc104acadbbf14f701a0a5cdeae37fd3fbdc060ff667"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "fb604b20841a9bb5126cbda53f62c6e5c6ee6113fadfe9d33ad7eb4326ff8782"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "c9db18f4047fab5bf5d81ee9b4f1f47a30d1240e3364a0b47312ac0ddb7faa80"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "9989b9433d9bf22baaa0b98d4caddaa15f9fc2f5d405169a664bed69296de2ae"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "5a3c7fd395a8c3ce72123838c17827a52cef59150b40a2b3cdd4aa1f1744778d",
+      "input_sha256": "b2351dec6bd3acc980e2bf54070f80aa58f18a1daca2a13c2a6c2d96f67c6be8",
+      "label": "WallChute",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "f08d64a2f4beccae552add38329cd4f7d1f1b94b633697cbd55c4c5c6a6b13d0",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "f08d64a2f4beccae552add38329cd4f7d1f1b94b633697cbd55c4c5c6a6b13d0",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "f08d64a2f4beccae552add38329cd4f7d1f1b94b633697cbd55c4c5c6a6b13d0",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "f08d64a2f4beccae552add38329cd4f7d1f1b94b633697cbd55c4c5c6a6b13d0",
+          "occupied": 384,
+          "receiver": 0,
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "f08d64a2f4beccae552add38329cd4f7d1f1b94b633697cbd55c4c5c6a6b13d0",
+        "occupied": 384,
+        "receiver": 0,
+        "tick": 0
+      },
+      "reset_full_material_sha256": "5a3c7fd395a8c3ce72123838c17827a52cef59150b40a2b3cdd4aa1f1744778d",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "13d6c7008ab613e11c1f748af0f26dd47a03275572ebaa3ecaa4a7ba74759934"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "f6001e47e61e93ab363ad2d11f754d024a1738d62dcc2669edcff0fae1ce2da0"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "f1df19727dac080bd815061d0c5f42662c0db701fdd7f2ca6ea6c0a65decf7be"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "3be3e2a2792cde5ea70c5faaf5679927dca8d4a0b8712b14ed0b9cccb6584fd3"
+        }
+      ]
+    }
+  ]
+}

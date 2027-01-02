@@ -1,0 +1,152 @@
+{
+  "counts": {
+    "archive_head": "23103b795c40216bff2d5c65b74296c23efd2383",
+    "selected": 103,
+    "excluded": {
+      "previous": 10,
+      "technical_None": 7
+    },
+    "cases": 12,
+    "prior_components": 67,
+    "kits": {
+      "basalt-spillway": 20,
+      "cable-tunnel": 21,
+      "salt-dock": 20,
+      "stormlock": 22,
+      "tidal-pump": 20
+    },
+    "axes": {
+      "x": 57,
+      "y": 46
+    }
+  },
+  "render_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  },
+  "visual_disposition": {
+    "pick": 54,
+    "situational": 39,
+    "hold": 10
+  },
+  "per_kit": {
+    "basalt-spillway": {
+      "pick": 11,
+      "situational": 8,
+      "hold": 1
+    },
+    "cable-tunnel": {
+      "pick": 9,
+      "situational": 9,
+      "hold": 3
+    },
+    "salt-dock": {
+      "pick": 12,
+      "hold": 3,
+      "situational": 5
+    },
+    "stormlock": {
+      "pick": 12,
+      "situational": 9,
+      "hold": 1
+    },
+    "tidal-pump": {
+      "situational": 8,
+      "pick": 10,
+      "hold": 2
+    }
+  },
+  "eligible_unique": 103,
+  "native_boards": 12,
+  "technical_holds": 7,
+  "new_generation_requests": 0,
+  "exact_end_matches": 103,
+  "prior_reviewed": 10,
+  "historical_input_tokens": 35138,
+  "historical_output_tokens": 175788,
+  "shortlist": [
+    {
+      "id": "078-basalt-spillway-transition-06-production",
+      "kit": "basalt-spillway",
+      "subject": "shallow service ramp; unbroken join",
+      "axis": "x",
+      "reason": "Sloped black trough progresses cleanly left to right between thin oxide seams."
+    },
+    {
+      "id": "078-cable-tunnel-transition-01-production",
+      "kit": "cable-tunnel",
+      "subject": "flush sill; unbroken join",
+      "axis": "x",
+      "reason": "Parallel steel runs pull long rust-to-metal transition through the full height."
+    },
+    {
+      "id": "078-cable-tunnel-transition-17-production",
+      "kit": "cable-tunnel",
+      "subject": "sealed floor-to-wall trim; low-relief join",
+      "axis": "x",
+      "reason": "Fine repeated line and broken oxidation separate concrete and metal decisively."
+    },
+    {
+      "id": "078-salt-dock-transition-04-production",
+      "kit": "salt-dock",
+      "subject": "graded drip lip; unbroken join",
+      "axis": "x",
+      "reason": "Cream deposit drips coherently off rust and grey, readable across full width."
+    },
+    {
+      "id": "078-salt-dock-transition-11-production",
+      "kit": "salt-dock",
+      "subject": "sealed floor-to-wall trim; thin beveled join",
+      "axis": "y",
+      "reason": "Straight thin luminous seal and oxide edge read clearly without visual clutter."
+    },
+    {
+      "id": "078-stormlock-transition-12-production",
+      "kit": "stormlock",
+      "subject": "shallow service ramp; thin beveled join",
+      "axis": "x",
+      "reason": "A long sloped metal tread reaches an actual stepped cladding shoulder."
+    },
+    {
+      "id": "078-stormlock-transition-24-production",
+      "kit": "stormlock",
+      "subject": "shallow service ramp; staggered inset join",
+      "axis": "x",
+      "reason": "Segmented shallow descent is visibly graded across three connected treads."
+    },
+    {
+      "id": "078-stormlock-transition-11-production",
+      "kit": "stormlock",
+      "subject": "sealed floor-to-wall trim; thin beveled join",
+      "axis": "y",
+      "reason": "Stacked slab courses bridge the two end fields with clean sealed joins."
+    },
+    {
+      "id": "078-tidal-pump-transition-13-production",
+      "kit": "tidal-pump",
+      "subject": "flush sill; low-relief join",
+      "axis": "x",
+      "reason": "Minimal offset light stripe and rust at the exact material seam suit quiet join duty."
+    },
+    {
+      "id": "078-tidal-pump-transition-06-production",
+      "kit": "tidal-pump",
+      "subject": "shallow service ramp; unbroken join",
+      "axis": "y",
+      "reason": "Long diagonal tread maintains recognizable grade across lower steel and left stone."
+    },
+    {
+      "id": "078-tidal-pump-transition-22-production",
+      "kit": "tidal-pump",
+      "subject": "graded drip lip; staggered inset join",
+      "axis": "y",
+      "reason": "Long orange shelf and multiple crisp downward drips make a standout vertical transition."
+    }
+  ]
+}

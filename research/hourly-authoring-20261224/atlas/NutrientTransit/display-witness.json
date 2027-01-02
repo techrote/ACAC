@@ -1,0 +1,50 @@
+{
+  "FedIntact": {
+    "above_gap_rgb": [
+      42,
+      90,
+      64
+    ],
+    "outlet_rgb": [
+      157,
+      220,
+      102
+    ]
+  },
+  "FedGap": {
+    "above_gap_rgb": [
+      176,
+      233,
+      102
+    ],
+    "outlet_rgb": [
+      44,
+      93,
+      66
+    ]
+  },
+  "NoFeed": {
+    "above_gap_rgb": [
+      42,
+      90,
+      64
+    ],
+    "outlet_rgb": [
+      44,
+      93,
+      66
+    ]
+  },
+  "NoTip": {
+    "above_gap_rgb": [
+      42,
+      90,
+      64
+    ],
+    "outlet_rgb": [
+      157,
+      220,
+      102
+    ]
+  }
+}

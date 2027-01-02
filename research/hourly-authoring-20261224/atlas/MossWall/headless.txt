@@ -1,0 +1,14 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+MOSS moss_ledge 0 {"counts":{"0":260544,"1":1024,"14":64,"97":512},"hash":"637e920178f3d680","zones":{"above_ledge":64,"ledge_contact":0,"receiver":0,"spawn":64,"under_ledge":0}}
+MOSS moss_ledge 32 {"counts":{"0":260544,"1":1024,"14":64,"97":512},"hash":"430e4612843b4112","zones":{"above_ledge":64,"ledge_contact":52,"receiver":0,"spawn":0,"under_ledge":0}}
+MOSS moss_ledge 96 {"counts":{"0":260544,"1":1024,"14":64,"97":512},"hash":"764bf0d6599e5a1e","zones":{"above_ledge":64,"ledge_contact":64,"receiver":0,"spawn":0,"under_ledge":0}}
+MOSS moss_ledge 192 {"counts":{"0":260544,"1":1024,"14":64,"97":512},"hash":"66812832ee02807e","zones":{"above_ledge":64,"ledge_contact":64,"receiver":0,"spawn":0,"under_ledge":0}}
+MOSS plain_ledge 0 {"counts":{"0":260544,"1":1536,"14":64},"hash":"8ba580aee683e200","zones":{"above_ledge":64,"ledge_contact":0,"receiver":0,"spawn":64,"under_ledge":0}}
+MOSS plain_ledge 32 {"counts":{"0":260544,"1":1536,"14":64},"hash":"8c35f43f75b79292","zones":{"above_ledge":64,"ledge_contact":52,"receiver":0,"spawn":0,"under_ledge":0}}
+MOSS plain_ledge 96 {"counts":{"0":260544,"1":1536,"14":64},"hash":"78b00231e82a009e","zones":{"above_ledge":64,"ledge_contact":64,"receiver":0,"spawn":0,"under_ledge":0}}
+MOSS plain_ledge 192 {"counts":{"0":260544,"1":1536,"14":64},"hash":"730c40eba6f42afe","zones":{"above_ledge":64,"ledge_contact":64,"receiver":0,"spawn":0,"under_ledge":0}}
+MOSS moss_open 0 {"counts":{"0":260544,"1":1024,"14":64,"97":512},"hash":"c66d6650c7a10800","zones":{"above_ledge":64,"ledge_contact":0,"receiver":0,"spawn":64,"under_ledge":0}}
+MOSS moss_open 32 {"counts":{"0":260544,"1":1024,"14":64,"97":512},"hash":"b621fd856abb3392","zones":{"above_ledge":64,"ledge_contact":52,"receiver":0,"spawn":0,"under_ledge":0}}
+MOSS moss_open 96 {"counts":{"0":260544,"1":1024,"14":64,"97":512},"hash":"e469612f30959e9c","zones":{"above_ledge":0,"ledge_contact":0,"receiver":0,"spawn":0,"under_ledge":64}}
+MOSS moss_open 192 {"counts":{"0":260544,"1":1024,"14":64,"97":512},"hash":"aa79e8224e2d23f2","zones":{"above_ledge":0,"ledge_contact":0,"receiver":64,"spawn":0,"under_ledge":64}}

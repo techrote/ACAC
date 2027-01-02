@@ -1,0 +1,36 @@
+{
+  "total": 101,
+  "actual_native": 101,
+  "counts": {
+    "pick": 81,
+    "situational": 20
+  },
+  "technical_holds": 0,
+  "exact_pinned_renderer": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  },
+  "historical_input_tokens": 32695,
+  "historical_output_tokens": 168610,
+  "historical_total_tokens": 201305,
+  "kits": {
+    "tidal-pump": 8,
+    "basalt-spillway": 7,
+    "frost-rail": 12,
+    "fungal-filter": 9,
+    "cable-graft": 11,
+    "stormlock": 11,
+    "plating-sump": 12,
+    "salt-dock": 11,
+    "salvage-repair": 11,
+    "kiln-service": 9
+  },
+  "source_plan_sha256": "63213166aa1e39e55786e387dd95a5a537d11e73b5456785ca7ecf37881803fc",
+  "source_receipts_sha256": "e53003ab95bc64b2b5e713855a023dd97b335cf8b01166bfb47677b067d3ba17"
+}

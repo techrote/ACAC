@@ -1,0 +1,1974 @@
+{
+  "scope": "salt-choir-terra-joinery-20261228-2344/terra; Grow Ladder Terraces 128x192",
+  "expected": 78,
+  "ratings": {
+    "P": 58,
+    "S": 19
+  },
+  "technical_holds": [
+    {
+      "source_id": "SC-T-0308",
+      "reason": "native ordered painter refused redundant wrapper: missing top-level integer x0",
+      "reply_sha256": "a830106255e9cb57109491f93d38f22b3fef07c8ed71bac76ca3f0dab749214d"
+    }
+  ],
+  "verified_index_sha256": "aed0675046dcdb6ee89c81bf8c05ab353dcbbb2100c6409a18872b001f9896db",
+  "source_plan_sha256": "d7aa9826c396939e949b07d4350165ada2e97de2aa694b7d26bd7d641c99b027",
+  "report_sha256": "e3ce6af78dd779e8a5153158a7d6a8cb96a63cbcfe9bb59819c966a1eadcc219",
+  "rows": [
+    {
+      "source_id": "SC-T-0003",
+      "kind": "matched_join",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-02",
+      "visual": "P",
+      "reason": "Gridded masonry clearly houses a compact bronze service valve",
+      "geometry": "R y=128..163; sill 164; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          128,
+          163,
+          164
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "c8b0da1cd3bdc6440eb15cd5515342e04dc0617721bcb07d19ef5609f21ca60f",
+      "plane_sha256": "6aa4424f1c7147f50c0d20481e6ae2346d8d9531752959e9bed66b716b06faa1",
+      "png_sha256": "0d9a4c6ddc54985a8c8ef71608a696b82ea4ca8ebeeefba58e2dd1c9a101f168"
+    },
+    {
+      "source_id": "SC-T-0004",
+      "kind": "matched_join",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-02",
+      "visual": "P",
+      "reason": "Tall cyan manifold and copper wheel give the chamber a strong vertical read",
+      "geometry": "L y=128..163; sill 164; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          128,
+          163,
+          164
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "17903f2443878ea21b96b22c12049ee2be5a483471647c69ab5348e14bea0c11",
+      "plane_sha256": "f1e6258b62c7c180481f62ffe0f9fbced2125f31e31a51d5863ba56aac38cb7b",
+      "png_sha256": "5617089294fadbe71b7fbf7a5fed3845aa265c7e5deca9937a5e130b5bf9cc4b"
+    },
+    {
+      "source_id": "SC-T-0011",
+      "kind": "matched_join",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-06",
+      "visual": "P",
+      "reason": "Uneven black recesses and concrete portal keep the piping legible",
+      "geometry": "R y=110..153; sill 154; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          110,
+          153,
+          154
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "2bcb4a08742ceb7e6485f1a5c616f1a7a5dfa795d6848515c356a6cabe1e6967",
+      "plane_sha256": "0ea3aad051b15412a2bcd22c72f3f1b17bceb1fb9d0e68cfd9c7945c6ecfaac4",
+      "png_sha256": "cbee80f115e71c1fb04bf38f34859bc7f33b0428c5d2c124b7fbda5d109895f7"
+    },
+    {
+      "source_id": "SC-T-0012",
+      "kind": "matched_join",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-06",
+      "visual": "P",
+      "reason": "Flaring skyline and exposed underfloor make a convincing machinery tower",
+      "geometry": "L y=110..153; sill 154; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          110,
+          153,
+          154
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "be35d92f19ec349c122d12799e1fe856d259652d997693b6b16deeb777ad7d03",
+      "plane_sha256": "05bfd80ffed8b787ae14bd3bc981136439b52b00416a15606437f87f0f507831",
+      "png_sha256": "6950d5d066dbd94d2284da3e9fdbed0615b5dc8ec740256b5f45e9a337eb9718"
+    },
+    {
+      "source_id": "SC-T-0019",
+      "kind": "intact_open_pair",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-10",
+      "visual": "S",
+      "reason": "Heavy sealed central slab crowds the surroundings; keep the lit side shelves",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "2390805eb34c4b774eae6e0ad05e9374b8303f9f1ec5b2197a674b091947350d",
+      "plane_sha256": "124250a2a909fbfb2d4a25892cf90ec195e635616c6c9dba632b5a7c4ad8d175",
+      "png_sha256": "765c7be29a98343ef29d12eb6914b2fa6c4d5b1fe2fa68d814818a41cbbe520c"
+    },
+    {
+      "source_id": "SC-T-0020",
+      "kind": "intact_open_pair",
+      "family": "orchard irrigation valve",
+      "pair": "SC-1-01-10",
+      "visual": "P",
+      "reason": "Large open black bay and orange crossed braces make a clear service insert",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "c97fb38111905f9b78454a1f99c7bffd4ac6a6d3c69cb494ea9cbd557e6dbd7b",
+      "plane_sha256": "c26b0f0afab5876b534e7ae1be7c616981b49a28dd878772f2889559f41b45c4",
+      "png_sha256": "4f398082c92a9d51df63b602ef9d792dd88c08cf0548061ca0bfddeec7cac3bf"
+    },
+    {
+      "source_id": "SC-T-0025",
+      "kind": "matched_join",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-01",
+      "visual": "P",
+      "reason": "Staggered oxide conduits build a readable stepping silhouette",
+      "geometry": "R y=140..169; sill 170; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          140,
+          169,
+          170
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "c32863d3fcfa01d3d8435911081814536461ef10bc76eab5ba6cdaa2b7c09fc3",
+      "plane_sha256": "b2d9a1ed672f589a82368d9617188cd60433d8cdf5e12d4a76ac978d850a5ce9",
+      "png_sha256": "0f9e0e07e0044d5f312bea34993a20a5ac8855c363dd5e152771b1e1c2c28c1c"
+    },
+    {
+      "source_id": "SC-T-0026",
+      "kind": "matched_join",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-01",
+      "visual": "S",
+      "reason": "Strong blue window bank but the repeated housing reads flat",
+      "geometry": "L y=140..169; sill 170; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          140,
+          169,
+          170
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 5
+      },
+      "reply_sha256": "10bbe1c7d8e6344d0622a3f78766472666cf3aa48856991acedbb1de11f0ab46",
+      "plane_sha256": "ac3764dbc7039b701e7bc36ade1db02147150772b38eee400d4a83520f269856",
+      "png_sha256": "94a58c23b648824bb1303cdac267c83e81b17d4f09f943feb61331dc019ad990"
+    },
+    {
+      "source_id": "SC-T-0033",
+      "kind": "matched_join",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-05",
+      "visual": "S",
+      "reason": "Repeated vertical orange columns overcrowd the recesses",
+      "geometry": "R y=125..160; sill 161; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          125,
+          160,
+          161
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "38878e4b3616c77725436a84763a49ec9683498d5aaf2e0c084d97b4418b6519",
+      "plane_sha256": "8eef0cade655e0dd0feeef977eb7a093f1e9d9f9e3303cf128c9d6ecb8e69f40",
+      "png_sha256": "f99bb6ac7b83984de741e8379db12827e59cc2c5722fd8192a820da01062f3d1"
+    },
+    {
+      "source_id": "SC-T-0034",
+      "kind": "matched_join",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-05",
+      "visual": "P",
+      "reason": "Open lattice and diagonal steps create a visibly load-bearing frame",
+      "geometry": "L y=125..160; sill 161; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          125,
+          160,
+          161
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 0
+      },
+      "reply_sha256": "d5e938ff56e8ef1f7b2fde18d8b84c88643ff7f0ae4108f6aa7d19e386f12b9d",
+      "plane_sha256": "0d9a51758e63bb46bdfd79b5bc3899e8adfc8534eaf91ecf75670e64f073f01d",
+      "png_sha256": "1eddd6c3fc65315ab67a6f54035359fd507f811cf9726257595ae477b4a739c6"
+    },
+    {
+      "source_id": "SC-T-0041",
+      "kind": "intact_open_pair",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-09",
+      "visual": "S",
+      "reason": "Closed symmetric panel looks more like a fixture than a space",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "20126946ac916dd44a792e2f91626cb203fa559120c6b2e50fdbc2a343e3148b",
+      "plane_sha256": "bcbfec1c9b799104099ceb9b6694fd4adf4f49ae882486773c444ac138a5973a",
+      "png_sha256": "0f747cb6516053c2ebba174da82427b8e4c03ae0362216aad042f1da0698655a"
+    },
+    {
+      "source_id": "SC-T-0042",
+      "kind": "intact_open_pair",
+      "family": "bent spillway and boot grate",
+      "pair": "SC-1-02-09",
+      "visual": "P",
+      "reason": "Deep central hole and crossed lower bracing distinguish the opened panel",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "c07a80fac1cfc093efc8af3cd3bb743104e3327ee2e0a2e3e19b558bdad2f16d",
+      "plane_sha256": "836f92caf6160deef032bf012dc87b5ba6753b1414de180b840cca1c819a42ee",
+      "png_sha256": "4c015fedbeac72fef09afe6c89e2d533424bfdc7e1cd3305c3a7097097f2902b"
+    },
+    {
+      "source_id": "SC-T-0055",
+      "kind": "matched_join",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-04",
+      "visual": "P",
+      "reason": "Angular pale mullions with a large dark cutaway; useful height variation",
+      "geometry": "R y=136..165; sill 166; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          136,
+          165,
+          166
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "03f9f9b147c6adad3f440cf22df9f7cad19e9f1d648f712898b72aa0b0162116",
+      "plane_sha256": "ebc077f1478fc8287f207729ac19bbd3bd9883c31d6c2dc4b47422e8093a8d25",
+      "png_sha256": "4b5cc2cf7b607261b75b31671130deeebb4ceae48d2dfa9677eecc501a6224cc"
+    },
+    {
+      "source_id": "SC-T-0056",
+      "kind": "matched_join",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-04",
+      "visual": "P",
+      "reason": "Jade window quartet atop a tall tension-braced well",
+      "geometry": "L y=136..165; sill 166; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          136,
+          165,
+          166
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "311618b4c03ac0970d3986117a8b90688b9ae1e04dddb085270cf503e91f574e",
+      "plane_sha256": "62600e7fc3675351a9267cdead2537f292c2424a86223986b092d6a829d6ba11",
+      "png_sha256": "8ac8f9d9fafb263fa8d811d67c7c36ddcbb63eb6bf4c7204adcbae3f6fade2ca"
+    },
+    {
+      "source_id": "SC-T-0063",
+      "kind": "intact_open_pair",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-08",
+      "visual": "P",
+      "reason": "Roof terraces make an unusually distinct compact pump-tower silhouette",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "7cf848365c895da746a273bd5f571fcd74230f7f1d7cb180d4e3d560108ad1a1",
+      "plane_sha256": "d9ae6a4b7e8f019cb60613fc8d36c61bb910059b26e086e51f5425ec9b6b69a9",
+      "png_sha256": "6283ee2aa10d8d232609fd0ebbee4aa6804d1952cca3a3a01492d6e80619f893"
+    },
+    {
+      "source_id": "SC-T-0064",
+      "kind": "intact_open_pair",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-08",
+      "visual": "P",
+      "reason": "Full-height braces and visible curled root bank break the rectilinear enclosure",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "ce11b6b0416aa4daa13db49bc1715e7dfdcb28e474e060c927f54a0fbf5f7aa3",
+      "plane_sha256": "ee5abce7efcb8f3908d3d2eba2d3401cc7dbec2c0ca52f6ef8855cb33476390a",
+      "png_sha256": "a2245e5507e111c82ee6514ba7d708c81309072074eb5b63afee03a5f57a86c9"
+    },
+    {
+      "source_id": "SC-T-0071",
+      "kind": "layer_donor",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-12",
+      "visual": "P",
+      "reason": "Freestanding opaque ribbed insert has a clean outline and exposed fastening edges",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "d7fe355d9fb0d0f8998ced12e95db9a4597d6b9c4895139720ba288cf293f132",
+      "plane_sha256": "185feba336ddb796425f09ce8ce506a3480ec01ab41b0f6770c7705d43ecc511",
+      "png_sha256": "57a176c2e9a0243a4fac97144f21dcbbbda2295f4fa114af68df065f39e1b0fe"
+    },
+    {
+      "source_id": "SC-T-0072",
+      "kind": "layer_donor",
+      "family": "root well with old mullions",
+      "pair": "SC-1-03-12",
+      "visual": "P",
+      "reason": "Compact stacked steel gallery makes a convincing rear mechanical insert",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "0b72c54e02854c39d0d0aaa4d36e4aae8aae69101575f941b77e77a76b6a347a",
+      "plane_sha256": "59d94c1dcfc5dc73356567b27d779cb10f7b978b4f8ffa7833796cb83271f1fa",
+      "png_sha256": "a5269caf55fd713df4c1f437a5c32d55a8816e748c4ddebf752cc82f2a1c6694"
+    },
+    {
+      "source_id": "SC-T-0077",
+      "kind": "matched_join",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-03",
+      "visual": "P",
+      "reason": "Graded stair cuts a strong diagonal across the otherwise strict iron frame",
+      "geometry": "R y=114..157; sill 158; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          114,
+          157,
+          158
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "08d91bce91525bd1b1a53d28bc7842b7ece1ad872bc72922c44bb50d8f2dcad1",
+      "plane_sha256": "41e97a8500e1018e5b3e459d44635b1d7251d46a589efada23f1b2af25ff5605",
+      "png_sha256": "03344c3b350aacd0e629786cf0c98ade3c76a3d0ca97b95f9009300423731119"
+    },
+    {
+      "source_id": "SC-T-0078",
+      "kind": "matched_join",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-03",
+      "visual": "P",
+      "reason": "Three shaft landings, slim ladder and green accents read as distinct infrastructure",
+      "geometry": "L y=114..157; sill 158; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          114,
+          157,
+          158
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "33455920cd34ff855fc059dfeb1a52d6c62701f77fab5f223d0289fac5c12d24",
+      "plane_sha256": "d3470292581598518621916630f05f78981a61fcc350bc95bdf8c243b511ddef",
+      "png_sha256": "e00afe89591fd65acc6b615ae063c5d1dc7401b21f77d4fb51f949e70342621c"
+    },
+    {
+      "source_id": "SC-T-0085",
+      "kind": "matched_join",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-07",
+      "visual": "S",
+      "reason": "Rectangular cultivation cabinets are useful but the room lacks a clear focal break",
+      "geometry": "R y=137..166; sill 167; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          137,
+          166,
+          167
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 5
+      },
+      "reply_sha256": "f30e5fbbcfcd0ef24ceb7154b1617813e8e7648fd7e380679f14d2fe8aec99e9",
+      "plane_sha256": "19cbf30cc99ec6fae797d40ce984afbd8243df6297e8baecf2effb3a52ed6779",
+      "png_sha256": "2c9a723a17c66dde67395161ee9f01b70f97105db41c3191904c2ff89de6e394"
+    },
+    {
+      "source_id": "SC-T-0086",
+      "kind": "matched_join",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-07",
+      "visual": "P",
+      "reason": "Three copper-framed bays and an inset dark service level give the landing presence",
+      "geometry": "L y=137..166; sill 167; exact recess pass; next six pass",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": true,
+        "side": "left",
+        "opening": [
+          137,
+          166,
+          167
+        ],
+        "six_clear_cells": 108,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "f26e0dc1f483db877ba13414039ce75aefa8ad5948ff99f575ee975a9b1437cf",
+      "plane_sha256": "ef7b780637392c92eaaeb4bc69423a3f32f418b8c26a21bf85cc39a45ed3bc90",
+      "png_sha256": "b9edb9f6fcfdd479de58731223ac2dd3c716fed46b4dc037e3c7bb6b3f8bf28f"
+    },
+    {
+      "source_id": "SC-T-0093",
+      "kind": "layer_donor",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-11",
+      "visual": "P",
+      "reason": "Isolated glass-green pump tiers and orange cable braces on a clear cutout",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "d6fca04410d440c8d4478ab1f974707e776e33ca065ee493e8c1c3489f4a8181",
+      "plane_sha256": "b30d66e1fd52d2d7a1a1dc306e4b42785a91eb310b0d4dd281346d1b0275f808",
+      "png_sha256": "bbc6b628b28a67cd69cc8e5746a40174129ecea7a88533d5c490ecb27291da04"
+    },
+    {
+      "source_id": "SC-T-0094",
+      "kind": "layer_donor",
+      "family": "fungal maintenance shelf",
+      "pair": "SC-1-04-11",
+      "visual": "P",
+      "reason": "Tapered maintenance rack with a clean combination of shelves and orange mounts",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "ade34b080680e9bdfe5e4bc55b383a25f0b978f201572db0634d2740ec4259c2",
+      "plane_sha256": "b4de05fd64e6af323e4a2042ac695dd492f4341b7f367bbcae2311662c6fd651",
+      "png_sha256": "f080b89d4c0b8599956b0dd687aa6e4d8718c8895286b1710aed4e3001628f43"
+    },
+    {
+      "source_id": "SC-T-0099",
+      "kind": "matched_join",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-02",
+      "visual": "S",
+      "reason": "Usable copper post and louver pieces but busy interior blocks muddy the room",
+      "geometry": "R y=128..163; sill 164; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          128,
+          163,
+          164
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "2983428234be69762571f91461b1258d6d7dcad6f9c138133f58b43e0c726c26",
+      "plane_sha256": "bc7b590bdeae4bd42a2d7ed41bb6c6a5a6d917838eb225caf59aa2fb824ce6fc",
+      "png_sha256": "e9c788a772d13ac5b49f670d421253103537deb0dd64b7bde406ec46196a3ae4"
+    },
+    {
+      "source_id": "SC-T-0100",
+      "kind": "matched_join",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-02",
+      "visual": "P",
+      "reason": "Readable belt of window bays with uneven supports down to slab",
+      "geometry": "L y=128..163; sill 164; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          128,
+          163,
+          164
+        ],
+        "six_clear_cells": 108,
+        "six_floor_count": 0
+      },
+      "reply_sha256": "b2e8b9dcd12ca399b38ea9c47eb8f6966f694932315dfcffdc27a8fc4411053f",
+      "plane_sha256": "39e6074e743fbd1ec75ad19e95c4221b92ecacbf0a409e296f14bd1998a070de",
+      "png_sha256": "4f8b429bcc9f76bb2bcef091398a81d41fca4912ef26b376522e393dde472b11"
+    },
+    {
+      "source_id": "SC-T-0107",
+      "kind": "matched_join",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-06",
+      "visual": "S",
+      "reason": "Strong horizontal louver inserts; a closed façade rather than convincing landing",
+      "geometry": "R y=110..153; sill 154; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          110,
+          153,
+          154
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "132f087ed58a7e138a1dbd04ffe3a49366c21d153ab498115f15a77a1b7f69b0",
+      "plane_sha256": "568378b6c9174b1dc5a7a425d8e6cb5e663b162d5be38c5469ef44c161fa0378",
+      "png_sha256": "ccbf20b9015252207efd40a5a953ec810563ac7780c3f1994fad7077209a8c73"
+    },
+    {
+      "source_id": "SC-T-0108",
+      "kind": "matched_join",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-06",
+      "visual": "P",
+      "reason": "Layered stepped walk and alternating open recesses inside glazed shell",
+      "geometry": "L y=110..153; sill 154; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          110,
+          153,
+          154
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "f7907db4bcfbd9a2f731927b44b26cf59b5e9c2d15760f7727aeb46a35eb8bef",
+      "plane_sha256": "216530ac068d2b14bc8c125b588f9359b568e8c704fb3b959b1cca64c2168efc",
+      "png_sha256": "a3b41b1ae7b79960e597aa5adfcf3de7cf03229915a56a65d52b3d59777ed1e2"
+    },
+    {
+      "source_id": "SC-T-0115",
+      "kind": "intact_open_pair",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-10",
+      "visual": "P",
+      "reason": "Unusual off-center stepped profile with contrasting pale façade and jade inserts",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "cc2cbe6a9e6666c812c8f57eb3704e62c6feee7ad2477656604ecc93d3b9686c",
+      "plane_sha256": "af3742f76e1c18e44b8452078e61887c45d037facf27491570ef82c68e6a7c2d",
+      "png_sha256": "822e814cdf3bbef4a1fa42d1e8198fa97f8423e3e1c898135374d8101a883ad5"
+    },
+    {
+      "source_id": "SC-T-0116",
+      "kind": "intact_open_pair",
+      "family": "louvered wet landing",
+      "pair": "SC-1-05-10",
+      "visual": "P",
+      "reason": "Tidy scaffold braces around a clearly open panel; exterior not preserved",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "ce6dcf66a00f0202c9fa9d8571d51a4617d298713c2ac9ec61cde1ab65b9bc49",
+      "plane_sha256": "813b5aaac69db16d7b5ff38299a19c855fc4469533acfb09f1e56c058c010d2a",
+      "png_sha256": "12cb13d580c38b02752aa7ad806c8d17c843b0b83d06701cab89f6b69382f2fd"
+    },
+    {
+      "source_id": "SC-T-0121",
+      "kind": "matched_join",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-01",
+      "visual": "P",
+      "reason": "Quieter vaulted trellis bowl contrasts with the denser floor supports",
+      "geometry": "R y=140..169; sill 170; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          140,
+          169,
+          170
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "be1943a12e706a9fb84226cda154d45ad2a6b926ed3f80490b82ca03b43aab62",
+      "plane_sha256": "ec012e3b30d15d3e3b6c45abba391f5c60aa427da63ce1b4758e3903dafb614d",
+      "png_sha256": "e97c2437f0aecf1a64127be7544a8346fc4334f451eb68a65124eddd3d8d32b1"
+    },
+    {
+      "source_id": "SC-T-0122",
+      "kind": "matched_join",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-01",
+      "visual": "P",
+      "reason": "Repeating beam clamps wrap a large legible black atrium",
+      "geometry": "L y=140..169; sill 170; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          140,
+          169,
+          170
+        ],
+        "six_clear_cells": 18,
+        "six_floor_count": 5
+      },
+      "reply_sha256": "436df5d881c1ecf076116d6dbda99496898b4643a54bd32013888f596f1bb43b",
+      "plane_sha256": "acc9d0907d550c15614c3e71944e9b78a6a987003ed9e19feb9e8fb09cb37297",
+      "png_sha256": "c7dc1d854e79be989698c0beff00a6aa52fd0e8bcecd35dffbb021f40939a1ba"
+    },
+    {
+      "source_id": "SC-T-0129",
+      "kind": "matched_join",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-05",
+      "visual": "P",
+      "reason": "Diagonal suspension and side truss make the tall bridge stack convincing",
+      "geometry": "R y=125..160; sill 161; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          125,
+          160,
+          161
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "516dfd9911fbac46c5d017196586ac65aed0458a05b391d03ed8d6db7de3f2ef",
+      "plane_sha256": "2464ed42e06462bc3766becb46210c549c26782a2e67984e7489c0c4bc5f064e",
+      "png_sha256": "3b7fca9b0478ef430122d075437ab588c76fa71e1d5f78e6992eb09a0bdafe6d"
+    },
+    {
+      "source_id": "SC-T-0130",
+      "kind": "matched_join",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-05",
+      "visual": "P",
+      "reason": "Copper post connection and alternating narrow landings keep separate levels readable",
+      "geometry": "L y=125..160; sill 161; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          125,
+          160,
+          161
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 4
+      },
+      "reply_sha256": "94abdeffc23a66fdf0d02410fe8ee7f12b8302526d1480958ac25916038e40ce",
+      "plane_sha256": "7cde4700ce076c00fe81200d556e2157862b9a81d6f574541bd3d936b29091ea",
+      "png_sha256": "58177286d6f444cd110bc4b6f1f6200563a1e90e4f5b2d4a407995237d64b97f"
+    },
+    {
+      "source_id": "SC-T-0137",
+      "kind": "intact_open_pair",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-09",
+      "visual": "P",
+      "reason": "Pitched gable, exposed posts and wide cross braces make a reusable pavilion",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "701f985da0a7afd49669de4ef660daa1564acc6987c7152933dd64de289e0761",
+      "plane_sha256": "2333ccd267181cd39d13d573f17b6a44755d0be9c50d6e9d0775ff5062d24844",
+      "png_sha256": "a156d6d180f3fd7e136eebe92ca9b38a7ad9df6294e6f268fa2532d66c5da6a3"
+    },
+    {
+      "source_id": "SC-T-0138",
+      "kind": "intact_open_pair",
+      "family": "suspended trellis bridges",
+      "pair": "SC-1-06-09",
+      "visual": "P",
+      "reason": "Garnet X-braced inner aperture and large negative space stand out; separate exterior build",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "6a77432f45b1268a3a85acb23d735c530852fbe89929a007847d82a349b93b13",
+      "plane_sha256": "75c7c01b59d54e6a627dec4d6a4084050c0ba04da8ff84900b44bc1017890ed6",
+      "png_sha256": "ac1e5c0db0dc1735fa429143b50340bc60ad7c68da7a756f6ab308fd6e381882"
+    },
+    {
+      "source_id": "SC-T-0151",
+      "kind": "matched_join",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-04",
+      "visual": "S",
+      "reason": "Industrial horizontal instrument banks are useful but room reads like a wall",
+      "geometry": "R y=136..165; sill 166; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          136,
+          165,
+          166
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "ff95c6b4cfb05cd1828262b6029ff51da28cb48de80a486b9997a89a7a8ea9a5",
+      "plane_sha256": "b30baab99d7ac9bb0ec692bddbbdfbbfbb991cb42a3603770aa96145a49a33bc",
+      "png_sha256": "fef7356ac235ba29d599b0e99a4a0c72d47bf898cada081ddda2e027d8ee1d61"
+    },
+    {
+      "source_id": "SC-T-0152",
+      "kind": "matched_join",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-04",
+      "visual": "S",
+      "reason": "Dense instrument fragments; visual rhythm too even to fill a room",
+      "geometry": "L y=136..165; sill 166; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          136,
+          165,
+          166
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "50320adfb0139d0b224915d2c1c611f4053ce940d069f0664ec6bb06b00623ad",
+      "plane_sha256": "57190b1f30242d0590796b4b221f5b163b4c8f1d091f087d6b1f1e266181586e",
+      "png_sha256": "0afb6315315d21baedc68f72124f10d9394ce8498dc112a601921ea86148bc6d"
+    },
+    {
+      "source_id": "SC-T-0159",
+      "kind": "intact_open_pair",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-08",
+      "visual": "P",
+      "reason": "Layered rounded upper vessel over a quiet braced lower mechanical span",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "bef3782d81a8d5383a7152539b143ade5df4c88c66f9b7e5b37ca73e5c16b0f5",
+      "plane_sha256": "59c3de521cdc41fcca19a7231e265f9652c69d99041aa0b34ceadddef157ec81",
+      "png_sha256": "fc796fd2037a8124a7dc1be34509679d90b555bb586c2fc72abbcd99fb5fbac7"
+    },
+    {
+      "source_id": "SC-T-0160",
+      "kind": "intact_open_pair",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-08",
+      "visual": "P",
+      "reason": "Rounded cistern chamber encloses a strong black aperture and green service stack",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "bc59db92348399475c88600ff8641e031eba42386a5b488c3b016d91c6a47c05",
+      "plane_sha256": "5628766fe2d399ce0b18af657dae653b8359d0ae81539ea5a12b60b5fcd3ab29",
+      "png_sha256": "dd6a78e7be57471864143d2bf5fb0634d4763debe2dc551df6fe69a80f6bad48"
+    },
+    {
+      "source_id": "SC-T-0167",
+      "kind": "layer_donor",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-12",
+      "visual": "P",
+      "reason": "Standalone curved gate rib and asymmetric step silhouette avoid boxed repetition",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "ecf883fb424f9095ef319cae9026725c6c5823785d2040c7963842514a26af80",
+      "plane_sha256": "be71c6af04b4eb80cd60b931c5e018bbd1f3072a15b6413bab5e0a1207737ece",
+      "png_sha256": "b94820f0ca0855d725b138badef92c475bd06d152085dc0a0da12e4f30880dec"
+    },
+    {
+      "source_id": "SC-T-0168",
+      "kind": "layer_donor",
+      "family": "terraced cistern return",
+      "pair": "SC-1-07-12",
+      "visual": "P",
+      "reason": "Layered vertical stair fin with useful cutout silhouette and exposed anchors",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "8cfabdfa06bf6991c4c3663b2e85d8c3cdc1319884bce258a2eacdc183a550f7",
+      "plane_sha256": "55c92e19d108f8726c65b19872c56b645088193cae19e0d336c2b2c9f387a986",
+      "png_sha256": "16f8a9a556c3ca7d86bfbf11ab3c8696a85286e51ddf1d1a09ec58e582aecc13"
+    },
+    {
+      "source_id": "SC-T-0173",
+      "kind": "matched_join",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-03",
+      "visual": "P",
+      "reason": "Crossed catwalks and dark pockets give this chamber a clear diagonal spine",
+      "geometry": "R y=114..157; sill 158; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          114,
+          157,
+          158
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "2adb64cf257bf0ed50727dbaf54ffe9d5911886621b914ecfd185698edce2a2c",
+      "plane_sha256": "bd82deafc8de6654f13d2c4acd6145b60b91dfd73c320147b9854c9ab5582019",
+      "png_sha256": "8558fed3b83627b62b588095b3c0bbe7038b0fbb61e23d07df96ff76bbcb3a30"
+    },
+    {
+      "source_id": "SC-T-0174",
+      "kind": "matched_join",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-03",
+      "visual": "P",
+      "reason": "Tall shafts under a strongly readable pale top beam with orange adjustment wheels",
+      "geometry": "L y=114..157; sill 158; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          114,
+          157,
+          158
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "778fe33571306d55cb539660748ea96b49891c796843381f6a19c99f5c39b688",
+      "plane_sha256": "b094be1554805366564aa2af7337ee6b6aa4964d9764233aabf221e3db2dc376",
+      "png_sha256": "a0a0716c85ec98b2ebe49d28f0f5fe953837db10a719354b6ab9835d926bf9fa"
+    },
+    {
+      "source_id": "SC-T-0181",
+      "kind": "matched_join",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-07",
+      "visual": "P",
+      "reason": "Deliberate gridded shaft with aligned pipes and individually distinct valve rings",
+      "geometry": "R y=137..166; sill 167; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          137,
+          166,
+          167
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "5c32ba2313e5ec4ab513db3ed0262f1e06b1b451adac6a0139abdbe994b9d060",
+      "plane_sha256": "9fa8039171b061caa18c69762bdc013b34a5ff23d325a0d9d6fb30d9bdff68e9",
+      "png_sha256": "57499f689ba65316a004077b1f3a499f1b1efdf9eca83c6b6ffe92fa6d3ee21c"
+    },
+    {
+      "source_id": "SC-T-0182",
+      "kind": "matched_join",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-07",
+      "visual": "S",
+      "reason": "Useful upright trim and service channels; reads like close repetition of the paired frame",
+      "geometry": "L y=137..166; sill 167; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          137,
+          166,
+          167
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "45fbd73fb4539b8233c24d16ab8b15b50c3d1d5b5be7cc312e2a9f6dbcf37512",
+      "plane_sha256": "40701778b303a6ff6301e85a0bb7cf74d704908f3af312b97871fa0f8cf2b400",
+      "png_sha256": "530ca40d1f346133d6a8ba61a20e6ae525afaf7a0ff6b4c97dbb0099948d9790"
+    },
+    {
+      "source_id": "SC-T-0189",
+      "kind": "layer_donor",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-11",
+      "visual": "S",
+      "reason": "Stepped rack is compact but heavy repetitive rows obscure attachment",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "945a2db76601e51cacb840ccbf96998cfb785dac51dfa2ef59c71f137085f880",
+      "plane_sha256": "fe42a08c85b0d9bb586e73ed0afd2e6b3875b915a77efe65e5fedd9920b8fd47",
+      "png_sha256": "4ac060f6928b75b9fa6091d5cc4acf19cc76231b0a8353b250953d88bb276285"
+    },
+    {
+      "source_id": "SC-T-0190",
+      "kind": "layer_donor",
+      "family": "seepage sluice",
+      "pair": "SC-1-08-11",
+      "visual": "P",
+      "reason": "Slanted standalone sluice and oversize antenna have clear negative space",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "9053e5e580b77aef8904cbc18ccc1d9a4146596be124fbe20acb020cf486fd5b",
+      "plane_sha256": "f3a6e1584f19a60fe503d0c7c5188d44b18f9ffa9e1060da8a7b1bbf7f593741",
+      "png_sha256": "a2674c7cfbf6f98bb06a3f7e5253d95b92d3bbc37c4886fe2f6c0e506f8878d4"
+    },
+    {
+      "source_id": "SC-T-0195",
+      "kind": "matched_join",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-02",
+      "visual": "P",
+      "reason": "Stair-stepped white projections read clearly against the recess and orange uprights",
+      "geometry": "R y=128..163; sill 164; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          128,
+          163,
+          164
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "d4f71a286bbce1afd7039d5a98e47fc116bc24dbb268cbadaaf4adfdf5080a96",
+      "plane_sha256": "611b287ff6b8e4235960a879f67a46fbacc0c11409435e9d1e2833594a3a0922",
+      "png_sha256": "31faca8a6acf1a34771b9f87ed432c670dd467d21175e4e473683181e6aecf15"
+    },
+    {
+      "source_id": "SC-T-0196",
+      "kind": "matched_join",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-02",
+      "visual": "P",
+      "reason": "Asymmetric enclosed staircase and heavy rust lintel communicate real vertical depth",
+      "geometry": "L y=128..163; sill 164; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          128,
+          163,
+          164
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 4
+      },
+      "reply_sha256": "d815e3bd2b69ca1c0a1b109d85a53168d5e4fe6209d70ab099e77ec3f4d9859f",
+      "plane_sha256": "67dcbebb631275965329bed67a5033488cdb6d78b8a1f5032932cb6cb24841c8",
+      "png_sha256": "dc6dfae9eed789ed28af1e93a12921faca5119791a0a9d70354e301b41d43bad"
+    },
+    {
+      "source_id": "SC-T-0203",
+      "kind": "matched_join",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-06",
+      "visual": "S",
+      "reason": "Distinct dual window bank, but the unbroken perimeter makes a shallow room",
+      "geometry": "R y=110..153; sill 154; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          110,
+          153,
+          154
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "4c565ca41b3e0b4d7de01243d3da5d45409757e6cc2ae7f3c165e0cce180fed6",
+      "plane_sha256": "9c8a77a7a5a2bf21823ef1ad37fb2674df88254b388d26fb03203961fe94d10d",
+      "png_sha256": "e68b33fe06462980e85e66047ed5044743d251c67d41fdd100bf73ea3857f620"
+    },
+    {
+      "source_id": "SC-T-0204",
+      "kind": "matched_join",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-06",
+      "visual": "S",
+      "reason": "Layered central window module useful as trim; little variety outside it",
+      "geometry": "L y=110..153; sill 154; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          110,
+          153,
+          154
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "817c064f08223679664b18af302f5e2c0f569fcf8bd96985c02c7583437ef001",
+      "plane_sha256": "0a5834147aa7fadc4d539e6b1ed711212deb5fc84ae38d9b08ac62fec77b1740",
+      "png_sha256": "a309312ff39a5b6b02c967c28f6d376211582d14b08694a1d1b637c5de2611d6"
+    },
+    {
+      "source_id": "SC-T-0211",
+      "kind": "intact_open_pair",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-10",
+      "visual": "P",
+      "reason": "A particularly readable tall, quiet glass wall above a braced blank panel",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "9bd2d92b8a9118bbb4ec381182a3b86e379c55c4fb24807989ecf5d106cea18c",
+      "plane_sha256": "a8ade3177d31d17362307cc4bb76dac868e0883eacee7a972f8cdedf3489a2b3",
+      "png_sha256": "f46decce0d6c85a73100dc7629b9dddb49e4e2f2ae33f17bcd3f9d909d9ca5d4"
+    },
+    {
+      "source_id": "SC-T-0212",
+      "kind": "intact_open_pair",
+      "family": "old wall with young sprouts",
+      "pair": "SC-1-09-10",
+      "visual": "P",
+      "reason": "Strong central black hole within thick orange uprights; true cut, different appearance",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "5ad209a165ebd87bdc494085e2766d606e9a79da626ca36e5f6dba7a559c9df8",
+      "plane_sha256": "a02792d04c105fdf1c475f853731ff464a2c9fd57e38ae02d18d417333a6d3c7",
+      "png_sha256": "931baaaeaea00d69935680007c140ed25c5195c5f25760064d487e717bacd860"
+    },
+    {
+      "source_id": "SC-T-0217",
+      "kind": "matched_join",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-01",
+      "visual": "P",
+      "reason": "One tapered root crossing an open scaffold face makes the machinery feel aged",
+      "geometry": "R y=140..169; sill 170; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          140,
+          169,
+          170
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "a241f4aa03e003b83381363da10527685e1814e5472e89297fa2271a0535662b",
+      "plane_sha256": "b99b9bb430b1fe097ec5fc337034c822a3cad69d96ecfa8affc57e8463b1cf94",
+      "png_sha256": "26214af44ee73e12e4c8803beb5655984db589d1c045106c3a45e51aea0f278e"
+    },
+    {
+      "source_id": "SC-T-0218",
+      "kind": "matched_join",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-01",
+      "visual": "P",
+      "reason": "Stacked pale catwalks and the orange drain pocket give this an asymmetric composition",
+      "geometry": "L y=140..169; sill 170; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          140,
+          169,
+          170
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "b18f46172c65323a2eebc60d0fd1b219d7f4ec7d561c3f4022c8514676e5c7db",
+      "plane_sha256": "e4e65147903a4e683fc9974d203464cd1a56826b9fdf721836566f1fad257251",
+      "png_sha256": "b5126af4177412a80b4bfdc233940b9c3493c705a5bc9c7b9357a7bb097a3f95"
+    },
+    {
+      "source_id": "SC-T-0225",
+      "kind": "matched_join",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-05",
+      "visual": "P",
+      "reason": "Suspended dark root line held between pale mullions defines a generous recess",
+      "geometry": "R y=125..160; sill 161; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          125,
+          160,
+          161
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "d9e18cf2234150c13b84f4d76dee7689b1f7928f75266eecf8e7b08e6a514c73",
+      "plane_sha256": "5dfdf4f68e88795082a6a6248cbf12a8502b6e8d5f06aff6696249b79e925b17",
+      "png_sha256": "1e8aeae84d7ad3db2fbad21430fc72e7ed0a48923e30270e0d33216b720de71a"
+    },
+    {
+      "source_id": "SC-T-0226",
+      "kind": "matched_join",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-05",
+      "visual": "P",
+      "reason": "Dense braided root bundle suspended in a clear frame with convincing anchors",
+      "geometry": "L y=125..160; sill 161; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          125,
+          160,
+          161
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "d54efc61ae319f7b2d8bff6234260eb74b043257efba3f76dc796c255bea8fe4",
+      "plane_sha256": "dc53d600982cc9ed52a081e3847c560042a717a2014be18fe4a457d3d03ccac2",
+      "png_sha256": "2cb2926b5aa0b9ee54d17f0e1481f81bc456d6817700baf8a4cc8c997714e00b"
+    },
+    {
+      "source_id": "SC-T-0233",
+      "kind": "intact_open_pair",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-09",
+      "visual": "P",
+      "reason": "Loose roots woven around fine side lattice and spare steel-blue insert",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "9596d627da3636b8c8a29f2fbc82b7e6a832f5670ad8dff11f00cc208d8b76ec",
+      "plane_sha256": "e9b413e67a661b8a15cc625886d1442035fa8e6440ebdc5e99e02c54befc3a4c",
+      "png_sha256": "24cd2393bafd7cd29c9f0fe2cd3d28fc3a8351e26a16ac4198db4f75270f94fd"
+    },
+    {
+      "source_id": "SC-T-0234",
+      "kind": "intact_open_pair",
+      "family": "broken drain under fig roots",
+      "pair": "SC-1-10-09",
+      "visual": "P",
+      "reason": "Copper root cascade over a bright base highlights the exact dark panel cut",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "a2f510aca8983d3b0111fef797a1fe71409d9510e6cd24088678f92c5036500f",
+      "plane_sha256": "c2d49037f66756a6bfb59ec21bde68e3b1237a2cc1b97dcb76c3cace59fd6d47",
+      "png_sha256": "a74327d9a8372e48e1004983af832ec145f75068838c25464db25678296e4056"
+    },
+    {
+      "source_id": "SC-T-0247",
+      "kind": "matched_join",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-04",
+      "visual": "S",
+      "reason": "Layered dark growing racks feel repetitive; salvage the jagged copper trim",
+      "geometry": "R y=136..165; sill 166; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          136,
+          165,
+          166
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 3
+      },
+      "reply_sha256": "1f192dd1a7ff3117158da49bef75acda496115291a2ecefea84bf3245f3c4b57",
+      "plane_sha256": "882b2e361d0159b606d6cd0c63f9e0fe7314639ae8ab7008649f3626a00e204e",
+      "png_sha256": "2f36c1ad9c6ffaf7cf0764e8f183aba11d8f8888b944a837093c0c4940e48e52"
+    },
+    {
+      "source_id": "SC-T-0248",
+      "kind": "matched_join",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-04",
+      "visual": "P",
+      "reason": "Spare stepped rise and small orange fixtures preserve negative space",
+      "geometry": "L y=136..165; sill 166; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          136,
+          165,
+          166
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 0
+      },
+      "reply_sha256": "179a7671ca49ed5f8b766a23b862fe78813cb3df50ca2bdcb85a2c3b90c091b2",
+      "plane_sha256": "531e7995ba3f745a5f71388aa474ba945a818b11914bd930689dd721d13bd003",
+      "png_sha256": "e3f33cf52027dc64fcb536319d179b4e02fe9ae714a6ce150bc1638fde995694"
+    },
+    {
+      "source_id": "SC-T-0255",
+      "kind": "intact_open_pair",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-08",
+      "visual": "P",
+      "reason": "Readable slanted inward rack bays with a large low recess",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "abbf232470834b1ca53e7d4d9ca18bd1ff33a657248458e79d78eb788ff0be73",
+      "plane_sha256": "4dd576f70051a9d5f4c4cf38fcc86833e9f3a541f1a28bc4135654ef358d4836",
+      "png_sha256": "08d7c1968777ef0e707dccac00a243b11423aab1f324393b69f490c1c1342bad"
+    },
+    {
+      "source_id": "SC-T-0256",
+      "kind": "intact_open_pair",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-08",
+      "visual": "P",
+      "reason": "Boxed highlight above and below the opened panel make it easy to locate",
+      "geometry": "opened exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "opened"
+      },
+      "reply_sha256": "e33244744d715df8a45f51c14794b40e257e0601ecc0f97f13f24136447ecd82",
+      "plane_sha256": "5c1238c6b5ae187e791ca41101c27b58891e270c4de333103a39b5c3b76d42f7",
+      "png_sha256": "b4570f9d4d18a63446e28ddfad75d4b1ebe1b2b96cd471c44be842a50945cb99"
+    },
+    {
+      "source_id": "SC-T-0263",
+      "kind": "layer_donor",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-12",
+      "visual": "P",
+      "reason": "Tall open cantilever rack with ragged downward edge and clear mounting post",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "51ec0f27e2054a74ed20c77fdeb4efa26b612ea3d442143eea99deef91907c19",
+      "plane_sha256": "2f24b5ac40117a64c10e31bf42fefb295517eac0356c853996ea312f9a845614",
+      "png_sha256": "67be164dcf4ff26c03058200c626090b84db1a1d372be95b37e76fbd00617f66"
+    },
+    {
+      "source_id": "SC-T-0264",
+      "kind": "layer_donor",
+      "family": "orchid rack with wilted beds",
+      "pair": "SC-1-11-12",
+      "visual": "S",
+      "reason": "Good regular shelf segments but enclosing rail and repetitive slats reduce donor flexibility",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "a2037d6fefe2ec3e023f4090db13750d6b32ad5c975850c3e400677a63838232",
+      "plane_sha256": "348d7da8cdf0115c61de068b84d54a617da4e8d4c66126af114702451490d767",
+      "png_sha256": "3089911776bbc7fc0e3a42409ae214bc36cf20c80fbf7720555b81e4301741cd"
+    },
+    {
+      "source_id": "SC-T-0269",
+      "kind": "matched_join",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-03",
+      "visual": "S",
+      "reason": "Repeated freight-door pockets make useful panels rather than a distinctive room",
+      "geometry": "R y=114..157; sill 158; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          114,
+          157,
+          158
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "c07c06da4a2f4667bdcd70ca358929b74c35cc3f1c2d12860120b466644a63be",
+      "plane_sha256": "40b34814ae8b6f22f8517795bee6915e392074ef29e95b23e3aa8364799886e7",
+      "png_sha256": "a260c70a1366d3aeb96461b8f0a813582633dcf7cfae50c285f24f8dbc985594"
+    },
+    {
+      "source_id": "SC-T-0270",
+      "kind": "matched_join",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-03",
+      "visual": "P",
+      "reason": "Splash of varied emerald glass against a rust post bank makes this frontage legible",
+      "geometry": "L y=114..157; sill 158; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          114,
+          157,
+          158
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "707e3ee16883ef11ca6cacb39ce5f6aac717e8592a742b45eb722fe9feb2656c",
+      "plane_sha256": "9fa1cf135ea1105fa0315d5e91494ae7fc63605f800efa2676b978c52ae9b621",
+      "png_sha256": "c6546f66bc423380432fb81d04e1242dc4fcee66949d6c4307fae6ddceb9ccc3"
+    },
+    {
+      "source_id": "SC-T-0277",
+      "kind": "matched_join",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-07",
+      "visual": "S",
+      "reason": "Dense stacks of freight windows obscure the floor and competing details",
+      "geometry": "R y=137..166; sill 167; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          137,
+          166,
+          167
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "1b626cfcdd82c241baa206e1a18d2f9d9ed0d1dde4aecc5505b5e4041501248f",
+      "plane_sha256": "908fa7378943eac640034601b7cbb18107ce3a55af3f2c918e93c903ab2d2601",
+      "png_sha256": "171c97d740f9adb8f9d68ba4aa0c241aaf67ecc3f13a667b4085b9553f7f60a8"
+    },
+    {
+      "source_id": "SC-T-0278",
+      "kind": "matched_join",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-07",
+      "visual": "P",
+      "reason": "Vertical load rig framed by selective glass facets and unequal bays",
+      "geometry": "L y=137..166; sill 167; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          137,
+          166,
+          167
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "f58929978440a9d9501d23707bd251cb595a385658a7b4aba06762aaa8d2abfb",
+      "plane_sha256": "8d077e0b79ec3454c923f2e37b85055643901f3ceca3bdf77f6cf2a305cd042e",
+      "png_sha256": "f7edfd06b71cd7c2d1838db5e79f93e9d9800173c535545fd10db64463e87f1f"
+    },
+    {
+      "source_id": "SC-T-0285",
+      "kind": "layer_donor",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-11",
+      "visual": "P",
+      "reason": "Detached freight riser has a clear splayed footing and recognizable jade tank bands",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "098f0f3cea67e4751ac36355ef25bb0191b6d6098b6b9dc052135436466db5e0",
+      "plane_sha256": "38e949230d8d2bebf1372638031c07247aafcb8f15b2de933883d8d471c12ecf",
+      "png_sha256": "35274a0a8451498362199af9a64112d795ad7046cc0247e2813b5b18e1f3feab"
+    },
+    {
+      "source_id": "SC-T-0286",
+      "kind": "layer_donor",
+      "family": "freight transfer into wet rooms",
+      "pair": "SC-1-12-11",
+      "visual": "P",
+      "reason": "Angular isolated conveyor hardware and copper throat leave clear space for layering",
+      "geometry": "n/a (layer donor)",
+      "geometry_evidence": {},
+      "reply_sha256": "bb1a6a205eefcb2134404ede03836293684c86802d6cdec53a81634a5dbf853f",
+      "plane_sha256": "1bd5d6586e9359ccce3dc476d69ebd821b0b0fdcd8b559ad8677c5b6c174534a",
+      "png_sha256": "d5cccf413280b4dfd701ff31288897c310cb555d61ec817beafffa3e698c1397"
+    },
+    {
+      "source_id": "SC-T-0291",
+      "kind": "matched_join",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-02",
+      "visual": "P",
+      "reason": "Tall pale ribs and diagonal lattice create a readable ceramic support tower",
+      "geometry": "R y=128..163; sill 164; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          128,
+          163,
+          164
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "3c8335bf2fe44b6357c0060d7cbcab05cd84a6f9f44d4e3df5eb6f889de708fd",
+      "plane_sha256": "840923806ed91dd55bfde627d333dd84d4a76f651b02ce07005bf1fdce5a9a69",
+      "png_sha256": "2c812de617bf27f3fccf34fe40d3905759f57fec92582cd5c7daf6fe82916502"
+    },
+    {
+      "source_id": "SC-T-0292",
+      "kind": "matched_join",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-02",
+      "visual": "P",
+      "reason": "Hard zigzag steps are the strongest mark against the black glass shaft",
+      "geometry": "L y=128..163; sill 164; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          128,
+          163,
+          164
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "53e05d251362e467070e69f18083bd91f5926d1ee3b38fd8137abd63caae7c6b",
+      "plane_sha256": "835a2d7dbad2624d912371cc38c82f217a04030ab1dc84fe88bb2e8be32178a7",
+      "png_sha256": "e7d26194fb9a0ed0e1f9d3b0fe203407a305a91dfae784f2d544f5b79a17effd"
+    },
+    {
+      "source_id": "SC-T-0299",
+      "kind": "matched_join",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-06",
+      "visual": "S",
+      "reason": "Useful irregular ceramic channels but layout looks like a packed fixture wall",
+      "geometry": "R y=110..153; sill 154; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "right",
+        "opening": [
+          110,
+          153,
+          154
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "8fad0cff85620f12ae6e3cf2f28963f87894151d1cfce278d007411f09fe6492",
+      "plane_sha256": "eea3c5f284f5fa288dde4e6ab019e4795755be8bd0a1f4ce30133a920f664fb4",
+      "png_sha256": "cb2a8a4edad84979cf77bfb9e18e92e585cc5a56ab5d36be9eb6dd8b58e74886"
+    },
+    {
+      "source_id": "SC-T-0300",
+      "kind": "matched_join",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-06",
+      "visual": "P",
+      "reason": "Pale corner arch gives a strong edge, with legible X bracing near the base",
+      "geometry": "L y=110..153; sill 154; exact recess pass; next six fail",
+      "geometry_evidence": {
+        "exact": true,
+        "deep": false,
+        "side": "left",
+        "opening": [
+          110,
+          153,
+          154
+        ],
+        "six_clear_cells": 0,
+        "six_floor_count": 6
+      },
+      "reply_sha256": "705c849d0c662af16a94babd0e4789610ce69f86d94d52ef53d60c1e7c47c284",
+      "plane_sha256": "fff8241e873b4d4c47913c1ac3ca6bf6ed514f1001cc856ee5a764668bea8903",
+      "png_sha256": "86e0539434a04551ba3a9007e8ee49f611a013f2997287430ed0372b0d359406"
+    },
+    {
+      "source_id": "SC-T-0307",
+      "kind": "intact_open_pair",
+      "family": "ceramic spill runner",
+      "pair": "SC-1-13-10",
+      "visual": "S",
+      "reason": "Dark horizontal slots are useful as trims but the sealed body is visually dense",
+      "geometry": "intact exact patch [54, 88, 75, 109]",
+      "geometry_evidence": {
+        "exact_patch": true,
+        "patch": [
+          54,
+          88,
+          75,
+          109
+        ],
+        "condition": "intact"
+      },
+      "reply_sha256": "8d14edce6ec7997d01bd0c980adff3ebcf4654ecfe79cf0bef982059f0c8f491",
+      "plane_sha256": "bcebaad07fd405dc37e9495ee5a275c224d4220c32d4176ba47122fcf65a8e84",
+      "png_sha256": "f61a16dbf86d30127c33e06124c7e459f96047f5e36c8488ca66da941eac315a"
+    }
+  ],
+  "pair_checks": {
+    "SC-1-01-02": {
+      "ids": [
+        "sc-t-0003",
+        "sc-t-0004"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-01-06": {
+      "ids": [
+        "sc-t-0011",
+        "sc-t-0012"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-01-10": {
+      "ids": [
+        "sc-t-0019",
+        "sc-t-0020"
+      ],
+      "exact_pair": true,
+      "outside_changes": 16053,
+      "outside_binary_changes": 1579,
+      "iou": 0.9106243278428708
+    },
+    "SC-1-02-01": {
+      "ids": [
+        "sc-t-0025",
+        "sc-t-0026"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-02-05": {
+      "ids": [
+        "sc-t-0033",
+        "sc-t-0034"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-02-09": {
+      "ids": [
+        "sc-t-0041",
+        "sc-t-0042"
+      ],
+      "exact_pair": true,
+      "outside_changes": 21819,
+      "outside_binary_changes": 5131,
+      "iou": 0.7870247385024074
+    },
+    "SC-1-03-04": {
+      "ids": [
+        "sc-t-0055",
+        "sc-t-0056"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-03-08": {
+      "ids": [
+        "sc-t-0063",
+        "sc-t-0064"
+      ],
+      "exact_pair": true,
+      "outside_changes": 17757,
+      "outside_binary_changes": 6672,
+      "iou": 0.6594702189557495
+    },
+    "SC-1-04-03": {
+      "ids": [
+        "sc-t-0077",
+        "sc-t-0078"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-04-07": {
+      "ids": [
+        "sc-t-0085",
+        "sc-t-0086"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-05-02": {
+      "ids": [
+        "sc-t-0099",
+        "sc-t-0100"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-05-06": {
+      "ids": [
+        "sc-t-0107",
+        "sc-t-0108"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-05-10": {
+      "ids": [
+        "sc-t-0115",
+        "sc-t-0116"
+      ],
+      "exact_pair": true,
+      "outside_changes": 18250,
+      "outside_binary_changes": 2745,
+      "iou": 0.8670444638186574
+    },
+    "SC-1-06-01": {
+      "ids": [
+        "sc-t-0121",
+        "sc-t-0122"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-06-05": {
+      "ids": [
+        "sc-t-0129",
+        "sc-t-0130"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-06-09": {
+      "ids": [
+        "sc-t-0137",
+        "sc-t-0138"
+      ],
+      "exact_pair": true,
+      "outside_changes": 21672,
+      "outside_binary_changes": 11470,
+      "iou": 0.5239083513199402
+    },
+    "SC-1-07-04": {
+      "ids": [
+        "sc-t-0151",
+        "sc-t-0152"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-07-08": {
+      "ids": [
+        "sc-t-0159",
+        "sc-t-0160"
+      ],
+      "exact_pair": true,
+      "outside_changes": 22011,
+      "outside_binary_changes": 9911,
+      "iou": 0.5886186285904035
+    },
+    "SC-1-08-03": {
+      "ids": [
+        "sc-t-0173",
+        "sc-t-0174"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-08-07": {
+      "ids": [
+        "sc-t-0181",
+        "sc-t-0182"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-09-02": {
+      "ids": [
+        "sc-t-0195",
+        "sc-t-0196"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-09-06": {
+      "ids": [
+        "sc-t-0203",
+        "sc-t-0204"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-09-10": {
+      "ids": [
+        "sc-t-0211",
+        "sc-t-0212"
+      ],
+      "exact_pair": true,
+      "outside_changes": 21047,
+      "outside_binary_changes": 0,
+      "iou": 1
+    },
+    "SC-1-10-01": {
+      "ids": [
+        "sc-t-0217",
+        "sc-t-0218"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-10-05": {
+      "ids": [
+        "sc-t-0225",
+        "sc-t-0226"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-10-09": {
+      "ids": [
+        "sc-t-0233",
+        "sc-t-0234"
+      ],
+      "exact_pair": true,
+      "outside_changes": 21596,
+      "outside_binary_changes": 0,
+      "iou": 1
+    },
+    "SC-1-11-04": {
+      "ids": [
+        "sc-t-0247",
+        "sc-t-0248"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-11-08": {
+      "ids": [
+        "sc-t-0255",
+        "sc-t-0256"
+      ],
+      "exact_pair": true,
+      "outside_changes": 21683,
+      "outside_binary_changes": 6559,
+      "iou": 0.7277519508550556
+    },
+    "SC-1-12-03": {
+      "ids": [
+        "sc-t-0269",
+        "sc-t-0270"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-12-07": {
+      "ids": [
+        "sc-t-0277",
+        "sc-t-0278"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-13-02": {
+      "ids": [
+        "sc-t-0291",
+        "sc-t-0292"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    },
+    "SC-1-13-06": {
+      "ids": [
+        "sc-t-0299",
+        "sc-t-0300"
+      ],
+      "exact_both": true,
+      "deep_both": false
+    }
+  }
+}

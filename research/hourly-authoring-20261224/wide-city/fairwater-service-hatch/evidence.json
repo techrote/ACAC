@@ -1,0 +1,78 @@
+{
+  "scene": "Wide City - Fairwater Service Hatch",
+  "prior": "ce454c13c3128aa17c1d41fa4781d3b5cd2a00a3b3a0921971c74f7bd866fc82",
+  "candidate": "267aca84edd92fd1580eee6eda650c4eea9ae0eb9a1aef621bc528a443d4558c",
+  "guard": [
+    7812,
+    365,
+    38,
+    21
+  ],
+  "actor_count": 6,
+  "named_save_sha256": "56ac624e12337c2c59fb795651ed60a4d707d1a23c600d93f7fb428015865cfe",
+  "named_save_bytes": 8421464,
+  "restored_samples": [
+    364,
+    30,
+    27
+  ],
+  "removed_by_exact_id": {
+    "62": 224,
+    "58": 160
+  },
+  "headless_marks": [
+    [
+      "existing upper corridor",
+      8,
+      7802.271484375,
+      354.439117431641
+    ],
+    [
+      "service opening",
+      44,
+      7835.529296875,
+      378.003387451172
+    ],
+    [
+      "existing lower approach",
+      78,
+      7798.7255859375,
+      438.958923339844
+    ],
+    [
+      "inspection stair",
+      78,
+      7798.7255859375,
+      438.958923339844
+    ]
+  ],
+  "claim": "test-staged stock Acrobat from original approach, ordinary input; no reverse, human play or continued upper crossing claim",
+  "classic_marks": [
+    [
+      "existing upper corridor",
+      8,
+      7802.271484375,
+      354.439117431641
+    ],
+    [
+      "service opening",
+      44,
+      7835.529296875,
+      378.003387451172
+    ],
+    [
+      "existing lower approach",
+      78,
+      7798.7255859375,
+      438.958923339844
+    ],
+    [
+      "inspection stair",
+      78,
+      7798.7255859375,
+      438.958923339844
+    ]
+  ],
+  "capture_sha256": "85258e53bbb2ee3ad36efd59ef918502677a10aa26f3344a6637d97d237efbda",
+  "prior_visual_sha256": "f93ba985703c9f6743545b3d9cc4769a41db85d7a2e18cb863ced0bf7547f9c0"
+}

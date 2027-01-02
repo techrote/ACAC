@@ -1,0 +1,199 @@
+{
+  "size": [
+    512,
+    512
+  ],
+  "capture": [
+    1440,
+    900
+  ],
+  "ticks": [
+    0,
+    8,
+    24,
+    48,
+    96,
+    160
+  ],
+  "crop": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": [
+    {
+      "case": "DryFoam",
+      "source_plane_sha256": "4dd47abc68f18e04d015d0e8f031ce1f67e57dc47a19541cc8d610e26ac88c8c",
+      "whole_reset_sha256": "8e2fc102502a9ff118f7808ebd2c4a870a0a0c5c01c4685f3248d670fdcb67fc",
+      "samples": [
+        {
+          "tick": 0,
+          "foam": 3,
+          "aerogel": 0,
+          "occupied_water": 0,
+          "crop_sha256": "b75e9691ce6583e28c7dc47eae6b6e38db8fbd5290145dff5caa0994569d58a9"
+        },
+        {
+          "tick": 8,
+          "foam": 22,
+          "aerogel": 0,
+          "occupied_water": 0,
+          "crop_sha256": "b3b2fe7332518263a14c75b4215a7da41b2b2d5b237d3e812a528e636c814cc8"
+        },
+        {
+          "tick": 24,
+          "foam": 8,
+          "aerogel": 120,
+          "occupied_water": 0,
+          "crop_sha256": "6be9807cc12cf2b5090f7cb913610391abe1ba49018783bdb13e2f3f7750721c"
+        },
+        {
+          "tick": 48,
+          "foam": 8,
+          "aerogel": 120,
+          "occupied_water": 0,
+          "crop_sha256": "6be9807cc12cf2b5090f7cb913610391abe1ba49018783bdb13e2f3f7750721c"
+        },
+        {
+          "tick": 96,
+          "foam": 0,
+          "aerogel": 128,
+          "occupied_water": 0,
+          "crop_sha256": "7a67083515ea76f2359c524a6feaa6aec7975693ae1cc94ba2eae0befe01922d"
+        },
+        {
+          "tick": 160,
+          "foam": 0,
+          "aerogel": 128,
+          "occupied_water": 0,
+          "crop_sha256": "7a67083515ea76f2359c524a6feaa6aec7975693ae1cc94ba2eae0befe01922d"
+        }
+      ],
+      "frame_sha256": [
+        "df2eb3c1d1fe87eb1348fac9b08bd0d78900faf4df0a6b36471e89cfa75162f3",
+        "4a4716246acc8a054caf15e47b380bd5cc40459ad21c0458fe8c58d2ee3bd0de",
+        "145407a265bfbd7d21ba06a039afa4edc0a59c8acc47833f3f71d980bf003480",
+        "c15e99e36a40f0a1554176d292470e3f5c67d435a2d2b30fc5bba2972d19077a",
+        "5cef19d7ad5d2e7c7f8a26cf24edad044641a6125dcd914d0e7399667b9fbc62",
+        "ac61dcfea4794a9fb9a64f17ea51d440750580e0b819c0076a913ba492311943"
+      ]
+    },
+    {
+      "case": "WetFoam",
+      "source_plane_sha256": "d8463bb861af2bfcc49c79e615a1d6972ddbad01ed7372ea976038ebb1b62121",
+      "whole_reset_sha256": "70f9e6609acaed86db88e801c6353f2132355b41147e45ad9369bb2d0c8ded83",
+      "samples": [
+        {
+          "tick": 0,
+          "foam": 3,
+          "aerogel": 0,
+          "occupied_water": 544,
+          "crop_sha256": "08f809c1e6ab4226f04affbc6ba4cce929aaa8ea0616514b36a87c8760f62749"
+        },
+        {
+          "tick": 8,
+          "foam": 23,
+          "aerogel": 0,
+          "occupied_water": 544,
+          "crop_sha256": "b65d181219f4b1baf1c09f6da7b0b3421eb0f4b5838fd446ff98633fd52019b1"
+        },
+        {
+          "tick": 24,
+          "foam": 8,
+          "aerogel": 94,
+          "occupied_water": 544,
+          "crop_sha256": "d65defbfe824ea17bd90c13cf1a37ef501f8b5d63a9a6c1f92da22d8fd5216c4"
+        },
+        {
+          "tick": 48,
+          "foam": 4,
+          "aerogel": 98,
+          "occupied_water": 544,
+          "crop_sha256": "a9149d187066ac70d952842630a84f1474a3b3287b35df9559d9dcce90eaea59"
+        },
+        {
+          "tick": 96,
+          "foam": 0,
+          "aerogel": 102,
+          "occupied_water": 544,
+          "crop_sha256": "cd1589c98fa65d792f66917fa081cf707d872cff0a245e72d3290e2c09531e07"
+        },
+        {
+          "tick": 160,
+          "foam": 0,
+          "aerogel": 102,
+          "occupied_water": 544,
+          "crop_sha256": "cd1589c98fa65d792f66917fa081cf707d872cff0a245e72d3290e2c09531e07"
+        }
+      ],
+      "frame_sha256": [
+        "cc127e540fff18c6825272f1cac6a374b2f4667987f299765efad81bd72d1c80",
+        "653826d58d84e54f374b82b37802759e0e8e41cb5e2788c137ddc911d466015c",
+        "f46429c0ebe6624ab13974e6eed95085c3ba1761511ec3f214ef7ddf9a72e3ad",
+        "976cf02fe87372f1c408e3a77010e47d3aa4a1f8519ebcc2bbd50996674fd3c0",
+        "006c8fa0e3814a941dd17fc5178a9d63405eda4d9e9f457e26e08f7c313ddd9c",
+        "ba6771bd4c5507de4d7fab1fd7b0f1599807d2b96e1af5e7c9bb6273ff91a979"
+      ]
+    },
+    {
+      "case": "WetBlank",
+      "source_plane_sha256": "c4167abfa34d6353228e4dbe0422253a951e83c68e6cc63a040e21b2e4ae9e7b",
+      "whole_reset_sha256": "3ec63fc22d8cecd231003f2143a8760c67751a08fa48f47b68964ac93b97e2c5",
+      "samples": [
+        {
+          "tick": 0,
+          "foam": 0,
+          "aerogel": 0,
+          "occupied_water": 544,
+          "crop_sha256": "9313b9fb239fd4e56f61ba31b6e08e836a94e6a319cdc5cd0438241c8dbb8130"
+        },
+        {
+          "tick": 8,
+          "foam": 0,
+          "aerogel": 0,
+          "occupied_water": 544,
+          "crop_sha256": "9313b9fb239fd4e56f61ba31b6e08e836a94e6a319cdc5cd0438241c8dbb8130"
+        },
+        {
+          "tick": 24,
+          "foam": 0,
+          "aerogel": 0,
+          "occupied_water": 544,
+          "crop_sha256": "9313b9fb239fd4e56f61ba31b6e08e836a94e6a319cdc5cd0438241c8dbb8130"
+        },
+        {
+          "tick": 48,
+          "foam": 0,
+          "aerogel": 0,
+          "occupied_water": 544,
+          "crop_sha256": "9313b9fb239fd4e56f61ba31b6e08e836a94e6a319cdc5cd0438241c8dbb8130"
+        },
+        {
+          "tick": 96,
+          "foam": 0,
+          "aerogel": 0,
+          "occupied_water": 544,
+          "crop_sha256": "9313b9fb239fd4e56f61ba31b6e08e836a94e6a319cdc5cd0438241c8dbb8130"
+        },
+        {
+          "tick": 160,
+          "foam": 0,
+          "aerogel": 0,
+          "occupied_water": 544,
+          "crop_sha256": "9313b9fb239fd4e56f61ba31b6e08e836a94e6a319cdc5cd0438241c8dbb8130"
+        }
+      ],
+      "frame_sha256": [
+        "4bd2c6b0219cd45da0abe7243f47b6e8f887e9b30d0ea2567e0eef45db5e2b80",
+        "c7b71bef939c5f2a6062ab290b60f2df99f21e7908df4412cca2254e7a12718f",
+        "5f83ca7bd4ba579b3fa28dc3582b845b087f8c123b72c1d2dea2fbc1021968ed",
+        "ee315aa960b5cd6bf5ed80a4f6a058b6cb092d279b05814d188e56df38a2640a",
+        "c720feafa6f4759c54e35b86b18b4333c960316f27af04b1257c30aa6ab03246",
+        "c7e2c396f3dbaeaa0e241df0bd90693b35236126e558d0c09f06053295cd932b"
+      ]
+    }
+  ]
+}

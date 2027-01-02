@@ -1,0 +1,336 @@
+{
+  "title": "Fire Chase",
+  "bays": [
+    "aligned opening",
+    "offset opening",
+    "sealed",
+    "aligned unlit"
+  ],
+  "render": "Godot 4.7 Compatibility, GTX 1650 SUPER",
+  "cases": [
+    {
+      "label": "WoodFireChase",
+      "stock": 7,
+      "plane_sha256": "8bc00de157e8f18db4badb53924a64b0c3bd524ed10b419ed15ea50280cc2adc",
+      "exact_reset_sha256": "362824b8015fff2cdd5908369c6b3bd57e307ad695b3db174117400569a4fd9b",
+      "native_matches_render": true,
+      "samples": [
+        {
+          "tick": 0,
+          "upper_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            156,
+            156,
+            156,
+            156
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        },
+        {
+          "tick": 32,
+          "upper_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            134,
+            152,
+            156,
+            134
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        },
+        {
+          "tick": 80,
+          "upper_fire": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            90,
+            133,
+            156,
+            87
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        },
+        {
+          "tick": 144,
+          "upper_fire": [
+            58,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            133,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            75,
+            121,
+            156,
+            65
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        },
+        {
+          "tick": 256,
+          "upper_fire": [
+            49,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            625,
+            5,
+            0,
+            0
+          ],
+          "upper_oil": [
+            63,
+            111,
+            156,
+            53
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "WoodFireChase-t00.png",
+          "sha256": "339661884555bd89056b896f1817635d1bad4cfea4dc30b22b9d3caed1f157b7"
+        },
+        {
+          "name": "WoodFireChase-t144.png",
+          "sha256": "7d281418ed955cf5dfe173de77049f0e1fcc421196b891e9a7b5ec5f84f61ccf"
+        },
+        {
+          "name": "WoodFireChase-t256.png",
+          "sha256": "288cfb08c1c2c8d4f6922bc93fa1987c1380d4f7754db19abbf691610b68e082"
+        },
+        {
+          "name": "WoodFireChase-t80.png",
+          "sha256": "19bd76526d2f8005b039a7a1f74313367d8b31635f9c6aba83ab8b0d6b607c63"
+        }
+      ]
+    },
+    {
+      "label": "CedarFireChase",
+      "stock": 89,
+      "plane_sha256": "7c3ff97f69f0dba8c6e0037908d9e9fb1d59eb43cddf71ef402144ce401dae91",
+      "exact_reset_sha256": "8750a0a312b6961d910ea6b1947837049bb666d05883c63f8d30b0f3b8b5d1d7",
+      "native_matches_render": true,
+      "samples": [
+        {
+          "tick": 0,
+          "upper_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            156,
+            156,
+            156,
+            156
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        },
+        {
+          "tick": 32,
+          "upper_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            134,
+            152,
+            156,
+            134
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        },
+        {
+          "tick": 80,
+          "upper_fire": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            90,
+            133,
+            156,
+            87
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        },
+        {
+          "tick": 144,
+          "upper_fire": [
+            58,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            133,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            75,
+            121,
+            156,
+            65
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        },
+        {
+          "tick": 256,
+          "upper_fire": [
+            49,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            625,
+            5,
+            0,
+            0
+          ],
+          "upper_oil": [
+            63,
+            111,
+            156,
+            53
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "CedarFireChase-t00.png",
+          "sha256": "21502aa10ebd1e6decdb745f6f94f343cfcb94e1149fcb394097b1a51074748b"
+        },
+        {
+          "name": "CedarFireChase-t144.png",
+          "sha256": "7e7a4b3b17bc359453cc8dc1a25b055b80b1787b3a281f722a6d926a4b4159c6"
+        },
+        {
+          "name": "CedarFireChase-t256.png",
+          "sha256": "63daf391d7715defe1b3da7e9ee666a8699217dde92f29915768d3f4854a09d8"
+        },
+        {
+          "name": "CedarFireChase-t80.png",
+          "sha256": "ca57a4184e58c360fd386726148102eb57d4eed53f8fc2faa33111b2dd1f1ed2"
+        }
+      ]
+    }
+  ]
+}

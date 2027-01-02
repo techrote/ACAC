@@ -1,0 +1,164 @@
+{
+  "scope": "Next matched study: coordinate cue vs cue+literal internal two-strip reference",
+  "run": "nemogen-hourly-20261230-0524",
+  "lane_plan": {
+    "panels-nested-anchors": {
+      "plan_sha256_at_launch": "c95d64cb00b5f4af1f192104f402b9b9e10d34425b63245d8ccd4b65eb13694a",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "count": 128,
+      "first_pair": [
+        {
+          "id": "nemo-hour-0524-P-01-baseline",
+          "width": 128,
+          "height": 96,
+          "pair": 1,
+          "arm": "baseline",
+          "host_mask": {
+            "type": "protect_border",
+            "border": 4,
+            "host_material": 0
+          },
+          "opening": [
+            4,
+            72,
+            13,
+            78
+          ],
+          "floor": [
+            4,
+            79,
+            13,
+            81
+          ],
+          "staggered": false,
+          "guide": "Output only a complete JSON array of nested painter operations, one 128x96 orthographic side elevation; x right, y down. Literal format example, not a shape to copy: {\"material\":62,\"shape\":{\"rectangle\":[8,12,24,20]}}. Rectangle x0,y0,x1,y1 inclusive; disc x,y,radius; polygon is a list of integer coordinate pairs. Prefer rectangles, with a few discs or polygons. Integers only, entirely in bounds, later operations win. Use 12 to 22 operations. One big silhouette, one mid-scale mechanism, a few contrasting detail marks. Use no prose, fences, words, perspective, flat icons, or decorative scribble. Recognized palette: 0 Empty/erase, 1 Wall, 7 Wood, 9 Ice, 13 Stone, 16 Oil, 23 Salt, 27 Coal, 28 Metal, 29 Rust, 30 Cement, 31 Concrete, 35 Glass, 42 Mossy Cobblestone, 43 Red Brick, 57 Industrial Brick, 58 Reinforced Concrete, 62 Steel Plate, 64 Corrugated Steel, 66 Steel Grating, 97 Moss Wall. Close the array.",
+          "prompt": "Design grated thermal buoyancy vent with angled return channels for instrument wells refinery service. Appearance: graphite concrete and salt-marked iron; favor this small material group: 58 Reinforced Concrete 13 Stone 23 Salt 28 Metal. Keep the background subdued, no colored floodlights. Host owns the outer 4 cells on all four sides. Keep them empty. Draw one rectangular backing patch, a clear mid-scale mechanism and a few fasteners near the backing corners. Keep a quiet band on the left quarter of the backing for adjacent panels. A repeatable wall patch, not a full room; maximum working bounds x=4..123, y=4..91. No lettering or people. Preserve an internal straight left joint inside the authored bay. Leave every pixel x=4..13, y=72..78 empty, and seat it over a continuous solid metal ledge across the same x range at y=79..81. Join this internal ledge to the body immediately at x=14. Do not paint the host-owned border or deck. The ledge is inside the allowed bay, not the host deck. Do not leave the whole edge blank.",
+          "seed": 86230064
+        },
+        {
+          "id": "nemo-hour-0524-P-01-profile",
+          "width": 128,
+          "height": 96,
+          "pair": 1,
+          "arm": "profile",
+          "host_mask": {
+            "type": "protect_border",
+            "border": 4,
+            "host_material": 0
+          },
+          "opening": [
+            4,
+            72,
+            13,
+            78
+          ],
+          "floor": [
+            4,
+            79,
+            13,
+            81
+          ],
+          "staggered": false,
+          "guide": "Output only a complete JSON array of nested painter operations, one 128x96 orthographic side elevation; x right, y down. Literal format example, not a shape to copy: {\"material\":62,\"shape\":{\"rectangle\":[8,12,24,20]}}. Rectangle x0,y0,x1,y1 inclusive; disc x,y,radius; polygon is a list of integer coordinate pairs. Prefer rectangles, with a few discs or polygons. Integers only, entirely in bounds, later operations win. Use 12 to 22 operations. One big silhouette, one mid-scale mechanism, a few contrasting detail marks. Use no prose, fences, words, perspective, flat icons, or decorative scribble. Recognized palette: 0 Empty/erase, 1 Wall, 7 Wood, 9 Ice, 13 Stone, 16 Oil, 23 Salt, 27 Coal, 28 Metal, 29 Rust, 30 Cement, 31 Concrete, 35 Glass, 42 Mossy Cobblestone, 43 Red Brick, 57 Industrial Brick, 58 Reinforced Concrete, 62 Steel Plate, 64 Corrugated Steel, 66 Steel Grating, 97 Moss Wall. Close the array.",
+          "prompt": "Design grated thermal buoyancy vent with angled return channels for instrument wells refinery service. Appearance: graphite concrete and salt-marked iron; favor this small material group: 58 Reinforced Concrete 13 Stone 23 Salt 28 Metal. Keep the background subdued, no colored floodlights. Host owns the outer 4 cells on all four sides. Keep them empty. Draw one rectangular backing patch, a clear mid-scale mechanism and a few fasteners near the backing corners. Keep a quiet band on the left quarter of the backing for adjacent panels. A repeatable wall patch, not a full room; maximum working bounds x=4..123, y=4..91. No lettering or people. Preserve an internal straight left joint inside the authored bay. Leave every pixel x=4..13, y=72..78 empty, and seat it over a continuous solid metal ledge across the same x range at y=79..81. Join this internal ledge to the body immediately at x=14. Do not paint the host-owned border or deck. The ledge is inside the allowed bay, not the host deck. Do not leave the whole edge blank. The two literal reference operations define the internal ledge and reserved opening: [{\"material\":62,\"shape\":{\"rectangle\":[4,79,13,81]}},{\"material\":0,\"shape\":{\"rectangle\":[4,72,13,78]}}]. Include the ledge before other details; apply the exact Empty opening rectangle last. Attach the ledge to the authored body.",
+          "seed": 86230064
+        }
+      ]
+    },
+    "retrofits-nested-anchors": {
+      "plan_sha256_at_launch": "9dce66acfc69bb1076de50593f9f5f99c892ca4d7f205ffc776e584f062cfff9",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "count": 128,
+      "first_pair": [
+        {
+          "id": "nemo-hour-0524-R-01-baseline",
+          "width": 96,
+          "height": 64,
+          "pair": 1,
+          "arm": "baseline",
+          "host_mask": {
+            "type": "allow_rect_then_overlay_host",
+            "allow_rect": [
+              59,
+              7,
+              85,
+              49
+            ],
+            "deck_rows": [
+              50,
+              53
+            ],
+            "deck_material": 58,
+            "foot_band": [
+              63,
+              72,
+              49
+            ]
+          },
+          "opening": [
+            76,
+            40,
+            85,
+            46
+          ],
+          "floor": [
+            76,
+            47,
+            85,
+            49
+          ],
+          "staggered": false,
+          "guide": "Output only a complete JSON array of nested painter operations, one 96x64 orthographic side elevation; x right, y down. Literal format example, not a shape to copy: {\"material\":62,\"shape\":{\"rectangle\":[61,44,68,48]}}. Rectangle x0,y0,x1,y1 inclusive; disc x,y,radius; polygon is a list of integer coordinate pairs. Prefer rectangles, with a few discs or polygons. Integers only, entirely in bounds, later operations win. Use 12 to 22 operations. One big silhouette, one mid-scale mechanism, a few contrasting detail marks. Use no prose, fences, words, perspective, flat icons, or decorative scribble. Recognized palette: 0 Empty/erase, 1 Wall, 7 Wood, 9 Ice, 13 Stone, 16 Oil, 23 Salt, 27 Coal, 28 Metal, 29 Rust, 30 Cement, 31 Concrete, 35 Glass, 42 Mossy Cobblestone, 43 Red Brick, 57 Industrial Brick, 58 Reinforced Concrete, 62 Steel Plate, 64 Corrugated Steel, 66 Steel Grating, 97 Moss Wall. Close the array.",
+          "prompt": "Design small rotary roller cradle for sleeper ship traction-deck maintenance. Appearance: oily blackened steel and pale glazing; favor this small material group: 27 Coal 28 Metal 35 Glass 62 Steel Plate. Keep the background subdued, no colored floodlights. Retrofit only the right machinery bay, x=59..85, y=7..49. The host already owns the deck at y=50..53; it supplies a landing pad beneath x=63..72. Make the lowest solid mounting foot touch that pad from above at y=49. Do not draw any deck, landing, post, room, or material outside the machinery bay. The opposite side is clear passage owned by the host. Never paint or erase it. No lettering or people. Preserve an internal straight right joint inside the authored bay. Leave every pixel x=76..85, y=40..46 empty, and seat it over a continuous solid metal ledge across the same x range at y=47..49. Join this internal ledge to the body immediately at x=75. Do not paint the host-owned border or deck. The ledge is inside the allowed bay, not the host deck. Do not leave the whole edge blank.",
+          "seed": 86330064
+        },
+        {
+          "id": "nemo-hour-0524-R-01-profile",
+          "width": 96,
+          "height": 64,
+          "pair": 1,
+          "arm": "profile",
+          "host_mask": {
+            "type": "allow_rect_then_overlay_host",
+            "allow_rect": [
+              59,
+              7,
+              85,
+              49
+            ],
+            "deck_rows": [
+              50,
+              53
+            ],
+            "deck_material": 58,
+            "foot_band": [
+              63,
+              72,
+              49
+            ]
+          },
+          "opening": [
+            76,
+            40,
+            85,
+            46
+          ],
+          "floor": [
+            76,
+            47,
+            85,
+            49
+          ],
+          "staggered": false,
+          "guide": "Output only a complete JSON array of nested painter operations, one 96x64 orthographic side elevation; x right, y down. Literal format example, not a shape to copy: {\"material\":62,\"shape\":{\"rectangle\":[61,44,68,48]}}. Rectangle x0,y0,x1,y1 inclusive; disc x,y,radius; polygon is a list of integer coordinate pairs. Prefer rectangles, with a few discs or polygons. Integers only, entirely in bounds, later operations win. Use 12 to 22 operations. One big silhouette, one mid-scale mechanism, a few contrasting detail marks. Use no prose, fences, words, perspective, flat icons, or decorative scribble. Recognized palette: 0 Empty/erase, 1 Wall, 7 Wood, 9 Ice, 13 Stone, 16 Oil, 23 Salt, 27 Coal, 28 Metal, 29 Rust, 30 Cement, 31 Concrete, 35 Glass, 42 Mossy Cobblestone, 43 Red Brick, 57 Industrial Brick, 58 Reinforced Concrete, 62 Steel Plate, 64 Corrugated Steel, 66 Steel Grating, 97 Moss Wall. Close the array.",
+          "prompt": "Design small rotary roller cradle for sleeper ship traction-deck maintenance. Appearance: oily blackened steel and pale glazing; favor this small material group: 27 Coal 28 Metal 35 Glass 62 Steel Plate. Keep the background subdued, no colored floodlights. Retrofit only the right machinery bay, x=59..85, y=7..49. The host already owns the deck at y=50..53; it supplies a landing pad beneath x=63..72. Make the lowest solid mounting foot touch that pad from above at y=49. Do not draw any deck, landing, post, room, or material outside the machinery bay. The opposite side is clear passage owned by the host. Never paint or erase it. No lettering or people. Preserve an internal straight right joint inside the authored bay. Leave every pixel x=76..85, y=40..46 empty, and seat it over a continuous solid metal ledge across the same x range at y=47..49. Join this internal ledge to the body immediately at x=75. Do not paint the host-owned border or deck. The ledge is inside the allowed bay, not the host deck. Do not leave the whole edge blank. The two literal reference operations define the internal ledge and reserved opening: [{\"material\":62,\"shape\":{\"rectangle\":[76,47,85,49]}},{\"material\":0,\"shape\":{\"rectangle\":[76,40,85,46]}}]. Include the ledge before other details; apply the exact Empty opening rectangle last. Attach the ledge to the authored body.",
+          "seed": 86330064
+        }
+      ]
+    }
+  },
+  "requested": 256,
+  "pause_seconds": 20,
+  "provenance": "ordinary existing free Nemotron model, no provider substitution",
+  "analysis_rule": "score exact raw plane, host-mask compliance, contiguous solid inward attachment; keep visual vs syntax vs fit separate; compare both strict matched pairs and denominators, do not count 429 as art failure"
+}

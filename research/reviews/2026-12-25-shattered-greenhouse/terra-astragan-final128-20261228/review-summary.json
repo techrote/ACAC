@@ -1,0 +1,129 @@
+{
+  "total": 128,
+  "native": 126,
+  "counts": {
+    "pick": 123,
+    "technical hold": 2,
+    "situational": 3
+  },
+  "by_lane": {
+    "FINAL128": {
+      "total": 128,
+      "native": 126,
+      "counts": {
+        "pick": 123,
+        "technical hold": 2,
+        "situational": 3
+      },
+      "bilateral_4": 63,
+      "bilateral_18": 4,
+      "input_tokens": 51890,
+      "output_tokens": 486008
+    }
+  },
+  "source_plan_sha256": "da2858f601ce5f21a3221b148df190010875bf9b7343c55af5313d30b71d9436",
+  "source_receipt_ledger_sha256": "239629d4c90717e0a30f11ef87d5aeec13fe236ddef47d4201907040d6faebfe",
+  "renderer_pins": [
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+    }
+  ],
+  "deep_bilateral_candidates": [
+    {
+      "source_id": "gh-prod-terra-10-03-08",
+      "family": "Pollen Gantry",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 207,
+          "clear_y1": 230,
+          "support_y": 231,
+          "contiguous_clear_and_supported_inward": 26
+        },
+        {
+          "side": "right",
+          "clear_y0": 120,
+          "clear_y1": 143,
+          "support_y": 144,
+          "contiguous_clear_and_supported_inward": 36
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-03-04-10",
+      "family": "Fern Elevator",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 39
+        },
+        {
+          "side": "right",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 34
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-02-05-10",
+      "family": "Rain Collector",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 31
+        },
+        {
+          "side": "right",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 28
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-09-05-12",
+      "family": "Fan Hall",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 92,
+          "clear_y1": 115,
+          "support_y": 116,
+          "contiguous_clear_and_supported_inward": 28
+        },
+        {
+          "side": "right",
+          "clear_y0": 92,
+          "clear_y1": 115,
+          "support_y": 116,
+          "contiguous_clear_and_supported_inward": 27
+        }
+      ],
+      "rating": "pick"
+    }
+  ],
+  "cohort": {
+    "completed": 2303,
+    "reconciled": 2303,
+    "remaining": 0
+  }
+}

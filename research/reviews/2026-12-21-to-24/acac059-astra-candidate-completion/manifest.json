@@ -1,0 +1,84 @@
+{
+  "new_visual_reviews": 83,
+  "visual_dispositions": {
+    "pick": 46,
+    "situational": 33,
+    "hold": 4
+  },
+  "visual_by_kind_variant": {
+    "brush/terse": {
+      "pick": 6,
+      "situational": 5,
+      "hold": 3
+    },
+    "brush/feature": {
+      "pick": 6,
+      "situational": 7,
+      "hold": 1
+    },
+    "stamp/terse": {
+      "pick": 9,
+      "situational": 5
+    },
+    "stamp/feature": {
+      "situational": 3,
+      "pick": 11
+    },
+    "tile/terse": {
+      "pick": 7,
+      "situational": 6
+    },
+    "tile/feature": {
+      "pick": 7,
+      "situational": 7
+    }
+  },
+  "paired_dispositions": {
+    "brush": {
+      "tie": 5,
+      "feature_wins": 5,
+      "terse_wins": 4
+    },
+    "stamp": {
+      "terse_wins": 2,
+      "tie": 8,
+      "feature_wins": 4
+    },
+    "tile": {
+      "tie": 4,
+      "feature_wins": 4,
+      "terse_wins": 5
+    }
+  },
+  "technical_by_kind_variant": {
+    "brush/terse": {
+      "usable": 14
+    },
+    "brush/feature": {
+      "usable": 14
+    },
+    "stamp/terse": {
+      "usable": 14
+    },
+    "stamp/feature": {
+      "usable": 14
+    },
+    "tile/terse": {
+      "usable": 13
+    },
+    "tile/feature": {
+      "usable": 14
+    }
+  },
+  "material_pack_sha256": "c199799303a68b5a330b37108f59bb306b5a46264263570b22a432b35d052bdf",
+  "render_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  }
+}

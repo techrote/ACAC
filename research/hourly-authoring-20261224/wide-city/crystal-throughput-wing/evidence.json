@@ -1,0 +1,416 @@
+{
+  "scene": "Crystal Throughput Wing",
+  "hold_for_merge": true,
+  "parent_checkpoint": "Crystal Extraction Wing",
+  "parent_play_sha256": "513934003a0c60455de3a7667c1222b54b9e7a8fb3336536771a2bfaaa85d6a7",
+  "play_sha256": "ef419944a26e0abdc29daf5c1b4d1d4f17a033b36520c889230a4f147fd51fe9",
+  "reconstruction_sha256": "ef419944a26e0abdc29daf5c1b4d1d4f17a033b36520c889230a4f147fd51fe9",
+  "matched_control_play_sha256": "4d9a1b3446a22e029578a8bbef955eba7c3a3aaaf3d3720a37959db2b7f381f2",
+  "guard": [
+    1394,
+    229,
+    200,
+    168
+  ],
+  "touched_cells": 2201,
+  "formerly_empty_cells": 821,
+  "prior_nonempty_changed": 1380,
+  "geometry": {
+    "existing_upstream_stock": 1664,
+    "new_solution_charge": 0,
+    "seed_count_original_relocated": 48,
+    "sealed_control_plate": [
+      1394,
+      234,
+      4,
+      37,
+      71
+    ],
+    "outlet_ramp_extent": [
+      1394,
+      1490
+    ],
+    "ramp_rise_per_run": "2/3 downward",
+    "receiver_rect": [
+      1482,
+      347,
+      108,
+      50
+    ],
+    "new_seed_rect": [
+      1494,
+      389,
+      6,
+      8
+    ],
+    "same_receiving_tank": true,
+    "not_actor_traversal": true
+  },
+  "heads": {
+    "original_pin": {
+      "scope": "pinned archive on DevRig, not current main",
+      "engine": "Godot 4.7.stable.official.5b4e0cb0f / Rapier2D v0.35.2",
+      "gui_engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "actual_console_launcher_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+      "native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+      "runtime_scene_source_sha256": "5fd290286d57250337775792d6e6818739f6a1ce54e6297c82c0c7163eacea3b",
+      "historical_source_archive_pin_sha256": "0f3e3d4736324d475547d09d6531fb3b2fd8f8fb0f3f0145e71609ccf299eca0"
+    },
+    "actual_native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+    "actual_console_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "actual_gui_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8"
+  },
+  "prior_t896": {
+    "duct": 356,
+    "elsewhere": 0,
+    "left": 1712,
+    "new_quartz": 51,
+    "new_solution": 1,
+    "old_receiver": 48,
+    "right_source": 1304,
+    "total": 3472
+  },
+  "headless_native": {
+    "actors": 6,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "2a358da7d08492f2a04202077d553f231987c28f94931851f22cd6cc76dded7a"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "2a358da7d08492f2a04202077d553f231987c28f94931851f22cd6cc76dded7a"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "2a358da7d08492f2a04202077d553f231987c28f94931851f22cd6cc76dded7a"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": false,
+    "t128": {
+      "counts": {
+        "duct": 216,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1448,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "region_hash": "cf438992c69e816ca30d78f611a9e3e56be957a9c5f7ec8140efa2d0ae01d881"
+    },
+    "t512": {
+      "counts": {
+        "duct": 289,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 69,
+        "new_solution": 62,
+        "old_receiver": 48,
+        "right_source": 1292,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "bd4441118ceb510af979d71bdbe4124b8df88ae3803e4827f35d025a0ed76ddd",
+      "region_hash": "d22e612ac24b5c733b5a367d652a37b6de84bfcc488c4f0a7b09b3127a81cea7"
+    },
+    "t896": {
+      "counts": {
+        "duct": 270,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 157,
+        "new_solution": 114,
+        "old_receiver": 48,
+        "right_source": 1171,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "06c6ebb8e639dcc3cab7b65df4ea5088764298e3a82e926920588cc9e2b5bfcb",
+      "region_hash": "a856d77baa28efa5cefda66a8b0ecd1fa8c9d5778e46eac082b60310fcdf9ca3"
+    },
+    "ticks": [
+      128,
+      384,
+      384
+    ],
+    "valve_count": 1
+  },
+  "headless_sealed_control": {
+    "actors": 6,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "8dec11a0673f8fe62cba366efcadcf9aef3157c3cdd545210cb11b58d60a7030"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "8dec11a0673f8fe62cba366efcadcf9aef3157c3cdd545210cb11b58d60a7030"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "8dec11a0673f8fe62cba366efcadcf9aef3157c3cdd545210cb11b58d60a7030"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": true,
+    "t128": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "region_hash": "9768294b17b3a127a00f36171e2d2c62fdf17fef92a5ec143ba7f764066442fc"
+    },
+    "t512": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "bd4441118ceb510af979d71bdbe4124b8df88ae3803e4827f35d025a0ed76ddd",
+      "region_hash": "3beaf84e9b3d81970684ba033d6c9a33897a37ae716d32302522b1ac02dce22b"
+    },
+    "t896": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "06c6ebb8e639dcc3cab7b65df4ea5088764298e3a82e926920588cc9e2b5bfcb",
+      "region_hash": "b8245f2d93f935de7d44df3cca469babdf2c18f28751127265021f21aeb1ff05"
+    },
+    "ticks": [
+      128,
+      384,
+      384
+    ],
+    "valve_count": 1
+  },
+  "classic_native": {
+    "actors": 6,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "2a358da7d08492f2a04202077d553f231987c28f94931851f22cd6cc76dded7a"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "2a358da7d08492f2a04202077d553f231987c28f94931851f22cd6cc76dded7a"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "2a358da7d08492f2a04202077d553f231987c28f94931851f22cd6cc76dded7a"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": false,
+    "t128": {
+      "counts": {
+        "duct": 216,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1448,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "region_hash": "cf438992c69e816ca30d78f611a9e3e56be957a9c5f7ec8140efa2d0ae01d881"
+    },
+    "t512": {
+      "counts": {
+        "duct": 289,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 69,
+        "new_solution": 62,
+        "old_receiver": 48,
+        "right_source": 1292,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "bd4441118ceb510af979d71bdbe4124b8df88ae3803e4827f35d025a0ed76ddd",
+      "region_hash": "d22e612ac24b5c733b5a367d652a37b6de84bfcc488c4f0a7b09b3127a81cea7"
+    },
+    "t896": {
+      "counts": {
+        "duct": 270,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 157,
+        "new_solution": 114,
+        "old_receiver": 48,
+        "right_source": 1171,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "previous_region_hash": "06c6ebb8e639dcc3cab7b65df4ea5088764298e3a82e926920588cc9e2b5bfcb",
+      "region_hash": "a856d77baa28efa5cefda66a8b0ecd1fa8c9d5778e46eac082b60310fcdf9ca3"
+    },
+    "ticks": [
+      128,
+      384,
+      384
+    ],
+    "valve_count": 1
+  },
+  "classic_capture_lease_utc": {
+    "ready": "2026-12-30T11:27:24.5271718Z",
+    "released": "2026-12-30T11:28:28.3577962Z",
+    "acquired": "2026-12-30T11:27:24.5314914Z"
+  },
+  "classic_capture_sha256": {
+    "01-connected-overview": "d681481e16ed2181a9a49f76d181f9aa117b11ae3131f56429d1a673fa657cde",
+    "02-extraction-start": "ec8ab33ac5deaab53b9105d3561b50d8c692ec46426f7f8f8bcd5ff9dba7f670",
+    "03-extraction-flow": "98466005054ee280253c17c87422b3c1819e359fb34752a298d6fa11449c33ea",
+    "04-product": "da3602d504fcb36129a55e4ef087aaf84946b8f5ed9558c84578b926d53bba1a",
+    "05-final": "984ced4778e624063ce67d5939dc7a93bd4a1e8ee31a73ca51653cb90c7e9e2a"
+  },
+  "notes": "Full-height original side outlet feeds a widened steep gravity ramp into original receiver. Existing seed moved from raised shelf to bottom, not supplemented. Local old duct/crossing supports were cut or relined within pipe envelope; neither structural loads nor actor traversal claimed. All actual new product derived from upstream stock. Comparison is combined geometry plus seed relocation; no isolated contribution claim. Native and Classic match exactly. Earlier pinned Classic Windows, not current-main/Vulkan."
+}

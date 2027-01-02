@@ -1,0 +1,448 @@
+{
+  "input_sha256": "1088c7fed1aee22db88d2be83f42ab3cb0d2e487b665f73c488570edb980cb83",
+  "initial_full_material_sha256": "f1a5fc5260144127406c90b91efea7950737ac263fdc173f04c38ee95c67ddf5",
+  "reset_full_material_sha256": "f1a5fc5260144127406c90b91efea7950737ac263fdc173f04c38ee95c67ddf5",
+  "reads": [
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 4,
+      "crop_sha256": "2c8f21e2f849ec90f3c13abf387ceb4a4961a4425a87f2df7e235514f8a6fd5b",
+      "feed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "growth": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "highest_y": [
+        282,
+        282,
+        282,
+        282
+      ],
+      "tick": 0,
+      "vein": [
+        49,
+        46,
+        49,
+        45
+      ],
+      "waste": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 270,
+      "crop_sha256": "b6bdd8644c1bf180f990badfd01d95ceb9618f08ecfac318301f813eeb4dd2e7",
+      "feed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "growth": [
+        71,
+        69,
+        64,
+        66
+      ],
+      "highest_y": [
+        257,
+        257,
+        257,
+        256
+      ],
+      "tick": 64,
+      "vein": [
+        49,
+        46,
+        49,
+        45
+      ],
+      "waste": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 339,
+      "crop_sha256": "7d5599146cf1ca1731322bb26bbe2d3cb910db6e0c92d7c41f4ced41964b0130",
+      "feed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "growth": [
+        92,
+        91,
+        78,
+        78
+      ],
+      "highest_y": [
+        248,
+        248,
+        248,
+        248
+      ],
+      "tick": 128,
+      "vein": [
+        49,
+        46,
+        49,
+        45
+      ],
+      "waste": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 365,
+      "crop_sha256": "0534f04f0005752182b05ce3d6461480001c86b8c9a7ef36d404d773e844cd9a",
+      "feed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "growth": [
+        92,
+        91,
+        78,
+        104
+      ],
+      "highest_y": [
+        248,
+        248,
+        248,
+        248
+      ],
+      "tick": 160,
+      "vein": [
+        49,
+        46,
+        49,
+        45
+      ],
+      "waste": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 388,
+      "crop_sha256": "73867a4b70ed2b3418854d58c6234bb5ae60ea193256bd767b63958c4e03f37b",
+      "feed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "growth": [
+        92,
+        91,
+        78,
+        127
+      ],
+      "highest_y": [
+        248,
+        248,
+        248,
+        248
+      ],
+      "tick": 208,
+      "vein": [
+        49,
+        46,
+        49,
+        45
+      ],
+      "waste": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 413,
+      "crop_sha256": "8105828b29b30eef3a48dbffe1c60182bdb3207bf06090f741f9779ae1618bbe",
+      "feed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "growth": [
+        117,
+        91,
+        78,
+        127
+      ],
+      "highest_y": [
+        248,
+        248,
+        248,
+        248
+      ],
+      "tick": 288,
+      "vein": [
+        49,
+        46,
+        49,
+        45
+      ],
+      "waste": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "water_cells": 0
+    },
+    {
+      "above_rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "count": 417,
+      "crop_sha256": "550a115a40d03e6c4a3e44f1ff532b9293a60b556fffffb0cfcb515a54cfad2b",
+      "feed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "growth": [
+        121,
+        91,
+        78,
+        127
+      ],
+      "highest_y": [
+        248,
+        248,
+        248,
+        248
+      ],
+      "tick": 416,
+      "vein": [
+        49,
+        46,
+        49,
+        45
+      ],
+      "waste": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "water_cells": 0
+    }
+  ],
+  "releases": [
+    {
+      "after": {
+        "above_rail": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 339,
+        "crop_sha256": "cefb81f2cd282b7f1856c92ce796ceb53c71446d7b0c1f6cf961fdc52c90ac84",
+        "feed": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "growth": [
+          92,
+          91,
+          78,
+          78
+        ],
+        "highest_y": [
+          248,
+          248,
+          248,
+          248
+        ],
+        "tick": 128,
+        "vein": [
+          49,
+          46,
+          49,
+          45
+        ],
+        "waste": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "water_cells": 0
+      },
+      "before": {
+        "above_rail": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 339,
+        "crop_sha256": "7d5599146cf1ca1731322bb26bbe2d3cb910db6e0c92d7c41f4ced41964b0130",
+        "feed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "growth": [
+          92,
+          91,
+          78,
+          78
+        ],
+        "highest_y": [
+          248,
+          248,
+          248,
+          248
+        ],
+        "tick": 128,
+        "vein": [
+          49,
+          46,
+          49,
+          45
+        ],
+        "waste": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "water_cells": 0
+      },
+      "edit_cells": 3,
+      "tick": 128
+    }
+  ],
+  "reset": {
+    "above_rail": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "count": 4,
+    "crop_sha256": "2c8f21e2f849ec90f3c13abf387ceb4a4961a4425a87f2df7e235514f8a6fd5b",
+    "feed": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "growth": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "highest_y": [
+      282,
+      282,
+      282,
+      282
+    ],
+    "tick": 0,
+    "vein": [
+      49,
+      46,
+      49,
+      45
+    ],
+    "waste": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "water_cells": 0
+  },
+  "pinned_app": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Classic / GTX 1650 SUPER",
+  "frames": {
+    "CoralFeedRelay-t00.png": "038237fea2bf3f8e3d03fc0a9f71c7a327436e397f9a89af70b2d2c3ef1e2d37",
+    "CoralFeedRelay-t128.png": "e15411e800436378ca5f873f6f4f239cce8b49f9792cd7a3019bd9b3d2c130be",
+    "CoralFeedRelay-t208.png": "674281c288546a6f12bf8c62b98ec65e5192c6eabe1a2feea064ad496c8aa529",
+    "CoralFeedRelay-t416.png": "7ed10ec779d047258db8098a201b17513519b8e922ca130ae1e5c3a0fc3a6b13"
+  },
+  "growth_after_feed": [
+    29,
+    0,
+    0,
+    49
+  ],
+  "claim": "Occupied Lumen Coral cells. Feed appears as NanoWaste in the inlet. No exact in-transit resource, photon, or biomass measurement."
+}

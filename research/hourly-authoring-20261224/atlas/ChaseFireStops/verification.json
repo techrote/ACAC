@@ -1,0 +1,437 @@
+{
+  "title": "Chase Fire Stops",
+  "renderer": "Godot 4.7 Compatibility on GTX 1650 SUPER",
+  "pinned_workbench": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "bays": [
+    "open lit control",
+    "insert A, lit",
+    "insert B, lit",
+    "open unlit control"
+  ],
+  "boards": [
+    {
+      "name": "MasonryFireStops",
+      "inserts": [
+        43,
+        44
+      ],
+      "input_sha256": "8af7edfb5d8f5c76170ad9d80c6457aeefcd6907ab415850d80439ebdb7b80ef",
+      "reset_material_sha256": "ee262f4183738fc507fc8c0a6916e8fa2df0925cc8a0bde82f3ec6f5ecf1f249",
+      "native_matches_render": true,
+      "samples": [
+        {
+          "tick": 0,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            156,
+            156,
+            156,
+            156
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "41be476d91bdec06d252ef8a0da6d2ab57096fc0ce613c3a504093c7095e12d9"
+        },
+        {
+          "tick": 32,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            134,
+            156,
+            156,
+            134
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "d3747537262c7b19e80bef37bdf8c8735e7fc4d762aad2805f154059cf126295"
+        },
+        {
+          "tick": 80,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            90,
+            156,
+            156,
+            87
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "95c95685c2978666e6870adc0f62b093c9c5c55ad64c37d522c703559e6b64e1"
+        },
+        {
+          "tick": 144,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            58,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            133,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            75,
+            156,
+            156,
+            65
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "ad8d6e107fd3edcdb3f7a5a8f69ff49812ad974da918b5a5dc97bcd8d804b3d4"
+        },
+        {
+          "tick": 256,
+          "stopper": [
+            0,
+            63,
+            0,
+            0
+          ],
+          "upper_fire": [
+            49,
+            0,
+            51,
+            0
+          ],
+          "upper_smoke": [
+            625,
+            0,
+            388,
+            0
+          ],
+          "upper_oil": [
+            63,
+            156,
+            77,
+            53
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "2cc497ed4f25bc79fda57ce7eda722ef13144b173716bf35c5764f77d17089af"
+        }
+      ],
+      "live_opening": [
+        {
+          "before": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "opened": [
+            0,
+            63,
+            0,
+            0
+          ],
+          "tick": 144,
+          "upper_fire_at_cut": [
+            58,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "MasonryFireStops-t00.png",
+          "sha256": "417becfba51c52e342a84c02cd0dfa7dab76568fa9cec04cf8c7578d309a7a15"
+        },
+        {
+          "name": "MasonryFireStops-t144.png",
+          "sha256": "cf82f133890a7d1649aa3d8e224966cc91b8eeb24b600aa5ab73de6d1fc2a77e"
+        },
+        {
+          "name": "MasonryFireStops-t256.png",
+          "sha256": "2edd04dcd0e7f517afcedf6ee872bb2036a08bf2b07995786074cdbbd980d24e"
+        },
+        {
+          "name": "MasonryFireStops-t80.png",
+          "sha256": "dc4d7e9d0420544dcce9fb2bf708a1ea1deda3d76a4d5d84880432997d23bb1f"
+        }
+      ]
+    },
+    {
+      "name": "TimberFireStops",
+      "inserts": [
+        81,
+        86
+      ],
+      "input_sha256": "8e4b443edfcc0b8d81999136c14378378f2e2d3f71c8ce92e13b6ba9eab96042",
+      "reset_material_sha256": "36ed0eabd4a7a8b44d7e667e6d378a26768f2b41c5105597e57751b587136e51",
+      "native_matches_render": true,
+      "samples": [
+        {
+          "tick": 0,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            156,
+            156,
+            156,
+            156
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "89a5b0f0752ba3d78eb1c780dbd0934ffeb9c2ec88eed0d2ae1d0e46f1c30c4f"
+        },
+        {
+          "tick": 32,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            134,
+            156,
+            156,
+            134
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "059d763bb885ca947bc09a8d86b0a82efe32c9019e42d2c619d46760f84adba1"
+        },
+        {
+          "tick": 80,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            90,
+            156,
+            156,
+            87
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "170c1bfb0780af5444e8cabf9f0633d2edefecd13dca93a00e1d8a4657930cc5"
+        },
+        {
+          "tick": 144,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            58,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            133,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            75,
+            156,
+            156,
+            65
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "05efd4f1d1b44e1278772ab8c67ae7fb84b6dfff339648b2cf64fc1f023029b5"
+        },
+        {
+          "tick": 256,
+          "stopper": [
+            0,
+            63,
+            63,
+            0
+          ],
+          "upper_fire": [
+            49,
+            0,
+            0,
+            0
+          ],
+          "upper_smoke": [
+            625,
+            0,
+            0,
+            0
+          ],
+          "upper_oil": [
+            63,
+            156,
+            156,
+            53
+          ],
+          "upper_stock": [
+            752,
+            752,
+            752,
+            752
+          ],
+          "crop_sha256": "becfc6d2653aa6f12ee3fbb11f2ded8cda1ed5d393164e25bff90ecf82b73b35"
+        }
+      ],
+      "live_opening": [],
+      "private_frame_hashes": [
+        {
+          "name": "TimberFireStops-t00.png",
+          "sha256": "243b853c81cc249b33ac944f767bcb883109c9b9dbbf443807dbab642a992cd2"
+        },
+        {
+          "name": "TimberFireStops-t144.png",
+          "sha256": "243e1a5bceb547176bcd0d34e20ffa14063ccbfe4daa99446b4a5765075608de"
+        },
+        {
+          "name": "TimberFireStops-t256.png",
+          "sha256": "8580ec0498334c441b44043dd5abb3b181e19525ac95a15389ba4b2ca9ca6046"
+        },
+        {
+          "name": "TimberFireStops-t80.png",
+          "sha256": "5319e14f251dbe42188af14a0cec3ca8f3f82df4a1db157e13bbaf87682f7172"
+        }
+      ]
+    }
+  ]
+}

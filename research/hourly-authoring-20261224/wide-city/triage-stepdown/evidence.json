@@ -1,0 +1,53 @@
+{
+  "extent": [
+    8192,
+    512
+  ],
+  "play_sha256": "9b2af2e11b021693c0608d18983bdecf73eeaf389b830bb108cb6dab8ee2727a",
+  "rear_changed_cells": 489,
+  "approach_crop": {
+    "decor_changed_pixels": 4522,
+    "play_only_changed_pixels": 0
+  },
+  "hop": {
+    "first_x": 5306,
+    "start_tick": 19,
+    "input_ticks": 2,
+    "passed_markers_each": 6,
+    "final_marker_tick": [
+      105,
+      105
+    ],
+    "sampled_ground_counts": [
+      83,
+      83
+    ],
+    "exact_common_pose_velocity_ticks": 65,
+    "ground_input_mismatches": 0
+  },
+  "no_hop": {
+    "original_parking_markers": [
+      1,
+      1
+    ],
+    "furthest_x": 5311.708,
+    "relocated_parking_markers": [
+      6,
+      6
+    ],
+    "relocated_last_marker_ticks": [
+      106,
+      105
+    ],
+    "comparison_arm_order": [
+      "original Play",
+      "test ramp"
+    ]
+  },
+  "recipe_replay": {
+    "exact_archived_outputs": 3,
+    "modified_band_rejected": true
+  },
+  "runtime_replayed_this_run": false,
+  "install": false
+}

@@ -1,0 +1,482 @@
+{
+  "size": [
+    512,
+    512
+  ],
+  "capture": [
+    1440,
+    900
+  ],
+  "ticks": [
+    0,
+    8,
+    32,
+    96
+  ],
+  "crop": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": [
+    {
+      "case": "QuicklimeDry",
+      "material": 108,
+      "source_plane_sha256": "dba75b7073e22945a1bb398ca627901a5100fc723f9a9d58233874f028e0dbc2",
+      "whole_reset_sha256": "35d9eddb375a80eb8474c7c109175a87b378552e485283159e6e6bc210cb2b08",
+      "specimen_mask_sha256": "fe9f77ac3babdbf77abc7826891f93a7b2827735aebb636bbd81f6e3565a2c95",
+      "samples": [
+        {
+          "tick": 0,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "108": 288,
+            "28": 560
+          },
+          "crop_sha256": "a98711860af010516755dbd77ba741a7dca0c16e22672c39ee08c91470475a2d"
+        },
+        {
+          "tick": 8,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "108": 288,
+            "28": 560
+          },
+          "crop_sha256": "a98711860af010516755dbd77ba741a7dca0c16e22672c39ee08c91470475a2d"
+        },
+        {
+          "tick": 32,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "108": 288,
+            "28": 560
+          },
+          "crop_sha256": "a98711860af010516755dbd77ba741a7dca0c16e22672c39ee08c91470475a2d"
+        },
+        {
+          "tick": 96,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "108": 288,
+            "28": 560
+          },
+          "crop_sha256": "a98711860af010516755dbd77ba741a7dca0c16e22672c39ee08c91470475a2d"
+        }
+      ],
+      "frame_sha256": [
+        "001ef11715bb205cd14cf7eef60f26654cd32a8768488f72ac43d472410a8671",
+        "bebf68dae11f0c8d4d1233752c08e66973d0529b97535210d62efffd939b0889",
+        "9f2e3da59fdc3f5ab6d051969653464cdc1c246bcf5e70c6eda8b51b1620b662",
+        "058655773a4d0df58dd2d6859b41cd34ff57f659acd815ae47ff19bf752a5a8c"
+      ]
+    },
+    {
+      "case": "QuicklimeWet",
+      "material": 108,
+      "source_plane_sha256": "f913a879f31499a5870fd44e809ad91d80dfbeb2c482a69ffbe23e1bddc03b9d",
+      "whole_reset_sha256": "65a687343c8f01b1dd717b53a68518e74beedeace2ae2c6f0bc7905e8a53fc92",
+      "specimen_mask_sha256": "fe9f77ac3babdbf77abc7826891f93a7b2827735aebb636bbd81f6e3565a2c95",
+      "samples": [
+        {
+          "tick": 0,
+          "specimen": 288,
+          "water": 1242,
+          "materials": {
+            "108": 288,
+            "28": 560,
+            "3": 1242
+          },
+          "crop_sha256": "b154cef03af647336cfc5b355f85b37a06e62e49beb0f593c16350470298cf88"
+        },
+        {
+          "tick": 8,
+          "specimen": 288,
+          "water": 1242,
+          "materials": {
+            "108": 288,
+            "28": 560,
+            "3": 1242
+          },
+          "crop_sha256": "b154cef03af647336cfc5b355f85b37a06e62e49beb0f593c16350470298cf88"
+        },
+        {
+          "tick": 32,
+          "specimen": 288,
+          "water": 1264,
+          "materials": {
+            "108": 288,
+            "28": 560,
+            "3": 1264
+          },
+          "crop_sha256": "e8a13c9d80447849b7ce9d1447346d0083ab78cb4963567d1a20dd101c4a3bbf"
+        },
+        {
+          "tick": 96,
+          "specimen": 288,
+          "water": 1266,
+          "materials": {
+            "108": 288,
+            "28": 560,
+            "3": 1266
+          },
+          "crop_sha256": "e5a5a5b75ee40a58d54465162c40becfbe03b06d4392d847d8803240bb1464db"
+        }
+      ],
+      "frame_sha256": [
+        "53ef8646c2949fbd5bfa2071b85c348749be28e2276e218350d6e83b5425f97a",
+        "720ee3ff06838abad2f181064c8086cf98cd8b4b52e72ff8fc4a737779fd1357",
+        "e7f15c331faadd702e4578f9d79bf8228f48c3269b0422df899d6230f304dd04",
+        "2b3741dfe961bd9885f46876ebc9329765714fff1a084b235287d1bd636ec6a8"
+      ]
+    },
+    {
+      "case": "ChalkDry",
+      "material": 99,
+      "source_plane_sha256": "719abf3ca3fafa9e18b393ebdedf41ff08a66c223d26631df5b697d829063cf2",
+      "whole_reset_sha256": "6f39092eff798cccd78f0b409c8ba02c7cf348e488293c17d90246b46cc91a2c",
+      "specimen_mask_sha256": "fe9f77ac3babdbf77abc7826891f93a7b2827735aebb636bbd81f6e3565a2c95",
+      "samples": [
+        {
+          "tick": 0,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "28": 560,
+            "99": 288
+          },
+          "crop_sha256": "fa9cda2c537322fcd4733e0b5b6de0975bf1183dcbbf7aa6a2530cc82db43b6c"
+        },
+        {
+          "tick": 8,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "28": 560,
+            "99": 288
+          },
+          "crop_sha256": "fa9cda2c537322fcd4733e0b5b6de0975bf1183dcbbf7aa6a2530cc82db43b6c"
+        },
+        {
+          "tick": 32,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "28": 560,
+            "99": 288
+          },
+          "crop_sha256": "fa9cda2c537322fcd4733e0b5b6de0975bf1183dcbbf7aa6a2530cc82db43b6c"
+        },
+        {
+          "tick": 96,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "28": 560,
+            "99": 288
+          },
+          "crop_sha256": "fa9cda2c537322fcd4733e0b5b6de0975bf1183dcbbf7aa6a2530cc82db43b6c"
+        }
+      ],
+      "frame_sha256": [
+        "59ea7251f47d606c1a8369ee749d3b841bc0036137727b1ed52e8d38ecddb4c8",
+        "7b633d0e0b217ef657cf79538a71b97429b958484de39c77561e04ae38a2fd7f",
+        "3f73cce058144b399c009941759dccaba5bc25d6fff7ff19b99dc01d7f88ef34",
+        "dee14253c9e77d2dd4b58c13609ec037525d53c9698a5c68a549ee59b6429f2c"
+      ]
+    },
+    {
+      "case": "ChalkWet",
+      "material": 99,
+      "source_plane_sha256": "f1fe024e6faae2dd64243523ebeeed03fade52e18db9a70da1a962aeebbb41e9",
+      "whole_reset_sha256": "2eb011a824d5787a7be24e4a9a1013ae25bc76c1c2a8bb917567d6c85f653042",
+      "specimen_mask_sha256": "fe9f77ac3babdbf77abc7826891f93a7b2827735aebb636bbd81f6e3565a2c95",
+      "samples": [
+        {
+          "tick": 0,
+          "specimen": 288,
+          "water": 1242,
+          "materials": {
+            "28": 560,
+            "3": 1242,
+            "99": 288
+          },
+          "crop_sha256": "5472acb9867b50aef78418d1d1592e81af5c4b4300265265401769d19fcf1e5c"
+        },
+        {
+          "tick": 8,
+          "specimen": 288,
+          "water": 1242,
+          "materials": {
+            "28": 560,
+            "3": 1242,
+            "99": 288
+          },
+          "crop_sha256": "5472acb9867b50aef78418d1d1592e81af5c4b4300265265401769d19fcf1e5c"
+        },
+        {
+          "tick": 32,
+          "specimen": 288,
+          "water": 1264,
+          "materials": {
+            "28": 560,
+            "3": 1264,
+            "99": 288
+          },
+          "crop_sha256": "06bc704041bc518e004935676065b7a3d8d7a5419995be54a94a9961f9f7253a"
+        },
+        {
+          "tick": 96,
+          "specimen": 288,
+          "water": 1266,
+          "materials": {
+            "28": 560,
+            "3": 1266,
+            "99": 288
+          },
+          "crop_sha256": "c1dc25072de4a17f7d678aa0f875841edc70291bd9506a3c902fbc23991516af"
+        }
+      ],
+      "frame_sha256": [
+        "9a9546277298006d03d8ed6529c83067760e9ce115150e0ff376b5473ad5a5ea",
+        "976866e91871c0ef9104106f3553f9e46c8db1bb3ff5f92e91e0bf97f21bb89c",
+        "e616e4dc7bedce566173ab27190f32aa868fa32dedd0127d85415cc98b788080",
+        "9198015570325dd449dcd4686a58b76415daf6a1e823b465e6047b88b3597ffd"
+      ]
+    },
+    {
+      "case": "RockSaltDry",
+      "material": 106,
+      "source_plane_sha256": "8df5a0f65d72235060e2cab9dfe31e6f93391235b944ca209b3bc52802c787c6",
+      "whole_reset_sha256": "f85a510c8399fd7fd669f3bd531522647711f956198f1c48f88276ec289bc181",
+      "specimen_mask_sha256": "fe9f77ac3babdbf77abc7826891f93a7b2827735aebb636bbd81f6e3565a2c95",
+      "samples": [
+        {
+          "tick": 0,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "106": 288,
+            "28": 560
+          },
+          "crop_sha256": "68113c5f5cca5568e295bd85c5265f584d19505bda9eb7b8329c333a26218ff6"
+        },
+        {
+          "tick": 8,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "106": 288,
+            "28": 560
+          },
+          "crop_sha256": "68113c5f5cca5568e295bd85c5265f584d19505bda9eb7b8329c333a26218ff6"
+        },
+        {
+          "tick": 32,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "106": 288,
+            "28": 560
+          },
+          "crop_sha256": "68113c5f5cca5568e295bd85c5265f584d19505bda9eb7b8329c333a26218ff6"
+        },
+        {
+          "tick": 96,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "106": 288,
+            "28": 560
+          },
+          "crop_sha256": "68113c5f5cca5568e295bd85c5265f584d19505bda9eb7b8329c333a26218ff6"
+        }
+      ],
+      "frame_sha256": [
+        "c206f2fcca8789b9856bc4ae2c2126ae34435f8f82447f4e20350e201b224788",
+        "f65db899fca989c162e4dd7ecebaf4bee0e30725d72763b6a996ab1e08f5aee3",
+        "5c792f3bf5c4557878aaf33d1a270c797968581ea9d2ea0fee8cb5d0949b5c90",
+        "29b880c0dc46692e85a6225e20fcdfe926102fcc262a25b7bac43bb642810b2a"
+      ]
+    },
+    {
+      "case": "RockSaltWet",
+      "material": 106,
+      "source_plane_sha256": "479553cd04e0793acee5d78c70182a743726d18f6d025a46fc5c03a91d7b293a",
+      "whole_reset_sha256": "b5937951b77200a41ddc3590dd09a8964efcd169e8f4c27608c4599aa31a5a21",
+      "specimen_mask_sha256": "fe9f77ac3babdbf77abc7826891f93a7b2827735aebb636bbd81f6e3565a2c95",
+      "samples": [
+        {
+          "tick": 0,
+          "specimen": 288,
+          "water": 1242,
+          "materials": {
+            "106": 288,
+            "28": 560,
+            "3": 1242
+          },
+          "crop_sha256": "fa2b6b3e286f41ae48ed12257f82e7af78acf1c83c4cc271d0096d3c073c300f"
+        },
+        {
+          "tick": 8,
+          "specimen": 288,
+          "water": 1242,
+          "materials": {
+            "106": 288,
+            "28": 560,
+            "3": 1242
+          },
+          "crop_sha256": "fa2b6b3e286f41ae48ed12257f82e7af78acf1c83c4cc271d0096d3c073c300f"
+        },
+        {
+          "tick": 32,
+          "specimen": 288,
+          "water": 1264,
+          "materials": {
+            "106": 288,
+            "28": 560,
+            "3": 1264
+          },
+          "crop_sha256": "cea0b57f7edc09c2b43bd67648aa47698fea4a8e34d55f256af5eaa5f4a44cdf"
+        },
+        {
+          "tick": 96,
+          "specimen": 288,
+          "water": 1266,
+          "materials": {
+            "106": 288,
+            "28": 560,
+            "3": 1266
+          },
+          "crop_sha256": "7b8c1fd5a99929122779f6e1da66acb8de4f420f51865cac5c182a11e769c21e"
+        }
+      ],
+      "frame_sha256": [
+        "c9494d1e6a22eb6f22b34f781f6ac541c5922a70c0d95a778b7f4fb1b312ac7c",
+        "9dd9c7e93b6d16c8ef5a305883e490f73ef062402da771256f8cdd512550fef9",
+        "15293e16606280772e820ffaaaaa2304a175497ba22db1fdab6cf84fc5b3dc2e",
+        "5dcbef3e2316c69c38baadd061e48d6ae9fc5de4e90f12b4fa00f9a894768b3b"
+      ]
+    },
+    {
+      "case": "WallDry",
+      "material": 1,
+      "source_plane_sha256": "7837f5ab9dbaf229d296d1447a6c7b16bd4300fe036a0b70fc5f095e144e8f18",
+      "whole_reset_sha256": "cd2c18477c066d2dd3480620f668ed069ca4d699c12f45888b16c6fcfd3e9a82",
+      "specimen_mask_sha256": "fe9f77ac3babdbf77abc7826891f93a7b2827735aebb636bbd81f6e3565a2c95",
+      "samples": [
+        {
+          "tick": 0,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "1": 288,
+            "28": 560
+          },
+          "crop_sha256": "269c76a7ce4719b9323a3b45ceb64961507322e82ddbb57eb902326a28c6ece0"
+        },
+        {
+          "tick": 8,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "1": 288,
+            "28": 560
+          },
+          "crop_sha256": "269c76a7ce4719b9323a3b45ceb64961507322e82ddbb57eb902326a28c6ece0"
+        },
+        {
+          "tick": 32,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "1": 288,
+            "28": 560
+          },
+          "crop_sha256": "269c76a7ce4719b9323a3b45ceb64961507322e82ddbb57eb902326a28c6ece0"
+        },
+        {
+          "tick": 96,
+          "specimen": 288,
+          "water": 0,
+          "materials": {
+            "1": 288,
+            "28": 560
+          },
+          "crop_sha256": "269c76a7ce4719b9323a3b45ceb64961507322e82ddbb57eb902326a28c6ece0"
+        }
+      ],
+      "frame_sha256": [
+        "c15182b629e1b44820d30c4a6f8d0a55a6cfa7658e46c2d4337df6a07f893a64",
+        "7d5e8b3dba475801669e3423f0b0de038ee0304f8654adfaa2defd2b69404914",
+        "e8087f856b36edebd03e24844ebb95d12b34511465681693120d0916a3408f54",
+        "944901719ec0ea86100bb03a2ffb251f4ab105ac947d0fcbb39b2a3d8c2b3d65"
+      ]
+    },
+    {
+      "case": "WallWet",
+      "material": 1,
+      "source_plane_sha256": "905443fbe973e4453ddf7d33754cbe55bf4f3656d129b20458f2201830ea4067",
+      "whole_reset_sha256": "f3bae40d7343b07c65deb4d64be86e27e8aa922cca4697b52d0dac134c4446bf",
+      "specimen_mask_sha256": "fe9f77ac3babdbf77abc7826891f93a7b2827735aebb636bbd81f6e3565a2c95",
+      "samples": [
+        {
+          "tick": 0,
+          "specimen": 288,
+          "water": 1242,
+          "materials": {
+            "1": 288,
+            "28": 560,
+            "3": 1242
+          },
+          "crop_sha256": "0a8698b695320811ba9e976e54637143fa0907052bc27f19b2965bd8a2d73d88"
+        },
+        {
+          "tick": 8,
+          "specimen": 288,
+          "water": 1242,
+          "materials": {
+            "1": 288,
+            "28": 560,
+            "3": 1242
+          },
+          "crop_sha256": "0a8698b695320811ba9e976e54637143fa0907052bc27f19b2965bd8a2d73d88"
+        },
+        {
+          "tick": 32,
+          "specimen": 288,
+          "water": 1264,
+          "materials": {
+            "1": 288,
+            "28": 560,
+            "3": 1264
+          },
+          "crop_sha256": "c999c2a5e2207fb5489f475485c634f6073638cc30ad10f13218669cf65cf41a"
+        },
+        {
+          "tick": 96,
+          "specimen": 288,
+          "water": 1266,
+          "materials": {
+            "1": 288,
+            "28": 560,
+            "3": 1266
+          },
+          "crop_sha256": "04fbc66250c07185485f59b979e4034c2cc4fd830ffcda038b79aa9122bbb278"
+        }
+      ],
+      "frame_sha256": [
+        "96131cff2e1c8da7a6003cf6f8ee73e7a0507e6e8534e6b7045ded2c41262a4c",
+        "d9ca8ae139cef99626cda7c11e2dd01aa37b7601a65be14193a9b298299443c1",
+        "023c8f8f0b13cc3cb87d920927198e126ce398d0346ae7c8a1eef095bfcb55f7",
+        "6fc5f7aa6ff09c249bc3092e84f5bc0182dc7b7b3a560fee5de4a807c42af0ef"
+      ]
+    }
+  ]
+}

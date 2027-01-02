@@ -1,0 +1,85 @@
+{
+  "play_extent": [
+    8192,
+    512
+  ],
+  "play_sha256": "7b49c5f9e69ed6f0b0ba21f9405cdafe16f8428a69fd02634e59a052358ae71f",
+  "half_open_footprint": [
+    4382,
+    334,
+    4421,
+    367
+  ],
+  "rear_cells": 837,
+  "authored_control_sha256": "426057ced7e8270efcad85efd2ba9d0d33b8982dfa1aeba5e4c1e912535f81eb",
+  "authored_candidate_sha256": "0dd16721af2cfb1bcdde6c7ea35943d501dd0bcb68da3256973f15c9cb1de906",
+  "archived_native": {
+    "tick": 0,
+    "paused": true,
+    "actors": 6,
+    "matched_transform_and_pose": true,
+    "frame_extent": [
+      1440,
+      900
+    ],
+    "renderer": "Godot OpenGL Compatibility, GTX 1650 SUPER",
+    "changed": [
+      {
+        "frame": "00-approach-decor",
+        "roi": [
+          804,
+          499,
+          918,
+          598
+        ],
+        "changed": 5504,
+        "png_sha256": [
+          "63856bb32ec95ebc9a327d5f9f5a813640bbbf39d2734d7062d328959965bcf1",
+          "564b4f8b209db73a0fd6dadde4dbda7c4a249a003e701c8a445159ece137ec5e"
+        ]
+      },
+      {
+        "frame": "01-approach-play-only",
+        "roi": [
+          804,
+          499,
+          918,
+          598
+        ],
+        "changed": 16,
+        "png_sha256": [
+          "1e3001e2faef122e460d456597eefe79385f60d2b40f252e2f358e460c4e83c2",
+          "1eae39dc1b11449043f8fb63ddf38c380cca706d8dfd7319f797be415406841b"
+        ]
+      },
+      {
+        "frame": "02-threshold-decor",
+        "roi": [
+          656,
+          402,
+          833,
+          554
+        ],
+        "changed": 14868,
+        "png_sha256": [
+          "9875613f89d2a9ec301efe9cbc737ececfef1faf56568e8528c68bf1157babba",
+          "f330354dc4ee57e3ef30ce7493e7686ba61b4c43ca608006ab736b15697d40bf"
+        ]
+      },
+      {
+        "frame": "03-threshold-play-only",
+        "roi": [
+          656,
+          402,
+          833,
+          554
+        ],
+        "changed": 0,
+        "png_sha256": [
+          "9fb3710e0d8571e61e32f252fb34093a959db954597a30b9ec6b399e61a753bb",
+          "01c2c8692eff2428c7ae158cf2ae9dc5f82ff3ccb494ef8043a44fa58983af06"
+        ]
+      }
+    ]
+  }
+}

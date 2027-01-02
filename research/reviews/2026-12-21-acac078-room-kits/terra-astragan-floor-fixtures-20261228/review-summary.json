@@ -1,0 +1,47 @@
+{
+  "total": 120,
+  "native_boards": 20,
+  "ratings": {
+    "visual pick": 87,
+    "situational donor": 33
+  },
+  "per_kit": {
+    "basalt-spillway": {
+      "visual pick": 18,
+      "situational donor": 6
+    },
+    "cable-tunnel": {
+      "situational donor": 11,
+      "visual pick": 13
+    },
+    "salt-dock": {
+      "visual pick": 19,
+      "situational donor": 5
+    },
+    "stormlock": {
+      "visual pick": 20,
+      "situational donor": 4
+    },
+    "tidal-pump": {
+      "visual pick": 17,
+      "situational donor": 7
+    }
+  },
+  "one_cell_contact": 2,
+  "parts_with_nongrounded_cells": 5,
+  "widest_contact": 93,
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "665ecf00b968d598c8191b4473f461a827671bca6e5a1b1082569331d1077517",
+    "recipe_sha256": "7fa1504f4f3a1be8edc3d68ed62e2e111a3ef6e9d20b8171a2aaffbefb15f251"
+  },
+  "plan_sha256": "5db85cc05544aef246067c9f3d4b475710f4dfeb43735b7df72446f777243665",
+  "receipt_ledger_sha256": "66d637956ece8d8bf8e2e67b7bdf2e02eed962382d8aab85478b914f206ceb93",
+  "prior_index_sha256": "77678fac95d3f94aa2be02b6b07c5aaf91440a1bc711e27d956707471fac4977",
+  "limitation": "Fixed native board with unchanged fixture source; not load-bearing or gameplay."
+}

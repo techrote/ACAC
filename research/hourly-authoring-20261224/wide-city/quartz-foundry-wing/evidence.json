@@ -1,0 +1,920 @@
+{
+  "scene": "Quartz Foundry Wing",
+  "hold_for_merge": true,
+  "parent_checkpoint": "Crystal Throughput Wing",
+  "parent_play_sha256": "ef419944a26e0abdc29daf5c1b4d1d4f17a033b36520c889230a4f147fd51fe9",
+  "play_sha256": "5f3081c05e7601f829f5eb3ce5230fd14ebb1b8ddc1f4f55f77de5eb728224be",
+  "reconstruction_sha256": "5f3081c05e7601f829f5eb3ce5230fd14ebb1b8ddc1f4f55f77de5eb728224be",
+  "matched_source_sealed_play_sha256": "62dc2cdaedff7c7297eb3e31d1cff2e8059a86d6e3a4f87ce9d48267b6379ff5",
+  "guard": [
+    1478,
+    294,
+    116,
+    138
+  ],
+  "touched_cells": 2809,
+  "formerly_empty_cells": 1349,
+  "prior_nonempty_changed": 1460,
+  "geometry": {
+    "old_upstream_stock": 1664,
+    "original_seed": 48,
+    "new_solution_charge": 0,
+    "new_quartz_seed": 0,
+    "new_lava_charge": 468,
+    "hot_gate": [
+      1516,
+      342,
+      16,
+      4
+    ],
+    "preexisting_west_gate": [
+      688,
+      297,
+      2,
+      22
+    ],
+    "source_seal": [
+      1394,
+      234,
+      4,
+      37,
+      71
+    ],
+    "receiver": [
+      1482,
+      347,
+      108,
+      50
+    ],
+    "refractory_dam": [
+      1532,
+      373,
+      4,
+      24,
+      1
+    ],
+    "not_actor_traversal": true
+  },
+  "heads": {
+    "original_pin": {
+      "scope": "pinned archive on DevRig, not current main",
+      "engine": "Godot 4.7.stable.official.5b4e0cb0f / Rapier2D v0.35.2",
+      "gui_engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "actual_console_launcher_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+      "native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+      "runtime_scene_source_sha256": "5fd290286d57250337775792d6e6818739f6a1ce54e6297c82c0c7163eacea3b",
+      "historical_source_archive_pin_sha256": "0f3e3d4736324d475547d09d6531fb3b2fd8f8fb0f3f0145e71609ccf299eca0"
+    },
+    "actual_native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+    "actual_console_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "actual_gui_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8"
+  },
+  "prior_t896": {
+    "duct": 270,
+    "elsewhere": 0,
+    "left": 1712,
+    "new_quartz": 157,
+    "new_solution": 114,
+    "old_receiver": 48,
+    "right_source": 1171,
+    "total": 3472
+  },
+  "headless_native": {
+    "actors": 6,
+    "cold": false,
+    "grown_t896": {
+      "counts": {
+        "duct": 270,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 157,
+        "new_solution": 114,
+        "old_receiver": 48,
+        "right_source": 1171,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "8810515827472e385becb11a1b6803fe35294aadfbf8421f3e8f804840366330",
+      "region_hash": "ee390deca3fb04c15797fb3645ec1556436add5db01ea72c1eb1b909cdf64805"
+    },
+    "heat_valve_command_accepted": true,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": false,
+    "t1152": {
+      "counts": {
+        "duct": 248,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 189,
+        "new_solution": 134,
+        "old_receiver": 48,
+        "right_source": 1100,
+        "total": 3431
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 41,
+        "heat_gate": 0,
+        "hot_glass": 41,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 466
+      },
+      "previous_region_hash": "7bdccf35609746944b3aaa2a4b2316d66658832ce9e9bffe4e43ecc73ee6cefc",
+      "region_hash": "b57a48b2867970d60404251b2ea569db251bad671b9b96747251cd9a54251ca6"
+    },
+    "t1792": {
+      "counts": {
+        "duct": 213,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 391,
+        "new_solution": 115,
+        "old_receiver": 48,
+        "right_source": 928,
+        "total": 3407
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 65,
+        "heat_gate": 0,
+        "hot_glass": 65,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 468
+      },
+      "previous_region_hash": "4102cd8ac00e21699a59aa8edb5d2eebda5aaa31b66665ea8ca3464d62e77dcf",
+      "region_hash": "c9f6876a53e0e7936b5cca6d24d9d1546a0dbb503394db37fd5fd99646c1d492"
+    },
+    "t960": {
+      "counts": {
+        "duct": 264,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 169,
+        "new_solution": 119,
+        "old_receiver": 48,
+        "right_source": 1154,
+        "total": 3466
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 6,
+        "heat_gate": 0,
+        "hot_glass": 6,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 420
+      },
+      "previous_region_hash": "e5aefafd7d3b9755f0bf9c58865e9497b5750b61021e9faaaddd901d3f3aaeb6",
+      "region_hash": "b006f4cc6c7a210f5ba8052b1d5dd379be21657e82cc2e877d5b51bf12b847dc"
+    },
+    "ticks": [
+      896,
+      64,
+      192,
+      640
+    ],
+    "valve_count": 2
+  },
+  "headless_cold_gate_control": {
+    "actors": 6,
+    "cold": true,
+    "grown_t896": {
+      "counts": {
+        "duct": 270,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 157,
+        "new_solution": 114,
+        "old_receiver": 48,
+        "right_source": 1171,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "8810515827472e385becb11a1b6803fe35294aadfbf8421f3e8f804840366330",
+      "region_hash": "ee390deca3fb04c15797fb3645ec1556436add5db01ea72c1eb1b909cdf64805"
+    },
+    "heat_valve_command_accepted": false,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": false,
+    "t1152": {
+      "counts": {
+        "duct": 248,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 230,
+        "new_solution": 134,
+        "old_receiver": 48,
+        "right_source": 1100,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "7bdccf35609746944b3aaa2a4b2316d66658832ce9e9bffe4e43ecc73ee6cefc",
+      "region_hash": "b27ec9c9894c76b6d015687c23acdc8e48c98a00055f139a50ca775252df7362"
+    },
+    "t1792": {
+      "counts": {
+        "duct": 213,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 482,
+        "new_solution": 89,
+        "old_receiver": 48,
+        "right_source": 928,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "4102cd8ac00e21699a59aa8edb5d2eebda5aaa31b66665ea8ca3464d62e77dcf",
+      "region_hash": "9b65dcc282a51c0a6e77edd2f96d2411682d6daa7e5c3223089abdd4cd6a7928"
+    },
+    "t960": {
+      "counts": {
+        "duct": 264,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 175,
+        "new_solution": 120,
+        "old_receiver": 48,
+        "right_source": 1153,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "e5aefafd7d3b9755f0bf9c58865e9497b5750b61021e9faaaddd901d3f3aaeb6",
+      "region_hash": "775e25248f78cea21cb72b885706f36cccd2a545a12794c666feda822ab94967"
+    },
+    "ticks": [
+      896,
+      64,
+      192,
+      640
+    ],
+    "valve_count": 2
+  },
+  "headless_source_sealed_control": {
+    "actors": 6,
+    "cold": false,
+    "grown_t896": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 4057,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "8810515827472e385becb11a1b6803fe35294aadfbf8421f3e8f804840366330",
+      "region_hash": "e8519265961fc342becf40f9a75b8bb2eb44756a71ed935117abd6987cd106bb"
+    },
+    "heat_valve_command_accepted": true,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 4057,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "d44ff60acb290c985e0278034b795c0fe711956f77a627b7ee1361870f89a170"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 4057,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "d44ff60acb290c985e0278034b795c0fe711956f77a627b7ee1361870f89a170"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 4057,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "d44ff60acb290c985e0278034b795c0fe711956f77a627b7ee1361870f89a170"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": true,
+    "t1152": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 33,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3457
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 4057,
+        "cold_glass": 0,
+        "furnace_glass": 15,
+        "heat_gate": 0,
+        "hot_glass": 15,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 466
+      },
+      "previous_region_hash": "7bdccf35609746944b3aaa2a4b2316d66658832ce9e9bffe4e43ecc73ee6cefc",
+      "region_hash": "93c4d7c6826ef8a8206de227049b9b075889ce79cac22c2ed8d23d33a25a8dc3"
+    },
+    "t1792": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 1,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3425
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 4057,
+        "cold_glass": 0,
+        "furnace_glass": 47,
+        "heat_gate": 0,
+        "hot_glass": 47,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 468
+      },
+      "previous_region_hash": "4102cd8ac00e21699a59aa8edb5d2eebda5aaa31b66665ea8ca3464d62e77dcf",
+      "region_hash": "f82306be8555cb4231655c8a402708ee78258499a8a88831fbd75fd75e5cd6d3"
+    },
+    "t960": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 4057,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 0,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 421
+      },
+      "previous_region_hash": "e5aefafd7d3b9755f0bf9c58865e9497b5750b61021e9faaaddd901d3f3aaeb6",
+      "region_hash": "9ae5211d944c0c8fe38207647411f6d2555d8c4f2f4a22848eb942c67ace13a1"
+    },
+    "ticks": [
+      896,
+      64,
+      192,
+      640
+    ],
+    "valve_count": 2
+  },
+  "classic_native": {
+    "actors": 6,
+    "cold": false,
+    "grown_t896": {
+      "counts": {
+        "duct": 270,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 157,
+        "new_solution": 114,
+        "old_receiver": 48,
+        "right_source": 1171,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "8810515827472e385becb11a1b6803fe35294aadfbf8421f3e8f804840366330",
+      "region_hash": "ee390deca3fb04c15797fb3645ec1556436add5db01ea72c1eb1b909cdf64805"
+    },
+    "heat_valve_command_accepted": true,
+    "initial": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "reset": {
+      "counts": {
+        "duct": 0,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 48,
+        "new_solution": 0,
+        "old_receiver": 48,
+        "right_source": 1664,
+        "total": 3472
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 0,
+        "heat_gate": 64,
+        "hot_glass": 0,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 0
+      },
+      "previous_region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "region_hash": "96db6c0384ebb1c2e8d495ef8e30ac72c3b4153f8e16fde6e29ca3b720924be6"
+    },
+    "restored": true,
+    "saved": true,
+    "sealed": false,
+    "t1152": {
+      "counts": {
+        "duct": 248,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 189,
+        "new_solution": 134,
+        "old_receiver": 48,
+        "right_source": 1100,
+        "total": 3431
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 41,
+        "heat_gate": 0,
+        "hot_glass": 41,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 466
+      },
+      "previous_region_hash": "7bdccf35609746944b3aaa2a4b2316d66658832ce9e9bffe4e43ecc73ee6cefc",
+      "region_hash": "417cf9cdac034845ebc187f2d0391962a37e704a43a57a1a6cfc0043ef72e715"
+    },
+    "t1792": {
+      "counts": {
+        "duct": 213,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 392,
+        "new_solution": 114,
+        "old_receiver": 48,
+        "right_source": 928,
+        "total": 3407
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 65,
+        "heat_gate": 0,
+        "hot_glass": 65,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 468
+      },
+      "previous_region_hash": "4102cd8ac00e21699a59aa8edb5d2eebda5aaa31b66665ea8ca3464d62e77dcf",
+      "region_hash": "04ce7f17412325ded8a7a86cb71d664b5711bd89837c0d613d9775b2f655c739"
+    },
+    "t960": {
+      "counts": {
+        "duct": 264,
+        "elsewhere": 0,
+        "left": 1712,
+        "new_quartz": 169,
+        "new_solution": 120,
+        "old_receiver": 48,
+        "right_source": 1153,
+        "total": 3466
+      },
+      "floor": 674,
+      "gate_cells": 44,
+      "heat": {
+        "chemical_glass": 3933,
+        "cold_glass": 0,
+        "furnace_glass": 6,
+        "heat_gate": 0,
+        "hot_glass": 6,
+        "lava": 468,
+        "outside_glass": 0,
+        "outside_lava": 0,
+        "receiver_lava": 421
+      },
+      "previous_region_hash": "e5aefafd7d3b9755f0bf9c58865e9497b5750b61021e9faaaddd901d3f3aaeb6",
+      "region_hash": "bc3cf503d386dada0c91e5cfdc6706c78139cc33b7719e05dc82d114b8dae507"
+    },
+    "ticks": [
+      896,
+      64,
+      192,
+      640
+    ],
+    "valve_count": 2
+  },
+  "classic_capture_lease_utc": {
+    "acquired": "2026-12-30T13:24:31.6385198Z",
+    "ready": "2026-12-30T13:24:31.6319338Z",
+    "released": "2026-12-30T13:26:31.5467619Z"
+  },
+  "classic_capture_sha256": {
+    "01-connected-overview": "648a85c80b17da39792bc5ef706be1503ee237f40bce689b7a3c32b0dcbe92e6",
+    "02-extraction-start": "6753081fb105aecdb8039fa7c0d4adf20ccea7d615b65e8668d7394772abe588",
+    "03-grown-before-heat": "6643450f62d11ef8b4ae3622b96aa881995c38f8c4173d9a8f1aaf0e0d0cd942",
+    "04-hot-charge": "339273e91a98ea4ef9eb7221ed1a25fc8e5725acef72913c2ec7025d7c7906a6",
+    "05-glass-melt": "55c1ff11f728a963731ca7e82fc09f694c552f9d9e61f7bba3207581977d2a7a",
+    "06-final": "d84a8087150b8653441777b4a2c10612b22f6adfbe41dc98c7b113d5c0577db3"
+  },
+  "notes": "Second real authored Workbench valve opens only after native growth, retaining earlier valve closed. Lava melts actual Quartz product into Molten Glass. Refractory receiver and dam prevent incidental chemical glass loss or lava escape inside measured region. Original seed 48, final 65 molten requires at least 17 upstream-derived cells; not individual-cell identity. No autonomous trigger, cast mould, cool-glass production, full conversion, structural loading, actor traversal or current main/Vulkan claim."
+}

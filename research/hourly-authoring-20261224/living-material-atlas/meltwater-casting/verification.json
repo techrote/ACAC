@@ -1,0 +1,1255 @@
+{
+  "source_baseline": "99a6e61cbfdb48e1791b1c85b5880beddc2a4b4b",
+  "native_windows_dll_sha256": "2ec0125d1b861655e391c9e75f7edeebac981959dd9e56a5ebb9123f2e6d0447",
+  "render_backend": "Godot 4.7.stable 5b4e0cb0f OpenGL Compatibility / GTX 1650 SUPER",
+  "parity": "Exact headless and graphical crop hashes, native metered and whole-world reset; two matched no-water controls",
+  "bays": [
+    "240 recovered coal plus 1 Fire",
+    "no coal plus 1 Fire",
+    "239 recovered coal with no Fire"
+  ],
+  "receipts": {
+    "label": "MeltwaterCasting",
+    "input_sha256": "1afea15c9ee435daae74d6943beb2044b19dec165388ba7bd2d0ae7b5185452e",
+    "initial_full_material_sha256": "884ebc0e6bc77f533f682df26fa916c5a54959e1c4301a15fc7b9ac950514752",
+    "reset_full_material_sha256": "884ebc0e6bc77f533f682df26fa916c5a54959e1c4301a15fc7b9ac950514752",
+    "reads": [
+      {
+        "bloom": [
+          68,
+          68,
+          68
+        ],
+        "coal_below_screen": [
+          0,
+          0,
+          0
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "concrete": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "80efee14a26cb26c954ce70b959ea0dca921a6555127ec641f73d4370f2871e8",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          0,
+          0,
+          0
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          128,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          0,
+          0,
+          0
+        ],
+        "lime": [
+          136,
+          136,
+          136
+        ],
+        "lower_coal": [
+          0,
+          0,
+          0
+        ],
+        "lower_water": [
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          0,
+          0,
+          0
+        ],
+        "tick": 0,
+        "water": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          68
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "concrete": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "071edfb38c49b4929c0cc54a8fb6b1637ad67586c78b10b285acb5fdf9a944f4",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          0,
+          0,
+          0
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          128,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          0,
+          0,
+          0
+        ],
+        "lime": [
+          136,
+          136,
+          136
+        ],
+        "lower_coal": [
+          0,
+          0,
+          0
+        ],
+        "lower_water": [
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          68,
+          68,
+          0
+        ],
+        "tick": 96,
+        "water": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          68
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "concrete": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "5d81a2df2ff054eda3373debf8d471beb8726540a6f1c70b5939ef2b70796c62",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          0,
+          0,
+          0
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          128,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          0,
+          0,
+          0
+        ],
+        "lime": [
+          136,
+          136,
+          136
+        ],
+        "lower_coal": [
+          0,
+          0,
+          0
+        ],
+        "lower_water": [
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          68,
+          68,
+          0
+        ],
+        "tick": 160,
+        "water": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          447,
+          0,
+          0
+        ],
+        "concrete": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "824f76c0c7ec8c97120a763f7c6e31f8e7637316bdb6d6151c6d647bc4c73ec1",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          0,
+          0,
+          0
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          128,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          145,
+          191,
+          0
+        ],
+        "lime": [
+          136,
+          136,
+          136
+        ],
+        "lower_coal": [
+          0,
+          0,
+          0
+        ],
+        "lower_water": [
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 240,
+        "water": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          449,
+          0,
+          0
+        ],
+        "concrete": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "58fccd4183cb5ff80affd2b0ffae03c5074cd58b253d91ac5d16609cf293ec38",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          0,
+          0,
+          0
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          128,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          154,
+          201,
+          0
+        ],
+        "lime": [
+          136,
+          136,
+          136
+        ],
+        "lower_coal": [
+          0,
+          0,
+          0
+        ],
+        "lower_water": [
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 320,
+        "water": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          744,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          479,
+          0,
+          0
+        ],
+        "concrete": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "550ae92e86a46f36d730a45b869ae5582e54fbd5e9279ee3a6d47b65b6bdd7c4",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          0,
+          0,
+          0
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          128,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          155,
+          204,
+          0
+        ],
+        "lime": [
+          136,
+          136,
+          136
+        ],
+        "lower_coal": [
+          0,
+          0,
+          0
+        ],
+        "lower_water": [
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 480,
+        "water": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          205,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          7,
+          0,
+          0
+        ],
+        "concrete": [
+          0,
+          0,
+          0
+        ],
+        "crop_sha256": "f5536ce633d14e9533ce23751e4473b2528195c5a55a309b9bdc44a950fb9894",
+        "fire": [
+          3,
+          1,
+          0
+        ],
+        "furnace_coal": [
+          240,
+          0,
+          239
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          128,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          164,
+          204,
+          0
+        ],
+        "lime": [
+          136,
+          136,
+          136
+        ],
+        "lower_coal": [
+          6,
+          0,
+          11
+        ],
+        "lower_water": [
+          0,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 520,
+        "water": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          148,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "concrete": [
+          6,
+          0,
+          0
+        ],
+        "crop_sha256": "a730a3ff3da6e57a5b4d9b05eaffe80364c52f769120d635dc4a55bd5156239b",
+        "fire": [
+          0,
+          1,
+          0
+        ],
+        "furnace_coal": [
+          240,
+          0,
+          239
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          122,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          196,
+          204,
+          0
+        ],
+        "lime": [
+          130,
+          136,
+          136
+        ],
+        "lower_coal": [
+          12,
+          0,
+          11
+        ],
+        "lower_water": [
+          12,
+          0,
+          0
+        ],
+        "steam": [
+          1,
+          0,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 600,
+        "water": [
+          37,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          115,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "concrete": [
+          11,
+          0,
+          0
+        ],
+        "crop_sha256": "02b8a7d8af762b053248e387a942d1182ff4650bbecd94e8b10cbc6c3e93fcff",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          240,
+          0,
+          239
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          123,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          204,
+          204,
+          0
+        ],
+        "lime": [
+          125,
+          136,
+          136
+        ],
+        "lower_coal": [
+          12,
+          0,
+          11
+        ],
+        "lower_water": [
+          13,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 760,
+        "water": [
+          42,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          59,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "concrete": [
+          12,
+          0,
+          0
+        ],
+        "crop_sha256": "3070967215d836f6239cd801911b031aa7a871ae47c15f6eaab49a5ba788be82",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          240,
+          0,
+          239
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          123,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          204,
+          204,
+          0
+        ],
+        "lime": [
+          124,
+          136,
+          136
+        ],
+        "lower_coal": [
+          12,
+          0,
+          11
+        ],
+        "lower_water": [
+          13,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 1000,
+        "water": [
+          39,
+          0,
+          0
+        ]
+      },
+      {
+        "bloom": [
+          0,
+          0,
+          28
+        ],
+        "coal_below_screen": [
+          12,
+          744,
+          744
+        ],
+        "coal_receiver": [
+          0,
+          0,
+          0
+        ],
+        "concrete": [
+          12,
+          0,
+          0
+        ],
+        "crop_sha256": "cfec02d1d986883ae87fe1e3b08e6f9218f7e3ed59677f02f79784cee9d67559",
+        "fire": [
+          0,
+          0,
+          0
+        ],
+        "furnace_coal": [
+          240,
+          0,
+          239
+        ],
+        "furnace_dust": [
+          0,
+          0,
+          0
+        ],
+        "ice": [
+          123,
+          128,
+          128
+        ],
+        "lava": [
+          204,
+          204,
+          0
+        ],
+        "lava_receiver": [
+          204,
+          204,
+          0
+        ],
+        "lime": [
+          124,
+          136,
+          136
+        ],
+        "lower_coal": [
+          12,
+          0,
+          11
+        ],
+        "lower_water": [
+          13,
+          0,
+          0
+        ],
+        "steam": [
+          0,
+          0,
+          0
+        ],
+        "steel": [
+          28,
+          68,
+          0
+        ],
+        "tick": 1300,
+        "water": [
+          39,
+          0,
+          0
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "after": {
+          "bloom": [
+            0,
+            0,
+            28
+          ],
+          "coal_below_screen": [
+            744,
+            744,
+            744
+          ],
+          "coal_receiver": [
+            0,
+            0,
+            0
+          ],
+          "concrete": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "6fcb09f34c545a7d1191362e156ec0f94010a21da1e8dc12ee9156d773148d92",
+          "fire": [
+            0,
+            0,
+            0
+          ],
+          "furnace_coal": [
+            0,
+            0,
+            0
+          ],
+          "furnace_dust": [
+            0,
+            0,
+            0
+          ],
+          "ice": [
+            128,
+            128,
+            128
+          ],
+          "lava": [
+            204,
+            204,
+            0
+          ],
+          "lava_receiver": [
+            0,
+            0,
+            0
+          ],
+          "lime": [
+            136,
+            136,
+            136
+          ],
+          "lower_coal": [
+            0,
+            0,
+            0
+          ],
+          "lower_water": [
+            0,
+            0,
+            0
+          ],
+          "steam": [
+            0,
+            0,
+            0
+          ],
+          "steel": [
+            28,
+            68,
+            0
+          ],
+          "tick": 160,
+          "water": [
+            0,
+            0,
+            0
+          ]
+        },
+        "erased_count": 200,
+        "tick": 160
+      },
+      {
+        "after": {
+          "bloom": [
+            0,
+            0,
+            28
+          ],
+          "coal_below_screen": [
+            265,
+            744,
+            744
+          ],
+          "coal_receiver": [
+            0,
+            0,
+            0
+          ],
+          "concrete": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "89644afcf1aece0be844b0833d1670ba4ce2b00c984a1e6f99582ae8d79b7be5",
+          "fire": [
+            1,
+            1,
+            0
+          ],
+          "furnace_coal": [
+            240,
+            0,
+            239
+          ],
+          "furnace_dust": [
+            0,
+            0,
+            0
+          ],
+          "ice": [
+            128,
+            128,
+            128
+          ],
+          "lava": [
+            204,
+            204,
+            0
+          ],
+          "lava_receiver": [
+            155,
+            204,
+            0
+          ],
+          "lime": [
+            136,
+            136,
+            136
+          ],
+          "lower_coal": [
+            0,
+            0,
+            0
+          ],
+          "lower_water": [
+            0,
+            0,
+            0
+          ],
+          "steam": [
+            0,
+            0,
+            0
+          ],
+          "steel": [
+            28,
+            68,
+            0
+          ],
+          "tick": 480,
+          "water": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moved": 479,
+        "tick": 480
+      }
+    ],
+    "reset": {
+      "bloom": [
+        68,
+        68,
+        68
+      ],
+      "coal_below_screen": [
+        0,
+        0,
+        0
+      ],
+      "coal_receiver": [
+        0,
+        0,
+        0
+      ],
+      "concrete": [
+        0,
+        0,
+        0
+      ],
+      "crop_sha256": "80efee14a26cb26c954ce70b959ea0dca921a6555127ec641f73d4370f2871e8",
+      "fire": [
+        0,
+        0,
+        0
+      ],
+      "furnace_coal": [
+        0,
+        0,
+        0
+      ],
+      "furnace_dust": [
+        0,
+        0,
+        0
+      ],
+      "ice": [
+        128,
+        128,
+        128
+      ],
+      "lava": [
+        204,
+        204,
+        0
+      ],
+      "lava_receiver": [
+        0,
+        0,
+        0
+      ],
+      "lime": [
+        136,
+        136,
+        136
+      ],
+      "lower_coal": [
+        0,
+        0,
+        0
+      ],
+      "lower_water": [
+        0,
+        0,
+        0
+      ],
+      "steam": [
+        0,
+        0,
+        0
+      ],
+      "steel": [
+        0,
+        0,
+        0
+      ],
+      "tick": 0,
+      "water": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "capture_hashes": {
+    "0": {
+      "sha256": "4658617466c53ac680f2f90d0165f7d4cc5b049c20e260196f95e4d0184de05f",
+      "size_bytes": 165775,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "480": {
+      "sha256": "1e82679d4cc4248631df8ba2b428644993872f63cabf278a36d035de2793eb7c",
+      "size_bytes": 200516,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "600": {
+      "sha256": "8146546f29bab5d6a6d7758e8d87544d5e414ca9f467294c142e271755442c44",
+      "size_bytes": 195132,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "760": {
+      "sha256": "d5029dbe5525bc8bb6d112a1e758665b70fb196e57bd7271ce18f89d5b092fc6",
+      "size_bytes": 184033,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "1000": {
+      "sha256": "b513c00307194dd299f37cb0d286567a12e51ea669c383102995992c9b3619d1",
+      "size_bytes": 181610,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "1300": {
+      "sha256": "18e434add0074d1b66c79097f1bc5e716b13881f232115cb5a5d2a818e0bdb8b",
+      "size_bytes": 179674,
+      "dimensions": [
+        1440,
+        900
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "scene": "Fairwater East Service Rise",
+  "scope": "one ground actor, scripted normal Workbench input, existing return room to new receiver and back",
+  "timing": "native accepted actor ticks",
+  "headless_marks": [
+    [
+      "existing return-room deck",
+      1,
+      8016.0595703125,
+      459.913360595703
+    ],
+    [
+      "climbing the service incline",
+      80,
+      8072.32177734375,
+      449.896270751953
+    ],
+    [
+      "east receiver landing",
+      198,
+      8170.251953125,
+      419.266326904297
+    ],
+    [
+      "back on existing return-room deck",
+      291,
+      8029.32080078125,
+      462.414825439453
+    ]
+  ],
+  "actor_count": 6,
+  "authored_actor_setup_changed": false,
+  "starting_water_exact": true,
+  "terrain_delta_cells": 2007,
+  "guard": [
+    8034,
+    398,
+    157,
+    92
+  ],
+  "parent_play_sha256": "3e28a2323c53b279d7d1ce79d8bc971f38c7265db3b4dfc77c96aed46a8f78f3",
+  "candidate_play_sha256": "d9b2b354ffa023b3d2046f865d2bf5a88f5e5aae8177cb3d039de5eea0a94b6a",
+  "classic_marks": [
+    [
+      "existing return-room deck",
+      1,
+      8016.0595703125,
+      459.913360595703
+    ],
+    [
+      "climbing the service incline",
+      80,
+      8072.32177734375,
+      449.896270751953
+    ],
+    [
+      "east receiver landing",
+      198,
+      8170.251953125,
+      419.266326904297
+    ],
+    [
+      "back on existing return-room deck",
+      291,
+      8029.32080078125,
+      462.414825439453
+    ]
+  ],
+  "classic_capture_sha256": "07bbad3e8b9b60db51a86f1fc1af200e212df8a1361760ed26a7fcc8ae95c622"
+}

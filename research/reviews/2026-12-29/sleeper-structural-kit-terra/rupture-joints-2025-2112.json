@@ -1,0 +1,3406 @@
+{
+  "scope": "SK-T-2025..2112, Rupture joint, 128x192 and 256x160",
+  "review_counts": {
+    "parts": 22,
+    "technical hold": 4,
+    "pick": 62
+  },
+  "token_receipt": {
+    "input_tokens": 33300,
+    "output_tokens": 357374,
+    "usage": 390674
+  },
+  "plan_sha256": "f9e5dce09a4e29ecb996fce92ddc119431386f6ccad4824cf3d2b5328c8e7636",
+  "done_sha256": "37e442382987fd94d1bfcb20663da09897cb55cc450a20bf859c0433845deee6",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "100600c29887d867fe988de9a6eeb9ce3ff1ba7560f290034b711c72c57f084e",
+    "recipe_sha256": "57b2eb51fd1d50072148f0a0912bf8285a2a195f4d48dabdea5c3a8cbd799388"
+  },
+  "aperture_method": "Largest guarded interior all-zero rectangle with four nearby frame-edge occupancies >=0.48 (up to 4 px away), min 12x15; screen-space donor evidence only; nonzero includes decorative materials and is not structural verification.",
+  "edge_method": "Side-band depth 4 literal Empty over at least 12 rows, not touching top/bottom, with immediately adjacent lower row occupancy reported. No walkthrough, paired fit or load proof.",
+  "rows": {
+    "SK-T-2025": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-2025",
+      "reply_sha256": "6a34d057ad87e0f8eefa3868847ceccf9c51a53f17ad3eb94dabf8e40a517693",
+      "receipt_sha256": "6784aab528d431a2a206ef3418dcc18e16bf8c09e7f6be40fb3532af1f829f4c",
+      "usage": 3869,
+      "rating": "parts",
+      "note": "Attractive upright cladding and tall dark central insert; largely decorative tiled backing, no distinct failed-floor silhouette.",
+      "plane_sha256": "fe7678834e04c8a171c3c900b9f5b353961a1dc7a41ce203b2841c040f20cf33",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "587d68acc76bf9eaa284a7a83164bd241dc47085558c3c668a802aef8df3b252",
+      "native_readback_sha256": "93ed412e5a828caff51e1ae48f5e5de0e18bbea224ec6c847dde4a2f75a69fa5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2026": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-2026",
+      "reply_sha256": "9674d1b4e6d8045721fbb97ce2659ac42b13ad3cecfedf09956a6dfa607af206",
+      "receipt_sha256": "7a45c8d0a2964982385c75a8217bbb4efb66b8ac156515304d5afbb1cde9c771",
+      "usage": 3932,
+      "rating": "technical hold",
+      "hold_reason": "Invalid or outside rectangle/line.",
+      "operation_index": 15,
+      "operation_material": 13.0
+    },
+    "SK-T-2027": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-2027",
+      "reply_sha256": "8fbdabbd173aca99400f271366feb823c7e7f005863f8e163f3ca06d5421243a",
+      "receipt_sha256": "bbc003600641a24ef5b621fa07a8399f442ef570a188b910a9479ccfd7e25e18",
+      "usage": 4174,
+      "rating": "pick",
+      "note": "Strong staggered white removable panels, orange fastening bands and dark upper-right service pocket.",
+      "plane_sha256": "9efd9168d37bcef172bfd5bdde7e654162bbf4c333a62e4f7503af328459acec",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d270232f05396b4c0fbbbc71427adf3cb056f3599199256945cc5a3096f868ff",
+      "native_readback_sha256": "76cfc935c4b911cb178dcd4d0d09e1ebc7960dae82fb46cf8d810a3199ebe94a",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 139,
+          "bbox_xywh": [
+            80,
+            75,
+            6,
+            53
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 202
+    },
+    "SK-T-2028": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-2028",
+      "reply_sha256": "a86d1e3807269e7e12a9a847ade9fe09c27d720b3ec7685ad707d072d5e0f35e",
+      "receipt_sha256": "a0c2368e71c591b27062b0df63247c9f4d6bb784a20fb72f7c7984ceb9407218",
+      "usage": 4392,
+      "rating": "parts",
+      "note": "Readable dense central instrument and ribbed lintel; more useful as equipment panel than ruptured joint.",
+      "plane_sha256": "f78603915fb0477294a80f88c7503c4beb066d828d3707d10ce38871f269b58d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c43df56c9e150694be8d3908fb11cf1d3dc310246d5f9e1419a6b343c9d4d774",
+      "native_readback_sha256": "85518692014b5dcebdaecea795e62e924db4bda8682ee0cfd8837224b45434ff",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 264,
+          "bbox_xywh": [
+            66,
+            75,
+            6,
+            44
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 264
+    },
+    "SK-T-2029": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-2029",
+      "reply_sha256": "e621055963981fc61f36c80c0011fef399320f3c351472f44582fb940e0f47ea",
+      "receipt_sha256": "6a169041de11736f4b69e738c1775ea8fbb93cbc0741f158b5e0413a9c129429",
+      "usage": 4365,
+      "rating": "pick",
+      "note": "Twin glazed shafts flank a clear dark centre and broken lower seat, good layer hierarchy.",
+      "plane_sha256": "cd4dea89729b7fd40f77cbcc357220be0d88f192db6bafd2d463835f043ff04d",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4653eab4b641f31f53417a0fc2085bf76dba5c2ae53c85741f55476f9811bd61",
+      "native_readback_sha256": "69ff44abdc3e19570b08b4ae6a5ea0fa87fe757e66b2baa9f5daa0f011c601e7",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2030": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-2030",
+      "reply_sha256": "c785949c6626fbf0f6bc98d22becef708457b49c0754c4ccdd84f4af6da78e72",
+      "receipt_sha256": "22e1655dd72fe0e503b3f1134e156184851e2be756fbbd02b697e1bffe57cafc",
+      "usage": 3877,
+      "rating": "pick",
+      "note": "Asymmetrical interruption of central deck and lower side compartments against white service panels.",
+      "plane_sha256": "40d32d06a220603c9567435bfd8c55bd2b291214297b1e5a010d64de99ac5e19",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9b692586f41d49557ce51ed32ded2637447db5d0089517f43b84a79faff246d0",
+      "native_readback_sha256": "c78392f7ebb3f5553a448fefc1fcccc1732393c73661f62bbb8808d1e6ea025c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2031": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-2031",
+      "reply_sha256": "8ae1261c4bfdb6f3d4c9623daf67c16939944a46adb5d3c375af21c40bb06e6c",
+      "receipt_sha256": "0592f277566d95132467a2519fa89a45a85620dcb3390c7ad40e3ce4d90cbd91",
+      "usage": 3327,
+      "rating": "pick",
+      "note": "Tall narrow central joint and offset right-hand recess contrast warm left panel bands.",
+      "plane_sha256": "e1a3413addf02d9e6fc2c5f0d482228b24f2dc729e0f1f32940f58a20c696fb3",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "bd97e1d2ece4e536bae242947a692267a370ecfdeef7b2860fbb0b45f887efa7",
+      "native_readback_sha256": "7fe9e62852156e97d2571cd745353983c2b3eb439e721c0094a74e6542aa02fa",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 294,
+          "bbox_xywh": [
+            96,
+            78,
+            6,
+            49
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 127,
+          "bbox_xywh": [
+            94,
+            130,
+            8,
+            16
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 421
+    },
+    "SK-T-2032": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-2032",
+      "reply_sha256": "238b3443b12380323b5340009052b8d64820467704ebc4b23ae31dd2f9a6a2b4",
+      "receipt_sha256": "f9e32941630e5bdb86e2949700bd658cb84a9a44c3cab987b2c8f979ae56692d",
+      "usage": 4272,
+      "rating": "pick",
+      "note": "Literal guarded 13x74 aperture with crisp side frames and firm spanning sill; strongest clear tall shaft.",
+      "plane_sha256": "93df5bddb57d76fb080c817cb99cd6c5f649eb2c41957577cfcc54975bd667ec",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "fae993aeeed6d08b7651b2dc7c76ba910f7f08c1a8935f976863dbcebeeba5ed",
+      "native_readback_sha256": "dbe95b88d7f8d98f9955dacec72721ffbfb80676f5c662976f409321a3df33bc",
+      "guarded_interior": {
+        "rect_xywh": [
+          60,
+          63,
+          13,
+          74
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "58": 13
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 962,
+          "bbox_xywh": [
+            60,
+            63,
+            13,
+            74
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1076
+    },
+    "SK-T-2033": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2033",
+      "reply_sha256": "0297f1463db82544a02b26b0b3491e124ac75b6250bf0d6cb091a6843f9107e4",
+      "receipt_sha256": "e7b37cf7c788177d07ff5f464aba2cca5680aa4648b95df1ab75a6ef4af0fa2e",
+      "usage": 4634,
+      "rating": "pick",
+      "note": "Asymmetric twin service bays with dark joint, exposed rungs and diagonally braced lower-right pocket.",
+      "plane_sha256": "78ba8f2b00f5e1e29114f6e608d471bf41d22002c4ae5f2916a6ff565c570ff8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "93b66d221b00da5c22e7177c1936b6217990e6247cbb388ed52790bb4464b708",
+      "native_readback_sha256": "ddcc57cb265226caaf86e7d1ce84b600a9454718e09ada93d94ac23aa7d1fe27",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2034": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2034",
+      "reply_sha256": "2f57f28cbfde5dd7133ea2cdc10e058c1380c7017c247c50b1b4b206f71123d5",
+      "receipt_sha256": "454dd96bd795e5c82a800f16c21bbd951b873e4bb4d94a682c6b29d65a402a02",
+      "usage": 4324,
+      "rating": "pick",
+      "note": "Actual guarded 21x24 air with larger irregular central opening and contrasting glazed right bank.",
+      "plane_sha256": "43a9a0576ad8f809b3e17ee290767c7dca4a5d7a9de5af6ae77a9c3af6564c77",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f43c2b43d52e60c6711d7121fff48d12c4196dce92908f4ee3e578c3619cb385",
+      "native_readback_sha256": "713da3c53640c8ac34bdf4580d8967ea5272470a734c8fbd9c8875e00f421c2b",
+      "guarded_interior": {
+        "rect_xywh": [
+          59,
+          68,
+          21,
+          24
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          0.52,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "28": 11,
+          "0": 10
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1151,
+          "bbox_xywh": [
+            59,
+            68,
+            21,
+            70
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1221
+    },
+    "SK-T-2035": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-2035",
+      "reply_sha256": "1563d0902fe1e244caf41375d6ea7a0202398a8eaa8f30d2315846acc0402b2d",
+      "receipt_sha256": "c44037d7b42dfd9c926beafd4f7051c72f7822d48009a06211f850b9d4e7a1d2",
+      "usage": 3928,
+      "rating": "pick",
+      "note": "Clean orange and dark cyan panel arrays separated by irregular pale central joint; visible attachment hierarchy.",
+      "plane_sha256": "5e2cdbd1964e766499632995025d184908bae0e6600a3535aaeec09518c82655",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "31bf20fcec7bb0833749e34df20056bda0bdd64058830f53f45c22407ba4ff2e",
+      "native_readback_sha256": "e1374531e13f69f18b9ff0d2b50a03fd06b599909e291b23ddb696ef548f7bfa",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2036": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-2036",
+      "reply_sha256": "9aa45218bd7445d4ce4d8812d4c09397793552ac2e15c5efafe3c32ca8a4b878",
+      "receipt_sha256": "5739fec6295dc3edcb5fe4319483b18d6e4d21bdf7e6504653e176d9fb5cde5a",
+      "usage": 3653,
+      "rating": "parts",
+      "note": "Crisp metallic and cyan cabinet detail but crowded vertical central seam with little open volume.",
+      "plane_sha256": "54e98f57adea2e00d0b18f9d43eb4a12685e730b1f4315891564c85d39fb7d50",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "2d59e6bad7cfbf3a9224bc61bd590ee0b6cacc9b47f0b3c0557dc8d88151c8d8",
+      "native_readback_sha256": "4efbcaed851ca0cf204ec618b8dbf1b043c08e7730a0554072b5fa8d32ce3d82",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2037": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-2037",
+      "reply_sha256": "db6fefb8fc7423f6835ecb6ba3c7a3e2676a7c61bec6d0874970c57febbabff9",
+      "receipt_sha256": "e8df2b6a43a6ec9c4b9decbd9a97dc46ec23b35d59ea4a49f76694ab0433ffc1",
+      "usage": 4465,
+      "rating": "pick",
+      "note": "Twin dark framed bays and ragged orange split at their edges, material layering reads as a fault seam.",
+      "plane_sha256": "8fa04f628622429634530a87ffede04410e5da5fba49f5444fd10709d6363363",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d7344516c051f5d6bd346b3325c431fbefa86ff2504551b0cbf84a02873776fd",
+      "native_readback_sha256": "ca78a1235ab1fc6594ecd59e887923670ab36b78942fddeeaefc79ff66e03acc",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2038": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-2038",
+      "reply_sha256": "78ddf2dbed28e807e1b148ffdc2d031be83a2a9f605fbf213b4e52499fe94053",
+      "receipt_sha256": "f3d6a67e37fb4b4aa4f4365b8f00eefc1a03bd704c0e89349ad3edf2fe10661c",
+      "usage": 4184,
+      "rating": "pick",
+      "note": "Exceptional literal guarded 48x49 broad opening surrounded by tiered industrial frame and visible interrupted sill.",
+      "plane_sha256": "e96ed0247595540a98484d2269147bf86ad4a56cb5aec196a4a0e7caea1594e4",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a1824e1ed8b4adf2209bc41001bf2ac6880cc7bb318ec5d2bdb94793976a1bdf",
+      "native_readback_sha256": "558e0f6dc8c3a83e8316f56a2d133024d93b0c5f4e5d3fccfcb1fcd94d4c0c26",
+      "guarded_interior": {
+        "rect_xywh": [
+          31,
+          81,
+          48,
+          49
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          0.8
+        ],
+        "sill_immediate_material_counts": {
+          "58": 39,
+          "27": 5,
+          "29": 4
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 2412,
+          "bbox_xywh": [
+            31,
+            81,
+            54,
+            49
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 350,
+          "bbox_xywh": [
+            97,
+            76,
+            9,
+            40
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2925
+    },
+    "SK-T-2039": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-2039",
+      "reply_sha256": "6abde9df875e4f06feec2918dfd5c5554be25d6a27f6a67cf654795271e60799",
+      "receipt_sha256": "e2d42023688377096f1ce015863e8f05f17ed7191dcd90a6bf9d101b7fb28bad",
+      "usage": 4612,
+      "rating": "pick",
+      "note": "Actual guarded 18x48 narrow volume against solid left/right glazing and grating; clean assembly contrast.",
+      "plane_sha256": "ba7eed4efde197eb7fe79988ac62668490e283f428672ce72bc17fc81785bbb1",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a1cc032eae881f80280322a230efc8d60c507d578bc09c4353ac139c1f4e40df",
+      "native_readback_sha256": "bfd94ce88a50ac8b163240c9e821b1c909ae4f184211f428cc2a44d1b9927ba8",
+      "guarded_interior": {
+        "rect_xywh": [
+          64,
+          74,
+          18,
+          48
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "0": 2,
+          "28": 16
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 5817,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 870,
+          "bbox_xywh": [
+            64,
+            72,
+            18,
+            51
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 435,
+          "bbox_xywh": [
+            65,
+            31,
+            15,
+            35
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 403,
+          "bbox_xywh": [
+            65,
+            129,
+            15,
+            33
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 315,
+          "bbox_xywh": [
+            94,
+            98,
+            15,
+            21
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 8037
+    },
+    "SK-T-2040": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-2040",
+      "reply_sha256": "c1765db02359218a8bf036313a448ed13250f9fbd0f96835fb79ac90c2de25aa",
+      "receipt_sha256": "5e6e4f9c9be9dd0802f73a4d177b9ce7f87a758a405a9b6d4f8b83716b1862ee",
+      "usage": 5899,
+      "rating": "pick",
+      "note": "Separated diagonal truss frames, exposed central black void and offset lower support, strong structural donor.",
+      "plane_sha256": "0bace95f8a502d1260b10fceba164b0dc9c8f3fbbcb11eca88cc6ecfdd7c362f",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9d6bcf4578dc65fb02cc0be6dd68c6a795e28e34ff384136b399906a9804be39",
+      "native_readback_sha256": "2c0b3b8448006055d498981ec48930b2ec4f8ebcf6493682bdb27e0a1d023f19",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2085,
+          "bbox_xywh": [
+            53,
+            30,
+            25,
+            140
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 1262,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            25
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 748,
+          "bbox_xywh": [
+            0,
+            172,
+            128,
+            20
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 144,
+          "bbox_xywh": [
+            103,
+            112,
+            12,
+            12
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 4371
+    },
+    "SK-T-2041": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-2041",
+      "reply_sha256": "6f11764e5bfe2951a6b3c24e3f2c9ef29ea903f6e5f14d950e3c8ac53ed3a877",
+      "receipt_sha256": "f827db7aff155e2a5dc54a8d74b74fa9dcdb20069a8dbfcd362e00e34113f8fc",
+      "usage": 4201,
+      "rating": "pick",
+      "note": "Twin tall ribbed recesses separated by bright vertical frame and interrupted lower attachments, strong layered depth.",
+      "plane_sha256": "237a21ef95ae3142451c88c511c276be7a22fb4626116f2a6a4e977872ba8cf6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "784cdd4d901fb1b3b054d0006d9581898455e9cf4d3d90d4478b523135b78c43",
+      "native_readback_sha256": "5bafab88e943e727a0f8f7fef0e0fbf7855b8fecb55044b2065044510eb1d0b6",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2042": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-2042",
+      "reply_sha256": "9f026394835bf05a9497c33be0e37631bd7eba1de80b05e9b65a23511a5fad67",
+      "receipt_sha256": "7a371b44ca462ed24e68cb4af52f3e3fcba04936b6e7ec2bff788aaeb808493a",
+      "usage": 4032,
+      "rating": "pick",
+      "note": "Literal guarded 24x61 central black recess, inset pale bank panels and substantial orange joint underside.",
+      "plane_sha256": "24939d36cea96f7cd079d4b8e69fe50d92558458e720fe1ae1927d8034f522a5",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c395af04806bd1476691f7e8ef6c0d0af700f1a87feb26515bc739a25c614d76",
+      "native_readback_sha256": "49647dc3bb94aea716ecd53c48ae4ed34ff6cd16e5f1cecc75e169b64d7dd497",
+      "guarded_interior": {
+        "rect_xywh": [
+          55,
+          72,
+          24,
+          61
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 2,
+          "35": 22
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1464,
+          "bbox_xywh": [
+            55,
+            72,
+            24,
+            61
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 1024,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            8
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 112,
+          "bbox_xywh": [
+            87,
+            131,
+            11,
+            12
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2628
+    },
+    "SK-T-2043": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-2043",
+      "reply_sha256": "989770b3e25b45cbd371f05c2005e623c87f2463e66a5ed0e01bbaa6cf07fa9c",
+      "receipt_sha256": "9030bbd1a3bf916456bbde49e9d0effeb8351341381a639a8ae873396eba92a0",
+      "usage": 4378,
+      "rating": "parts",
+      "note": "Symmetrical cabinet halves with a narrow mostly painted seam, clean instrumentation donor.",
+      "plane_sha256": "11cfb8f929a16bbc92026407ea080b6ca41a66151fd102bfd9ee47e47f83cf38",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5fb5beb1e9546966c1c43f38233852db284a0d5c645bd7424fe9ee8cf339b2d6",
+      "native_readback_sha256": "1ea112002c02558c2a83d3e957b6d782c133870ee872a0621f3fb221d61fb326",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 4752,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 416,
+          "bbox_xywh": [
+            58,
+            33,
+            14,
+            40
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 250,
+          "bbox_xywh": [
+            60,
+            127,
+            10,
+            25
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 5693
+    },
+    "SK-T-2044": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2044",
+      "reply_sha256": "88ecada3c943d82cd13842d7086acbb3ac51c1b8094d0febb8f47e1004eee265",
+      "receipt_sha256": "4b2f68bb25aa263cf7c110d64b55288a4f7c30fd14550453fe63ce192e3cf75a",
+      "usage": 4822,
+      "rating": "pick",
+      "note": "Narrow central dark recess and contrasting dense modular frame, distinct service hardware right.",
+      "plane_sha256": "6c7c7e96e55f3f3a535357d2a9c3bb04d710eef6d19fcb7dac619096fcb57e04",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6a4dd66f2abbf01dee316f8bb68ce28853eeb5bf25ba91b0d0058149bf2c31f6",
+      "native_readback_sha256": "e33c3764b47211e99812ff51d462ed47dd284dbf7f8d32ae8ddb0a74d2f8edb5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 538,
+          "bbox_xywh": [
+            55,
+            68,
+            9,
+            77
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 538
+    },
+    "SK-T-2045": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2045",
+      "reply_sha256": "bab02293da49ddc937e59f2058346cd0d2ea0f2d30d085d154f9f5d2dbe8cf80",
+      "receipt_sha256": "cbc2a08afeec3e3ca9082016682ed6f8b9065cd94dc24f9a6920752c07226c76",
+      "usage": 4058,
+      "rating": "parts",
+      "note": "Bright floorplate and rib grids with a narrow dark equipment strip; useful stock but joint hierarchy crowded.",
+      "plane_sha256": "cbafe2fbe53b76a83f52a2f914f28180a0d01222ec72c02b764c4c7c0193d48c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "0253ed51a57410ee20310699ef6c2573052cfc58f2cc27f94aba556908756347",
+      "native_readback_sha256": "2e2eccfdee76876e0f86c69e63b142d5768e271e5213e84f0170335bc5e6d188",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 232,
+          "bbox_xywh": [
+            65,
+            73,
+            4,
+            58
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 232
+    },
+    "SK-T-2046": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-2046",
+      "reply_sha256": "3da8ca877857e4efa58fe92f3956ae561c14ce65b931bbb6b7d93a8a18900ae0",
+      "receipt_sha256": "ff63f9b61db86b3ba40f45313837739e1dcb25ce61720a547191f289399fb14b",
+      "usage": 4026,
+      "rating": "parts",
+      "note": "Fine instrument cabinets and orange detail; almost symmetrical ornamental inset with little genuine opening.",
+      "plane_sha256": "343fc247c0617f4fee299e30d605f391e233261a3a7e7f7d21665b6483fbdf0c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1a3ad7f543121076749402d8b961a11f4a1b3cee1cf219350902e4b13153a6ad",
+      "native_readback_sha256": "869956b97eef700d6f9e905d562d58536bcf8fb5fd15bf40437be40c14e0c7d1",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 260
+    },
+    "SK-T-2047": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-2047",
+      "reply_sha256": "a03ae40c7ac4849f119f6e085f90c657a7d1ed103d520c643f0b71460bfd20f5",
+      "receipt_sha256": "8b0aa94d32360b11e9a18b1645ee98f2e047091dc1eac2fcbd53544353985428",
+      "usage": 4664,
+      "rating": "parts",
+      "note": "Strong grid panel and orange shell frame but both sides read as repeated cabinet faces.",
+      "plane_sha256": "fa511d82c2c838196b600900078e4adf6aa2431782330473716eb15bdb936dba",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d8100d66e60d51eae804293255d23408c4b2bec2263eff926180664366c91308",
+      "native_readback_sha256": "ae91d6354017f4e3f4fc9eb0c87a9258de68ab8e931d21fa572a9837c6caf3ed",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2048": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-2048",
+      "reply_sha256": "9aad98b8e1a290514714c198bb9a2f546f2644f72ba958e4d84a19ce4f39dac8",
+      "receipt_sha256": "258e8f22fc7435389a8431d5b024400fae962f6b3d95ff28bf3b5e60f31fe717",
+      "usage": 3760,
+      "rating": "pick",
+      "note": "Offset tall glazing, narrow central strip and uneven orange connection geometry give distinct split joint.",
+      "plane_sha256": "e6f4833809068b0ff7b449b3094eae4a46cc6a149371977cf824b87b56b8b33a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e95fd50b3dfd8707dadaa8a5f4580274f036e1892934db84bec4089386468ff1",
+      "native_readback_sha256": "2a4f4e05be3c0d14d55dae4b6c64faee95961616784ddd15026560e5d10b6bbc",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2256,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 184,
+          "bbox_xywh": [
+            62,
+            79,
+            4,
+            46
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 120,
+          "bbox_xywh": [
+            62,
+            45,
+            4,
+            30
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2560
+    },
+    "SK-T-2049": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-2049",
+      "reply_sha256": "bd2090a0f039ae8858355aa518c66138b919b513f6428a43140215b9f4d2e374",
+      "receipt_sha256": "0848785a4fdfe14d169600f1950ad256dae275645d8d94e05cb4803ad212a750",
+      "usage": 4428,
+      "rating": "parts",
+      "note": "Clean repeated grey ribs and thin central crack useful as cladding, not strongly localized rupture form.",
+      "plane_sha256": "ed889f97ef7f1c0915c373d9ddeccd8bb4425b8868d0f2fc518296a15139b8f1",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c468f7a8d482e42eef017da37f37d66e88379d80dceeb3cf250a7030fe0a4818",
+      "native_readback_sha256": "275d2623f17bfb34eff6ebb8b0dcebdfe71b677c15a49074f595f627635babc8",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2050": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-2050",
+      "reply_sha256": "02cdb6f709bbfba80ec837540a039adfe0260607624be5e30bfbb7de1deba05b",
+      "receipt_sha256": "05acc0a7babd874e8b4d9c02ca0c57805ef2144971d2208bdc807cccee07f2c1",
+      "usage": 3938,
+      "rating": "pick",
+      "note": "Narrow literal 13x24 inner aperture adjacent central shaft, distinct ruptured dark side panel and lower warm feet.",
+      "plane_sha256": "db400a67f8559d8a6e1a572788ab3a3b05f88d045e5ed6ee887cbb453b46e686",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "74216b699564b268eac00141383e5f49176f825e8ee258ee8b3258ab8f1d6a61",
+      "native_readback_sha256": "34bc267ff0dc452e8e47b1bd820a41d0e741debec227d12704349970c42af8cc",
+      "guarded_interior": {
+        "rect_xywh": [
+          81,
+          94,
+          13,
+          24
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "31": 13
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1034,
+          "bbox_xywh": [
+            60,
+            53,
+            11,
+            94
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 312,
+          "bbox_xywh": [
+            81,
+            94,
+            13,
+            24
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 176,
+          "bbox_xywh": [
+            61,
+            20,
+            8,
+            22
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 136,
+          "bbox_xywh": [
+            61,
+            161,
+            8,
+            17
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1749
+    },
+    "SK-T-2051": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-2051",
+      "reply_sha256": "887569fb3f397918705164e464687212a621c42a7c5f1997298655b45af876ac",
+      "receipt_sha256": "0a48435aa08abafcbcce1722f9f7ace51c5c9b0788f6901482a946540054e28e",
+      "usage": 4296,
+      "rating": "pick",
+      "note": "Dense pale left cladding with inset dark glazing, an irregular rusted right-hand attachment and stepped service seat.",
+      "plane_sha256": "5c5013b161c4071a8523cfeb4a0939b246509fd85f342684666d9001779dcfb9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "762a0a101763cae06d450cf135504dc01b5974e45a4510f64defa89f63e04451",
+      "native_readback_sha256": "a09f8b51c04212b76ffb63084f36206a49eb005a800f3b1cfeab6b55b532895f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2052": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-2052",
+      "reply_sha256": "9ff08b86289bfcd757d1f6bf45d8c76bc574441c9910b430b416b2c8bd7aa8f5",
+      "receipt_sha256": "884e1ad7522a537db3141db9ae6799ec1562525f42ec713ae0071b31fb358cf5",
+      "usage": 3899,
+      "rating": "pick",
+      "note": "Tall split dark bays and isolated small cabinet above layered footings; strong asymmetrical frame.",
+      "plane_sha256": "7db569d0e853eee219907efa51ca2182a8646edc0521c2a7d56cb51de62be6c9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ab89b09d1d398b310baae6033733c6f1b9f264ef6125851feab9d798d7dbfdd3",
+      "native_readback_sha256": "b2baa92080f06e76335b16c0bae60ab80df10a282c367c33d2d6a410fa14a2f1",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 3104,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 523,
+          "bbox_xywh": [
+            75,
+            57,
+            18,
+            90
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 285,
+          "bbox_xywh": [
+            82,
+            70,
+            5,
+            57
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 4226
+    },
+    "SK-T-2053": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-2053",
+      "reply_sha256": "95d1eb5e4d51fbf65ab212f25ccbad02a59f0382377c4fcc7abbb1f63d403150",
+      "receipt_sha256": "b1ce4a322960758673c80b2c530c4803f8c9d1d5e614867d3fb6f4d980f56bda",
+      "usage": 5170,
+      "rating": "pick",
+      "note": "Guarded 13x21 lower recess below central joint; crisp gridded cheeks interrupted by orange breaks.",
+      "plane_sha256": "b37e1f8afd84ea0900426b80ac19c4ad3ca9d082427ff6b87fb9f9dc98884647",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "bc65c8c7734c370870c7b5dc3f35dd7df11860bfd689cd7992678098df143f89",
+      "native_readback_sha256": "9a349cf3d8d2ef519364b8127969d400f5afe37a20010d638104832e46d0409f",
+      "guarded_interior": {
+        "rect_xywh": [
+          58,
+          145,
+          13,
+          21
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 13
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 902,
+          "bbox_xywh": [
+            59,
+            59,
+            11,
+            82
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 273,
+          "bbox_xywh": [
+            58,
+            145,
+            13,
+            21
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1188
+    },
+    "SK-T-2054": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-2054",
+      "reply_sha256": "4de6a5b082cc11bd0834b2e4291d11745ec6dfb4747f0bc3345583020cc42d32",
+      "receipt_sha256": "dc545e982cdabc5553b4c1359925e559ba149e53c77c267465f93563cd51f8e9",
+      "usage": 3692,
+      "rating": "technical hold",
+      "hold_reason": "Use a material ID from the workbench paint palette.",
+      "operation_index": 96,
+      "operation_material": 155.0
+    },
+    "SK-T-2055": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2055",
+      "reply_sha256": "47894f12431b0a646a2054bd89eb3c7af1c86f89613fc3ab5fd09cf7f056ff99",
+      "receipt_sha256": "0302fe0009c7ddda1f10056a07ddf82dc8884b2466fa9a650e0f6b6b1b2a67cd",
+      "usage": 3853,
+      "rating": "pick",
+      "note": "Large irregular literal centre break with actual 17x28 guarded zone, visibly displaced cladding, heavy frame.",
+      "plane_sha256": "2177f7ae0cda7bb4acc98caae159e67262dd8d0a017f25c028b541f6ccd802ae",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7dfe7e06f92f967f748a68cee7e204deae88e6b6680f631ac9c2244d3f5ac109",
+      "native_readback_sha256": "94771f4bdbb0a68b94538be8fb253829acde553d33170bd9eee76dcc53d40c66",
+      "guarded_interior": {
+        "rect_xywh": [
+          54,
+          98,
+          17,
+          28
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          0.61,
+          0.61
+        ],
+        "sill_immediate_material_counts": {
+          "28": 3,
+          "71": 11,
+          "27": 2,
+          "72": 1
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 5894,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 651,
+          "bbox_xywh": [
+            47,
+            98,
+            31,
+            28
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 276,
+          "bbox_xywh": [
+            48,
+            148,
+            30,
+            11
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 246,
+          "bbox_xywh": [
+            20,
+            72,
+            6,
+            41
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 226,
+          "bbox_xywh": [
+            50,
+            87,
+            25,
+            10
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 7293
+    },
+    "SK-T-2056": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2056",
+      "reply_sha256": "74d16a218964eddab9984b484ac84a3d08bf83da50e2db6762ce1e0ed1aa2320",
+      "receipt_sha256": "54a4dfbd88040158b00ef54ee97ebfaabb50d9265396300c736d750b249d73f6",
+      "usage": 3745,
+      "rating": "technical hold",
+      "hold_reason": "Use a material ID from the workbench paint palette.",
+      "operation_index": 104,
+      "operation_material": 85.0
+    },
+    "SK-T-2057": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-2057",
+      "reply_sha256": "dab4faa4a673c0fe26332731e24e7fe0be9e33b6baa6a489c1da847f5236892b",
+      "receipt_sha256": "7eb302c111a9e9ba6a31ae01eabe877eadecd8b00e867f0b4ff2144394786eef",
+      "usage": 5090,
+      "rating": "parts",
+      "note": "Twin orange and grey cabinet bodies around centre indicator; better as replaceable module stock than rupture geometry.",
+      "plane_sha256": "76e895d3947b5fa0ce4f6947b3c53595dec7a073d52f9bae4b44e1c4c95e99dc",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "549b9a5b057291f5228c2adab54b5ac7f766ee8d69e03093dd7a0f1f60db3f3d",
+      "native_readback_sha256": "bfdbee94c1844ae04a543825dab797cddbbf96a9f4d255c4c8f35efa2c77f137",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2058": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-2058",
+      "reply_sha256": "e0a2c714c3df03df09822b07de861f4daba8c5959c22d3b3dde345c6f15ec793",
+      "receipt_sha256": "e9a2d2af3fc617ed7da0b254ad5efd30acb4dd9453fce327e0dfde453af2bf3c",
+      "usage": 5364,
+      "rating": "pick",
+      "note": "Tall actual dark centre break with stepped width and interrupted facing, strong contrasting pale modular walls.",
+      "plane_sha256": "5baf0a07eb9d23f3e9128d586703d7fc6f1c135b9f4df4d6f9bdeb333a0494ee",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "90bc3f3ee136f7a3dbe91f893af13af650531a75582829a0a40063beebd75ef1",
+      "native_readback_sha256": "529bab7f3077e6a00c8dd203abdde0c310cefac143f071b8406595850ef1101b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 1607,
+          "bbox_xywh": [
+            56,
+            33,
+            18,
+            132
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1637
+    },
+    "SK-T-2059": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-2059",
+      "reply_sha256": "1d4803e33a5286bfa0a25de9eb833ff37dd2d4a14edb33fbdebf0d262d08dc41",
+      "receipt_sha256": "46f2b77a99bab8592aaeddd114d472d23419e81aa140da660d6a0713d69a6d76",
+      "usage": 4614,
+      "rating": "pick",
+      "note": "Worn twin side bays with varied dark cells and warm brackets plus central divider; crack hierarchy readable.",
+      "plane_sha256": "7cc8542831e3571f6aaea666480d04a1671051ce9f9cc971b2bc97f4171a3eaf",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "189bc5c37ff5c7d9cd21d989c3a4b00461f9d444f4c48e160a0ba6757937dbb0",
+      "native_readback_sha256": "726eaa9d1e348d2b0364ccc47701acb5a3f97256b5cad1dce3c30686c5c8bb42",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2060": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-2060",
+      "reply_sha256": "7596ee9dc674b2d5b519b96ec66e17c7b8d99ccc1bb9b1183da40c53234b6750",
+      "receipt_sha256": "c569bc454beb9d1c5d37921f943e3557e150320e97d87114c5b00a55261f8e4b",
+      "usage": 3570,
+      "rating": "parts",
+      "note": "Compact framed upright and tiny warm seam, enclosing wall overwhelms visible separation.",
+      "plane_sha256": "657ef3c25275a0d4339cbc4288237412f71670b7b75f71b72d37f5f9b63b7980",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "bb556474970f52e63094f37731c6dc51aff295f3170ef5279a1b7fc6749ae0da",
+      "native_readback_sha256": "c6e2a8781d17ff905acd42854c88613d71d3ad71cb6965f3bcb3fc79b7a25269",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 3336,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 3578
+    },
+    "SK-T-2061": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-2061",
+      "reply_sha256": "a064b2fc18d0e1560826f030bf8015bf1c9633184630db1a68732d82ddd4795e",
+      "receipt_sha256": "ad38db87a5b810a7387b5e3e6e6e8b0cace9a000a3dcf4e7416b5d16915160fd",
+      "usage": 6301,
+      "rating": "pick",
+      "note": "Two truly separated tall modules with different exposed interior panels, clean full-height dark channel.",
+      "plane_sha256": "98bd1fd039a3b6a47e95edec5679ef5bad55e33c0b98dd74c6d5f6942da5fd95",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "43fc240c911b06c992a694e8a5f76a6b995590e4c704ab677d64fcb519014027",
+      "native_readback_sha256": "5441e6ddd931ef219bf83de15500eb7f241aafd345525e99a14ec87273ad8e98",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 7655,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 703,
+          "bbox_xywh": [
+            76,
+            75,
+            17,
+            44
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 333,
+          "bbox_xywh": [
+            12,
+            28,
+            43,
+            33
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 193,
+          "bbox_xywh": [
+            12,
+            138,
+            43,
+            28
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 163,
+          "bbox_xywh": [
+            12,
+            134,
+            40,
+            16
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 9587
+    },
+    "SK-T-2062": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-2062",
+      "reply_sha256": "ada6e6e76ab8acdbbd6e6aef70940b2a75c07ba881309fcda4bca1074d378a0e",
+      "receipt_sha256": "fd6642c0898d94f34be5b91322c630e4cb2087f7f9fa9a04b0526e9858a56955",
+      "usage": 5334,
+      "rating": "pick",
+      "note": "Strong twin X braces, widened centre crack and discrete lower frames, warm metal joints visually differentiated.",
+      "plane_sha256": "bf9e3fce6bf12d5e5faae11cfb0760a445996932e9f204dbfd30e8db1faf6863",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d8f3087e504ae9e86c452b3f3dea84433b5de7e4b68312c3691750588e1252ac",
+      "native_readback_sha256": "aa927cf2cea4e0288e3fdd9bb1412862199d05b9cc5ed1058b4fb507f84d47a2",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2063": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-2063",
+      "reply_sha256": "9bd0bb1ee8b23d43f42c8bd208a7e834944d62577af7869c9d0a9213a34de307",
+      "receipt_sha256": "08a9a10c6e5e844c32bd16dd636eecbe5a612094606619fe2e9f0da592de70d1",
+      "usage": 3984,
+      "rating": "parts",
+      "note": "Dark grid instrument bank and warm narrow connection slot, largely dense background stock.",
+      "plane_sha256": "91999326562088770bb444b9f7911ba1de024d76f629944503a84264f9a5026e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "2c0f1d7c59eabac3731da38f3a37aba29394c6d87c79f686e432a36c4742eea9",
+      "native_readback_sha256": "98ff290a9d132de3e86206fff2a09db22b2e78673b7f7be2c61e67a324cb5765",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2064": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-2064",
+      "reply_sha256": "c2d80ac65a7fcb0f281b129334128fad4c31a41d672bddfcd978088c0cf833e7",
+      "receipt_sha256": "fc8841a439e2c33ed85d2171a140e30e0988792826983b6afa80519c36bd0889",
+      "usage": 4458,
+      "rating": "pick",
+      "note": "Distinct tall blue glazing and orange grate adjacent dark service column, richly layered mechanical assembly.",
+      "plane_sha256": "8c1c8a2780ce234d920b466466eca3ebf1aae27ec50884d95fad567724de9005",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "57a363b16dda49939fdbf804d1508185ad1b1286d7f4e5cb25992a65b3383768",
+      "native_readback_sha256": "8ea4b7b42bca6c03f204ca3185c29c856b2aa1608dc8963015453083a03083ec",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2065": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-2065",
+      "reply_sha256": "c7830fa169dfa7d8b8ef3294c92a8b2eb6b34d4b135b5a06ae364d1a4b386b7b",
+      "receipt_sha256": "bb9b705604a4a44e1659130919863af9c1bb8ed1582157a6fec8278889c9657f",
+      "usage": 3991,
+      "rating": "parts",
+      "note": "Bright repeating cladding on left, fine green cabinet and bent lower mount on right; more texture than fracture.",
+      "plane_sha256": "0830472963561aa6e850ca0586be26b9345c19bd786e1eddf5d7be4a38dd0b0a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "13258392f96aa4ac0b78a939a2ff22121805cda470e82e9c5a282db5b82748f5",
+      "native_readback_sha256": "9b4debd97740953b5088de9df9aa1a59c75fa7aacde3cc717c6cc6d7b5dcd9ee",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2066": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2066",
+      "reply_sha256": "644d70a8ae334409affe4e60e54defdb0ed49437d3c087da5eb65de358738aa9",
+      "receipt_sha256": "cf5374c9ed82b4fba848f48ae328967c5ff02c5f533fd254044ce8f08435c994",
+      "usage": 5119,
+      "rating": "pick",
+      "note": "Offset diagonal teal glass sections and dark grating bay framed by pale structural columns.",
+      "plane_sha256": "6fb1022139f53c9d7ff7f09630c4396da7ca3d25b2b7e8e39c9339ab029930a8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "0982edb1730504083a0579201ebeaf0f4e5dd10c9c4448f6ba38b0acca1558d3",
+      "native_readback_sha256": "b99cc474ac543a93193dc9f9b89c09d7221e8addea425c1d6e0d411552435cd7",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2067": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2067",
+      "reply_sha256": "6df85a81990416a31946ee074ff91efdd51c79b66ee078e4b8956aa59be91c43",
+      "receipt_sha256": "2a230f4914d64831f705af6fb3047eebe25e714552dad32e948b0a4d3b59e065",
+      "usage": 4057,
+      "rating": "pick",
+      "note": "Parallel green window and orange attachment bank with alternating X braces and irregular centre joint.",
+      "plane_sha256": "28fe61be8075aff8e2b3cd4f93baa3a9fcca3805d70ed1a041d9bac373d78d2a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "26a56e9083eeb5a2f7ce92be5634b45b1b89879aecbc1fe508835a9dacb0c583",
+      "native_readback_sha256": "97b4bc85abe169e596d530cd1d544ff12b47b344f5f99170349e62cb72a01274",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2068": {
+      "family": "Rupture joint",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-2068",
+      "reply_sha256": "fd80f1fe636eb1b719a87e52cbe25b06767a69e082db0a56e756c712d9f6f532",
+      "receipt_sha256": "638a62bae51291a1a1c039505418ffc337f146252b06b1bd860525cd4006dd30",
+      "usage": 3874,
+      "rating": "parts",
+      "note": "Beautiful repeating dark glazing and narrow pale service seam; no visually convincing isolated opening.",
+      "plane_sha256": "45fde9ced81f824577c6598ece38701f70c54eb078f1e75e2f4370436cd08fe9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "37af5e32d74df23e60f57cffbd26ed1840589e6702b4ef46c5b1f433ba77999f",
+      "native_readback_sha256": "f49c2281abc24ce71ccca16415afb0143bf9adbe49ea5143516da372d13bf4dc",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 280,
+          "bbox_xywh": [
+            62,
+            31,
+            7,
+            40
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 245,
+          "bbox_xywh": [
+            62,
+            139,
+            7,
+            35
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 576
+    },
+    "SK-T-2069": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-2069",
+      "reply_sha256": "44556fcbc65edbaae845750fc7c27a3e5c5304128d1f93c6946d37c2c4a344a5",
+      "receipt_sha256": "5a4ccdfb927a0c8a18c764199fd3368e62a9bac4c1d884598ca2fdbf99add4f8",
+      "usage": 4813,
+      "rating": "pick",
+      "note": "Two strongly differentiated wide housings separated by real dark service gap, orange sill and detached fragment motif.",
+      "plane_sha256": "c22ac8d3566c719f17184fec0f5f5c86f389fe9e213ed2228ac9883251c1bc5a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5a235e47c722324647412e0f3f640020223a388f8fab4e9749c40b2a2cafab5e",
+      "native_readback_sha256": "7229ac1fe908276f456a86bfd5f7f59bf0bf1246c377dc795888716111b28ded",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2318,
+          "bbox_xywh": [
+            116,
+            21,
+            23,
+            112
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2413
+    },
+    "SK-T-2070": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-2070",
+      "reply_sha256": "aadcfc8374090ad978c99786e0f7286b9a0ec79cf85a6a2e9cf285bbe146e411",
+      "receipt_sha256": "5268c36aeeeb5152e02e448a606b77b0dacf526f1e7c53e530983f4fa0a6f0ec",
+      "usage": 4539,
+      "rating": "pick",
+      "note": "Wide dark window modules flank a visible central fracture and isolated footing; good modular horizontal donor.",
+      "plane_sha256": "3f619622c5ac3a600c76f5445a2d70210f7d542fc8e3476958d9140279838430",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ed0c199a755a02cbccfe7edc4651ab815e6b9abe326ee0cceedaf5d2371a73d6",
+      "native_readback_sha256": "5ae7cdc3fb1086f0992cdbfe8b9856250f6c701bc34e33d2e981c19f83811c73",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2071": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-2071",
+      "reply_sha256": "afd60fba1dc4cd9bb91eb5f26c53eef725227d72287831aa09656ed9f09b5693",
+      "receipt_sha256": "8db7c2056bc6007c5c9075c239b26fef697d1199581179e61c246cfa7fbee0c1",
+      "usage": 4414,
+      "rating": "pick",
+      "note": "Pale outer frame with staggered interior doors and damaged dark lower panel, strong side elevation.",
+      "plane_sha256": "0a1e541622001408c75ef82546c7ef0feb7bc969bcc523acae147d28cdb7a163",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3dc6d1fdff037fddb75e40e336e019ed5386ff34efa7b44c6feaa14e885d7317",
+      "native_readback_sha256": "eb6144935347026205b88f3e3bfc9b57e66c23c2f6eeb34ab52b2440a7a924d6",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2072": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-2072",
+      "reply_sha256": "a07198539e90a1dc40555d26b8c45d584199cad2a417fdf608c978d3fa71f8e2",
+      "receipt_sha256": "85c575e129791edf98175d2b30a838396974ef1d8fbd6a8cbbe6f112d5b5921b",
+      "usage": 5512,
+      "rating": "pick",
+      "note": "Clear wide segmented frame, centre black joint and replaceable orange/steel lattice skin set.",
+      "plane_sha256": "5724e53e7c139646eee7f88076934110e3a7bfc3196ef9e07e0d0835b2aa6b5b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4ca36c49b14d160a45605734a277095daa08a8a801906a82e2cc8f646ec84622",
+      "native_readback_sha256": "286d8934f8fe5f474496eb59e65cc7c8cc7b7d4e0750aba527ec38e6d592728f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 1552,
+          "bbox_xywh": [
+            109,
+            46,
+            24,
+            68
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 294,
+          "bbox_xywh": [
+            99,
+            124,
+            47,
+            9
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 111,
+          "bbox_xywh": [
+            112,
+            116,
+            19,
+            7
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2022
+    },
+    "SK-T-2073": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-2073",
+      "reply_sha256": "f2ba95efec532c02bc79ba263713fab837ade7f11efc79443c311147bd465c8f",
+      "receipt_sha256": "2170c2dff5a28877e5f1e2d9d48ae0488553dfdf8e6d3bffa475c8e448553d90",
+      "usage": 4753,
+      "rating": "pick",
+      "note": "Wide plain light wall plates surround broad dark centre rupture and visible dislodged lower module.",
+      "plane_sha256": "f2774a9f9df2b8d53765ae7a09dffe1a81955589c59d455ba207433150797e93",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7987be35284e2087d39d9ae00b48cf2a07eb972ee46d5036898d958f08b697f0",
+      "native_readback_sha256": "d6c25c6eaa385ef16c8101e9f32b239c249352fa648daee293276f583c7e6a6c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2074": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-2074",
+      "reply_sha256": "80ed3233dac56edd31c2d5988dac0c7bbdbf91fa02b707892e028b94cdcd4bbb",
+      "receipt_sha256": "0823b0563b3286c8b61516f39de2d1abaa8ca31491ad7bd2920ce807ba0fec8a",
+      "usage": 4954,
+      "rating": "pick",
+      "note": "Asymmetric pale bulkheads flank jagged dark seam with orange/green service utility and broken edge detail.",
+      "plane_sha256": "4add86e3ed53165c9c615b18582b67578a3f6c73dd479f4d2adb2c8f99019244",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "954da01dabe7d69c330060022d8aaf51fa9c7a72575fd29343da087c76c863d1",
+      "native_readback_sha256": "91a8f1f3f04e3521905266bd3396f583c44b5f4c3e3a56a101f79ceeb13894a3",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 1575,
+          "bbox_xywh": [
+            112,
+            44,
+            23,
+            82
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1575
+    },
+    "SK-T-2075": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-2075",
+      "reply_sha256": "e5a88c096f37a6d1c23232c38831769c6669665a4b5f88e0198bf73c0a5d688f",
+      "receipt_sha256": "0aa0eb4bd667f308571f7ffe9a311a4fa2bc7205c9c44a4314e07884d3f53ab9",
+      "usage": 4335,
+      "rating": "pick",
+      "note": "Actual guarded 14x34 within dark irregular split, overhead horizontal maintenance frame and offset support.",
+      "plane_sha256": "8769bb023d8af27e979f16f6ad2dd4f6281ada51a51e220b267fccfbcb772805",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f9f1cc06717120e99a6379299484a4fa9742cac00674423d517577c9ddf9a7c5",
+      "native_readback_sha256": "e2b76165ce098d90cfd64efa434b2231d8216f6f604ba5307d6618ae24a29653",
+      "guarded_interior": {
+        "rect_xywh": [
+          154,
+          83,
+          14,
+          34
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          0.5,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "58": 4,
+          "0": 7,
+          "27": 3
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 654,
+          "bbox_xywh": [
+            146,
+            80,
+            25,
+            49
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 108,
+          "bbox_xywh": [
+            154,
+            54,
+            16,
+            7
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1048
+    },
+    "SK-T-2076": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-2076",
+      "reply_sha256": "6c131401b3139daad7bc7330fc20bbc72222451f12fe7f7d13edda13abc723b7",
+      "receipt_sha256": "ed4ab411d9a8787c6538c6fe7f27afd675365784a973c3fb90edf993676bb334",
+      "usage": 4535,
+      "rating": "pick",
+      "note": "Bright industrial left module and asymmetric cyan utility bank, broad central dark interruption and distinct broken footing.",
+      "plane_sha256": "8c4988687df113b1e48861c89013ffd56914790bb58442b8a0a5c61cc429d7a2",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "42eceec30d9d8a61ff686a1568c2d735f587f13e5fa1999df47489834c94035b",
+      "native_readback_sha256": "b5c27e8884a4bda4ccfcb99011a1435de6b1ab2a25494dd205d16c78e14918d0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2077": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2077",
+      "reply_sha256": "d13c6678152d9a900fe3fe173e633e0163020fa39f4c7cff9908edbfc4a7ed3f",
+      "receipt_sha256": "57d327e517c5823e1553687383e6f9255f78905ea766f490a7a5c3b721cb9fd0",
+      "usage": 4510,
+      "rating": "pick",
+      "note": "Layered blue glazing, narrow dark seam and exposed pale diagonal broken part; lower heavy grating reads clearly.",
+      "plane_sha256": "2edbf59386c6d752fec080c42969543f9387ef772111f84462287ce5e0097a39",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "73b50ca8ecaffc4435fe28188427f460de884e389e6e960ef5869424999ac7ef",
+      "native_readback_sha256": "bdd652d9972171a3208bfce82098f96097b06c95d019028df76261a78ae6c766",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2078": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2078",
+      "reply_sha256": "5de83c41ea209ecb13969beb1d57f62f2ad536b5061b478b8c3006231d7a4b46",
+      "receipt_sha256": "07f0ba0d887ae94f8f287255e40e19b01dbc9d382c45561da6ce46ed3bf3408a",
+      "usage": 4199,
+      "rating": "parts",
+      "note": "Low dark gridded equipment, orange rails and right cabinet are reusable but separation reads as painted seam.",
+      "plane_sha256": "0210df95b49cc88e7fac4621d0a9222048077b79c300982c92af32e4f0a6534c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1231380795688c98c46229c825d3f46598329c4da77b62e61d14c893e0c35952",
+      "native_readback_sha256": "78d3b3e4ca8376645e9b38aeb1edc8c22b6f404529417b99ab7b48167216528b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2079": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-2079",
+      "reply_sha256": "6a28c714035fe6e769a2c91c594188d7b519bdaa555afbf4bb241c7e6207092b",
+      "receipt_sha256": "c5c639540792f46fad9fe527af544f300976ef6f585fe36d9b3a2dcbdd2ee2ca",
+      "usage": 4179,
+      "rating": "pick",
+      "note": "Heavy framed side panels and visibly displaced central orange brace fragment over interrupted lower seat.",
+      "plane_sha256": "e3d92f53499ef59f39909113925918d63fc56f0da4f3dbd7a85e20489ca7df1e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9d6442d89efe2c15cfe4b011e3f8a4e165d776514fc30a7bfb3f594dd420e698",
+      "native_readback_sha256": "dd50a218b1041503ca17d32060df45ad320659b24984edc213e204d0e7530ab1",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 159,
+          "bbox_xywh": [
+            136,
+            43,
+            3,
+            64
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 154,
+          "bbox_xywh": [
+            140,
+            43,
+            7,
+            45
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 326
+    },
+    "SK-T-2080": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-2080",
+      "reply_sha256": "96536085adcdd140d6cf73b158abe8c4289320777611ed8616ea6753e63c83c4",
+      "receipt_sha256": "5ab1126894efebabafb196ab4dc05fea29079d0f2c51a0ff2135169d2143f094",
+      "usage": 4142,
+      "rating": "parts",
+      "note": "Two contrasting bright blue/green panes; central infill remains mostly dark painted masonry, useful panel stock.",
+      "plane_sha256": "dc662ff3adfaa3f7d6ffc8d7469e519dec73836c79f3de8a7c293be1d61f85f8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f1f88ce13d93c1c6fe969319867c9ad58da6539df646e66da44818b11a5bcffb",
+      "native_readback_sha256": "9d835e73413ebc46c2fa3f2755652633fca7ebc5fcbfd07b5604767f8735587b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 7304,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 7384
+    },
+    "SK-T-2081": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-2081",
+      "reply_sha256": "b7ea91bf6be9e399ae21b8dd7bcca15e71aa7435c4287bfae4ac8b0ee5a737cd",
+      "receipt_sha256": "ce57f6bc024bce826b6f75bbcba227667009d0fb4df444f03d556db9799bc866",
+      "usage": 4604,
+      "rating": "pick",
+      "note": "Wide dark window bank and narrower offset bay separated by rough pale and orange joint.",
+      "plane_sha256": "4346c29ae35257809606238805b7074b2b316d356db0949d15110ffef0cda280",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c71a121fc9c860036ee6babe2df7f402f66a8d48959add43e2cf483352081591",
+      "native_readback_sha256": "02ef00cb244d560e981db6d69eef7b57850e8c1660e1e3eb7fa8be83af828ca2",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 6240,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 268,
+          "bbox_xywh": [
+            153,
+            35,
+            10,
+            57
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 6741
+    },
+    "SK-T-2082": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-2082",
+      "reply_sha256": "793a2f0103b774cbb1e5c9250afbff49b1cf018a5b0684c5537956b2c8e6bda2",
+      "receipt_sha256": "3355c8c0c70fa4e9ce5edc6bb9b1b54f9aa7c4fd7791d4809d28304023cf2350",
+      "usage": 5082,
+      "rating": "pick",
+      "note": "Twin fine pale grids surrounding narrow ragged central fault, coherent shell and lower joint.",
+      "plane_sha256": "2e32380cb5c07b2bf8f8ca7bc76caf8536cd2d90294fa75e0bd6eb6b6798d707",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c9d61c5ad7ecadd48901b8cff802a35212f55060937971cf093b63f68382054c",
+      "native_readback_sha256": "d897bad76147972fe384b7b3fd9b975d1956359629fa627cf1f5f9ab341553bf",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 4971,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 218,
+          "bbox_xywh": [
+            110,
+            112,
+            27,
+            19
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 5238
+    },
+    "SK-T-2083": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-2083",
+      "reply_sha256": "a49a572a64795f4c5e19fb56ec9a98ac59a544a6c3b73cbbdc7e7c4d6695957b",
+      "receipt_sha256": "6b9469d47e41f4f1d148974c43c5f8e0bfa8f08b8fee1dcec908523a56b96e77",
+      "usage": 4266,
+      "rating": "pick",
+      "note": "Exceptional dark literal irregular split with two different cabinet modules, clear broken-edge silhouette.",
+      "plane_sha256": "a59cb6cceb87a6d13aa0922736cb51e7ff222bd84db96ad785871dd3c941aac9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "877312052067cf50f75653ec9daed8c48f6f1378ee1f7067fc6667a5c17ee3b2",
+      "native_readback_sha256": "a9801b6e55802f42dc3b35bba812a1dde32b9b6091188d03a70261a464162b0c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 1452,
+          "bbox_xywh": [
+            104,
+            35,
+            21,
+            81
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1465
+    },
+    "SK-T-2084": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-2084",
+      "reply_sha256": "de028409167509123147a04a687a7c2feb1202a364ad4720c76a845178f7b319",
+      "receipt_sha256": "1bb54fc1734064be150c5dd36f0d59170ead97571d719c84768ffd4614fef3a0",
+      "usage": 4046,
+      "rating": "pick",
+      "note": "Broad dark central recess, distinct separate framed panels and visible disconnected lower edge.",
+      "plane_sha256": "62cb4cb2d356d0e445d94566ea6ebe1a9b86a7dae01256876ce9c5ea8d2a2d23",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "061e5ee9b15eec8c2871a3b06fe0a50be14835a761794381ea95b3139ddff23d",
+      "native_readback_sha256": "7d7348452bd96a715cda0b520bb558d7d3a0201ea3d76955ca33866ca31cbce5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2085": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-2085",
+      "reply_sha256": "29452fa086d659ede0342b1293ffce90a09979f04df0da219c83d91e921210be",
+      "receipt_sha256": "2126afb7d1a7fff38ce6b57c6bf5a8a0de7d93707f80a0d55df4ebf8b5e3379f",
+      "usage": 4982,
+      "rating": "pick",
+      "note": "Dark left equipment bay and pale green-tipped right enclosure, rough central shaft and offset lower ends.",
+      "plane_sha256": "a860463ecc01b9c128599dd248cd2b81dc04c04476c3389ddaa134662646e37b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "65ad3032122d2ce90b1b294e7f6c49727291aade3268777d91eae85b12127f36",
+      "native_readback_sha256": "84f88bddf1fa3d915cec4f6c57d16b7ee4d44cde983ff1b7b4e32f210c3441a2",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2086": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-2086",
+      "reply_sha256": "3ac5c44a53a80c180755cca500d08d77b05d79c17c736bfdccfa4c653141bcf7",
+      "receipt_sha256": "83e1eecf8bced5f7f43406336ad5b838082bec5b3be64b9e6ee688fd06cbfa0a",
+      "usage": 4119,
+      "rating": "technical hold",
+      "hold_reason": "Pixel outside canvas.",
+      "operation_index": 116,
+      "operation_material": 70.0
+    },
+    "SK-T-2087": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-2087",
+      "reply_sha256": "a27a87b6102322045c57d563e7ed817bce33fe432206099a7fdc87e36f3812c7",
+      "receipt_sha256": "0903abe4613c973a4d1731662d38218f674a0dec6bdb978774e8147daa39b951",
+      "usage": 4654,
+      "rating": "pick",
+      "note": "Asymmetrical paired white panel banks, actual dark narrow gap and sill opening, exposed orange strip.",
+      "plane_sha256": "a721c70f483110da30a8a3d437f13f014f6b6194809f088d027f45ccad44217b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5359f27e83709fdca242a5c901ddbb9e22b4d760d846ff6128212d7aa3280e0d",
+      "native_readback_sha256": "105f11918a5168bbff81ceccbb6e99e5515c9c49f4c96bc6a5389717bffd1540",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 4580,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            145
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 327,
+          "bbox_xywh": [
+            81,
+            126,
+            30,
+            19
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 204,
+          "bbox_xywh": [
+            88,
+            29,
+            18,
+            37
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 102,
+          "bbox_xywh": [
+            88,
+            71,
+            6,
+            50
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 5295
+    },
+    "SK-T-2088": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2088",
+      "reply_sha256": "298342cf583aa7cee212ad2238692a715899565673db3d8e1159b564a5768c10",
+      "receipt_sha256": "90a4e8756ef698e5d038fb279dddcab03db00067bfbc07f90c2c60caa20d2249",
+      "usage": 4777,
+      "rating": "pick",
+      "note": "Strongly separated glass modules with actual dark full-height centre and displaced lower part; excellent independent donor.",
+      "plane_sha256": "e0cbf9d3e1bf2eb863521624130163147b1a1de79339d79f53c9826999e66f73",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d7138af1b89e871936e59826f2897591a3b9e69274c55ff1915d863fab1f7985",
+      "native_readback_sha256": "0e7fba96789c0e0a1435af8a9b0308a80ebff59a908de7d504505c2e0d3f500e",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 7755,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            150
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 2044,
+          "bbox_xywh": [
+            0,
+            132,
+            256,
+            28
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 9899
+    },
+    "SK-T-2089": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2089",
+      "reply_sha256": "e0b3f448b59c1e4b4eb2bbd579295d72748a532d16321734990af28a00babece",
+      "receipt_sha256": "cef45b187479ecc34da874bd58cd071164d18be99d8ca8f0ccef677fb0307b77",
+      "usage": 4627,
+      "rating": "pick",
+      "note": "Large cyan left cabinet, contrasting green/right pale panels, clear orange framing and narrow divided joint.",
+      "plane_sha256": "a3425c65ddb4e3f11c27ded4a6e721d17bdb3a94b8b93c5b87f7c079daadd060",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "240824c2b07c133144c09480ba0b044f48c180c90aa4c657fb3742309b07d37f",
+      "native_readback_sha256": "ac511fd57a6ae9f2ab23c30ffaebc60c99c9d293cefe5bbf006af523e6122344",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2090": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-2090",
+      "reply_sha256": "2becbb3cf0ab78fce9a5eb5d576dda22618053bad3b73c7b0c10c20c41c7b53d",
+      "receipt_sha256": "c7f15add0d44454dec5910afc3d6c78a8ac8a9965b4ca7aaa0abe1bf1426e8a3",
+      "usage": 4489,
+      "rating": "pick",
+      "note": "Distinct raised split housings with a genuine dark upper gap over center articulated rib connection and isolated lower section.",
+      "plane_sha256": "26f51cac6dbe1238dc05682b4317129eca04929b068131180f375a26b0ab8c46",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "738ae32ca8c7646939f1d595d2891fff7757f8d3874c673d76fb243002bfc6a8",
+      "native_readback_sha256": "920529702c86755e61b921dabeb0e23bf1d8b1e20a6b8754d77af8cee0bedae0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 200,
+          "bbox_xywh": [
+            119,
+            53,
+            13,
+            56
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 170,
+          "bbox_xywh": [
+            104,
+            120,
+            27,
+            11
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 405
+    },
+    "SK-T-2091": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-2091",
+      "reply_sha256": "ce8581276b116c27f85741b5a2347120ac59d3e9a2b8a31a92b7bd93b5eefce6",
+      "receipt_sha256": "d5172810511c8efdf7f64e3cf9f62fa38b406e9b606b5ae3c5bac7e379335f0e",
+      "usage": 4053,
+      "rating": "pick",
+      "note": "Paired horizontal pale rib banks and narrow orange joint with visible damage at central lower edge.",
+      "plane_sha256": "bd0a9ddd5558f743fa2e635826a269d5f0ac55e4175d32575a61078e73c08beb",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e0fc78f00ab904ad607d234f8aa906b7613d8c24da704fca67c67103852dc299",
+      "native_readback_sha256": "40182b09e5a89dad6f29e0ad8592b6ad75350cd110eb9f38b4133a04d18f2588",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2092": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-2092",
+      "reply_sha256": "729cfa842d09c272ce82f5d79b0e291cb1105684b55aafe34aa076394e6f57f3",
+      "receipt_sha256": "f842b3e4e40c3033178e0269131434657a072387176fcc6c93d35176008e855d",
+      "usage": 4688,
+      "rating": "parts",
+      "note": "Attractive twin blue instrument modules but deep painted masonry strip and crowded lower join reduce separation.",
+      "plane_sha256": "8a87c73aa93f5b704cde949a5a2f0d8743622f09f4f2b7cd344041d19b8e74d0",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "63c4128206906555ccd38d26be837df2c59aaea9e7bd99c8751c2b9b66270256",
+      "native_readback_sha256": "ddb26ddcfa3da14035d1340471db930c3950d4b1dba12dfbd25067f2b4db4e2d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2093": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-2093",
+      "reply_sha256": "7e45ac562eb49eceb8adf942b82eadd97e3cafdba5c27d9c17cd26fe44041b23",
+      "receipt_sha256": "a90b5448e4dd3d8b45eb7d0087854b930c2b013f721715b75cd09d1e12d99e62",
+      "usage": 4149,
+      "rating": "pick",
+      "note": "Offset dark glazed windows and damaged narrow centre connector beneath coherent white frame.",
+      "plane_sha256": "c8b528095379e7a1dcedc07233f4fbd491725a6a82d5fd7a0dba9b9fb06fc128",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6d892fba5ec0ebf8f8e90094b25d149abb6e1826fc13f1d75fb7d6ae14b7d40a",
+      "native_readback_sha256": "98d319ed6505d203d40658b86d061f8fe8e23a4c453dfd9fd97fca8001140c13",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 142,
+          "bbox_xywh": [
+            82,
+            122,
+            31,
+            7
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 359
+    },
+    "SK-T-2094": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-2094",
+      "reply_sha256": "6be5764ad90c7123ae21f939e354b9b90fc59069d2bb7f6ca63bdceb6e1df36f",
+      "receipt_sha256": "979dac4266e1130177a68204070750718eb2471073c0ccfaa20149ef64457a25",
+      "usage": 4916,
+      "rating": "pick",
+      "note": "Actual guarded 41x18 right inset void alongside ragged dark centre, visibly different cladding modules; immediate sill only partially occupied.",
+      "plane_sha256": "b98b674aae0634d9c5b96efdd1c4507b56f1f369ad27c5ff1ad02eb29b5c7fd5",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "805f3a71891e0d0cb9da45efb275ec1a2600da880a013a918deef0c835ae05af",
+      "native_readback_sha256": "7f44dbbd32bf2ce72c690ab236af626cd6023a9a2d8a81ac819df52f6ff2bf55",
+      "guarded_interior": {
+        "rect_xywh": [
+          168,
+          49,
+          41,
+          18
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 20,
+          "0": 21
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 5600,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 1005,
+          "bbox_xywh": [
+            119,
+            32,
+            26,
+            90
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 793,
+          "bbox_xywh": [
+            167,
+            49,
+            42,
+            20
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 190,
+          "bbox_xywh": [
+            129,
+            32,
+            5,
+            38
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 150,
+          "bbox_xywh": [
+            119,
+            32,
+            3,
+            52
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 7846
+    },
+    "SK-T-2095": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-2095",
+      "reply_sha256": "bf23855c42f0e32d0efd2abdbaa5012bbf005ebed658f9d08e38e992b9fc875b",
+      "receipt_sha256": "fec24563c3b026956a195bbdb859d8469c1f83d66ee270bfa57244b34c3be829",
+      "usage": 4689,
+      "rating": "parts",
+      "note": "Strong asymmetric dark equipment panels useful as parts, broad shell and seam mostly painted solid.",
+      "plane_sha256": "5c91f1da97ecf301bd4b6d4a1085912058ebc13257c14e26bcef1d69aa7289b3",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5affd065b60b6c03d8cb90a216ffff6bd816b129d968895c402fbc5dcbcfe7a2",
+      "native_readback_sha256": "f8082e46eecb3b75d9cde034faf0c7d94cf621baeb2bdcb49985c288adf5b2e3",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2096": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-2096",
+      "reply_sha256": "b636fe58c48e3f06170f3efe60688363b23b9f325fa557a12201ecfb4cc654a4",
+      "receipt_sha256": "9683bca716daabc149d4835ce762a5bc2d9f8239aa180c007ace7863fee58536",
+      "usage": 3944,
+      "rating": "pick",
+      "note": "Solid white left bank and bright cyan right bank flank sharply irregular orange-black central separation atop textured base.",
+      "plane_sha256": "f68a6ac74dffca18bbdfac7d36e3c450e0ab1160c2ed99440aeb5898fb5375df",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e667084c91a954c2c7173db59a2fab70cc58ba9406cd19dcfbcb6dcf63e5da42",
+      "native_readback_sha256": "17b8cfc5cb2a40430e13601a0b1354c07e68a5fb540769ba9e2426e6085914f6",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2097": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-2097",
+      "reply_sha256": "825984666c226cc3801d488fc769f0d8c7a4650e057b85beb18f0e2a6664c312",
+      "receipt_sha256": "f85bb26036a61899eb4d984119faba3bba41559dc249a08f1deb4f6ade015725",
+      "usage": 4339,
+      "rating": "parts",
+      "note": "Well drawn dark glass modules and rough lower seam but central infill visually dense, useful glazing units.",
+      "plane_sha256": "c9b5d14e9eead0a5b23d5db3a99f5d6355a9a98a674457fd77971825f0e02f77",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "dfbffd0c7cfc5dd698fbc7425cab94e2cb3abdecbbdeaa0fdcc6f78e577af492",
+      "native_readback_sha256": "cec07f6f21e33462c3205d8f4e7f410f289c331fc80414ab9c9060ec234de515",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 1089,
+          "bbox_xywh": [
+            111,
+            0,
+            33,
+            33
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1089
+    },
+    "SK-T-2098": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-2098",
+      "reply_sha256": "c05fcd179d71ad458383a61f554f63039a6aa0b88e12dcacee752b725b985a59",
+      "receipt_sha256": "8c1ffec24126abc5b15eabbdd103ca135509a7f8dde4d82013fa26f97c485a59",
+      "usage": 4602,
+      "rating": "pick",
+      "note": "Wide real dark central gap with offset lower part between pale left and cyan right panel systems.",
+      "plane_sha256": "a41fefdc87ba47969bc47b013a446bf114521901577ab39f2ae37239b097f0eb",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a3d24b654d729e1ae107f8ac14d03ec9f8f7fa2476be161d4ae6d1847af01520",
+      "native_readback_sha256": "97d05e4ec2afab5ff4628602fc67724202f0948d4d9cfac6dd2627faa6b832bf",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2048,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            8
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 1759,
+          "bbox_xywh": [
+            0,
+            152,
+            256,
+            8
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 3807
+    },
+    "SK-T-2099": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2099",
+      "reply_sha256": "454df0d9b2aa225b870489e9977bf94a733367cc5b6c5ae041a5736e3df8839f",
+      "receipt_sha256": "b35f54c590186bd59c33a47970993ebc3921a1212e274f0ba2b998f58be98b20",
+      "usage": 4486,
+      "rating": "pick",
+      "note": "Unequal module layout, localized tilted orange debris at seam and dark service pocket; coherent wall stock.",
+      "plane_sha256": "07a8de1eea0f6d28d5373a1f0fde3257704084805876946a8c7f5633c703b77a",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "eb19a8fdf2187457cc364953d503bfa08c87dacf3653ffd5052fedf9058f51b2",
+      "native_readback_sha256": "458ce024f8d7db6a0ad528cdd2d67cb1dfb50d38b19949c765c6edc624ad13e0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2100": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2100",
+      "reply_sha256": "86fc0e001b6fc15434f564ceb1527d3e5136a7e5ced921b6ed8cecad33d7c699",
+      "receipt_sha256": "10ff3fb05235fead0d9bf3508f9f392ec59dbd33110f566a93abd17266a58342",
+      "usage": 3889,
+      "rating": "pick",
+      "note": "Varied staggered cyan insets and broad pale shell with distinct jagged orange damage separating narrow right bay.",
+      "plane_sha256": "86aedbf1d7e108ca52885414b1965b3379e5ac363d24077efc18c385e0a87766",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a756c0e0804ccd41e70961474001eea96d75a5e3b6ccc726a40072943484dba9",
+      "native_readback_sha256": "c96b459aeeb79dfd62d6a5234673db485a70f5cd72d73b067924098e8bf8fd6b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2101": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-2101",
+      "reply_sha256": "167082a4440c4ceee5e870a9172b77ae0f795f0803eec7069aa84127f9cad132",
+      "receipt_sha256": "c2e377147a919fe8ab504c24340778063308977b27de98c6245b91ef77e13673",
+      "usage": 4488,
+      "rating": "pick",
+      "note": "Distinct luminescent centre instrument seam framed by two differently sized dark enclosures; meaningful material contrast.",
+      "plane_sha256": "aaade4f30aa42b54334989b9c8ef217e6d271c2653f9beda53e572cc772b647f",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9c69570ca08acaae050c104f5a82d7de621f4f7e6af5b2aa1f347c750cff16ea",
+      "native_readback_sha256": "b1fa06f035278250f2d17198cd1d80035dbcd5ee3fcf9a38fd9c6a7b80bd9fca",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2102": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-2102",
+      "reply_sha256": "5a403183f698ce93e2b682254fc501232a21678d8c1d433bd1a3805469223278",
+      "receipt_sha256": "1b9cb4154998c03fcdd044471417b08da5b5f630cdd835001970ae517aa3f86e",
+      "usage": 4394,
+      "rating": "pick",
+      "note": "Two detached dark-grid modules with blue panel contrast and interrupted lower seat; strong horizontal joint donor.",
+      "plane_sha256": "44b051d439da8c6687e91db89b23b698a256e6845b8a541d376889d223a08850",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "39e7490da7c3e0e02e0fa49864f76d44d39aa363b059a246ddc92f7a8ad3adee",
+      "native_readback_sha256": "8b4c58883ef8c15a71dff54e41efb749181e189d2c1e6c7202d620665c545e48",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 9276,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 9323
+    },
+    "SK-T-2103": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-2103",
+      "reply_sha256": "8150b02f00b03d2c5bf47aa3d57d86b64337330a10937182a23388d9f655ec49",
+      "receipt_sha256": "1696f36df37655fb3f02e8e1cba4b915d4b5105123aed0261fc0a1e0dcdff1c3",
+      "usage": 4475,
+      "rating": "pick",
+      "note": "Asymmetric tiled bays flank a ragged dark tall opening with detached-looking cladding edges.",
+      "plane_sha256": "e1ea6ad5f031dc3ee19ab2a1aef2d65f9f9840fb61f3b4e9fbef902332d2ac37",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "421187c4540f569dad30c4e1f9422d0dc262a57add0df76e19be8e3bcf83773c",
+      "native_readback_sha256": "10c2dd1d1d5d3b41c64499abd88484fc80111173817e81f101a8e48d68b37066",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2104": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-2104",
+      "reply_sha256": "76c41ecb7e1952606d8cf5f83eb9eb29df2266f008b08b21327e76ac66c1bbc9",
+      "receipt_sha256": "7098e057701143d6fa31414c1dbcc18407676ada30e88530ca276fe9a16e650f",
+      "usage": 4825,
+      "rating": "parts",
+      "note": "Three repeated dark machinery bays and thin pale column read as equipment sequence, not a clearly ruptured joint.",
+      "plane_sha256": "9a537f1228f7c015006ffbaa7f7cfd31f1fb0dfb1eda4911d8ac3592e70439aa",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5703900fe2b8a9cf7d4d17e24015efc85a5e5557b55f82bda60d6855b836d17b",
+      "native_readback_sha256": "baeb717341eb9da8ccb068f3b80c8fc8cdac8bbd4d4dbab32debc5b6e104c49b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 5
+    },
+    "SK-T-2105": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-2105",
+      "reply_sha256": "2a4b28c6ec141382e651a143c944adad7000333d6583cad2d43fc90e2437b3d6",
+      "receipt_sha256": "64d9ac3c8358fe25f08aa55dabcf29c2785e8f7c1d8693b74fe04ce872107994",
+      "usage": 4569,
+      "rating": "pick",
+      "note": "Large literal 21x57 guarded central gap and separate lower footing, bright teal window cheeks and black lower void.",
+      "plane_sha256": "52b616af55a623352edfbc5c036b1cb3a898064d620b566e23d23059035c1044",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7563144cc248094992af9d0aa5cf6cfd08c9b99657d813e8959956ae2ef67b64",
+      "native_readback_sha256": "1fc5035992c3488d5c20c68773fbeb01b7aff052e839aa865232a13b19b89c7e",
+      "guarded_interior": {
+        "rect_xywh": [
+          121,
+          52,
+          21,
+          57
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          0.95,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "0": 1,
+          "27": 20
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 6927,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            132
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 3480,
+          "bbox_xywh": [
+            82,
+            52,
+            69,
+            108
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 166,
+          "bbox_xywh": [
+            119,
+            32,
+            34,
+            5
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 10585
+    },
+    "SK-T-2106": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-2106",
+      "reply_sha256": "56afcd9fe24b511156eaee12f2147005763f83fb060cb9d6090e6a232961ade1",
+      "receipt_sha256": "6f670b2fd02d3df1262b12419e86ece07cfcbc6a1bac8b938336a20721a9aad7",
+      "usage": 5298,
+      "rating": "pick",
+      "note": "Literal 19x54 guarded irregular opening between asymmetric dark panels; only 5/19 immediate lower-row nonzero, not a firm sill.",
+      "plane_sha256": "7920f160c716c1d22b1a9b537d93776377cdf04bbe1e79994c6ed1263c7c8c2c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f21e96216ecfcbd06693fdd8133c48d005bfc40a38c6c558dba207600f8c370c",
+      "native_readback_sha256": "563779224b595580e439a58bace5cf57e06718c56272ddcdfb86577e17eaccc0",
+      "guarded_interior": {
+        "rect_xywh": [
+          119,
+          72,
+          19,
+          54
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          0.79,
+          0.94,
+          0.89
+        ],
+        "sill_immediate_material_counts": {
+          "114": 2,
+          "58": 3,
+          "0": 14
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1254,
+          "bbox_xywh": [
+            113,
+            72,
+            32,
+            59
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1256
+    },
+    "SK-T-2107": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-2107",
+      "reply_sha256": "aea4561d23b4fdea9e65a6d631a003d1e2db5bfcdbdba282cd1c27d6be6d7adc",
+      "receipt_sha256": "813aef3119990d8b139fcbfe75ce2f63c22cde74007e03d76da26e37219ef578",
+      "usage": 4211,
+      "rating": "pick",
+      "note": "Contrasting broad cyan window and smaller green service panel with a narrow central framed gap and offset hardware.",
+      "plane_sha256": "81ffdf8c24e592e7dc3fa7ed3dfa0a3fd683fda2c86c9ed0e683b97bf4c39006",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "15a9ce8d6e7083516da88e774077e53f2288bc9195e296925eaf1f2ceb5028c4",
+      "native_readback_sha256": "17fa8bfe09a0177c7beebd07e8f383dbb7020efb91133a8f21c61c737a9c9480",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2108": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-2108",
+      "reply_sha256": "aba661b35b7a873483d3a4ba283dcda4df50db25799208332de815e955aac86e",
+      "receipt_sha256": "21b8477fc387aec007fe20d31c9aa086d445e440c6e5023fc17194faed1ee131",
+      "usage": 4683,
+      "rating": "pick",
+      "note": "Paired green glazed enclosures with bright separate overhead covers and visible broken central sill motif; dark split.",
+      "plane_sha256": "3fe9da5f13f4840661f03da05b9d58a2cbd726c981362715fff01fc6351aa118",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "08fe58ea7a679d7b1371300974ecf9d0f7765a162ba249c9d47b397be43a7f17",
+      "native_readback_sha256": "531d9cc3ff3e5cd3f664eef88df434a72db3ef392fbeb1e99be3ca68a7e6bf93",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2109": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-2109",
+      "reply_sha256": "b3113a08244889f7d88092619c2cc68bfb1f02fbdb1ce6d25d9e5bd6784f8e0f",
+      "receipt_sha256": "8817a451749c3909d883fba8ed23206c16ac59d0d9393dda6b10219ae35c34a6",
+      "usage": 4471,
+      "rating": "parts",
+      "note": "Tall white panels and central dark zigzag seam; only measured side air is both exterior 4-deep gutters, no inland connection.",
+      "plane_sha256": "cb887a6432d8f6eed13496b9703b323234500b04b6c3b104cedaf6573f002ec1",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "cdebf15e85fd613d88af3412d240c6b92523629f2e47be939e165536db9cb6b1",
+      "native_readback_sha256": "1309cc2c1f8149447301eeeb958be13ef265545b572346a30e80d748e1adacbf",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 576,
+          "bbox_xywh": [
+            0,
+            8,
+            4,
+            144
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 576,
+          "bbox_xywh": [
+            252,
+            8,
+            4,
+            144
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [
+          {
+            "y0": 8,
+            "y1_inclusive": 151,
+            "nonzero_at_y1_next": 4
+          }
+        ],
+        "right": [
+          {
+            "y0": 8,
+            "y1_inclusive": 151,
+            "nonzero_at_y1_next": 4
+          }
+        ]
+      },
+      "empty_count": 1152,
+      "edge_run_sills": {
+        "left": [
+          {
+            "y0": 8,
+            "y1": 151,
+            "seat_material_ids": [
+              31,
+              31,
+              31,
+              31
+            ]
+          }
+        ],
+        "right": [
+          {
+            "y0": 8,
+            "y1": 151,
+            "seat_material_ids": [
+              31,
+              31,
+              31,
+              31
+            ]
+          }
+        ]
+      }
+    },
+    "SK-T-2110": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2110",
+      "reply_sha256": "a23a0627a2f69b6da17a5e2b56f1e6cf90cc6e9d869ee0dcbb89c65d8995198e",
+      "receipt_sha256": "6cb04d042bcfac320f5d91b495440e724b7dff471c36aa553c1f2ee58c009b1f",
+      "usage": 4683,
+      "rating": "parts",
+      "note": "Wide blue glazing and slender repeated right shelf, dark edge recesses but weak crack hierarchy.",
+      "plane_sha256": "31586972abab8cb582ffdea4d8bf0eec61b01ad52d2bea0581aad8182bddf0e8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5b87ede279a1bf19906e5c2943d235dd9d272a1111b541425e7543cb9b38e0ad",
+      "native_readback_sha256": "6efe6ff85e263692007f32dfb44d5d0e8ac55d8fe0ce469f0910f22a5c5765b0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2111": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-2111",
+      "reply_sha256": "289aa4dca61431b12bb6a5557264723b8313a5491a5fafa194ee3465a2f4ffc4",
+      "receipt_sha256": "278d9b1f5e358ba4f032e4d75efd2de0fdb77fd8d95b7efcede12999fd51d6ca",
+      "usage": 4811,
+      "rating": "parts",
+      "note": "Four strong reusable dark panel faces with orange upper brackets; narrow seam and crowded stock dominate break.",
+      "plane_sha256": "8396121f17d3a78faecf5c97b339c1b06a4cc4f6583f21e9cdc3bfe6a59e399f",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "50fe4f71f3945ddb07cbdf6c982e98fbfcb57c71c8be4be61bf4b6a935d9702d",
+      "native_readback_sha256": "39938f6db2333f2c350414226ee8cce6ea2148aee30f622b50fda735bbce8857",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-2112": {
+      "family": "Rupture joint",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-2112",
+      "reply_sha256": "4bdd3ea0ae0d464de2c465f27ac89a35aed92315d9dbdafe7d747a48a96be1cc",
+      "receipt_sha256": "6a61063f7e03bba3afcba04188c15bd9cd4c5b643441b531f5c68f9aa46ae110",
+      "usage": 4855,
+      "rating": "pick",
+      "note": "High-quality cyan modules and clearly articulated jagged pale cut line, orange bracket contrast and offset mounting edge.",
+      "plane_sha256": "35da2e80a6e1dc1b9e041b518c002f7e3ba9d92f779601e5d71eb84fcb860ad8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1eb2b961a7bc70cc71ec21fd2913616857e2c1ed7827278e74416d603ad50f9a",
+      "native_readback_sha256": "acfbbf4af2106fa43dd15c59e9e016447bf50fc8ad389f51e31e851f1775adac",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 538,
+          "bbox_xywh": [
+            156,
+            31,
+            12,
+            89
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 220,
+          "bbox_xywh": [
+            152,
+            31,
+            4,
+            89
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1671
+    }
+  }
+}

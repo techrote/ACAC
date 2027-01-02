@@ -1,0 +1,58 @@
+[
+  {
+    "label": "CopperDry",
+    "file": "CopperDry.u16",
+    "sha256": "9d69439ccbc6d1adf99b2cba1c9b6d620922af528224e36b65c137506f04561f",
+    "material": 53,
+    "acid_start": 0
+  },
+  {
+    "label": "CopperAcid",
+    "file": "CopperAcid.u16",
+    "sha256": "61a75c13580873fe340b7e1d5d42a895343558ea5610fd077b248f2379a7d58c",
+    "material": 53,
+    "acid_start": 800
+  },
+  {
+    "label": "ChemicalGlassDry",
+    "file": "ChemicalGlassDry.u16",
+    "sha256": "c2ec9f0cf5c928cd0e6ac7b4b6d1ef86a5d7ae5c6944a41be28b34a0384b0dd8",
+    "material": 71,
+    "acid_start": 0
+  },
+  {
+    "label": "ChemicalGlassAcid",
+    "file": "ChemicalGlassAcid.u16",
+    "sha256": "ef37cee89294a9efcf0cc0e902760a6418b2fc368b55069188af8a7d57fa1d73",
+    "material": 71,
+    "acid_start": 800
+  },
+  {
+    "label": "MetalControlDry",
+    "file": "MetalControlDry.u16",
+    "sha256": "9247c8f120fc5ef3ef4996b30e1547e054e50d710c98fa16ded8ce684b669374",
+    "material": 28,
+    "acid_start": 0
+  },
+  {
+    "label": "MetalControlAcid",
+    "file": "MetalControlAcid.u16",
+    "sha256": "00848387175aa2037c2f67be2fb53a8b4e3b39fec9a42d4039c2fe57c089a744",
+    "material": 28,
+    "acid_start": 800
+  },
+  {
+    "label": "WallControlDry",
+    "file": "WallControlDry.u16",
+    "sha256": "038993ba380648cad305d40e6d10ebd7a127e22a9c88690d58ddc30a122807b7",
+    "material": 1,
+    "acid_start": 0
+  },
+  {
+    "label": "WallControlAcid",
+    "file": "WallControlAcid.u16",
+    "sha256": "695dd42e654ca9ebb244897ce2a98dc4ab33a80b2294b33e12dcc7aacf994d0d",
+    "material": 1,
+    "acid_start": 800
+  }
+]

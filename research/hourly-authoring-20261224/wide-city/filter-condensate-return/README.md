@@ -1,0 +1,7 @@
+# Condensate Return
+
+The lower Filter route no longer ends in the service undercroft. The west wall opens into a short, descending return gallery with an isolated wet sump beneath the dry maintenance deck. Walk from Intake Overlook, drop west without jumping at the amber lip, pass through the undercroft, and go all the way to the sump overlook. Turn east and use the existing Switchback treads to climb back to the upper approach. The direct upper crossing still uses its two jumps. The lower line trades distance for a grounded western approach and a different view into the live sump.
+
+This is an editable Play-layer delta against Filter Service Switchback, not a replacement world. The delta clears the old service-room fittings from the corridor, keeps the six-actor cast, and restores the old route simply by omitting it. Apply the upstream archived recipes in the same order as the parent, then set WIDE_CONDENSATE to condensate.json. For the lower round trip use WIDE_NO_JUMP=1, WIDE_LOWER_ROUTE=1, WIDE_ASCENT_ROUTE=1 and WIDE_CONDENSATE_ROUTE=1. The first flag suppresses upper gap jumps only. To verify the direct upper alternative, omit those route flags. The parent file SHA is checked before the delta is applied.
+
+Acrobat #4 uses ordinary native movement and jump commands. The turnaround and landing receipts are route witnesses, not a human time trial. No baseline map, live preview, physics or input bindings were changed.

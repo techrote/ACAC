@@ -1,0 +1,6 @@
+{
+  "schema": "bounded-setup-root-insertion-v1",
+  "key": "equipment",
+  "required_prior_value": "absent",
+  "value": {"version":1,"valves":[[688,297,2,22]],"drain":[],"nozzle":[],"supply":0,"pump":false,"pipe_capacity":20000}
+}

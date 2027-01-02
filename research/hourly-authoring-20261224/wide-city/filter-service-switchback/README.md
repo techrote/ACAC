@@ -1,0 +1,7 @@
+# Filter Service Switchback
+
+From Intake Overlook, Acrobat #4 can now make a complete lower loop and return to the same east approach. Walk west off Filter Gantry's amber lip without jumping, continue under the gantry to the service room, then turn east. Returning through the trench, use three eastward jumps: one onto the low amber tread, one onto the higher tread, one onto the original upper apron. Hold Right/D on the way out. The two new steel treads are Play terrain, not markers, and the original two-jump upper crossing is still a separate route.
+
+This is an editable delta, not a replacement world or a mechanics change. The script requires the exact undercroft, gantry and upstream recipes; retain the original Play material plane and six-actor cast. Load from the same 8192×512 Workbench as Filter Service Undercroft. Set WIDE_FILTER_ASCENT to this ascent.json and pass the same environment as the undercroft. For the full lower round trip set WIDE_NO_JUMP=1, WIDE_LOWER_ROUTE=1 and WIDE_ASCENT_ROUTE=1; the first flag disables the *upper* gap jumps, not the three new ascent jumps. Omit all three for the upper crossing. WIDE_ASCENT_OFF=1 suppresses just the new treads.
+
+The recorded inputs use ordinary movement and jump in the native game. See the verification summary for grounded rooms, distinct jump cues and the return to usable footing. No human speedrun, stock handling, or public map deployment claimed.

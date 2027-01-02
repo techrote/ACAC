@@ -1,0 +1,595 @@
+{
+  "status": "native graphical conversion, thickness-specific shielding and carry verified",
+  "source": "8d24de345fb70859bb09fbfa2bc53853f54634f4",
+  "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "renderer": "NVIDIA GeForce GTX 1650 SUPER OpenGL 3.3 Compatibility",
+  "thick_cases": {
+    "wet_board": {
+      "authored_sha256": "2458df4a8b3e8cdd27a1c32323d03d672caf216ce3d2da894e94ae80b45d8a0e",
+      "case": "wet_board",
+      "initial_and_reset_material_sha256": "cc7f54cfdd1bbdbae5c07f41b5c3f2fd7002ccee3992a25355af76e159a5d45b",
+      "rows": [
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 210,
+          "material_sha256": "cc7f54cfdd1bbdbae5c07f41b5c3f2fd7002ccee3992a25355af76e159a5d45b",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 0,
+          "water_cells": 1360
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 199,
+          "material_sha256": "db89835653e4fc0370f0889af0f8975bae500e5f001eedce914122186cdb4d30",
+          "paste_cells": 11,
+          "shelf_wall_cells": 0,
+          "tick": 32,
+          "water_cells": 1380
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 140,
+          "material_sha256": "46a182b69ee82260dcb2970dc24b7ee81d7d62da0c9abdfe721e92fe56f1f8b9",
+          "paste_cells": 70,
+          "shelf_wall_cells": 0,
+          "tick": 128,
+          "water_cells": 1400
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 140,
+          "material_sha256": "46a182b69ee82260dcb2970dc24b7ee81d7d62da0c9abdfe721e92fe56f1f8b9",
+          "paste_cells": 70,
+          "shelf_wall_cells": 0,
+          "tick": 256,
+          "water_cells": 1400
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 140,
+          "material_sha256": "46a182b69ee82260dcb2970dc24b7ee81d7d62da0c9abdfe721e92fe56f1f8b9",
+          "paste_cells": 70,
+          "shelf_wall_cells": 0,
+          "tick": 512,
+          "water_cells": 1400
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 140,
+          "material_sha256": "46a182b69ee82260dcb2970dc24b7ee81d7d62da0c9abdfe721e92fe56f1f8b9",
+          "paste_cells": 70,
+          "shelf_wall_cells": 0,
+          "tick": 1024,
+          "water_cells": 1400
+        }
+      ]
+    },
+    "dry_board": {
+      "authored_sha256": "9c325679dd291854c931b4d17a439dbd85fcd1ebcc6a812c9ef7bc95d78bd0e5",
+      "case": "dry_board",
+      "initial_and_reset_material_sha256": "2a6ab7387455c22841c2e1af40cdc1426b8291d5bf24a03738661afa4c48bc81",
+      "rows": [
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 210,
+          "material_sha256": "2a6ab7387455c22841c2e1af40cdc1426b8291d5bf24a03738661afa4c48bc81",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 0,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 210,
+          "material_sha256": "2a6ab7387455c22841c2e1af40cdc1426b8291d5bf24a03738661afa4c48bc81",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 32,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 210,
+          "material_sha256": "2a6ab7387455c22841c2e1af40cdc1426b8291d5bf24a03738661afa4c48bc81",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 128,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 210,
+          "material_sha256": "2a6ab7387455c22841c2e1af40cdc1426b8291d5bf24a03738661afa4c48bc81",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 256,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 210,
+          "material_sha256": "2a6ab7387455c22841c2e1af40cdc1426b8291d5bf24a03738661afa4c48bc81",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 512,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 210,
+          "material_sha256": "2a6ab7387455c22841c2e1af40cdc1426b8291d5bf24a03738661afa4c48bc81",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 1024,
+          "water_cells": 0
+        }
+      ]
+    },
+    "wet_wall": {
+      "authored_sha256": "1f3fa6a2c2d4a36a21febbd2d7a44a71573c08f2afceea0ff9952ca5282de222",
+      "case": "wet_wall",
+      "initial_and_reset_material_sha256": "be4c6708a6afe7e3b37fa98bc7c4d733c049e197f207e5566b22ca0225cab329",
+      "rows": [
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 0,
+          "material_sha256": "be4c6708a6afe7e3b37fa98bc7c4d733c049e197f207e5566b22ca0225cab329",
+          "paste_cells": 0,
+          "shelf_wall_cells": 210,
+          "tick": 0,
+          "water_cells": 1360
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 0,
+          "material_sha256": "e36724a1f9256ed887cc9e2c4c984573deb84b8007df0f06523f6b100ae89509",
+          "paste_cells": 0,
+          "shelf_wall_cells": 210,
+          "tick": 32,
+          "water_cells": 1380
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 0,
+          "material_sha256": "cc30993c5f26171520ae2b5cb1b1f537fc11addb08ea572b857c2a065c22cb55",
+          "paste_cells": 0,
+          "shelf_wall_cells": 210,
+          "tick": 128,
+          "water_cells": 1400
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 0,
+          "material_sha256": "cc30993c5f26171520ae2b5cb1b1f537fc11addb08ea572b857c2a065c22cb55",
+          "paste_cells": 0,
+          "shelf_wall_cells": 210,
+          "tick": 256,
+          "water_cells": 1400
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 0,
+          "material_sha256": "cc30993c5f26171520ae2b5cb1b1f537fc11addb08ea572b857c2a065c22cb55",
+          "paste_cells": 0,
+          "shelf_wall_cells": 210,
+          "tick": 512,
+          "water_cells": 1400
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 0,
+          "material_sha256": "cc30993c5f26171520ae2b5cb1b1f537fc11addb08ea572b857c2a065c22cb55",
+          "paste_cells": 0,
+          "shelf_wall_cells": 210,
+          "tick": 1024,
+          "water_cells": 1400
+        }
+      ]
+    },
+    "wet_open": {
+      "authored_sha256": "518191baf28d568846127764f79773906c5bfdde50768ab063951eadca5e76ad",
+      "case": "wet_open",
+      "initial_and_reset_material_sha256": "ed34f1e7e2b6f2d7e953f7fda25cde3a3544091da8b4a840d931c42d7e6e78c4",
+      "rows": [
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 0,
+          "material_sha256": "ed34f1e7e2b6f2d7e953f7fda25cde3a3544091da8b4a840d931c42d7e6e78c4",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 0,
+          "water_cells": 1360
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 0,
+          "material_sha256": "01c04c4f74f55b686ab56bbc601e8321347ee5be39250207eb647fa9548369d3",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 32,
+          "water_cells": 1368
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 1401,
+          "gypsum_cells": 0,
+          "material_sha256": "351cb6f13b67f23fe6ef27a9e9c69895bc9180d4dfbc62cf39fd43b08e52f19a",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 128,
+          "water_cells": 1401
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 1422,
+          "gypsum_cells": 0,
+          "material_sha256": "d1596a9c6fa7f7f57aa726b5e2ecbc4b99d3eb43dae803ed5cc461b82b0bb7e3",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 256,
+          "water_cells": 1422
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 1417,
+          "gypsum_cells": 0,
+          "material_sha256": "96509b240a2852ba8c9d874ce728ac5e1e0b9e3b7eb168e7a3bfd38c19ee74d5",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 512,
+          "water_cells": 1417
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 1407,
+          "gypsum_cells": 0,
+          "material_sha256": "547cf0431ba3e4d8fa0365e97825cad7ede354b97ad4d72663821ccb2e51a478",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 1024,
+          "water_cells": 1407
+        }
+      ]
+    }
+  },
+  "thin_cases": {
+    "wet_board": {
+      "authored_sha256": "c400e7483a1bcf8cfc8b342bbc06119473f8d0543b1fdc1f0393f5540e64a420",
+      "case": "wet_board",
+      "initial_and_reset_material_sha256": "3568901b7ce61c256c3795cb3a4327baf1a2411772042051d6624db822539af3",
+      "rows": [
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 70,
+          "material_sha256": "3568901b7ce61c256c3795cb3a4327baf1a2411772042051d6624db822539af3",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 0,
+          "water_cells": 1360
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 58,
+          "material_sha256": "58f57e0ab80c929680426a51705b355f5e302b03c1ff7c6c978eae4f69837395",
+          "paste_cells": 12,
+          "shelf_wall_cells": 0,
+          "tick": 32,
+          "water_cells": 1392
+        },
+        {
+          "catch_paste_cells": 68,
+          "catch_water_cells": 1466,
+          "gypsum_cells": 2,
+          "material_sha256": "c3e53c78e71b8f8a6ed6e13993925cf41712ae646cfedec19d8a50e68d131a86",
+          "paste_cells": 68,
+          "shelf_wall_cells": 0,
+          "tick": 128,
+          "water_cells": 1466
+        },
+        {
+          "catch_paste_cells": 68,
+          "catch_water_cells": 1418,
+          "gypsum_cells": 2,
+          "material_sha256": "77428fc04dffa4ad64c7ac8e65f6ed7c79f72fc6809ffc273a8c2bd3809ebfaf",
+          "paste_cells": 68,
+          "shelf_wall_cells": 0,
+          "tick": 256,
+          "water_cells": 1418
+        },
+        {
+          "catch_paste_cells": 68,
+          "catch_water_cells": 1429,
+          "gypsum_cells": 2,
+          "material_sha256": "8a3dd51081bdebb75bc1db1f4e4e44d8b53ce1ee9a1ef7397e6bdad08702b467",
+          "paste_cells": 68,
+          "shelf_wall_cells": 0,
+          "tick": 512,
+          "water_cells": 1429
+        }
+      ]
+    },
+    "dry_board": {
+      "authored_sha256": "992a96b46867847a73cf06393ec57bc6f190dbe7860f147f8db5db812fcf766d",
+      "case": "dry_board",
+      "initial_and_reset_material_sha256": "2960ca79fedd9a3921455a883592bb05261e17e62be089805d404096f6159706",
+      "rows": [
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 70,
+          "material_sha256": "2960ca79fedd9a3921455a883592bb05261e17e62be089805d404096f6159706",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 0,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 70,
+          "material_sha256": "2960ca79fedd9a3921455a883592bb05261e17e62be089805d404096f6159706",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 32,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 70,
+          "material_sha256": "2960ca79fedd9a3921455a883592bb05261e17e62be089805d404096f6159706",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 128,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 70,
+          "material_sha256": "2960ca79fedd9a3921455a883592bb05261e17e62be089805d404096f6159706",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 256,
+          "water_cells": 0
+        },
+        {
+          "catch_paste_cells": 0,
+          "catch_water_cells": 0,
+          "gypsum_cells": 70,
+          "material_sha256": "2960ca79fedd9a3921455a883592bb05261e17e62be089805d404096f6159706",
+          "paste_cells": 0,
+          "shelf_wall_cells": 0,
+          "tick": 512,
+          "water_cells": 0
+        }
+      ]
+    }
+  },
+  "thick_frames": [
+    {
+      "case": "wet_board",
+      "tick": 0,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "0443c69a2f36943bc24eef4357aa0a4769cac6e783b784e145e4e6228817ea9d"
+    },
+    {
+      "case": "wet_board",
+      "tick": 128,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "6ecd7bedd6ed58249a000cf2f086adb46e40662e33e00502ddc540bb35099664"
+    },
+    {
+      "case": "wet_board",
+      "tick": 512,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "d2d21cc1e5bada6cc8e8a0166d537f3746a551163d24b20a340fe7f98d0d4f6f"
+    },
+    {
+      "case": "wet_board",
+      "tick": 1024,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "8d9c065ff1b70e2fd64872fbc83f10cb0cf8912c592ea1fa6037ff493d2871f0"
+    },
+    {
+      "case": "dry_board",
+      "tick": 0,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "3a9298b735b675126de2106b708235698b077abba364430052699d459f965861"
+    },
+    {
+      "case": "dry_board",
+      "tick": 128,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "abbbe7302e79345382a91bbb8c3d81ecf2b94ba86c72d61645401a50e8e121af"
+    },
+    {
+      "case": "dry_board",
+      "tick": 512,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "ccbf027388c6ebf98f21497f426829a0068957ae38cf03d304a36694efd108a1"
+    },
+    {
+      "case": "dry_board",
+      "tick": 1024,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "e69b5840029de34a61721ed312e72d20b6d11cc882320c69168ad758febf93ea"
+    },
+    {
+      "case": "wet_wall",
+      "tick": 0,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "138c1408ac7f41de2bd1c9a99ecd0fa302bba63d913cb76dc321a3d2b28f508a"
+    },
+    {
+      "case": "wet_wall",
+      "tick": 128,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "4bc736fc4474e75dba4f3edc3b860ba1454fb2e9a8bb27b49ba23707ec250d30"
+    },
+    {
+      "case": "wet_wall",
+      "tick": 512,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "1628e69f3fd02168ecce4575915bcb804942f45909b78308d9356032ae2fbc15"
+    },
+    {
+      "case": "wet_wall",
+      "tick": 1024,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "1a0c39b713abca7099eaa7d44b9ec9b8d92ad60c845460ce979b15a171d4d068"
+    },
+    {
+      "case": "wet_open",
+      "tick": 0,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "c6a5e8bbfa879ee5fda3bd68183d1047e5ded4d7a964d1b01fb8274bb0623153"
+    },
+    {
+      "case": "wet_open",
+      "tick": 128,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "b21a6ebf550b147fd8c13e02d5840a606fd51773687ae34f2bf3a12561d57ba6"
+    },
+    {
+      "case": "wet_open",
+      "tick": 512,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "2e16ccaf49443595362a990aee92202f843d9b9ea95ca66dfdbf673e7436eb97"
+    },
+    {
+      "case": "wet_open",
+      "tick": 1024,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "369780aa350c53d41b7ebb0917fe6e80fb5f90a5187eb821e2e070d7445fd363"
+    }
+  ],
+  "thin_frames": [
+    {
+      "case": "wet_board",
+      "tick": 0,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "6187120885700922a0954009ddbbe9c604990727440f28eda0b803aed972d015"
+    },
+    {
+      "case": "wet_board",
+      "tick": 128,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "3b5f52c4d82b189dc767a06b92498fc602742a487535127ecc7502bf047949dc"
+    },
+    {
+      "case": "wet_board",
+      "tick": 512,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "b356c22a0e6ad769d7cbd4040b26527f33680674946afc6e061fe73266c7480f"
+    },
+    {
+      "case": "dry_board",
+      "tick": 0,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "bbd0993474863df9aed442118a27e1843bf930bd88dceddf82bbf8b1537b1cc6"
+    },
+    {
+      "case": "dry_board",
+      "tick": 128,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "7b95c77804e1846ae1f41d5a9fb97a905bc81deb1e19a4540e6d081f69772922"
+    },
+    {
+      "case": "dry_board",
+      "tick": 512,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "6d6eb2d5af8e0b740e79d689e45b7bb0e219583b385fa0e611a5d8b1bd13603c"
+    }
+  ],
+  "scope": "fictional game fixture, no actual chemistry; no full clearance or fluid-mass claim"
+}

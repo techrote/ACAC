@@ -1,0 +1,12 @@
+[
+  {
+    "label": "ThermalStock",
+    "file": "ThermalStock.u16",
+    "material": 116,
+    "reference_count": 1232,
+    "count_water": 0,
+    "stops": [],
+    "cut": false,
+    "sha256": "3cea51355b3f5572bc570ad6f53ca64631725cf1d0b30ece8527d884081024e7"
+  }
+]

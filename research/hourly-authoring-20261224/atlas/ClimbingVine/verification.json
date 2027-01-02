@@ -1,0 +1,352 @@
+{
+  "qualification": "native_headless_only",
+  "native_render_verified": false,
+  "headless_rows": 20,
+  "artifact_sha256": {
+    "headless_log": "5827b447f56a030a80c192d0d6d658a943242c4023cd91ca31bae87e430a91a3"
+  },
+  "fixture_sha256": {
+    "adjacent_left": "9628b9e05d7c494ddefee90f27af4339c64edd72ecd5ca84e6728564e58c4961",
+    "adjacent_right": "192a5f6ee61832580bdb400a4a7972c152daed0e53494181e36ee03c5a31c904",
+    "distant_wall": "213d276270aedb171ece02f66f1b64b79995e5b68b01dc190ce096276867603a",
+    "floor_only": "0c42456184b59611a606add83a4fde6cdfb7114b464552152ec62d62613b380b"
+  },
+  "samples": {
+    "adjacent_left": [
+      {
+        "tick": 0,
+        "counts": {
+          "0": 260911,
+          "1": 1232,
+          "176": 1
+        },
+        "hash": "2db25d915aef9c36",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 32,
+        "counts": {
+          "0": 260829,
+          "1": 1232,
+          "14": 8,
+          "176": 75
+        },
+        "hash": "e397739fbb4f85be",
+        "zones": {
+          "above_seed": 66,
+          "high": 0,
+          "left": 0,
+          "right": 60
+        }
+      },
+      {
+        "tick": 128,
+        "counts": {
+          "0": 260760,
+          "1": 1232,
+          "14": 8,
+          "176": 144
+        },
+        "hash": "3e3d4e0e986039e0",
+        "zones": {
+          "above_seed": 120,
+          "high": 0,
+          "left": 0,
+          "right": 117
+        }
+      },
+      {
+        "tick": 256,
+        "counts": {
+          "0": 260760,
+          "1": 1232,
+          "14": 8,
+          "176": 144
+        },
+        "hash": "90bf810ad0743d7f",
+        "zones": {
+          "above_seed": 120,
+          "high": 0,
+          "left": 0,
+          "right": 117
+        }
+      },
+      {
+        "tick": 512,
+        "counts": {
+          "0": 260760,
+          "1": 1232,
+          "14": 8,
+          "176": 144
+        },
+        "hash": "3c6bcd1e1cf59c68",
+        "zones": {
+          "above_seed": 120,
+          "high": 0,
+          "left": 0,
+          "right": 117
+        }
+      }
+    ],
+    "adjacent_right": [
+      {
+        "tick": 0,
+        "counts": {
+          "0": 260911,
+          "1": 1232,
+          "176": 1
+        },
+        "hash": "b8d7b2882e730b00",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 32,
+        "counts": {
+          "0": 260829,
+          "1": 1232,
+          "14": 7,
+          "176": 75,
+          "7": 1
+        },
+        "hash": "078a7881d2d429e5",
+        "zones": {
+          "above_seed": 67,
+          "high": 0,
+          "left": 59,
+          "right": 0
+        }
+      },
+      {
+        "tick": 128,
+        "counts": {
+          "0": 260772,
+          "1": 1232,
+          "14": 7,
+          "176": 132,
+          "7": 1
+        },
+        "hash": "1311971ccd4b708e",
+        "zones": {
+          "above_seed": 123,
+          "high": 0,
+          "left": 104,
+          "right": 0
+        }
+      },
+      {
+        "tick": 256,
+        "counts": {
+          "0": 260772,
+          "1": 1232,
+          "14": 7,
+          "176": 132,
+          "7": 1
+        },
+        "hash": "425e96f92c945355",
+        "zones": {
+          "above_seed": 123,
+          "high": 0,
+          "left": 104,
+          "right": 0
+        }
+      },
+      {
+        "tick": 512,
+        "counts": {
+          "0": 260772,
+          "1": 1232,
+          "14": 7,
+          "176": 132,
+          "7": 1
+        },
+        "hash": "400d72f4d6b12c82",
+        "zones": {
+          "above_seed": 123,
+          "high": 0,
+          "left": 104,
+          "right": 0
+        }
+      }
+    ],
+    "distant_wall": [
+      {
+        "tick": 0,
+        "counts": {
+          "0": 260911,
+          "1": 1232,
+          "176": 1
+        },
+        "hash": "d2d0b97f0f1fed5b",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 32,
+        "counts": {
+          "0": 260911,
+          "1": 1232,
+          "176": 1
+        },
+        "hash": "5e5d5414559f457f",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 128,
+        "counts": {
+          "0": 260911,
+          "1": 1232,
+          "176": 1
+        },
+        "hash": "f448a1ed61edd91f",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 256,
+        "counts": {
+          "0": 260911,
+          "1": 1232,
+          "176": 1
+        },
+        "hash": "929aba1fb6d57d86",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 512,
+        "counts": {
+          "0": 260911,
+          "1": 1232,
+          "176": 1
+        },
+        "hash": "0a4e38ec06171791",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      }
+    ],
+    "floor_only": [
+      {
+        "tick": 0,
+        "counts": {
+          "0": 261631,
+          "1": 512,
+          "176": 1
+        },
+        "hash": "3541aa6d443179c8",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 32,
+        "counts": {
+          "0": 261631,
+          "1": 512,
+          "176": 1
+        },
+        "hash": "dd5ccab5ad14646d",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 128,
+        "counts": {
+          "0": 261631,
+          "1": 512,
+          "176": 1
+        },
+        "hash": "11c8f498f05cc9cd",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 256,
+        "counts": {
+          "0": 261631,
+          "1": 512,
+          "176": 1
+        },
+        "hash": "7c0b65efb7a5ce9c",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      {
+        "tick": 512,
+        "counts": {
+          "0": 261631,
+          "1": 512,
+          "176": 1
+        },
+        "hash": "31b6fab239509a7b",
+        "zones": {
+          "above_seed": 0,
+          "high": 0,
+          "left": 0,
+          "right": 0
+        }
+      }
+    ]
+  },
+  "roster_native_render_verified_unchanged": 132,
+  "source": {
+    "atlas_base": "cd18c4eb611dfccce1a1a7ec3a2d3e64faaa35ed",
+    "roster_blob": "c1da87a549dbaf4564363fc807863cd44e349de4",
+    "package_commit": "cca90f792582099047a5809de7c142fdd81883b1",
+    "embedded_native_source_commit": "4a45d2381a54532edbcf67304cd76afaf795ad81",
+    "embedded_native_source_tree": "14436285883b55ee3358b162c730d48ef6ea3f0c",
+    "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+    "godot_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "workers": 1,
+    "extent": [
+      512,
+      512
+    ],
+    "wave_flow": false
+  }
+}

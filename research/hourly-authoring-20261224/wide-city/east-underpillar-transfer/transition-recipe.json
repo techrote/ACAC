@@ -1,0 +1,28 @@
+{
+  "schema": "bounded-play-schema2",
+  "extent": [
+    8192,
+    512
+  ],
+  "parent_sha256": "d6b3d9520e14e405fa89cced7ddad8cbd9bb0da4bf30a10ed28bc338223cdf7e",
+  "target_sha256": "9051d17af521ba1d948e1ea77572b71a6ace6730fb621b8b2a73389c5bac3162",
+  "rects": [
+    [
+      6450,
+      300,
+      60,
+      5,
+      62
+    ]
+  ],
+  "guard": [
+    6450,
+    300,
+    60,
+    5
+  ],
+  "source_actors": 6,
+  "source_edit_stamps": 870,
+  "rear_recipe_sha256": "6357bf570858fd130a0869bb9e2b0b0ed0ea1f31b8888c24d11337477f7df09f",
+  "unchanged_parent_cells": true
+}

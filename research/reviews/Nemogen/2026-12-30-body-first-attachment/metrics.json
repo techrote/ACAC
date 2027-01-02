@@ -1,0 +1,104 @@
+{
+  "panels-nested-anchors": {
+    "baseline": {
+      "n": 64,
+      "strict": 60,
+      "complete": 64,
+      "exact": 16,
+      "connected": 14,
+      "substantial": 14,
+      "opening": 55,
+      "floor": 51,
+      "join": 23,
+      "outside": 1,
+      "tokens": 72763,
+      "p50": 6.7105,
+      "p95": 15.226
+    },
+    "profile": {
+      "n": 64,
+      "strict": 62,
+      "complete": 64,
+      "exact": 34,
+      "connected": 32,
+      "substantial": 26,
+      "opening": 57,
+      "floor": 48,
+      "join": 50,
+      "outside": 1,
+      "tokens": 81353,
+      "p50": 7.5169999999999995,
+      "p95": 20.226
+    },
+    "exact_matched": {
+      "True:False": 4,
+      "True:True": 10,
+      "False:True": 22,
+      "False:False": 22
+    },
+    "connected_matched": {
+      "True:False": 4,
+      "False:True": 21,
+      "False:False": 24,
+      "True:True": 9
+    },
+    "substantial_matched": {
+      "True:False": 5,
+      "False:True": 17,
+      "False:False": 28,
+      "True:True": 8
+    },
+    "paired_strict": 58
+  },
+  "retrofits-nested-anchors": {
+    "baseline": {
+      "n": 64,
+      "strict": 61,
+      "complete": 64,
+      "exact": 44,
+      "connected": 30,
+      "substantial": 30,
+      "opening": 54,
+      "floor": 55,
+      "join": 60,
+      "outside": 4,
+      "tokens": 78706,
+      "p50": 6.8315,
+      "p95": 15.628
+    },
+    "profile": {
+      "n": 64,
+      "strict": 56,
+      "complete": 63,
+      "exact": 38,
+      "connected": 37,
+      "substantial": 35,
+      "opening": 53,
+      "floor": 46,
+      "join": 49,
+      "outside": 4,
+      "tokens": 86347,
+      "p50": 7.1665,
+      "p95": 14.437
+    },
+    "exact_matched": {
+      "True:True": 25,
+      "True:False": 13,
+      "False:True": 11,
+      "False:False": 4
+    },
+    "connected_matched": {
+      "True:True": 16,
+      "True:False": 9,
+      "False:True": 19,
+      "False:False": 9
+    },
+    "substantial_matched": {
+      "True:True": 16,
+      "True:False": 9,
+      "False:True": 17,
+      "False:False": 11
+    },
+    "paired_strict": 53
+  }
+}

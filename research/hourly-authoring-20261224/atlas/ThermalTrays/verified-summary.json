@@ -1,0 +1,331 @@
+{
+  "ticks": [
+    0,
+    8,
+    24,
+    64
+  ],
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    136,
+    96
+  ],
+  "native_captures": 24,
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "WaxCold": {
+      "source_plane_sha256": "ff89c188f0c7b329a180cac922c22f650c4149f58c5052e2ea6e7e724fead50e",
+      "whole_reset_sha256": "cc2ee8308d4ffc6fe6120cc9a5d9c1a83e66ef723573eb7480c7520c5a5312d6",
+      "frame_sha256": [
+        "6e355462f792be8b539fb70a0ce2c49b56ea99d29ad23865ad1a0948ba2c38c8",
+        "5a71a2d0331c693a831bcf0da5027c0e4bcf488eafb1c88a187b0f0131e66ca1",
+        "b7378beccd690c29cc60064a32dc0e9a06be8f2b9580f6b9750c6bd0ad098925",
+        "cec66219eed204026dd6f5de43645a8efdf1ceb7e7fd50881f62de5f94eed796"
+      ],
+      "material": 125,
+      "counts": [
+        312,
+        312,
+        312,
+        312
+      ],
+      "same_footprint": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "histograms": [
+        {
+          "125": 312,
+          "28": 348
+        },
+        {
+          "125": 312,
+          "28": 348
+        },
+        {
+          "125": 312,
+          "28": 348
+        },
+        {
+          "125": 312,
+          "28": 348
+        }
+      ],
+      "sample_sha256": [
+        "931271514320d4c9e67cc7a3cd0a33cad89e3bd07b25c6bd9900b33fc553976c",
+        "931271514320d4c9e67cc7a3cd0a33cad89e3bd07b25c6bd9900b33fc553976c",
+        "931271514320d4c9e67cc7a3cd0a33cad89e3bd07b25c6bd9900b33fc553976c",
+        "931271514320d4c9e67cc7a3cd0a33cad89e3bd07b25c6bd9900b33fc553976c"
+      ]
+    },
+    "WaxLava": {
+      "source_plane_sha256": "ed5247c8968b3d7dc1c65c5abefb1224b9a228a403aa67cdfbb2b5d871eb7055",
+      "whole_reset_sha256": "c9666fdb5cb24b4e189cf222db18fedf5543b9ed3a225294d395e42b0af40d65",
+      "frame_sha256": [
+        "61027a14fcc1937cdf68a6c5a5be2d8f3d64cb7abedeb9b96ecb0532f42a5b74",
+        "0aa40fda54bc3d37ab448d7440e988402b9965f24022b2e2f8de25bfc9813698",
+        "c4bc0407f2ee5a5f66f410ad7ce071a05711a98af96f90e51c1176f78f46e19d",
+        "e44cf104a97fe0f1cf9a5bf08c7f739ce7fc92146a5b485be81cbadeb1fa8833"
+      ],
+      "material": 125,
+      "counts": [
+        312,
+        257,
+        134,
+        0
+      ],
+      "same_footprint": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "histograms": [
+        {
+          "125": 312,
+          "28": 348,
+          "8": 182
+        },
+        {
+          "125": 257,
+          "16": 55,
+          "28": 348,
+          "8": 182
+        },
+        {
+          "125": 134,
+          "16": 178,
+          "28": 348,
+          "6": 17,
+          "8": 182
+        },
+        {
+          "16": 312,
+          "28": 348,
+          "4": 25,
+          "6": 257,
+          "8": 182
+        }
+      ],
+      "sample_sha256": [
+        "e2c5aeeda73099d3b1b5f036ba07f9f86062467130dcfa22a219eae9f1da894a",
+        "86d2b504421238a17026418121ef0f9c4c18d1395a06c9babc0d803dae32a45b",
+        "16896cf7137ec0affbf79675c8977f8547ffa2a48473f4d1185b2766e8957a1d",
+        "40ba2848627ca259c25b9530d9831cd4c2084a01dc6d1380cfac310d872e6b2c"
+      ]
+    },
+    "ShieldCold": {
+      "source_plane_sha256": "e7228479e8eba210815fc8bb267218e6eefd456b90d24c2a10c934f1b198089f",
+      "whole_reset_sha256": "2f0c953b6227f881a17191d7d67095c2989a71b2fa8e398ba342ead0e2208824",
+      "frame_sha256": [
+        "ef53d551d05dd2f88283143a55534b942d3dcc817609e504c74e15765afcc2fa",
+        "7a3d0c2383fea7a1a1a5513779467c0792641c5acb718f95a912f3eac897212d",
+        "61055cbe78cbdf79748e908f7e9910cc3c67758b22a0becf9826b823660bdc50",
+        "5c266706eee03ac6deb51d30d60f3e2d63f53978ce64513c9ec503b67834e461"
+      ],
+      "material": 131,
+      "counts": [
+        312,
+        312,
+        312,
+        312
+      ],
+      "same_footprint": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "histograms": [
+        {
+          "131": 312,
+          "28": 348
+        },
+        {
+          "131": 312,
+          "28": 348
+        },
+        {
+          "131": 312,
+          "28": 348
+        },
+        {
+          "131": 312,
+          "28": 348
+        }
+      ],
+      "sample_sha256": [
+        "c37031aebf037a9c8f86f91387efdf0fcc7e5110d05eb13055e1fa7ec903be3f",
+        "c37031aebf037a9c8f86f91387efdf0fcc7e5110d05eb13055e1fa7ec903be3f",
+        "c37031aebf037a9c8f86f91387efdf0fcc7e5110d05eb13055e1fa7ec903be3f",
+        "c37031aebf037a9c8f86f91387efdf0fcc7e5110d05eb13055e1fa7ec903be3f"
+      ]
+    },
+    "ShieldLava": {
+      "source_plane_sha256": "db914e8a46b947986a1a74a982775a2baecacd23219dbe9f820c86a85818ae7f",
+      "whole_reset_sha256": "613c55734b536a79269dc6646362ea96f564f44268d3f7f02848dfdd3874c2d1",
+      "frame_sha256": [
+        "a9f905dfc65b32fa76d73f23a003f3e198915cc756c0113602a8b0259072b026",
+        "fbfa3090cb7391a4b1b0bee7d17edb6947ed49316c21945ffd3c7c65d95a969b",
+        "4636c2ed1e0eaa10b1f1a1d72af685cdfd8c73981182a20ab259a1e92b3f375c",
+        "d06c7d97759973aec08413add5e859d3c4dc9297557fb19afd3381470184cfcf"
+      ],
+      "material": 131,
+      "counts": [
+        312,
+        312,
+        312,
+        312
+      ],
+      "same_footprint": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "histograms": [
+        {
+          "131": 312,
+          "28": 348,
+          "8": 182
+        },
+        {
+          "131": 312,
+          "28": 348,
+          "8": 182
+        },
+        {
+          "131": 312,
+          "28": 348,
+          "8": 182
+        },
+        {
+          "131": 312,
+          "28": 348,
+          "8": 182
+        }
+      ],
+      "sample_sha256": [
+        "8635426a0988dedabe78625d46902647bb5d6a45dfe94a6f88bc5c945bb553fd",
+        "8635426a0988dedabe78625d46902647bb5d6a45dfe94a6f88bc5c945bb553fd",
+        "8635426a0988dedabe78625d46902647bb5d6a45dfe94a6f88bc5c945bb553fd",
+        "8635426a0988dedabe78625d46902647bb5d6a45dfe94a6f88bc5c945bb553fd"
+      ]
+    },
+    "IceCold": {
+      "source_plane_sha256": "92c49c9d2f0be11a2b7f35a9425df31eaba35c540c67aa852e8e81dc198f0a6f",
+      "whole_reset_sha256": "331ac3f3b7e8bfb19232af16020ec2dcd0994a7ab2b6019556e9ddb487717879",
+      "frame_sha256": [
+        "e28698b739bb755b85540f3851be7c294eea8070f7530b4a2289eb1f2fc1170c",
+        "cc754c1514540b48b120eb64e847e41020ab00a4473b6182b1f52c64c84a277b",
+        "35de7965f20f2350e72f894fe2f73019f10bb9da3feaa6da082137aeafffea07",
+        "aaf220ad661b89819d1aea79f84a17cd4707bb13fd93f5e1095b24f51f0db075"
+      ],
+      "material": 9,
+      "counts": [
+        312,
+        312,
+        312,
+        312
+      ],
+      "same_footprint": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "histograms": [
+        {
+          "28": 348,
+          "9": 312
+        },
+        {
+          "28": 348,
+          "9": 312
+        },
+        {
+          "28": 348,
+          "9": 312
+        },
+        {
+          "28": 348,
+          "9": 312
+        }
+      ],
+      "sample_sha256": [
+        "ca5a016137eeb68f54cbf20870eebcf25d1e0c3c1fb36aeb273fc772d8e78728",
+        "ca5a016137eeb68f54cbf20870eebcf25d1e0c3c1fb36aeb273fc772d8e78728",
+        "ca5a016137eeb68f54cbf20870eebcf25d1e0c3c1fb36aeb273fc772d8e78728",
+        "ca5a016137eeb68f54cbf20870eebcf25d1e0c3c1fb36aeb273fc772d8e78728"
+      ]
+    },
+    "IceLava": {
+      "source_plane_sha256": "67b3bd8a2e64b8b2c12a42c779e64622dcdaa2d6e04fc282e70bd84d909bbaaf",
+      "whole_reset_sha256": "6ac2b43ff738263c4c3399f9579abdd9272e0890956990af3c41836dcfcf45ba",
+      "frame_sha256": [
+        "ee8c3bcf4d74a544e3bf3aa1ce6b8cffb8a47ed9197ba80f108431091c641ff2",
+        "09196258e8b2c40554630c1c2765945490720c88f8abde8563392d2a7dbc13d4",
+        "c2e903af9a7cb9d940fbf90bb992434a29dcdf1984a4b2125666d8aba2c38064",
+        "0199afe21e03e8f4134b6867a65ac9f83c816e6a284b3f6b0f79fe951f6828ea"
+      ],
+      "material": 9,
+      "counts": [
+        312,
+        207,
+        72,
+        81
+      ],
+      "same_footprint": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "histograms": [
+        {
+          "28": 348,
+          "8": 182,
+          "9": 312
+        },
+        {
+          "13": 100,
+          "22": 96,
+          "28": 348,
+          "3": 18,
+          "8": 82,
+          "9": 207
+        },
+        {
+          "13": 181,
+          "22": 174,
+          "28": 348,
+          "3": 116,
+          "8": 1,
+          "9": 72
+        },
+        {
+          "13": 182,
+          "22": 25,
+          "28": 348,
+          "3": 101,
+          "9": 81
+        }
+      ],
+      "sample_sha256": [
+        "a0bceffc0275c685f0f53d308b244c84ba119c7d209eb0d5d8f3d318bccdce34",
+        "11d203ef5d583bbe321d7a95ecd024d755e5ef1a7d8d3012cc3d5b9614efd402",
+        "e557c77e4c3c8ff5d1c01d3b30d6eace99e7e01b4c47bada04a6f5b77d8fa90f",
+        "0d724a920d3cbb688677217a6e413d3536d17553670919a121cfdae3348a73d0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "source_id": "service-loops-1226-terra-0322",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 87,
+        "floor_y": 88,
+        "clear_depth": 8,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 44,
+        "floor_y": 45,
+        "clear_depth": 8,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1271",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 18,
+        "floor_y": 19,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 75,
+        "floor_y": 76,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1760",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 48,
+        "y1": 83,
+        "floor_y": 84,
+        "clear_depth": 18,
+        "tag": "popening",
+        "at_top_border": false
+      },
+      {
+        "side": "right",
+        "y0": 67,
+        "y1": 101,
+        "floor_y": 102,
+        "clear_depth": 12,
+        "tag": "popening",
+        "at_top_border": false
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1764",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 43,
+        "y1": 62,
+        "floor_y": 63,
+        "clear_depth": 28,
+        "tag": "popening",
+        "at_top_border": false
+      }
+    ]
+  }
+]

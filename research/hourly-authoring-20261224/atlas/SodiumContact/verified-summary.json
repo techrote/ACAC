@@ -1,0 +1,517 @@
+{
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    215,
+    96
+  ],
+  "ticks": [
+    0,
+    2,
+    8,
+    32,
+    96
+  ],
+  "fixture_adapter": "Workbench 047a8d743f8f",
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "native_captures": 30,
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "SodiumDry": {
+      "material": 25,
+      "wet": false,
+      "start_sha256": "f8fa871d31380596a1d8416e24605eb2d7c897146f26cc59d3956ecd263b8049",
+      "reset_material_sha256": "6cbd2bc75483844f92b39422ad6369c23e25ec6949a7927ee38695689765adb9",
+      "target_cells": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "hist": [
+        {
+          "25": 64,
+          "28": 920
+        },
+        {
+          "25": 64,
+          "28": 920
+        },
+        {
+          "25": 64,
+          "28": 920
+        },
+        {
+          "25": 64,
+          "28": 920
+        },
+        {
+          "25": 64,
+          "28": 920
+        }
+      ],
+      "bounds": [
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          68,
+          101,
+          75
+        ],
+        [
+          94,
+          74,
+          101,
+          81
+        ],
+        [
+          87,
+          88,
+          107,
+          94
+        ],
+        [
+          87,
+          88,
+          107,
+          94
+        ]
+      ],
+      "crop_sha256": [
+        "f0b422f438d6a8fe80434c24919e164c3e3ee8743ff6eb2cd93bfc52b5cb2a7e",
+        "69ed75a742d69e85d912041941674e06e7f39abe56f2de14b0fdf3fa8c86e828",
+        "ddfdb385e3a0d5e62406e99d9d793863bd50ed605cb0d3a6bb58ad60cf8024ee",
+        "68e63aa282a59b2d0b492b73a0913b83e396a5b2b8eb1f77d48635d4c96e0f03",
+        "68e63aa282a59b2d0b492b73a0913b83e396a5b2b8eb1f77d48635d4c96e0f03"
+      ],
+      "frame_sha256": [
+        "123eaa9310bafc57cd07735dcc968fdd87e7e4ea0c5ad96ded9a19491083f0ee",
+        "6bf179253a17c299f7a7222ffd8aa551066775ec5c99e02733d3d285428ee974",
+        "de1b54ef089589d93c84a40b4a64b2f71bb6c32c42647035103e029c3a511228",
+        "fc2980ee8d294ad1d28e33d121eaa88ab7c7a49936b03af43537d572593a386e",
+        "6a0cfbd8d926a5a7258c91298666e646ea109931f33a7d067998f01822f68588"
+      ]
+    },
+    "SodiumWet": {
+      "material": 25,
+      "wet": true,
+      "start_sha256": "4db442637670c1951c8c52f67b311c56bb5397095f3a306f4fdb6cb04bd8d10d",
+      "reset_material_sha256": "13415df62b1d29debbf5b9cec9f75772a27b610cf21833db554c33a3c592020c",
+      "target_cells": [
+        64,
+        56,
+        35,
+        0,
+        0
+      ],
+      "hist": [
+        {
+          "25": 64,
+          "28": 920,
+          "3": 2560
+        },
+        {
+          "22": 8,
+          "25": 56,
+          "28": 920,
+          "3": 2552,
+          "6": 8
+        },
+        {
+          "22": 30,
+          "25": 35,
+          "28": 920,
+          "3": 2530,
+          "4": 1,
+          "6": 28
+        },
+        {
+          "22": 87,
+          "28": 920,
+          "3": 2502,
+          "4": 23,
+          "6": 41
+        },
+        {
+          "28": 920,
+          "3": 2503,
+          "4": 2,
+          "6": 37
+        }
+      ],
+      "bounds": [
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          92,
+          68,
+          103,
+          74
+        ],
+        [
+          92,
+          72,
+          103,
+          75
+        ],
+        [],
+        []
+      ],
+      "crop_sha256": [
+        "a73351ea23df41bd2e9d5325d43fa75a0ba5491377e679282eb5aa779fec026e",
+        "d56a7beb79cbbb9f77aa0cf2e79a20294f1f888539fd5b9340be67e2ca4d5f58",
+        "4de65597145740275554ab4de4d94438d74b3512ceffe5521dca8f58b80de349",
+        "66e1506a5599f362f3b7bad4e3a38be33ac7903ff95314fd8c182046a9cbaf46",
+        "c3779afa73b664da760a7189c847ae552602face570de881e64abd7baee90765"
+      ],
+      "frame_sha256": [
+        "d0231dba929bdcd0d34a39d501fbf065962ce838231eed20f6393fa8959d5f38",
+        "2d476cc076207f3fbdd787727dbc7213783b9d48553a81d765cf7909e2bd33a7",
+        "31510c12e42ecd20475578050a2e689fe19cfc5ce9a680cd83629d4b8c701d47",
+        "749279f13c58cba67a32f72d9f71f9a98793484a5a74024fcde64ae3b69e301c",
+        "c155e4f49d7e0c9c373685e19d9ed5a06b839a5858d8f3e3836b3c7834650049"
+      ]
+    },
+    "SaltDry": {
+      "material": 23,
+      "wet": false,
+      "start_sha256": "b76b97d07049c2e37b7674e0001552678a9cf4f1aaaa21bed5782cd5e0812b92",
+      "reset_material_sha256": "52fc41bea3900adef3f2d7b7021a1eef2ccf2e106b224c59b31eb880cdb0167d",
+      "target_cells": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "hist": [
+        {
+          "23": 64,
+          "28": 920
+        },
+        {
+          "23": 64,
+          "28": 920
+        },
+        {
+          "23": 64,
+          "28": 920
+        },
+        {
+          "23": 64,
+          "28": 920
+        },
+        {
+          "23": 64,
+          "28": 920
+        }
+      ],
+      "bounds": [
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          68,
+          101,
+          75
+        ],
+        [
+          94,
+          74,
+          101,
+          81
+        ],
+        [
+          87,
+          88,
+          107,
+          94
+        ],
+        [
+          87,
+          88,
+          107,
+          94
+        ]
+      ],
+      "crop_sha256": [
+        "c88325d33a5082958cee6ceda5ff092bd0d168805dd4e600da45d66d0f703751",
+        "b8fab53cb0699e578fbf3b881b40bd8a34eca65d9cbc43eca270e15814a61f65",
+        "caadd3fb9175aff2d2d8f72c252984c58cc5907b99bfe998602b98d4d0adba78",
+        "ca94fba3411e7e69d8e07dde958666d3e71f638a4cf5c8a417eb2e785c55a84c",
+        "ca94fba3411e7e69d8e07dde958666d3e71f638a4cf5c8a417eb2e785c55a84c"
+      ],
+      "frame_sha256": [
+        "64c70f06e594f8f0a4187f71132bbe0868b0adefd6cb1a0598611451b4c41cbf",
+        "f209ab7f4f8e6823a73b0cffe68928fc8d281195587c45d98249f0c11142a598",
+        "833e76291248e79334d4492aadf990679b4b53306d2241cb0271a255ed0dade5",
+        "a21da75e9985dc6245206aa0a2f4f72970ad83bf69cd4bc8a77ade52f776ff46",
+        "775911938ef87edce3dab0d37c1cae845b5fe7a7f2743f1d93ffc0b6bbe2050c"
+      ]
+    },
+    "SaltWet": {
+      "material": 23,
+      "wet": true,
+      "start_sha256": "be75793728cb1e94af1bd80f6ece1a349d04627ddf5b7a1a645446b618351cf4",
+      "reset_material_sha256": "0cdf5dbb1bfe6b265b2726eb856ec18b8973c2cda89c049006ce3b6481b0f1e5",
+      "target_cells": [
+        64,
+        54,
+        13,
+        0,
+        0
+      ],
+      "hist": [
+        {
+          "23": 64,
+          "28": 920,
+          "3": 2560
+        },
+        {
+          "23": 54,
+          "24": 20,
+          "28": 920,
+          "3": 2550
+        },
+        {
+          "23": 13,
+          "24": 102,
+          "28": 920,
+          "3": 2520
+        },
+        {
+          "24": 128,
+          "28": 920,
+          "3": 2531
+        },
+        {
+          "24": 128,
+          "28": 920,
+          "3": 2543
+        }
+      ],
+      "bounds": [
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          92,
+          66,
+          103,
+          75
+        ],
+        [
+          91,
+          67,
+          105,
+          81
+        ],
+        [],
+        []
+      ],
+      "crop_sha256": [
+        "b8ab9407603ef3a64e742c25a4bd1e4581be37a564d408d011af1dd27fe475da",
+        "22425a4d49edb735a9e62d911e818cdd31959f9909a4a3f6da39f6ffe078a3e9",
+        "d48d90dcc11db4652c4a1358d1d8790d231b442eb6c412716c78297e36b39fa6",
+        "f75ff147199c7c903c9e95b0fa7e1896394c97775f1db0945e33cc288f9c2889",
+        "47c9b3013e0cf0bac2b475899cbcd8395f5dbd9f2b430ff343d16b5822e0fd8c"
+      ],
+      "frame_sha256": [
+        "0481bf384b86fcb34f1ef41fa552cda8cc763aa78274dda0a70e05e33f3e018b",
+        "e86e140c150e67f7362fb8ac45b995c5824236e64d15bc0c970dd278a92c6d7a",
+        "6947e9e5ae677ddc1259394c9515b73b8217009dddd851e755cb19789c9a4fab",
+        "fdf241e1cf55b1f2589c44f2be4cc6e290f4b43f174461397bfe340308eede2e",
+        "98638e660845846da740259430094b2864300cfb162b8fcad435afebaaee28ee"
+      ]
+    },
+    "WallDry": {
+      "material": 1,
+      "wet": false,
+      "start_sha256": "7913e4e883852eb0a1a0606450cdc9ba1f8c25372852b4434f071a8fbcb89f36",
+      "reset_material_sha256": "84e7a76bd43bbdb5b26afb32734cac722d92a795e789813656d595477c145a35",
+      "target_cells": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "hist": [
+        {
+          "1": 64,
+          "28": 920
+        },
+        {
+          "1": 64,
+          "28": 920
+        },
+        {
+          "1": 64,
+          "28": 920
+        },
+        {
+          "1": 64,
+          "28": 920
+        },
+        {
+          "1": 64,
+          "28": 920
+        }
+      ],
+      "bounds": [
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          66,
+          101,
+          73
+        ]
+      ],
+      "crop_sha256": [
+        "89fbaf98cda260ffe5f0ffac694bdfbf8f9986c4d0ba5d76511befe46e991898",
+        "89fbaf98cda260ffe5f0ffac694bdfbf8f9986c4d0ba5d76511befe46e991898",
+        "89fbaf98cda260ffe5f0ffac694bdfbf8f9986c4d0ba5d76511befe46e991898",
+        "89fbaf98cda260ffe5f0ffac694bdfbf8f9986c4d0ba5d76511befe46e991898",
+        "89fbaf98cda260ffe5f0ffac694bdfbf8f9986c4d0ba5d76511befe46e991898"
+      ],
+      "frame_sha256": [
+        "70c29b1e91f0080d5d81f3ba2ddc60c9a9063fcee9d4405b97137b8959c155b0",
+        "25ecdf90a7ee5179d0c40a1c94d6240e279a70922be08051228a2b074443c268",
+        "7904dcc1e2e7ecc9d3e7bdd34367ad93a60dbdd6f6ef8314496627380c2ecb13",
+        "7689b66fed2426130723509cfbca5246d36d8d865b6c9898d09e76654fb9632e",
+        "5c76ffab78cda40b54c8dccee8fe4044c5bac251390c1ab3d5b57ff5949c0102"
+      ]
+    },
+    "WallWet": {
+      "material": 1,
+      "wet": true,
+      "start_sha256": "04b8aa770987d1bde69d41a2d61ff659fa0efc9dc6cd76f88afd2bb471737325",
+      "reset_material_sha256": "d5dbf501b71862731ae741e2b0a04e5563f1467e56894616143509b9e185b6c1",
+      "target_cells": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "hist": [
+        {
+          "1": 64,
+          "28": 920,
+          "3": 2560
+        },
+        {
+          "1": 64,
+          "28": 920,
+          "3": 2560
+        },
+        {
+          "1": 64,
+          "28": 920,
+          "3": 2560
+        },
+        {
+          "1": 64,
+          "28": 920,
+          "3": 2583
+        },
+        {
+          "1": 64,
+          "28": 920,
+          "3": 2600
+        }
+      ],
+      "bounds": [
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          66,
+          101,
+          73
+        ],
+        [
+          94,
+          66,
+          101,
+          73
+        ]
+      ],
+      "crop_sha256": [
+        "4e4e838289c427af95427859798025e88c0a59b996f9e82cf03006a46055184b",
+        "4e4e838289c427af95427859798025e88c0a59b996f9e82cf03006a46055184b",
+        "4e4e838289c427af95427859798025e88c0a59b996f9e82cf03006a46055184b",
+        "d4bd3272b5715829b0ba1fbab12b0625f5f4c11c31000a442e36956fdc4934d6",
+        "0afbee531f1dcb3d21e44172a11bdc1d5f1ce0aa84189d68d0f69ada74235dac"
+      ],
+      "frame_sha256": [
+        "b5d08f068ecdbce79ef00832b2fd59079efce1608b4218816becb90d5f811074",
+        "24da202bfb0e62fdd6f22c622b5620e3a0421537b0b6b709117dcdd6a2e8ce59",
+        "6532ea8b7de954a82fb3df0242d9562fb2695739afe883d221820e63309d715e",
+        "61c5937a6de33195383711565a00e7da231c7c994ea6b3cc563869effd0631cd",
+        "51a06fe2e8b5c2f266de2a9825fb4ef75ffa45ffa926625b90961febc70c5b6a"
+      ]
+    }
+  }
+}

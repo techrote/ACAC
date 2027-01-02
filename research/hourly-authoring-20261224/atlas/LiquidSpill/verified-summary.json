@@ -1,0 +1,221 @@
+{
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    215,
+    96
+  ],
+  "ticks": [
+    0,
+    2,
+    8,
+    32,
+    96
+  ],
+  "fixture_adapter": "Workbench 047a8d743f8f",
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "native_captures": 15,
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "MercurySpill": {
+      "material": 33,
+      "start_sha256": "5b015b48004ce26a079a2f5a924c468ac0dd9a090c755eed4e9c819c9d35e873",
+      "reset_material_sha256": "1fbaf985aed6b3f64aee28d93a077980d999b7a85b066a3168ef6d794f948d63",
+      "cells": [
+        460,
+        460,
+        460,
+        460,
+        460
+      ],
+      "receiver_occupied_cells": [
+        0,
+        0,
+        0,
+        19,
+        84
+      ],
+      "bounds": [
+        [
+          43,
+          51,
+          88,
+          60
+        ],
+        [
+          41,
+          51,
+          90,
+          61
+        ],
+        [
+          36,
+          51,
+          96,
+          67
+        ],
+        [
+          36,
+          51,
+          99,
+          91
+        ],
+        [
+          36,
+          52,
+          114,
+          96
+        ]
+      ],
+      "crop_sha256": [
+        "63024e5e3024fc43c2e69efc8b351c1d6ec102fedc384f0b8a98abaeea2ce68a",
+        "01af2fc51526cdede1c32f83fb9a610158408337ed3fc6c160a1ccc2ec798f0e",
+        "568d1f35fa5bbeed4fc2e06ddf482d62f7963d26aa3fb72c892461c90ad4c220",
+        "3770e115c72a068d8d2a669a0f16d8f97c275bd4048be2dd4416e507420c58d8",
+        "c089c83996e957ad16dc22439639b920948da064c055305f8502bca5092b84c8"
+      ],
+      "frame_sha256": [
+        "735ac3b1907b97f832ab468f195a6362535d1775fa9f15174306102617ce15f4",
+        "67567f303afe1c01ddb6478b458e9354603a46ce836b07b4fe658f8b0db19381",
+        "6ae756ee445de61786a2e087836d83260960502539aa2550ad2c892412481fa4",
+        "7fcd598c444f99fedb688139f00ebadebb26b1793a94f45ce62a87563f1af636",
+        "7d7bedff5698ba0ce4e6857c66ab0b1a0786a069fedef7583d4c45f12cd44d0b"
+      ]
+    },
+    "WaterSpill": {
+      "material": 3,
+      "start_sha256": "0a4b2670b2957bb2c14e716ba16d01a6dd1d9bf5fec3334b0a0f207c3d36e2bb",
+      "reset_material_sha256": "ed008afd6637c5349ef1eeee836a0d3d5d7071b26f2446364d65b46e840630af",
+      "cells": [
+        460,
+        481,
+        502,
+        513,
+        586
+      ],
+      "receiver_occupied_cells": [
+        0,
+        0,
+        15,
+        46,
+        192
+      ],
+      "bounds": [
+        [
+          43,
+          51,
+          88,
+          60
+        ],
+        [
+          40,
+          51,
+          90,
+          66
+        ],
+        [
+          36,
+          51,
+          91,
+          96
+        ],
+        [
+          36,
+          51,
+          113,
+          96
+        ],
+        [
+          36,
+          52,
+          175,
+          96
+        ]
+      ],
+      "crop_sha256": [
+        "5ddaf5e478c6e5c633eee4bae65d06329fcc3e28daad1db1356b263096be191f",
+        "b097ac9bf9bfeff866a8ea46df635e61571d97ccf51860bb2a158f23d68df97e",
+        "de4f79f56756cf83e1d5a3934f7206230862f2dbc18d90b84ef37d19488362d0",
+        "0f809bf1edfdf3d4a6a5b3b7b28fe0a41a883b6af5247d7f21bc5ce257664c5b",
+        "5417fbedaaade779bcf1dc5876860c6f726c303ed66bc110e3fc771d15dd2a5b"
+      ],
+      "frame_sha256": [
+        "c9d57a827d921ea4ece624c747faffb8aa04d11047bf3ad338d88993ded5524d",
+        "0ee0975d0c617a22a05ff8a1fd0c8a4296001ef3f2edea2a3c3ae2fbdd4dc2a5",
+        "970a9e9140fb7e616defe6d0088df9f5c87f3eb95c5dbe7642194db7370868b9",
+        "eb7de3cfdf0f65e91db2afa8ac6680df5a0089b477b824f740b069235b406967",
+        "8fa9b1e4a3a94fe70bfed1ee3542d6f8cac965079d6b9ed484f3828630891c53"
+      ]
+    },
+    "WallControl": {
+      "material": 1,
+      "start_sha256": "945d348cdfe5a8d74b5dfa12be15366e14818d0c938038076a95d20e472eac66",
+      "reset_material_sha256": "4e2950887006d3287e592645b46c81448f92cb7663d3ae75d9d9862568b22997",
+      "cells": [
+        460,
+        460,
+        460,
+        460,
+        460
+      ],
+      "receiver_occupied_cells": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        [
+          43,
+          51,
+          88,
+          60
+        ],
+        [
+          43,
+          51,
+          88,
+          60
+        ],
+        [
+          43,
+          51,
+          88,
+          60
+        ],
+        [
+          43,
+          51,
+          88,
+          60
+        ],
+        [
+          43,
+          51,
+          88,
+          60
+        ]
+      ],
+      "crop_sha256": [
+        "3782d8fd93bbd79eb52207838178f54ef842af55a02b8668c38d1e07713172d1",
+        "3782d8fd93bbd79eb52207838178f54ef842af55a02b8668c38d1e07713172d1",
+        "3782d8fd93bbd79eb52207838178f54ef842af55a02b8668c38d1e07713172d1",
+        "3782d8fd93bbd79eb52207838178f54ef842af55a02b8668c38d1e07713172d1",
+        "3782d8fd93bbd79eb52207838178f54ef842af55a02b8668c38d1e07713172d1"
+      ],
+      "frame_sha256": [
+        "22926d03dd00d59d1160a9a3357e41aeeabeaeeb7fbe500e5c7c8d986010435e",
+        "2f2c08bc296dea00435621b8f3f4f3d20b3bd861902ae5cf64acd32280349105",
+        "3dda1df8ae6c74f05ffa66b4a85004b672e9d4c55304e45fd1f4e690ff2780ff",
+        "120e3cfc4e3ac2d3005a2da19884b9254972a6ba2e9af03f264cd6c75541f6a1",
+        "ad676a854332810e1eff677b84327b1a4ebebb83955cc7858a504ddf839d2cf3"
+      ]
+    }
+  }
+}

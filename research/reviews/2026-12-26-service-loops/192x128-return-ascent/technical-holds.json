@@ -1,0 +1,49 @@
+[
+  {
+    "id": "service-loops-1226-terra-0249",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 43,
+    "value": {
+      "material": 13.0,
+      "radius": 25.0,
+      "shape": "disc",
+      "x": 170.0,
+      "y": 70.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-0681",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 36,
+    "value": {
+      "material": 27.0,
+      "radius": 20.0,
+      "shape": "disc",
+      "x": 173.0,
+      "y": 40.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-0723",
+    "status": "geometry_refused",
+    "why": "Use a material ID from the workbench paint palette.",
+    "op": 73,
+    "value": {
+      "material": 19.0,
+      "shape": "rectangle",
+      "x0": 70.0,
+      "x1": 117.0,
+      "y0": 95.0,
+      "y1": 101.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-1213",
+    "status": "budget_refused",
+    "why": null,
+    "op": null,
+    "value": null
+  }
+]

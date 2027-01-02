@@ -1,0 +1,314 @@
+{
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    215,
+    96
+  ],
+  "ticks": [
+    0,
+    16,
+    48,
+    112,
+    192
+  ],
+  "fixture_adapter": "Workbench 047a8d743f8f",
+  "renderer": "GTX 1650 SUPER Compatibility",
+  "native_captures": 20,
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "FuelGasSealed": {
+      "material": 132,
+      "input_sha256": "257eac6e0125e10fa1312db10a9be92a268098836dc71d9822b4296341bdba61",
+      "reset_material_sha256": "080878cff8640d1a5b516240f0eaba7493ae823185698b74a6a4cf1942a5c681",
+      "visible_cells": [
+        336,
+        336,
+        336,
+        336,
+        336
+      ],
+      "above_cap_cells": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        [
+          98,
+          64,
+          125,
+          75
+        ],
+        [
+          94,
+          48,
+          130,
+          70
+        ],
+        [
+          83,
+          46,
+          138,
+          56
+        ],
+        [
+          80,
+          46,
+          143,
+          54
+        ],
+        [
+          80,
+          46,
+          143,
+          53
+        ]
+      ],
+      "gas_mask_sha256": [
+        "c56d94b09ba93f55f5356d6bd128082832e461c56d4d6f6230bf9382cf29a170",
+        "821e6a6a1c89c07591af5606528ef98ea65c894d948fa7e96ee9256b8ed759cd",
+        "5df468a3198d9810e9caf79592f97908c6376593a7d7f49c82c57d5a181a54bf",
+        "770a1aa24d81fbf8195b99451d70d77dba7a39829de9a6bb4e91e2965ecacbb6",
+        "b833f30d409ebcb14b17a2b5dbeaa7ba65e32734ade6338b3f46367b9eb1ada3"
+      ],
+      "crop_sha256": [
+        "e676716d9071bb55c252d10ad3aac856407d85f0ddf59a6969a95e8fe2518496",
+        "55de595fd7781a14fe09b66051ebd21ff60644a382ed4df9e5a5f55f934246b9",
+        "bce7e618bf4ef1c6665b6ac1c2551ce0b5d48e6eec498359d220e17d9cc8a195",
+        "c9a32ffdf3bcb0439a3cacffabac17eacf0df55971936f6df56f7bb662ac8a90",
+        "4e1918ba26eb619e94dc64b03880b55aa011d9c8b3dac302fcdfb67cc4b1d87c"
+      ],
+      "frame_sha256": [
+        "c3ff231e4c9f80621a29c34dd55d6ffd2048b3e095a14f935df38eb97207285f",
+        "4123ba4f14c08fd43dd9298edb07c23e93d0f1994e728a7a513e169eed8bf37c",
+        "23d62c5524c78dcd09415a26f2f047e2b9892fa2c04f31dcf84f027937a0ba39",
+        "9ca2aeaee7693bd33bda56fe65dea2dff57df5a2d7dfd6e7af73ce4d8b26ba41",
+        "aaa8362fac51f56daafb5683bdd6e814efd6fbe04bae071d1dfd555123534c76"
+      ]
+    },
+    "FuelGasOpen": {
+      "material": 132,
+      "input_sha256": "c330060b35c6501ae08f564f9d5e9f200bcf25a3d1ac4f37d94f7332f3641c70",
+      "reset_material_sha256": "d69eb0894de4ab6755553228673b509df6f87f72c1ab8a7a8f4edba395870dc5",
+      "visible_cells": [
+        336,
+        336,
+        336,
+        68,
+        42
+      ],
+      "above_cap_cells": [
+        0,
+        0,
+        208,
+        14,
+        3
+      ],
+      "bounds": [
+        [
+          98,
+          64,
+          125,
+          75
+        ],
+        [
+          94,
+          48,
+          130,
+          70
+        ],
+        [
+          86,
+          16,
+          136,
+          52
+        ],
+        [
+          80,
+          16,
+          143,
+          47
+        ],
+        [
+          80,
+          18,
+          143,
+          47
+        ]
+      ],
+      "gas_mask_sha256": [
+        "c56d94b09ba93f55f5356d6bd128082832e461c56d4d6f6230bf9382cf29a170",
+        "821e6a6a1c89c07591af5606528ef98ea65c894d948fa7e96ee9256b8ed759cd",
+        "54b69d62cab7eef0dbc4ae0f3c6cc972a1b48d3df5ee4b6039fe857521dbc548",
+        "bea8f99de02966fa4065dc6e956af03ef26f6198d3acb73400c81097ded53f96",
+        "e704374bfb8b005d37f3198f2043ed0c7b36816d569ad69b30f24dc4aaaf00fa"
+      ],
+      "crop_sha256": [
+        "324383130b857d42abb4165d78e68e38101fd7c49426335622eaf2ef2ab3a043",
+        "8c0ee0a5be6ae8694ce36053415d5e6dd4494f4b79ea4a488173528de4f47ee4",
+        "8d917a6cfcecf71184720e34153095c41ae5f9b6669995ebacf161e14fddaa72",
+        "40c6b3bbb92aa21dc4d63a1f000f17dda0a179083cfd7aff6a91c359330d1cb0",
+        "d2036c08c4f55e33ca0503d2ad1491197f0143c4623cbe702273e665b04f5da9"
+      ],
+      "frame_sha256": [
+        "d585df992d77d79abfeff01dfb2d60a41193efee7ffd4ceb268fca6b68a24015",
+        "c1ada1ce958abada0d276955fcd821c0974b8364cfca7f0c7928a2a7a9a5d830",
+        "e1b1b6a0e56171e52db0be6a9d8840a93169216ecf79ddceba1d23d2a1659261",
+        "dc236a3d09ca08b2d37d71a38d6a1e140e407199db49fef807be0fd9f2e881e5",
+        "6f90a2999be2bd920c5da5f60b91b92366984056d636bb228e55fe1ed936e137"
+      ]
+    },
+    "VapourSealed": {
+      "material": 133,
+      "input_sha256": "ecff48a62237357d8a6cc5255c173d0dc8f22103fb9554afc7e95eb938328813",
+      "reset_material_sha256": "e9970b072815c419171c5f8a6ec419c9ecaeb663d8d96d29ba245345464d532c",
+      "visible_cells": [
+        336,
+        336,
+        336,
+        336,
+        336
+      ],
+      "above_cap_cells": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        [
+          98,
+          64,
+          125,
+          75
+        ],
+        [
+          97,
+          79,
+          126,
+          90
+        ],
+        [
+          80,
+          80,
+          140,
+          90
+        ],
+        [
+          80,
+          82,
+          143,
+          90
+        ],
+        [
+          80,
+          84,
+          143,
+          90
+        ]
+      ],
+      "gas_mask_sha256": [
+        "c56d94b09ba93f55f5356d6bd128082832e461c56d4d6f6230bf9382cf29a170",
+        "6a4eb8380b28a7c28e1dcc805927b7330489f06c9e3d388ebf07a5e4fd2aee77",
+        "3f20705bb009e3a29c55a88efca5658966d153baa37082d4a370cdafd86d355d",
+        "18cde34a5b00bbd73257bff3dbe3b4fbd320b213de4c5bf33ad00cc1f4b0f520",
+        "e0732a67bdbe10a5b8b9f966ef958d1a16c11a32c39d618b491439eb8a71f769"
+      ],
+      "crop_sha256": [
+        "69d7eaf87eb5d9d62e65dae2074aeedf4e3e8b01e499c954151bc6edc7e21c61",
+        "616e9e4c339794b648938f6ede1ec8bf159982963f2062f389617e8947ad9cdd",
+        "e1d2e1397953abf3b78d8f8837cc499a2e3082b357921cebf44cbda21fb6b9b8",
+        "255204ee93febe9d6bf72cb1cdf5bc628664fe319a896e1c15b3492eb27c75e6",
+        "913c557c1b20e32eea9784ff61eee0687a5334cd4c45bbe7cd3b84a4fe238b67"
+      ],
+      "frame_sha256": [
+        "08c00f80bbe834c2b0b6ca40621fe67629501e0de4b42ab0b85452007da0e535",
+        "5d9bd9bf8037938979ba56739e1d0107819e1d257bfc836052f3add7c80ce3b9",
+        "66d77bca087cbf7e9f2a6b8e6a305725715fe8986276df3a031063ee69d088d7",
+        "599ecd1f057b4f4b58bbddece8a9cebee17082ea54ea785e1a559890a6513e7f",
+        "cf2c5b53dbdbaf912e9135c429dccb63e18761e2ea9e248e9020be08541e1a11"
+      ]
+    },
+    "VapourOpen": {
+      "material": 133,
+      "input_sha256": "9f4291b64e26973ec206d3d9d0efb827d61bd489ee3880132a137005076c508a",
+      "reset_material_sha256": "94faa71d6003143b539516941946fe7f16ef5784e317d989ae9a4ab0f1d3505e",
+      "visible_cells": [
+        336,
+        336,
+        336,
+        336,
+        336
+      ],
+      "above_cap_cells": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        [
+          98,
+          64,
+          125,
+          75
+        ],
+        [
+          97,
+          79,
+          126,
+          90
+        ],
+        [
+          80,
+          80,
+          140,
+          90
+        ],
+        [
+          80,
+          82,
+          143,
+          90
+        ],
+        [
+          80,
+          84,
+          143,
+          90
+        ]
+      ],
+      "gas_mask_sha256": [
+        "c56d94b09ba93f55f5356d6bd128082832e461c56d4d6f6230bf9382cf29a170",
+        "6a4eb8380b28a7c28e1dcc805927b7330489f06c9e3d388ebf07a5e4fd2aee77",
+        "3f20705bb009e3a29c55a88efca5658966d153baa37082d4a370cdafd86d355d",
+        "18cde34a5b00bbd73257bff3dbe3b4fbd320b213de4c5bf33ad00cc1f4b0f520",
+        "e0732a67bdbe10a5b8b9f966ef958d1a16c11a32c39d618b491439eb8a71f769"
+      ],
+      "crop_sha256": [
+        "089b0755a4fc40fc9de2a3e2f6afb3d1262b91700f6f347844bde755746e4e73",
+        "7f24206e86e9d940937bfd86d28b0203ceca59d5bb15fda7e1e545a7da4cd876",
+        "0f03cb7446e49a74a24817b9770fce3d4cb03eef62211ae424128aa56e160f3c",
+        "4fc0d889105f4ef7c41e9b3c8929b956d6212c1158719bd4a298643769880c42",
+        "cbcfe3b6d13789413c5eaab0efaa2dbc21aea26868de973b7c73fccd2f470d28"
+      ],
+      "frame_sha256": [
+        "3ec60b278ea1e3c1ee0ee5c993bed399934fa660eb3729ce7745cdd6bed5ca20",
+        "1abd520ec7529b8418dcdcb104f03c66c28b7df4bc01a4179607a9349569aa3e",
+        "af1e6fb79325c5857ea19fd7c43df4d1f6d08a8834ba5f6b1a58a836ae01ea4f",
+        "8840bd3d3a3692bb76631db76f05fd962a098cf2b102bf6dbc4f14787b3f9244",
+        "b13e7b39c6d2459fd2ab0e1648cce4a64fcedd732222c0fde39f6f106f3ed31c"
+      ]
+    }
+  }
+}

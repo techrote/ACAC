@@ -1,0 +1,50 @@
+{
+  "new_visual_reviews": 96,
+  "visual_dispositions": {
+    "hold": 19,
+    "situational": 32,
+    "pick": 45
+  },
+  "by_family": {
+    "conservatory sluice": {
+      "hold": 6,
+      "situational": 6,
+      "pick": 4
+    },
+    "underdeck bypass": {
+      "situational": 12,
+      "hold": 2,
+      "pick": 2
+    },
+    "vertical ballast shaft": {
+      "pick": 13,
+      "situational": 2,
+      "hold": 1
+    },
+    "tram exchange": {
+      "hold": 9,
+      "situational": 4,
+      "pick": 3
+    },
+    "fused-rock pump cut": {
+      "pick": 11,
+      "situational": 4,
+      "hold": 1
+    },
+    "suspended winch bay": {
+      "pick": 12,
+      "situational": 4
+    }
+  },
+  "material_pack_sha256": "3baf1a7ba7318f3ed47deb0377c6daed881d1da6bbec47dd2cc2281b336aa255",
+  "render_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+    "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+  }
+}

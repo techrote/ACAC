@@ -1,0 +1,526 @@
+{
+  "title": "Quench Manifold",
+  "bays": [
+    "open water over lava",
+    "sealed water over lava",
+    "open lava only",
+    "open water only"
+  ],
+  "render": "Godot 4.7 Compatibility, GTX 1650 SUPER",
+  "boards": [
+    {
+      "label": "BasaltManifold",
+      "liner": 100,
+      "plane_sha256": "ad002f8717f0857a909a1ba50b2dfcb6fc3d0352dc0c108474eb3d53325e0541",
+      "reset_material_sha256": "ed59b49573cb8fdbfd8a1cbc425dea1e2e8901e867847849ecce52d8ce9f87f7",
+      "native_matches_render": true,
+      "rows": [
+        {
+          "tick": 0,
+          "liner": [
+            392,
+            392,
+            392,
+            392
+          ],
+          "lower_stone": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "86860b7af593ce82985b3575fad4c58538bc7d4126e0c917dec0cad947e4f570",
+          "lava": [
+            420,
+            420,
+            420,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 12,
+          "liner": [
+            392,
+            390,
+            388,
+            392
+          ],
+          "lower_stone": [
+            55,
+            54,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "98884569d02013d76479eef060312b169a33a96183c90d05034d8453530ca837",
+          "lava": [
+            365,
+            368,
+            424,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 32,
+          "liner": [
+            388,
+            379,
+            379,
+            392
+          ],
+          "lower_stone": [
+            79,
+            78,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "87c83160c7c4204b55944c61d18ff1aac05167dd6d72ec47af08bff8b16d9a71",
+          "lava": [
+            345,
+            355,
+            433,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 72,
+          "liner": [
+            366,
+            357,
+            357,
+            392
+          ],
+          "lower_stone": [
+            79,
+            79,
+            0,
+            0
+          ],
+          "upper_steam": [
+            36,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "aca692b1318a83e512ff5525469d13d1c6c3e8bb35ba47bf59ff7036a802c2e3",
+          "lava": [
+            367,
+            376,
+            455,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 144,
+          "liner": [
+            331,
+            322,
+            321,
+            392
+          ],
+          "lower_stone": [
+            79,
+            79,
+            0,
+            0
+          ],
+          "upper_steam": [
+            38,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "5943fb71f6b3216b23514fc1f773916c257b65ecd200175f790ebb8e33815e1e",
+          "lava": [
+            402,
+            411,
+            491,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "BasaltManifold-t00.png",
+          "sha256": "346cb9e4d37b1703aca2cd3a7d6ab822c1c5a42719b23f74834b1ed0511957e2"
+        },
+        {
+          "name": "BasaltManifold-t144.png",
+          "sha256": "c7e420ac9696309778e9baff039c4dd132a4ad070e0eee2bd0cd3d859826e1d3"
+        },
+        {
+          "name": "BasaltManifold-t32.png",
+          "sha256": "93c22cd09aadd2ac95052e7c1fcc33f99be0ddedf86e0c30912630dd7ebb1f79"
+        },
+        {
+          "name": "BasaltManifold-t72.png",
+          "sha256": "ed998e4b8510698bf1458de2f8969b26a09db35b6c4c5e8e8301a8381b478c21"
+        }
+      ]
+    },
+    {
+      "label": "ObsidianManifold",
+      "liner": 101,
+      "plane_sha256": "cbe04cf3f6e2ef19060a9cd03bc7bd0664053b263afcc10ed4ddfa79163fbf33",
+      "reset_material_sha256": "7432d2e45e4735d00727753e3c2ec87e1906b558a1e1b46df593f2e04dc31b24",
+      "native_matches_render": true,
+      "rows": [
+        {
+          "tick": 0,
+          "liner": [
+            392,
+            392,
+            392,
+            392
+          ],
+          "lower_stone": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "f362acff2b53cdbf402d310352f790b0b33508ef90e2ddf2bffcb82f942d860b",
+          "lava": [
+            420,
+            420,
+            420,
+            0
+          ],
+          "molten_glass": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "glass": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 12,
+          "liner": [
+            379,
+            378,
+            376,
+            392
+          ],
+          "lower_stone": [
+            44,
+            48,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "964a596be7fef65f7513c3873bd33edb344726909eeb52bb0b2ba9f39f8af806",
+          "lava": [
+            376,
+            372,
+            420,
+            0
+          ],
+          "molten_glass": [
+            10,
+            11,
+            16,
+            0
+          ],
+          "glass": [
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 32,
+          "liner": [
+            350,
+            350,
+            335,
+            392
+          ],
+          "lower_stone": [
+            58,
+            64,
+            0,
+            0
+          ],
+          "upper_steam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "3660950dfa54f39ccda26abf254a357aa2cd50264cf3acc942f3a64fa263f1a7",
+          "lava": [
+            362,
+            356,
+            420,
+            0
+          ],
+          "molten_glass": [
+            31,
+            36,
+            57,
+            0
+          ],
+          "glass": [
+            11,
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 72,
+          "liner": [
+            261,
+            262,
+            262,
+            392
+          ],
+          "lower_stone": [
+            58,
+            64,
+            0,
+            0
+          ],
+          "upper_steam": [
+            43,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "45ef979fd96df62b5d1bf2184364b09aec0d4950ca1d72ff7ceb5b8f29ffe332",
+          "lava": [
+            362,
+            356,
+            420,
+            0
+          ],
+          "molten_glass": [
+            111,
+            120,
+            130,
+            0
+          ],
+          "glass": [
+            20,
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 144,
+          "liner": [
+            127,
+            108,
+            125,
+            392
+          ],
+          "lower_stone": [
+            58,
+            64,
+            0,
+            0
+          ],
+          "upper_steam": [
+            106,
+            0,
+            0,
+            0
+          ],
+          "upper_water": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "96529bef155d1aad6922a8f36d0e5ace6b255f6499cdfc24aa5dba6fe85c7ed1",
+          "lava": [
+            362,
+            356,
+            420,
+            0
+          ],
+          "molten_glass": [
+            240,
+            267,
+            267,
+            0
+          ],
+          "glass": [
+            25,
+            17,
+            0,
+            0
+          ]
+        }
+      ],
+      "private_frame_hashes": [
+        {
+          "name": "ObsidianManifold-t00.png",
+          "sha256": "96187e93df3173f2b244eedb48a336aef7e5458b3ae01a43df34d3c61dc99d95"
+        },
+        {
+          "name": "ObsidianManifold-t144.png",
+          "sha256": "d87d23dbaa59ddade44588394de8c007df9e4954bb8c9eb89c81ec829eff6db1"
+        },
+        {
+          "name": "ObsidianManifold-t32.png",
+          "sha256": "cc6c05a994ad56909d05c80f8b5b5e5976e562b66ab7bfa1f9c66feb297981b4"
+        },
+        {
+          "name": "ObsidianManifold-t72.png",
+          "sha256": "f4d002065f46e13aa4e896c4fd2446c8826c0e12c670df26d738829fbc513406"
+        }
+      ]
+    }
+  ]
+}

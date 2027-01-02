@@ -1,0 +1,339 @@
+{
+  "total": 328,
+  "native": 324,
+  "counts": {
+    "situational": 46,
+    "pick": 274,
+    "visual hold": 4,
+    "technical hold": 4
+  },
+  "by_lane": {
+    "A": {
+      "total": 136,
+      "native": 136,
+      "counts": {
+        "situational": 7,
+        "pick": 129
+      },
+      "bilateral_4": 73,
+      "bilateral_18": 3,
+      "input_tokens": 54940,
+      "output_tokens": 499997
+    },
+    "B": {
+      "total": 96,
+      "native": 94,
+      "counts": {
+        "pick": 65,
+        "situational": 25,
+        "visual hold": 4,
+        "technical hold": 2
+      },
+      "bilateral_4": 51,
+      "bilateral_18": 6,
+      "input_tokens": 38924,
+      "output_tokens": 372765
+    },
+    "C": {
+      "total": 96,
+      "native": 94,
+      "counts": {
+        "pick": 80,
+        "situational": 14,
+        "technical hold": 2
+      },
+      "bilateral_4": 43,
+      "bilateral_18": 3,
+      "input_tokens": 39096,
+      "output_tokens": 368399
+    }
+  },
+  "source_plan_sha256": "da2858f601ce5f21a3221b148df190010875bf9b7343c55af5313d30b71d9436",
+  "source_receipt_ledger_sha256": "239629d4c90717e0a30f11ef87d5aeec13fe236ddef47d4201907040d6faebfe",
+  "renderer_pins": [
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+    },
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "e81334ad31cd9c595143ee1ce85262b9d70c8c95fad35e5670a3b20db698db10"
+    },
+    {
+      "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+      "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+      "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+      "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+      "engine_version": "4.7.stable.official.5b4e0cb0f",
+      "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+      "capture_script_sha256": "412a1eff84451974d6f0aa498324f44b39aa4c50ba4c462820d1d23f95898f57",
+      "recipe_sha256": "f52261a1e33549835cf76a7c2635648609488e2f37382c74cf876dfe4eb8ac87"
+    }
+  ],
+  "deep_bilateral_candidates": [
+    {
+      "source_id": "gh-prod-terra-03-05-04",
+      "family": "Fern Elevator",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 144,
+          "clear_y1": 167,
+          "support_y": 168,
+          "contiguous_clear_and_supported_inward": 28
+        },
+        {
+          "side": "right",
+          "clear_y0": 60,
+          "clear_y1": 83,
+          "support_y": 84,
+          "contiguous_clear_and_supported_inward": 19
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-05-05-05",
+      "family": "Orchid Trestles",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 115,
+          "clear_y1": 138,
+          "support_y": 139,
+          "contiguous_clear_and_supported_inward": 40
+        },
+        {
+          "side": "right",
+          "clear_y0": 71,
+          "clear_y1": 94,
+          "support_y": 95,
+          "contiguous_clear_and_supported_inward": 23
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-06-01-07",
+      "family": "Washwater Lock",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 205,
+          "clear_y1": 228,
+          "support_y": 229,
+          "contiguous_clear_and_supported_inward": 36
+        },
+        {
+          "side": "right",
+          "clear_y0": 61,
+          "clear_y1": 84,
+          "support_y": 85,
+          "contiguous_clear_and_supported_inward": 26
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-09-05-05",
+      "family": "Fan Hall",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 115,
+          "clear_y1": 138,
+          "support_y": 139,
+          "contiguous_clear_and_supported_inward": 18
+        },
+        {
+          "side": "right",
+          "clear_y0": 71,
+          "clear_y1": 94,
+          "support_y": 95,
+          "contiguous_clear_and_supported_inward": 36
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-10-04-05",
+      "family": "Pollen Gantry",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 115,
+          "clear_y1": 138,
+          "support_y": 139,
+          "contiguous_clear_and_supported_inward": 40
+        },
+        {
+          "side": "right",
+          "clear_y0": 71,
+          "clear_y1": 94,
+          "support_y": 95,
+          "contiguous_clear_and_supported_inward": 29
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-15-06-05",
+      "family": "Potting Shuttle",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 115,
+          "clear_y1": 138,
+          "support_y": 139,
+          "contiguous_clear_and_supported_inward": 20
+        },
+        {
+          "side": "right",
+          "clear_y0": 71,
+          "clear_y1": 94,
+          "support_y": 95,
+          "contiguous_clear_and_supported_inward": 22
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-09-04-10",
+      "family": "Fan Hall",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 28
+        },
+        {
+          "side": "right",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 27
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-09-05-10",
+      "family": "Fan Hall",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 25
+        },
+        {
+          "side": "right",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 22
+        }
+      ],
+      "rating": "situational"
+    },
+    {
+      "source_id": "gh-prod-terra-12-05-10",
+      "family": "Seed Vault",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 48
+        },
+        {
+          "side": "right",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 47
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-20-07-05",
+      "family": "Hanging Lens",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 115,
+          "clear_y1": 138,
+          "support_y": 139,
+          "contiguous_clear_and_supported_inward": 35
+        },
+        {
+          "side": "right",
+          "clear_y0": 71,
+          "clear_y1": 94,
+          "support_y": 95,
+          "contiguous_clear_and_supported_inward": 23
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-20-04-10",
+      "family": "Hanging Lens",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 38
+        },
+        {
+          "side": "right",
+          "clear_y0": 55,
+          "clear_y1": 78,
+          "support_y": 79,
+          "contiguous_clear_and_supported_inward": 38
+        }
+      ],
+      "rating": "pick"
+    },
+    {
+      "source_id": "gh-prod-terra-20-08-12",
+      "family": "Hanging Lens",
+      "ports": [
+        {
+          "side": "left",
+          "clear_y0": 92,
+          "clear_y1": 115,
+          "support_y": 116,
+          "contiguous_clear_and_supported_inward": 44
+        },
+        {
+          "side": "right",
+          "clear_y0": 92,
+          "clear_y1": 115,
+          "support_y": 116,
+          "contiguous_clear_and_supported_inward": 43
+        }
+      ],
+      "rating": "pick"
+    }
+  ]
+}

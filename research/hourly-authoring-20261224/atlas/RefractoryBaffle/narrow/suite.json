@@ -1,0 +1,12 @@
+[
+  {
+    "label": "RefractoryBaffle",
+    "file": "RefractoryBaffle.u16",
+    "material": 116,
+    "reference_count": 1056,
+    "count_water": 0,
+    "stops": [],
+    "cut": false,
+    "sha256": "893edaa014d0f6c831d286fb6c48d3df5db27407787df10282af7768c1281dd7"
+  }
+]

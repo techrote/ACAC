@@ -1,0 +1,262 @@
+{
+  "scene": "Crystal Exchange",
+  "hold_for_merge": true,
+  "parent_checkpoint": "West Service Interlock",
+  "parent_play_sha256": "0c4ac791d75c7c8c47c9485813e4420e75555907af58661bd4337f1922088b13",
+  "play_sha256": "754f33016bc41e21a4a6251d09821c3f0537e85dc0ca905c34c9ea3ba27c1f8b",
+  "bounded_air_replacements": 20949,
+  "guard": [
+    726,
+    160,
+    410,
+    277
+  ],
+  "existing_equipment": "same one Valve at 688,297,2,22; no setup addition or actor moves",
+  "geometry": {
+    "clear_upper_walkway_rect": [
+      726,
+      286,
+      312,
+      34
+    ],
+    "support_floor_rect": [
+      726,
+      320,
+      312,
+      6
+    ],
+    "declining_stair_x": [
+      1038,
+      1136
+    ],
+    "existing_lower_maintenance_y": 437,
+    "not_actor_traversal": true
+  },
+  "runtime": {
+    "scope": "pinned archive on DevRig, not current main",
+    "engine": "Godot 4.7.stable.official.5b4e0cb0f / Rapier2D v0.35.2",
+    "gui_engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "actual_console_launcher_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+    "runtime_scene_source_sha256": "5fd290286d57250337775792d6e6818739f6a1ce54e6297c82c0c7163eacea3b",
+    "historical_source_archive_pin_sha256": "0f3e3d4736324d475547d09d6531fb3b2fd8f8fb0f3f0145e71609ccf299eca0"
+  },
+  "authored_actor_count": 6,
+  "authored_actor_spawn_changes": 0,
+  "headless_native": {
+    "actors": 6,
+    "initial": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "tanks": [
+        {
+          "crystal": 16,
+          "outside": 0,
+          "solution": 1024
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "tanks": [
+        {
+          "crystal": 16,
+          "outside": 0,
+          "solution": 1024
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "reset": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "tanks": [
+        {
+          "crystal": 16,
+          "outside": 0,
+          "solution": 1024
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "restored": true,
+    "saved": true,
+    "t128": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "tanks": [
+        {
+          "crystal": 250,
+          "outside": 0,
+          "solution": 790
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "t320": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "fdffed594c5506b7f14d787bcb84cc6e6618e44c2e08703d7bf2ef8215fd8e4e",
+      "tanks": [
+        {
+          "crystal": 652,
+          "outside": 0,
+          "solution": 388
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "ticks": [
+      128,
+      192
+    ],
+    "valve_count": 1
+  },
+  "classic_native": {
+    "actors": 6,
+    "initial": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "tanks": [
+        {
+          "crystal": 16,
+          "outside": 0,
+          "solution": 1024
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "loaded": true,
+    "passed": true,
+    "reopened": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "tanks": [
+        {
+          "crystal": 16,
+          "outside": 0,
+          "solution": 1024
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "reset": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "2b97cccfbc7432909ce616e9ffe72b411e98b9c66f2bb6fcbdfb09b87bb273e3",
+      "tanks": [
+        {
+          "crystal": 16,
+          "outside": 0,
+          "solution": 1024
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "restored": true,
+    "saved": true,
+    "t128": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "e6272a8a17d8e9768f55b7d8967785e826be29ccbc11f77e4f1407b3efffc6b5",
+      "tanks": [
+        {
+          "crystal": 250,
+          "outside": 0,
+          "solution": 790
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "t320": {
+      "clear_deck": 10608,
+      "deck_floor": 312,
+      "gate_cells": 44,
+      "region_hash": "fdffed594c5506b7f14d787bcb84cc6e6618e44c2e08703d7bf2ef8215fd8e4e",
+      "tanks": [
+        {
+          "crystal": 652,
+          "outside": 0,
+          "solution": 388
+        },
+        {
+          "crystal": 0,
+          "outside": 0,
+          "solution": 1040
+        }
+      ]
+    },
+    "ticks": [
+      128,
+      192
+    ],
+    "valve_count": 1
+  },
+  "classic_capture_lease_utc": {
+    "acquired": "2026-12-30T05:30:18.8480860Z",
+    "released": "2026-12-30T05:30:59.9666369Z",
+    "ready": "2026-12-30T05:30:18.8431876Z"
+  },
+  "classic_capture_sha256": {
+    "01-connected-overview": "75396e34b0cf22e6f11032c339ce0ced4937692085c2cc52a7d2766149d1c5cc",
+    "02-tanks-start": "253e819c7c474a50b96dbdc776ea077b5ba62a123ca585c1aa12bd87c11cfa7c",
+    "03-tanks-late": "e3588a6c3edf0666e00835984034dd338a8334ccd48c547cd8efbcc7e2a21ee2"
+  },
+  "reconstruction_sha256": "754f33016bc41e21a4a6251d09821c3f0537e85dc0ca905c34c9ea3ba27c1f8b",
+  "notes": "Crystal Solution and Quartz are real stored material-cell counts. The control tank stays unseeded. Fittings do not model pumps or physical load; no actor traversal or current-main/Vulkan claim."
+}

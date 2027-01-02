@@ -1,0 +1,20 @@
+[
+  {
+    "id": "service-loops-1226-terra-0777",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 21
+  },
+  {
+    "id": "service-loops-1226-terra-1336",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 124
+  },
+  {
+    "id": "service-loops-1226-terra-1344",
+    "status": "geometry_refused",
+    "why": "Invalid or outside rectangle/line.",
+    "op": 20
+  }
+]

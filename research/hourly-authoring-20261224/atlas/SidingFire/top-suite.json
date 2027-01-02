@@ -1,0 +1,58 @@
+[
+  {
+    "label": "CardboardCold",
+    "file": "CardboardCold.u16",
+    "sha256": "f9d6a9345e69756b846c8045eed1a86646d1ecfce7026cecc80f035105a4bf28",
+    "material": 93,
+    "fire_start": 0
+  },
+  {
+    "label": "CardboardFire",
+    "file": "CardboardFire.u16",
+    "sha256": "d0a1eeb33e376f5ed0816653ff1a82990496b09738da843d725170a592b86d49",
+    "material": 93,
+    "fire_start": 160
+  },
+  {
+    "label": "CedarCold",
+    "file": "CedarCold.u16",
+    "sha256": "be5284fbe348961e438ce11192aca25b444ff26939324fc4643eda880ec222e2",
+    "material": 89,
+    "fire_start": 0
+  },
+  {
+    "label": "CedarFire",
+    "file": "CedarFire.u16",
+    "sha256": "40fb523ba864f8cf9f3c25abd9c115c4be642063816a1598aa7faef5f1020c73",
+    "material": 89,
+    "fire_start": 160
+  },
+  {
+    "label": "OilCheckCold",
+    "file": "OilCheckCold.u16",
+    "sha256": "6fcee156c27bf7e14cb5442d3498b53e7728a1c9102070d5490482b3bc55f803",
+    "material": 16,
+    "fire_start": 0
+  },
+  {
+    "label": "OilCheckFire",
+    "file": "OilCheckFire.u16",
+    "sha256": "4a697c92b756e3a611c8374ec41b23db4989c9ca7d013d52a38f975d36acac7a",
+    "material": 16,
+    "fire_start": 160
+  },
+  {
+    "label": "WallControlCold",
+    "file": "WallControlCold.u16",
+    "sha256": "645ebfcb2660894b4f4acabdbf3f2fbada9dd2a22499d1c3fb9dfc8f698fbc46",
+    "material": 1,
+    "fire_start": 0
+  },
+  {
+    "label": "WallControlFire",
+    "file": "WallControlFire.u16",
+    "sha256": "29701324411f6ae1de15c52b4418a3cd49f2b2d3ba3c72f3caff3bfec002aa29",
+    "material": 1,
+    "fire_start": 160
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "source_id": "service-loops-1226-terra-0868",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 41,
+        "floor_y": 42,
+        "clear_depth": 7,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 41,
+        "floor_y": 42,
+        "clear_depth": 7,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1385",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 39,
+        "y1": 62,
+        "floor_y": 63,
+        "clear_depth": 9,
+        "tag": "popening",
+        "at_top_border": false
+      },
+      {
+        "side": "right",
+        "y0": 39,
+        "y1": 62,
+        "floor_y": 63,
+        "clear_depth": 9,
+        "tag": "popening",
+        "at_top_border": false
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1389",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 26,
+        "y1": 46,
+        "floor_y": 47,
+        "clear_depth": 7,
+        "tag": "popening",
+        "at_top_border": false
+      },
+      {
+        "side": "right",
+        "y0": 26,
+        "y1": 46,
+        "floor_y": 47,
+        "clear_depth": 7,
+        "tag": "popening",
+        "at_top_border": false
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1404",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 36,
+        "floor_y": 37,
+        "clear_depth": 5,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 75,
+        "floor_y": 76,
+        "clear_depth": 5,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1867",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 62,
+        "y1": 82,
+        "floor_y": 83,
+        "clear_depth": 16,
+        "tag": "popening",
+        "at_top_border": false
+      },
+      {
+        "side": "right",
+        "y0": 62,
+        "y1": 82,
+        "floor_y": 83,
+        "clear_depth": 16,
+        "tag": "popening",
+        "at_top_border": false
+      }
+    ]
+  }
+]

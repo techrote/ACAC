@@ -1,0 +1,137 @@
+{
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    215,
+    96
+  ],
+  "ticks": [
+    0,
+    8,
+    32,
+    96
+  ],
+  "fixture_adapter": "Workbench 047a8d743f8f",
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "native_captures": 16,
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "Open": {
+      "start_sha256": "706e372c7918c1abfdbee6b97add869c38240a144bd7a428c76451f685bcd35e",
+      "reset_material_sha256": "30b93bb2890de199f5705a2b1bf0f313dc81173d921497245dd54d623ddb70dc",
+      "vine_cells": [
+        4,
+        19,
+        129,
+        388
+      ],
+      "vine_mask_sha256": [
+        "a0deca52b3084fb151bef09f16626187df2cdfa8ae3b116968fbf6b101246633",
+        "deafd0bbc12908d588f57dcd8f6918e3b57b27a06dfac1283874888ee0672c07",
+        "c62d2607a2407175df2c0de93a53577140f533d8aee095ce791981d9aad48d6b",
+        "9e6f33c166e9947034a3c6ad29e247db027b5b9b9fb488c267281834a0389acc"
+      ],
+      "material_crop_sha256": [
+        "450d75013be54540f29a1d86f42fd1e3901e60600f328ad9fb420ed1b55fde1e",
+        "6111632d0d5280e7b3e1aa1efbc59fcb907a520eb3014feddbcbdd558fd67b8e",
+        "5987089d755f0d5aede8549eb456f9a3c912b190310c14ff8efe2548fe27dd4e",
+        "adedbcddbe840fd9cba45b79ae3081edb04647eac32df25e1a29376e19ac4eb1"
+      ],
+      "frame_sha256": [
+        "c7b625a7e35cb3faaa24cb374e7b4fafe0e06dba028f7adb220b9469d949e608",
+        "af68eddf0404f4ec14116f95dbe9baf9f29e4e60680ddd46d5b1af5686f6383c",
+        "1cf11d75295947122b5a29b855895e46e1d6dc564130ffa715035108c7766808",
+        "036f86bd01bc0ea79f7146607a6c322a2e272ca3a718fa73b11abf101c9a0250"
+      ]
+    },
+    "WallContact": {
+      "start_sha256": "df406ce3cca2648598e15384d573eaeae87c918b6d8a37b72c5b2e56fdcfc81c",
+      "reset_material_sha256": "a0b3c169da0fbcc96fefd60db260519407163467c29066c60a457d19bb67f097",
+      "vine_cells": [
+        4,
+        19,
+        129,
+        388
+      ],
+      "vine_mask_sha256": [
+        "a0deca52b3084fb151bef09f16626187df2cdfa8ae3b116968fbf6b101246633",
+        "deafd0bbc12908d588f57dcd8f6918e3b57b27a06dfac1283874888ee0672c07",
+        "c62d2607a2407175df2c0de93a53577140f533d8aee095ce791981d9aad48d6b",
+        "9e6f33c166e9947034a3c6ad29e247db027b5b9b9fb488c267281834a0389acc"
+      ],
+      "material_crop_sha256": [
+        "47ae36c0dcf526a08cdb27a227d45e8df12a7abf9ed5ad7ede61cc65bc838bb3",
+        "5e23157ec554c73f8751487ae39948dd1ad9eef99e897b6e55fa58b7eb626133",
+        "b2249a217c637d26955b6d5bbe60e5be48f2f0217456acd546be9e43e9415266",
+        "5d6c2b9607563112a0075a111aafe018ed8fbac7e7b3e1310f291f23ebb9d8a6"
+      ],
+      "frame_sha256": [
+        "53805af426ed33cd03bc8f9f298677cb2d6a95f6fe51894f68180ac892071bae",
+        "94f16d9f9c928f05f33fa2c62e49daf49649e3b67afa41bd44e32c68d84d233c",
+        "a92ba2d68f30886dd53547016ae60e64b2a0b7818ce47f1c890213afbf263f97",
+        "9bf8e5ecf58c2f2d131fc9530ba4987ac3764eed9a1f2ce5c5d2c9ce6482db27"
+      ]
+    },
+    "InhibitorContact": {
+      "start_sha256": "81ff358632aac8eff140637a30a1035b7682a9369bcb8d25b14a4cb5984057a8",
+      "reset_material_sha256": "207dcc5ea031461e2f5d4657dafab5c91f99cf5b533fbae66107ac1e07a8181c",
+      "vine_cells": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "vine_mask_sha256": [
+        "a0deca52b3084fb151bef09f16626187df2cdfa8ae3b116968fbf6b101246633",
+        "a0deca52b3084fb151bef09f16626187df2cdfa8ae3b116968fbf6b101246633",
+        "a0deca52b3084fb151bef09f16626187df2cdfa8ae3b116968fbf6b101246633",
+        "a0deca52b3084fb151bef09f16626187df2cdfa8ae3b116968fbf6b101246633"
+      ],
+      "material_crop_sha256": [
+        "efa22fe450fadc8255d8a141b4b5ebe15b5f403ceb61972dfce1558ca6b54643",
+        "efa22fe450fadc8255d8a141b4b5ebe15b5f403ceb61972dfce1558ca6b54643",
+        "efa22fe450fadc8255d8a141b4b5ebe15b5f403ceb61972dfce1558ca6b54643",
+        "efa22fe450fadc8255d8a141b4b5ebe15b5f403ceb61972dfce1558ca6b54643"
+      ],
+      "frame_sha256": [
+        "8de2c26b70eb107fdc91b4108a10ef064530ab97d1644dbad69703d279ac9f8e",
+        "d30db837aa325d491635e17e9040464fccf2380320d04749ea077fd03d0585ff",
+        "99d62aaaa1676bc4d8c2b8c4e91a3520e9fa95770610588d2f3e3bb2cc7dca5d",
+        "fb53950c6a5e33f22786ede17f4d819d9a50b959af7cda14ea7c83970bd73ff0"
+      ]
+    },
+    "InhibitorOffset": {
+      "start_sha256": "1cc46d776651ac1f42c40d4c1d196bcb46a7de3c12468c674fcd5025766b2c29",
+      "reset_material_sha256": "11f5216f14101c1df31c14e3008f39482c00381733c18b3898d94ed1257dbb1f",
+      "vine_cells": [
+        4,
+        19,
+        129,
+        388
+      ],
+      "vine_mask_sha256": [
+        "a0deca52b3084fb151bef09f16626187df2cdfa8ae3b116968fbf6b101246633",
+        "deafd0bbc12908d588f57dcd8f6918e3b57b27a06dfac1283874888ee0672c07",
+        "c62d2607a2407175df2c0de93a53577140f533d8aee095ce791981d9aad48d6b",
+        "9e6f33c166e9947034a3c6ad29e247db027b5b9b9fb488c267281834a0389acc"
+      ],
+      "material_crop_sha256": [
+        "83b9a760183e3194bf64822f6d20e9392145634b5501381aca43a844b1a6ca06",
+        "747e3d09d01287c4d84887c424ebf2f158e6dfdf0fab0d5cee036001bd21f817",
+        "a5cb9c411cab83e83cbb38d84e450bddcb7eb86948f744db51adf2538ac63c5c",
+        "2a69470f88f60b54512075c06fe1d5c672aa8f4fb94de478dbcb6eaf62beeaec"
+      ],
+      "frame_sha256": [
+        "9b19a70144e21e213cb5c7a4874f8a308e95152e982f0377de3e9f4a1b239ba0",
+        "b18c25bbb0699e81e0202d7d0f831612808e90898b1e072bf16539ac695fdec0",
+        "cc6e55345057d50e7e66292c0e95ae46dee7ef866a77e645a79e09e79c525945",
+        "5617e004402a32f776ca7196387771b9fec5b3af7a76c539650d472d0828c2f4"
+      ]
+    }
+  }
+}

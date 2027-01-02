@@ -1,0 +1,34 @@
+[
+  {
+    "label": "ChainlinkSolid",
+    "file": "ChainlinkSolid.u16",
+    "material": 67,
+    "reference_count": 310,
+    "count_water": 512,
+    "sha256": "c70a9dfe0b7de71c49d30bb888fc1e06ba65ca1415c14272bc9191b73d5347c7"
+  },
+  {
+    "label": "ChainlinkSlotted",
+    "file": "ChainlinkSlotted.u16",
+    "material": 67,
+    "reference_count": 255,
+    "count_water": 512,
+    "sha256": "4c351fbe603448de18ee5dead34833ed1077c11fc8ae0ccf510482122384a997"
+  },
+  {
+    "label": "SteelPipeSolid",
+    "file": "SteelPipeSolid.u16",
+    "material": 68,
+    "reference_count": 310,
+    "count_water": 512,
+    "sha256": "2f78d082b7edba17993ca7279f7c4facf0a8f4c3d8af15e5c637d1d63c993edc"
+  },
+  {
+    "label": "SteelPipeSlotted",
+    "file": "SteelPipeSlotted.u16",
+    "material": 68,
+    "reference_count": 255,
+    "count_water": 512,
+    "sha256": "7e082386fd98bc3d2a954bd878b10c78b1a83e06a55e8472ecbf8296b5043786"
+  }
+]

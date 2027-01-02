@@ -1,0 +1,219 @@
+{
+  "title": "Drain Before Spill",
+  "build": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Compatibility / DevRig",
+  "bays": [
+    "dry intact",
+    "wet intact",
+    "wet drain t16",
+    "wet drain t144"
+  ],
+  "start_sha256": "70804c2d57ddfe36b1d8567735b42a5693fbb995c31fdf22fb328d46d0b692b3",
+  "exact_reset_material_sha256": "f403034b78d4387d0942f71778038e208e8472ed04f46e02cc1a287e3105e079",
+  "native_render_parity": true,
+  "edits": [
+    {
+      "bay": 3,
+      "before": [
+        210,
+        210,
+        210,
+        210
+      ],
+      "opened": [
+        210,
+        210,
+        0,
+        210
+      ],
+      "tick": 16
+    },
+    {
+      "bay": 4,
+      "before": [
+        210,
+        210,
+        0,
+        210
+      ],
+      "opened": [
+        210,
+        210,
+        0,
+        0
+      ],
+      "tick": 144
+    }
+  ],
+  "readbacks": [
+    {
+      "tick": 0,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pit_oil": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pit_water": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 16,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pit_oil": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pit_water": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 80,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        24,
+        0,
+        22
+      ],
+      "pit_oil": [
+        0,
+        0,
+        350,
+        0
+      ],
+      "pit_water": [
+        0,
+        0,
+        1709,
+        0
+      ]
+    },
+    {
+      "tick": 144,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        81,
+        0,
+        70
+      ],
+      "pit_oil": [
+        0,
+        0,
+        357,
+        0
+      ],
+      "pit_water": [
+        0,
+        0,
+        1689,
+        0
+      ]
+    },
+    {
+      "tick": 256,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        139,
+        0,
+        75
+      ],
+      "pit_oil": [
+        0,
+        0,
+        357,
+        271
+      ],
+      "pit_water": [
+        0,
+        0,
+        1684,
+        1701
+      ]
+    },
+    {
+      "tick": 384,
+      "oil": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "landing_oil": [
+        0,
+        180,
+        0,
+        75
+      ],
+      "pit_oil": [
+        0,
+        0,
+        357,
+        271
+      ],
+      "pit_water": [
+        0,
+        0,
+        1683,
+        1687
+      ]
+    }
+  ],
+  "frames": {
+    "DrainBeforeSpill-t00.png": "bac3a82982cec8e8b2eb9c08de34a1176653ad1ca18b51adea33ceed5e681315",
+    "DrainBeforeSpill-t144.png": "f08850dd09c393b7b893844f897d558b17d8fb2fff29c101db9bf76d87ff47e0",
+    "DrainBeforeSpill-t256.png": "303b3fa35f368e6502b380c95842762fde17c793e5faea23fbfbbe6bcdbb7505",
+    "DrainBeforeSpill-t384.png": "3667248399c06750670906bfb1d1c45b6d66451df1c1474d26c2dff619a29bdd",
+    "DrainBeforeSpill-t80.png": "f6270e3c5860fde73a790c9202541f96604ce080ea7f19cdc745548ac80b26af"
+  }
+}

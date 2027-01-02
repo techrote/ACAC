@@ -1,0 +1,210 @@
+{
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    16,
+    16,
+    215,
+    96
+  ],
+  "ticks": [
+    0,
+    64,
+    192,
+    400,
+    640
+  ],
+  "fixture_adapter": "Workbench 047a8d743f8f",
+  "renderer": "DevRig GTX 1650 SUPER Compatibility",
+  "native_captures": 20,
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "FedIntact": {
+      "start_sha256": "f2fdcec6e15970eb6558966c67f04e00bbf5f6ebee1b8af91888eb250557093e",
+      "reset_material_sha256": "b7ecc902e7a41b397754a42a1b344d98cd790b63d202f99f8227374f8874de36",
+      "scar_cells": [
+        0,
+        28,
+        77,
+        93,
+        93
+      ],
+      "tip_x": [
+        64,
+        92,
+        141,
+        157,
+        157
+      ],
+      "nano_feed": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nano_waste": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "material_crop_sha256": [
+        "dc6f06ce24d0820768bb29c8080bb121473f7cd30500e69875ab96503d7dfdd0",
+        "6fb9850aa565a75e08e9f744f83ef90870e1766b02909fcec305aeb7baea5b25",
+        "12a406e795b2c116286ccb0c63795c92caa6af205de8e0919e05f77fadc45499",
+        "2517b19e979f044af9341eb92ff9cfe3978539366ccde4730bb17a7770553369",
+        "2517b19e979f044af9341eb92ff9cfe3978539366ccde4730bb17a7770553369"
+      ],
+      "frame_sha256": [
+        "eaa90b814ba6b07be7bda6ec05c6105adb0d4eaafbd0a86fa1b0cdf6b545bff9",
+        "60e9042869fed20e5ab7ad98a8889a7f19cbe5c9f03cbc6aaa3ffd79ee197c94",
+        "1a766e3359c553b38b3a6766c0a19b681c8838e7917120b762531fa89ecd2325",
+        "e12f5ca678ce6fdaa40f43f14bcc6934bbc3658a1f50417ce4d936c89f3ea94a",
+        "e40be58296969e4ea1baf8c14df0e3a1d8ea972848608ab0ae61bdee6e5a9349"
+      ]
+    },
+    "FedGap": {
+      "start_sha256": "7423b62d046a9d56201d963b6dfe8c80ffd6dfc45be535d1b64c1ca23bab3dfa",
+      "reset_material_sha256": "97bc2bde400bd3ccce165fac57cedaa7510b7f378f9e42a66444be06d0be410e",
+      "scar_cells": [
+        0,
+        28,
+        77,
+        93,
+        93
+      ],
+      "tip_x": [
+        64,
+        92,
+        141,
+        157,
+        157
+      ],
+      "nano_feed": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nano_waste": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "material_crop_sha256": [
+        "9818b7c53f191e9080b94350d22f145181362447736230a4a6892552240b1d10",
+        "bc08012dcf82d9a7019210685987032ee19ed1281bef0140fed116e3164a3c5a",
+        "1cbcfdcf5b67bd83ff959b2326d16e867406ebaff1997dcf68ad000ef38bc114",
+        "a8d4b68fe2b80a7b6aae16e1120b46474f5fba28aff734a3268222ed3ff3778c",
+        "a8d4b68fe2b80a7b6aae16e1120b46474f5fba28aff734a3268222ed3ff3778c"
+      ],
+      "frame_sha256": [
+        "6e38bf0cc2b24a7af26143309185c8b2d849bb1aa36a59a75dfdb81a6e83867f",
+        "61d4f648417ac51df146fba6be8f6cbdf47bb879d97f05fe675a3c3bb9217a81",
+        "ff05b5039d21fa8ae49766e8972e2fbfdc475291bd833727488855817249e94a",
+        "5d6f5ef63f8d0a37fd4e396fcd17b4218d24967f6ce6008c81b1bdae34d87090",
+        "9e17029f0853169952ba4e3cf920d191694c5dd884d52941ea72dd7a178aeb02"
+      ]
+    },
+    "NoFeed": {
+      "start_sha256": "2c2d47ee804dae80820f0aed493a6cbdd94af8fa6d979bec6a13be7fec2a94df",
+      "reset_material_sha256": "cc3c4e70552a2c4f51979036b4ad15e2a9799b05a3af9d3b8be7cf428f8de4b7",
+      "scar_cells": [
+        0,
+        28,
+        77,
+        96,
+        96
+      ],
+      "tip_x": [
+        64,
+        92,
+        141,
+        160,
+        160
+      ],
+      "nano_feed": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nano_waste": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "material_crop_sha256": [
+        "d2f44c4138e62ebf0687274c91bd640595ba8fe9bdd0f2e4a63f2706639dd919",
+        "004d87fe594a2ff6f82ff99424bb6c1ea2899706cfda267701dc39138bb3f4bb",
+        "b2ad21960703a04097a8c79d0c26615d8af67b369df981e06bf7cc2927dcd887",
+        "e15a49d81d39d2049c30235df1d7ab362e14ce8f35effa7489dafca5303af0e3",
+        "e15a49d81d39d2049c30235df1d7ab362e14ce8f35effa7489dafca5303af0e3"
+      ],
+      "frame_sha256": [
+        "d0cf0d0da74c2ef4fca591688def74787192fa7deda2166c3a28805db058f4cd",
+        "1bc5a59600ecaedd1938c34a0b9181bb6dfea11890d16c5c479786374f959be7",
+        "6c495794eb838869f2d7b0488369eaa90fac67b85930a0b4db7e14f831e0ccda",
+        "6ab5ea1190cad42f75e5902e969ca439175381784a5887ddd1012e36a76b4197",
+        "38f0b300be7ddd96945da316418fc4a51c799429d6ad0f91aa03ea89030752bc"
+      ]
+    },
+    "NoTip": {
+      "start_sha256": "afaeab1ffcb393b9f3cfc06ed271abeef07293a0d85b34d7c960062eebfc9be7",
+      "reset_material_sha256": "8bf039bd68a3997f85643528d5ab84564c3b11d49149aa64de24fee76defb669",
+      "scar_cells": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tip_x": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nano_feed": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nano_waste": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "material_crop_sha256": [
+        "d9624585b3ddea24f82d020bd07a01907c924f2f5aeff58998b43f40975f551f",
+        "8ce3dcd09caf311b22bad52bdedf69ba7bff9b5ea659017f18172dbd5fc49deb",
+        "8ce3dcd09caf311b22bad52bdedf69ba7bff9b5ea659017f18172dbd5fc49deb",
+        "8ce3dcd09caf311b22bad52bdedf69ba7bff9b5ea659017f18172dbd5fc49deb",
+        "8ce3dcd09caf311b22bad52bdedf69ba7bff9b5ea659017f18172dbd5fc49deb"
+      ],
+      "frame_sha256": [
+        "89bff1773bf8ca2beb8b0c004b85547550c79b9a947dbfa3f82b8d7e9e783178",
+        "9e93a8645cb60f277eb9b15509a94fa12c6abbe63ec7bf6e19b1e87a8da1d92e",
+        "796a7328b7f12d2bfef1de5fcf163843e87901c45f95dc74b169dc7f56d04cc5",
+        "5e7047a75aeb5a3b83ed624309e7ef1f1dcb33dd80d899124d77add03d828c2d",
+        "d68940eab2b2bb284a8bc272ffd3ed48e465317afc09814f0e566c75e1d00fa9"
+      ]
+    }
+  }
+}

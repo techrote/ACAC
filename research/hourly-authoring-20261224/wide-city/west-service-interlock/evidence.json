@@ -1,0 +1,223 @@
+{
+  "scene": "West Service Interlock",
+  "hold_for_merge": true,
+  "parent_checkpoint": "Fairwater Witness Sump",
+  "parent_play_sha256": "39f6b5c6ff194a3344199fba7aae273945ecd8d27f50d9d2e1ca423649fae01e",
+  "play_sha256": "0c4ac791d75c7c8c47c9485813e4420e75555907af58661bd4337f1922088b13",
+  "control_play_sha256": "8622e5bcadd3bc6bac252eb86e612cb8fa40a567d0917ce1a67fcb0c20e36afb",
+  "bounded_air_replacements": 874,
+  "guard": [
+    658,
+    283,
+    68,
+    42
+  ],
+  "device": {
+    "workbench_control": "Water Lab / Equipment / Valve 1 [V]",
+    "rect": [
+      688,
+      297,
+      2,
+      22
+    ],
+    "works_when_running": true
+  },
+  "runtime": {
+    "scope": "pinned archive on DevRig, not current main",
+    "engine": "Godot 4.7.stable.official.5b4e0cb0f / Rapier2D v0.35.2",
+    "gui_engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "actual_console_launcher_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "native_dll_sha256": "bb12e591b0b9165c4e39fa64730ff8ff81bb2c64d6cfe5f30ad55eebf9a7fe4d",
+    "runtime_scene_source_sha256": "5fd290286d57250337775792d6e6818739f6a1ce54e6297c82c0c7163eacea3b",
+    "historical_source_archive_pin_sha256": "0f3e3d4736324d475547d09d6531fb3b2fd8f8fb0f3f0145e71609ccf299eca0"
+  },
+  "authored_actor_count": 6,
+  "authored_actor_spawn_changes": 0,
+  "headless_native_positive": {
+    "blocked": false,
+    "initial": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "loaded": true,
+    "opened": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 44,
+      "gate": 0,
+      "hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "solid": 0
+    },
+    "passed": true,
+    "reclosed": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "reload_after": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "reopened": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "restored": true,
+    "saved": true,
+    "stable": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "ticks": [
+      64,
+      32,
+      32
+    ],
+    "toggle_close": true,
+    "toggle_open": true,
+    "valve_count": 1
+  },
+  "headless_native_blocked": {
+    "blocked": true,
+    "initial": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 0,
+      "hash": "7667ad1e48dc733f332a2b96b8d6a5f68e57e6dfa84a6e66c3b5aa3477fcd428",
+      "solid": 44
+    },
+    "loaded": true,
+    "opened": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 0,
+      "hash": "7667ad1e48dc733f332a2b96b8d6a5f68e57e6dfa84a6e66c3b5aa3477fcd428",
+      "solid": 44
+    },
+    "passed": true,
+    "reclosed": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 0,
+      "hash": "7667ad1e48dc733f332a2b96b8d6a5f68e57e6dfa84a6e66c3b5aa3477fcd428",
+      "solid": 44
+    },
+    "reload_after": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 0,
+      "hash": "7667ad1e48dc733f332a2b96b8d6a5f68e57e6dfa84a6e66c3b5aa3477fcd428",
+      "solid": 44
+    },
+    "reopened": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 0,
+      "hash": "7667ad1e48dc733f332a2b96b8d6a5f68e57e6dfa84a6e66c3b5aa3477fcd428",
+      "solid": 44
+    },
+    "restored": true,
+    "saved": true,
+    "stable": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 0,
+      "hash": "7667ad1e48dc733f332a2b96b8d6a5f68e57e6dfa84a6e66c3b5aa3477fcd428",
+      "solid": 44
+    },
+    "ticks": [
+      64,
+      32,
+      32
+    ],
+    "toggle_close": true,
+    "toggle_open": true,
+    "valve_count": 1
+  },
+  "reconstruction_sha256": "0c4ac791d75c7c8c47c9485813e4420e75555907af58661bd4337f1922088b13",
+  "rejected_options": {
+    "fairwater_glass_scorer": "Equipped and clear muzzle; 897 accepted Workbench actor-action packets; awaiting_cellular_admission, no accepted use, no wall change. Not a supported opening on this run.",
+    "fairwater_valve": "Pinned installed-Valve schema rejects x > 2048, so moved the new annex to the west deck.",
+    "brush_controls": "Adjacent Fire did not remove the timber panel. The acid exposure produced one pixel of change in both candidate and negative, not a usable door."
+  },
+  "classic_native_positive": {
+    "blocked": false,
+    "initial": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "loaded": true,
+    "opened": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 44,
+      "gate": 0,
+      "hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "solid": 0
+    },
+    "passed": true,
+    "reclosed": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "reload_after": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "reopened": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "restored": true,
+    "saved": true,
+    "stable": {
+      "frame_hash": "933a0afcbd64cff008e273993590eaeb8b0696264fe6504398d1dc5c3199635e",
+      "gap": 0,
+      "gate": 44,
+      "hash": "c4687739fdce59706a40ea2b064c8eafea94b625126f9fd0cddca026852bd84b",
+      "solid": 0
+    },
+    "ticks": [
+      64,
+      32,
+      32
+    ],
+    "toggle_close": true,
+    "toggle_open": true,
+    "valve_count": 1
+  },
+  "classic_capture_lease_utc": {
+    "acquired": "2026-12-30T03:32:10.1280056Z",
+    "released": "2026-12-30T03:32:41.1980750Z",
+    "ready": "2026-12-30T03:32:10.1240036Z"
+  },
+  "classic_capture_sha256": {
+    "01-closed": "1e63d78ca4007299c406421da57a9f882a7526a48e3fc6099039f8dca68b688e",
+    "02-open": "1540cd93e76737992f55c683080443bbdf424614fefb0bc71ae163f324396667",
+    "03-reclosed": "6979058e200a6ba3b4f48ffdcb3dfe8973f893215c8b06fda281f73b6a3562b5"
+  }
+}

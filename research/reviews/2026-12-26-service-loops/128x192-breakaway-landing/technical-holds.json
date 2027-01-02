@@ -1,0 +1,42 @@
+[
+  {
+    "id": "service-loops-1226-terra-0297",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 40,
+    "value": {
+      "material": 27.0,
+      "radius": 18.0,
+      "shape": "disc",
+      "x": 17.0,
+      "y": 39.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-0339",
+    "status": "geometry_refused",
+    "why": "Invalid or outside rectangle/line.",
+    "op": 18,
+    "value": {
+      "material": 49.0,
+      "shape": "rectangle",
+      "x0": 24.0,
+      "x1": 27.0,
+      "y0": 114.0,
+      "y1": 45.0
+    }
+  },
+  {
+    "id": "service-loops-1226-terra-1257",
+    "status": "geometry_refused",
+    "why": "Disc outside canvas.",
+    "op": 38,
+    "value": {
+      "material": 28.0,
+      "radius": 15.0,
+      "shape": "disc",
+      "x": 14.0,
+      "y": 20.0
+    }
+  }
+]

@@ -1,0 +1,3184 @@
+{
+  "scope": "SK-T-1849..1936, Shutter tray, 128x192 and 256x160",
+  "review_counts": {
+    "pick": 74,
+    "parts": 11,
+    "technical hold": 3
+  },
+  "token_receipt": {
+    "input_tokens": 33476,
+    "output_tokens": 330107,
+    "usage": 363583
+  },
+  "plan_sha256": "f9e5dce09a4e29ecb996fce92ddc119431386f6ccad4824cf3d2b5328c8e7636",
+  "done_sha256": "37e442382987fd94d1bfcb20663da09897cb55cc450a20bf859c0433845deee6",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "100600c29887d867fe988de9a6eeb9ce3ff1ba7560f290034b711c72c57f084e",
+    "recipe_sha256": "57b2eb51fd1d50072148f0a0912bf8285a2a195f4d48dabdea5c3a8cbd799388"
+  },
+  "aperture_method": "Largest guarded interior all-zero rectangle with four nearby frame-edge occupancies >=0.48 (up to 4 px away), min 12x15; screen-space donor evidence only; nonzero includes decorative materials and is not structural verification.",
+  "edge_method": "Side-band depth 4 literal Empty over at least 12 rows, not touching top/bottom, with immediately adjacent lower row occupancy reported. No walkthrough, paired fit or load proof.",
+  "rows": {
+    "SK-T-1849": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1849",
+      "reply_sha256": "2068bbae3dde1dd2ad3a1ec6f291e0432ca7e3cca864c109f50d025dc09821bd",
+      "receipt_sha256": "4d8992d7fa59de4e551973cde14ffbc794343b0752edb4ef090706e02b010050",
+      "usage": 4044,
+      "rating": "pick",
+      "note": "Dark stacked shutter frame and clearly differentiated right service recess; tall dark slot reads well but not proven clear.",
+      "plane_sha256": "e9a2868209f843104179cfd6b93c30b1457cb2fbd223d596dcc0046d1f0b4c65",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a8401871bd6d7d22b279b25ba02595fcb3ce81d7e3faf6a5df7be9f68d2845ad",
+      "native_readback_sha256": "c7fb798f602db6be5362ddace0e93b76c03837c0673d96bbb989f76493dd9858",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1850": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1850",
+      "reply_sha256": "113d23066a30ffcc2bddd692af06d52850e31cc18aba1a5b589c059f967fa83d",
+      "receipt_sha256": "f77e76e6e9edb2278b1891c3ad57627257ebcb70e753a860e945a42e88f7b3c5",
+      "usage": 4015,
+      "rating": "pick",
+      "note": "Warm amber tray cap against graphite field, asymmetric service rail and narrow framed inactive cover.",
+      "plane_sha256": "95fb9079a29d1e8672ea4402b006b1717749137253487277325e99d2239c7896",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "61f3a84d48c779fa08169b4a0dbce0b7ee20c4123fd9bdeb6adfc28319a8d363",
+      "native_readback_sha256": "82c469eaabb93fde51674b7f2b85aa199d9e71072189531c8fbbaf25b1ef3e5f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1851": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1851",
+      "reply_sha256": "4790e3650fe81eedac579802c0a84e2833f61868086c32632507fa25c4e01631",
+      "receipt_sha256": "b06b5acef7be642a9ec88a817ff2faf690a22fe6b15127bdcbea2c88f0c2f9b1",
+      "usage": 4745,
+      "rating": "pick",
+      "note": "Compact upper glazed actuator, lower literal 32x27 opening and right seat make functional silhouette.",
+      "plane_sha256": "54283c1bdda9e672828005dbcd2e8239cc040b91c6a37f4fa48e8372328e0c94",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9640891cc6e364db9c557a0dc35964551a296717a95b7953ad82f1197452e0af",
+      "native_readback_sha256": "6e110d0450b6eea1d6928297c28d71bc0ba85cea16a4efff017ae94074cc41c1",
+      "guarded_interior": {
+        "rect_xywh": [
+          48,
+          117,
+          32,
+          27
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          0.94,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 32
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 882,
+          "bbox_xywh": [
+            48,
+            113,
+            32,
+            31
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 882
+    },
+    "SK-T-1852": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1852",
+      "reply_sha256": "5d0b2adaf2adc82bd1deaff692ca6df4138267e3da0a959903d828865046333c",
+      "receipt_sha256": "aab870fbccdedd22bdbee348b5546ada91de6a9894436c1bc61ebe6e7f5db10b",
+      "usage": 4117,
+      "rating": "pick",
+      "note": "Strong dark tripartite arrangement and lit sill; 16x25 guarded air to left, main slot glazed.",
+      "plane_sha256": "7804658021af1c99d03a1adb2f3c19fde0e541021033cd41c1dd5ced874a481e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4d7fcf712e25f30f4631c7f29963ed20b5563c4fe0e9ec3ce535688b2ceeec9e",
+      "native_readback_sha256": "f50ed2b7cfbc0ab970a46f7b708c46262e7404dd2de68112b376bdda71b65e01",
+      "guarded_interior": {
+        "rect_xywh": [
+          25,
+          95,
+          16,
+          25
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "49": 16
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 400,
+          "bbox_xywh": [
+            25,
+            95,
+            16,
+            25
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 400
+    },
+    "SK-T-1853": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1853",
+      "reply_sha256": "5c647db3e1d7fa12e2a886f87dc14ed4970acb43f13410a4b32f7ac0ca6bc0d3",
+      "receipt_sha256": "615a29109da34f17121e3b0f698de85fb3f5a77401b79458d45b482225c791cd",
+      "usage": 3977,
+      "rating": "pick",
+      "note": "Green crown lights, lateral catch and literal 22x30 guarded aperture separate frame beautifully.",
+      "plane_sha256": "7931241654d6789ee6c859d85f0f1b45a9c60f4ceb648604ec244f85cd165ef0",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "08af844c1505452c41f28f0af4b601cf70c136fea3043127eda21aaf4c240c31",
+      "native_readback_sha256": "0144be2d2c3078c433614cfde85cfd92119c68e4b5dc95e78ed1a270bcf7c084",
+      "guarded_interior": {
+        "rect_xywh": [
+          52,
+          98,
+          22,
+          30
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "28": 22
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 826,
+          "bbox_xywh": [
+            49,
+            84,
+            28,
+            44
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 281,
+          "bbox_xywh": [
+            97,
+            117,
+            15,
+            19
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 157,
+          "bbox_xywh": [
+            51,
+            138,
+            23,
+            14
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1380
+    },
+    "SK-T-1854": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1854",
+      "reply_sha256": "0c1c3e7be57c980f6a8784c374c4ff6aef03b15c2e88beba6094ed322f2e348e",
+      "receipt_sha256": "2adee8b0eb709d9f7e4c91af2ab5f1bf9cb6d086832192bdf22c290c754fdd44",
+      "usage": 4101,
+      "rating": "pick",
+      "note": "Very clean raised lintel and off-axis support ladder, central apparent slot drawn on wall.",
+      "plane_sha256": "309814ff17e48898c43a4ac227cf71004c80fa13ee0f56b0887f1930584c2aaa",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "66afd00d6aafc1b1484683b02f817b298c7f5766cdf9daaf0a0e8c1a5b61cf0e",
+      "native_readback_sha256": "07d6b9c11ea557e10f4fd16638a44f6120071ff7af5b2642d1d7ad5116fb1dc3",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1855": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1855",
+      "reply_sha256": "a3bbfaf457021b85aed415e2f9d34bdc7497320abe5992542bf1206460ae7ded",
+      "receipt_sha256": "8c8b213882b6ec7e47450edd18925ff6644b92cec8f668cfa6fa0f19101ae197",
+      "usage": 3555,
+      "rating": "pick",
+      "note": "Twin stacked trays, exposed side rods, readable crown and receiving recess.",
+      "plane_sha256": "cbd221db184d27700adedba5c241b32e7aa3e51b5d409ae13901412e68df370f",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5d4f2fe6e76867f18c478e01aaa5b573e105ae89f066f41826ace804fa00f559",
+      "native_readback_sha256": "c97bce87e80c2def6e1a70fb9b5da0951e6f4680c4d44724f02a1f38d2df1071",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 481,
+          "bbox_xywh": [
+            97,
+            84,
+            13,
+            49
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 181,
+          "bbox_xywh": [
+            48,
+            97,
+            29,
+            50
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 662
+    },
+    "SK-T-1856": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1856",
+      "reply_sha256": "752a72eb15be65ca2222864beb4e10f796b82177c25bba1ce813f2d0e07f1d21",
+      "receipt_sha256": "a3a9b2e1efa56eddc08de02ab9afe105116d6fff68744e5f8966e10f1ac4561c",
+      "usage": 4058,
+      "rating": "pick",
+      "note": "Narrow bright articulated border with 20x68 genuine black aperture, non-crossing side pocket.",
+      "plane_sha256": "1bda105d8dc629c3b3125d9e9ed8ed515651f7700f4bf657d00812f3f46ee191",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "fd65acb4a692275a9357be5638b2d3899a0ac282a90ba3351e95a4e5fe19ec30",
+      "native_readback_sha256": "45bfb8a3d0c3361a0f9e4cf4460f9c8abaa13016107591c805240744a071d319",
+      "guarded_interior": {
+        "rect_xywh": [
+          56,
+          73,
+          20,
+          68
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 20
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1360,
+          "bbox_xywh": [
+            56,
+            73,
+            20,
+            68
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1360
+    },
+    "SK-T-1857": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1857",
+      "reply_sha256": "48f4c60c4ec1a3eb2678a8b4d81be0267e805f8c2cdb839d3fed584a9588a65d",
+      "receipt_sha256": "3164b040568bc0f50dd609a10ccea32623a4a713ec7c1cdd607840e3f3172c6d",
+      "usage": 4209,
+      "rating": "parts",
+      "note": "Coherent hatch detail but broad rounded crown and flat side panels exaggerate identical service doors; reuse mechanics selectively.",
+      "plane_sha256": "54909d7f09209de3231a28a046987cd88b3d776fa64558a8181c305b47cf0c7c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ac81cc1306d22cb2ebc890b5c72c471344378c09192d36b7b2141ff01d683ab0",
+      "native_readback_sha256": "cf53231e42819a6a0c6d08b8eeca847b53683e17dbbfc22242c877aa2e4da701",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1858": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1858",
+      "reply_sha256": "53bf4621b4f59cc16b55ddb2dff9a0e753c76d877430bb93f3c647d9f2ffe33c",
+      "receipt_sha256": "200d5a8f1a6a6ab3d86dd0a7d7d491a74b8c83d6affe9498cc173dc73d255d4d",
+      "usage": 3537,
+      "rating": "pick",
+      "note": "Dense weathered dark wall with striking orange ribbed bar and fractured glazed shutter.",
+      "plane_sha256": "7ca5559a4dc774618b43b0a6a901dc4e82a6116d7855a3c87c4a9d72dce40341",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3e9615a9199a5c3a9cac093c93835d08b38ca7deb791170a01ed5e4d5f6ce134",
+      "native_readback_sha256": "4f03d14c56a86c6d4644d742a1ce4882a4f91cf23f67efd07154a49e7885cc67",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1859": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1859",
+      "reply_sha256": "2fbb513518e63cea6f896788a8f88f15a89a5f591c990b281eeecaa358abe657",
+      "receipt_sha256": "680261485b1b477a181744480747542a84694397571d4965fd987a24b8cfbae3",
+      "usage": 3812,
+      "rating": "pick",
+      "note": "Asymmetric central silver shutter guide and protruding stacked catch modules in quiet dark shell.",
+      "plane_sha256": "779bc15352570c586b2d676e08c432f21706a2dddb74823d89c10f217769da61",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "410512a2c899a9d35c6cb46bab07c00097b694283171ec1e8fd23a90f75a1156",
+      "native_readback_sha256": "8c1979906ff23da3b1652ef7002ba81b4c11f33d726194aa9100c873e7b6166d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1860": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1860",
+      "reply_sha256": "a7968bfaf409dd05203488a4bdc38c95369143a5181779d61d0e3846a143039f",
+      "receipt_sha256": "777966712ebf7033e6f7bacce5172c853ddd7d7f2140a8493cfad754c6343e8b",
+      "usage": 4084,
+      "rating": "pick",
+      "note": "High-contrast bright lab frame, 24x57 literal aperture and auxiliary upper/lower hollows.",
+      "plane_sha256": "e804c6e4c346e75495f9a6999d0aefa175734aaba63dc7da2409aa344346fb43",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8417d067df9ea664df63b5c320ac9ef7e4bc63382eb75cf85513bef899ea5015",
+      "native_readback_sha256": "edfcad20b9940b2e2f3a2e168445d1361ccf3c5e5e5a34168dd8ef54da470c78",
+      "guarded_interior": {
+        "rect_xywh": [
+          52,
+          70,
+          24,
+          57
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "28": 24
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1368,
+          "bbox_xywh": [
+            52,
+            70,
+            24,
+            57
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 355,
+          "bbox_xywh": [
+            54,
+            28,
+            19,
+            19
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 317,
+          "bbox_xywh": [
+            54,
+            153,
+            19,
+            17
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2040
+    },
+    "SK-T-1861": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1861",
+      "reply_sha256": "73801f7a795763dfadc980ff8ec86fdfe8109eb34a83e5346b68138b0955a979",
+      "receipt_sha256": "9103b9a229b77024a6f8dad40cb84349fbbeb73b219ecd98b7fec84c5fc7b475",
+      "usage": 3759,
+      "rating": "pick",
+      "note": "Bracing and dark upper and lower grills retain a guarded 23x55 opening.",
+      "plane_sha256": "4598a01ac50c865557c9f9b87ce3587e1329e1d7f0373a54298daf245c9d2fcd",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1bb6068a1a8335b1b7e1a55ee2d339c34e3e15103d3ca6d0f9844c15291d0c43",
+      "native_readback_sha256": "6b1b770a38eab3153a606ef7e0b327a28c31fba8d1d33138dd32711f04d45420",
+      "guarded_interior": {
+        "rect_xywh": [
+          51,
+          79,
+          23,
+          55
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 23
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1265,
+          "bbox_xywh": [
+            51,
+            79,
+            23,
+            55
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 119,
+          "bbox_xywh": [
+            99,
+            81,
+            17,
+            20
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 117,
+          "bbox_xywh": [
+            103,
+            83,
+            9,
+            13
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1741
+    },
+    "SK-T-1862": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1862",
+      "reply_sha256": "344e92cf999d96a56741787b53db32adece05589d987aa6aa6dc3d2801f44875",
+      "receipt_sha256": "c87d7960669facf3c8e11ee361c9cd5f9808d310658b96c70da14d8d94a8b104",
+      "usage": 4323,
+      "rating": "pick",
+      "note": "Bright grid contrasts complex layered actuator and centered raised inset; door closed behind tray.",
+      "plane_sha256": "f16c83903251bf59a48ef5e9f0a3ad54db34da84d1ceba856ea4171516cf114e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "198ac6ecb2059865322eba48b6b90dcfa2ff75189a423510d08f70ebb62216e1",
+      "native_readback_sha256": "a5a9e4c2022df7fcf98157acda24e3237040350e7f96fe4f34e7ba70f9ff9b08",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1863": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1863",
+      "reply_sha256": "54c4c9e6ede7acb29038ab80e083ae2f0b18323ded068600a18f119972675039",
+      "receipt_sha256": "2eb1e289ae9178d8a4405e79637811f86bd617dbd21a78d1fabc36f880b6c1ba",
+      "usage": 5141,
+      "rating": "pick",
+      "note": "Clean localized black 26x44 opening in tall silver lab stock; separate right-hand seat.",
+      "plane_sha256": "29bf1b5c66dfc7be25759fd1a298606019aca06fce585676d666a44a29a9c3bc",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f1f7ed0d6ed9832f46bd028ab5965319be409313403f1b8fa25de11029f21d7b",
+      "native_readback_sha256": "9832eb8d1f1ad309d01d173fe77175c2608d60a668d622ed5dd550564e14d7fb",
+      "guarded_interior": {
+        "rect_xywh": [
+          51,
+          84,
+          26,
+          44
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 26
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1144,
+          "bbox_xywh": [
+            51,
+            84,
+            26,
+            44
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1144
+    },
+    "SK-T-1864": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1864",
+      "reply_sha256": "02b25deeaff8084386f1668cf588bef6725f70b515ab16843c585f8b283a14b7",
+      "receipt_sha256": "ec975b66c454543184ef6ec1141933728a79310bdd388048b5e22e1508af708c",
+      "usage": 3938,
+      "rating": "pick",
+      "note": "Silver descending closed shutter slats and warm side rail, distinct fixed receiver.",
+      "plane_sha256": "5a7130f873158f4cb34451c9d377bea223b73ff6733cd9545e6cf366f9788d98",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4d07e215feda19ba77bf4429c216b8e4926951e785f576cbb62a5b9cf8448d7b",
+      "native_readback_sha256": "5d072a9dd66a4a903c47f7c915d36fcb44ea595b87788449b36c4e9830b7371a",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 1021,
+          "bbox_xywh": [
+            4,
+            0,
+            120,
+            45
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 120,
+          "bbox_xywh": [
+            4,
+            183,
+            120,
+            1
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1328
+    },
+    "SK-T-1865": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1865",
+      "reply_sha256": "7e9537d44cc2605eaae6bf0a39fa4704561785537562898d60e07f5c0bdcedea",
+      "receipt_sha256": "8f5e26ad61cc3269b3d6ce6ea7d1e5fb6a3e6558473a1c32c00842774ebe7dce",
+      "usage": 4196,
+      "rating": "pick",
+      "note": "Coherent glassy mechanism with offset amber service insert and vertical narrow glazing.",
+      "plane_sha256": "3466ac7fe847edc6a3ea1a47ec43ce5e4ee341c704bbb1f5895629af1b2a68a9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "2bade49ba581f45d863060dd0eced4b8c794d02eb7f91c4e76e444fa70225411",
+      "native_readback_sha256": "33091f1123ed9b1dac8d20957278f39b2423c4daea73b06f9310b89ca8cd85d0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1866": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1866",
+      "reply_sha256": "2a53125bcfafb95db93635861f0e3ecc2426b3940d370a462a10f5385201504e",
+      "receipt_sha256": "ca3981421b5d31720a732b4931a8580b066d00285730996a534aba3232b79150",
+      "usage": 3957,
+      "rating": "pick",
+      "note": "Taller paneled frame with distinctly orange spring/catch tray; central glazing not air.",
+      "plane_sha256": "51fe39be58077868ad30c7beedc41143d41adc1088be7c17107993b96ee708ac",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a32eefd23042779f205ff9e079defafce1ecc0b5fba2a68e7c5fd740a8a140a9",
+      "native_readback_sha256": "11609345d803c4157d2253c47e128cf5a900d7164358def5677c788521f1b6ad",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2128,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2128
+    },
+    "SK-T-1867": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1867",
+      "reply_sha256": "114eaa00340264b81598fcc989508113dea7fae11f337ebea1c7253d74bd32df",
+      "receipt_sha256": "c8fed62e5fe268de86c351615fc2b95011000549a0e87f25167e04bcfa282713",
+      "usage": 3597,
+      "rating": "parts",
+      "note": "Many white grid cells dominate near-identical glazed hatch; valuable repeated side fixture only.",
+      "plane_sha256": "479b2e853581b0f552b46fc8315f6baf763eba4a6be8945bcc32026a8109ec31",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "80ec45e64cdaf0d20afcd1887f148ffc0096ca0c717bd111f2e2a5a7b193dde8",
+      "native_readback_sha256": "d5734236d1507b5ce03618d472dbf243596ff7b6a745ed9af5eed8c02afb9bc5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1868": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1868",
+      "reply_sha256": "b3f29f28fcbeaaaa1a4fb5de058f703b56ffd786e439d5cae22336487690cfab",
+      "receipt_sha256": "72d0a92008f0769fe6631a9ebfa2ec8f977e13a8a5e20482de5bf04d6089ffc6",
+      "usage": 4088,
+      "rating": "pick",
+      "note": "Deep shadowed service recess and severed-looking angled left bracket; black central pane not literal opening from visual alone.",
+      "plane_sha256": "46a4540fd31520022525b55b79196faba47bf6fd06ab0d9c61170db5cc6058f7",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ba2485217ec4acef5075e23f32dea0139172715d738541ff49eb98f3f8abe60c",
+      "native_readback_sha256": "5e5ad96134b983febf4d1881f05d12e28ace8e3a8bc8bc423cfaf4b20dacbf68",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1869": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1869",
+      "reply_sha256": "b6bd5e1b6bf023adc7182c3763edac7fa631e4c9d6cc09102d6a40784439d933",
+      "receipt_sha256": "e2da538202381a019af48437a82a2baaa61d4ce47fbbf61e9929017d7da78bac",
+      "usage": 3466,
+      "rating": "parts",
+      "note": "Broad laboratory wallpaper and short central closed hatch; keep detailed orange/cyan utility columns.",
+      "plane_sha256": "22d138d0f404a63f796da8d22af0c239daee6d9d5d63e286a7cee25ffbb7c91a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6a37b258a388993479df4709ad761cc7dd76e56cdb846a03ba114de5127c9f02",
+      "native_readback_sha256": "e3cb67d0d9ec7705758f90ccc48c52b419137d22a9942f6831865a7c2cbc0c97",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1870": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1870",
+      "reply_sha256": "47bc1a36933b61c2bec5377ce983947eaa14684fab8461cbdc1b5d1bd2076962",
+      "receipt_sha256": "1927b4ae96698c7dd35302272ae21077fdcffdb1e727eb4f14a1571a8b3d7bf4",
+      "usage": 3841,
+      "rating": "pick",
+      "note": "Very thin layered stacked assembly with genuine 15x45 aperture; warm and cool crown accents.",
+      "plane_sha256": "70eb23a974d1dbf318dccd64b6bd9534a578bdc82080bfb48067449137149091",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "0311ee26e8623eaa95a08e8dcdb431de262550e442fb86c892b45620396f4df0",
+      "native_readback_sha256": "18e7d6aee62c677a20b37bdf442a6b57943bb2bc92f09f24f4b10b4684d0ead2",
+      "guarded_interior": {
+        "rect_xywh": [
+          57,
+          88,
+          15,
+          45
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 15
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 675,
+          "bbox_xywh": [
+            57,
+            88,
+            15,
+            45
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 121,
+          "bbox_xywh": [
+            54,
+            85,
+            21,
+            51
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 797
+    },
+    "SK-T-1871": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1871",
+      "reply_sha256": "31c4c83db78d2255483a53b01eb2e4476fb08e587a262511bf0a08beb729d772",
+      "receipt_sha256": "a2cd962fb2eff3a061ef96e02f4450dd3864a5009dfd3a9de37e106d86b31a1c",
+      "usage": 3841,
+      "rating": "pick",
+      "note": "Unequal service flank, strong cyan linear actuator beside dark shutter and coarse structural base.",
+      "plane_sha256": "871add31c502e3c3e364cd67a5ac10d2dd11fb6b4d2c48f003087c713cdc08ba",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3c4077c4ac7a1342c96226447bb1aa5a14c053c790ceb2076a962e28954f4f30",
+      "native_readback_sha256": "57c8690e587c5305db533457346d05813bf9178ecabb83bd140b934d3ffbcf80",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1872": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1872",
+      "reply_sha256": "55ef50f6e79b51d5544f626504e3ab9f13da6774a6b998eb19cdb22801b5e32d",
+      "receipt_sha256": "c734b895120c77cd33e7115e5d8b02206c9e5194c56e38aaac167025673c5c38",
+      "usage": 3773,
+      "rating": "pick",
+      "note": "Dense weathered inset with bright crown practical lights and rich silver vertical frame; coherent dark recess without clear through-route.",
+      "plane_sha256": "d3a546a612d8047e2636cfab42c11876173b13f8e44a074f01f352332f1ee9c4",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "723ff7ae04855270daf5b50512405e1537d48860ae3d62b12ba65adfb0559de2",
+      "native_readback_sha256": "865fb2faf585c7dcd533fe63f1c0dad0a79cf5f724ed7b1bb4c053621fb50724",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 5938,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 5938
+    },
+    "SK-T-1873": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1873",
+      "reply_sha256": "b94b8541113ce142253877e65fccf4fc6dc5938dd521c6a865e2e6ed044ed954",
+      "receipt_sha256": "eefbbf4e0c80750938f19567db568b58b17781acb2857dd035b92a02c50834a1",
+      "usage": 4312,
+      "rating": "parts",
+      "note": "Tall dark rectangle in thick flat concrete skin; attractive clean shutter trim, too much filled backdrop to use whole.",
+      "plane_sha256": "0d7ed89481a5b93c5e527efb9d8867c38228fd3a8e355df9d0f7234049bfec06",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e358e118e86ecdab56ce5c46b0e081c00a46994bb151c9fa390f0f4d6d6ac398",
+      "native_readback_sha256": "2b78f77ab2d48098b5289723b3934090fc3ec1b83b8d82376e5d33aae6f3e572",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1874": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1874",
+      "reply_sha256": "4cf0bf2d67b8290980ebe9653282b249be8c4058979ba81109ddfd1cbbb9d6aa",
+      "receipt_sha256": "e17cee57ae1d157fc106d42e3d0ea26eae31526c428ba2a142f8b6a7194d53b1",
+      "usage": 3708,
+      "rating": "pick",
+      "note": "Distinct dark 26x38 aperture above second pocket and asymmetric green utility rail.",
+      "plane_sha256": "ca87b1b6ff4a4aa535807b4a39ee846cb6b90b351b93281c6b75ff573acf453b",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f2705e3267c336b1a777243161cc023896b5dcdd057b25799c1e7ec05556b9a1",
+      "native_readback_sha256": "62aa4e67a63c5d56e00bf2e9f67dde51662607edeb131745b58114feefeae997",
+      "guarded_interior": {
+        "rect_xywh": [
+          47,
+          86,
+          26,
+          38
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 26
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 988,
+          "bbox_xywh": [
+            47,
+            86,
+            26,
+            38
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 330,
+          "bbox_xywh": [
+            49,
+            142,
+            22,
+            15
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1318
+    },
+    "SK-T-1875": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1875",
+      "reply_sha256": "fad0647be5b51efb43ce3a60bc6411d66f560ba1104b514f30a2ad0ec778affe",
+      "receipt_sha256": "17c810f7bc4f2b6904284373b68726cb79cc8082eef28a627b9581f29af2f54d",
+      "usage": 4452,
+      "rating": "technical hold",
+      "hold_reason": "Use a material ID from the workbench paint palette.",
+      "operation_index": 58,
+      "operation_material": 1.0
+    },
+    "SK-T-1876": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1876",
+      "reply_sha256": "712530502c764aa43ab6de5fbee55981c00d3a908f84785e1a61590383f545ec",
+      "receipt_sha256": "b7b6e4cabf4eb88b4591e61bf166cd31615be62b462866f6641d626f45e844f7",
+      "usage": 4647,
+      "rating": "pick",
+      "note": "Excellent 29x67 actual guarded air, stepped grey frame and isolated side catch.",
+      "plane_sha256": "a4f21798cd43807690a060669f5c497896cb2e759ae731fa8ca0c2f844de4c58",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7089ef3a7acd8fce132168b86b522fe2f799f1140492692117e5847c4329354b",
+      "native_readback_sha256": "e6f493ead82898ab9a8e436a1db1e885826abf879a58f090e7c256da2148b4a8",
+      "guarded_interior": {
+        "rect_xywh": [
+          50,
+          74,
+          29,
+          67
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 29
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1943,
+          "bbox_xywh": [
+            50,
+            74,
+            29,
+            67
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 126,
+          "bbox_xywh": [
+            28,
+            112,
+            16,
+            30
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2126
+    },
+    "SK-T-1877": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1877",
+      "reply_sha256": "e5c70a9e11f37023ebb609d943aece21e85e8ff96073ac14f5e20068e8b9ec39",
+      "receipt_sha256": "a3ca17c2919d40c916f3f382887b29662c589de8ec4cfff91ca811309756547d",
+      "usage": 3680,
+      "rating": "pick",
+      "note": "Asymmetrical dark slender insert with mint fixtures in crown and prominent paired rails.",
+      "plane_sha256": "ca908c60f35ab77f6278f73f182d2f5dda622a01ddde21721dbbda74e7a35f36",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "176f5adf7b06a89bb6470a0e0e8e920f4636e857823e94a3835440fa20d2ce78",
+      "native_readback_sha256": "c4a2292021c472456fcaa7f1a40900cdb5ad28cc644adc5a616e83c43715dee0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 450,
+          "bbox_xywh": [
+            59,
+            82,
+            10,
+            45
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 124,
+          "bbox_xywh": [
+            55,
+            79,
+            18,
+            54
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 112,
+          "bbox_xywh": [
+            94,
+            97,
+            7,
+            16
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 686
+    },
+    "SK-T-1878": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1878",
+      "reply_sha256": "e7eb522bd0b4cfa19cab1a84ba86dfc8b12350237e1535317fc255018f4aadeb",
+      "receipt_sha256": "ae9fadca5fd5f86f3514c00bc0db447068f35bb8106f247a51dfaab888dd9e1b",
+      "usage": 3275,
+      "rating": "parts",
+      "note": "Similar heavy concrete-backed hatch; local right orange mechanism is stronger than overall composition.",
+      "plane_sha256": "fb11c553c1019bd6d55e5e822546f5b2597bbd27cdd18541fe464346c20d105b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "61a7628f2b0b2f8bff4d8dba2200f904b27a94d2ccf9ec0b38042f5bd2d13e73",
+      "native_readback_sha256": "b75655842a9d0fac5b3a306759a11c6ded92e9ea08389fa75717750f4ad9c5e0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1879": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1879",
+      "reply_sha256": "1f131e7c2f5654a18393c9bcc179c1d73022722cdf95e90570195e555a77429a",
+      "receipt_sha256": "4eac20d3aea6fad1a9cc6de410041daec0f10f1f5c9b36f18b41a6e038c4a9e1",
+      "usage": 4645,
+      "rating": "pick",
+      "note": "Twin unequal genuine dark slots, 24x48 guarded opening with continuous sill and stepped upper carrier.",
+      "plane_sha256": "a501df17f59569fb4d235bfee517703667022462f043f067b2c68361b6a52ba5",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9600a4d7c01df022690cbaae7858497d266f4913803f7b3d9809d19a35a8b429",
+      "native_readback_sha256": "e6b5b30d4418d20e9c77bed4b541af3e517d5455100b06e9c708bd8df7281227",
+      "guarded_interior": {
+        "rect_xywh": [
+          51,
+          95,
+          24,
+          48
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "66": 24
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1152,
+          "bbox_xywh": [
+            51,
+            95,
+            24,
+            48
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 1018,
+          "bbox_xywh": [
+            25,
+            76,
+            17,
+            75
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 232,
+          "bbox_xywh": [
+            51,
+            48,
+            24,
+            11
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 228,
+          "bbox_xywh": [
+            51,
+            148,
+            24,
+            10
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2652
+    },
+    "SK-T-1880": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1880",
+      "reply_sha256": "81e3223cfb50c599a31f4fe2a919092c4e9c615f020d6e1506e3537882208883",
+      "receipt_sha256": "e26a3ee178f726f6b3dd81b49453bf6edf14d28421aa3728e56e7c152f23cde7",
+      "usage": 4218,
+      "rating": "pick",
+      "note": "Segmented grey shutter and three auxiliary side modules separate cover from retaining structure.",
+      "plane_sha256": "58399d05eee61c0e1839daa96a60a79f6ea79290c98f5bf286f875442ddb03c1",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "799d4200a96e4de3a7f5a77c959e70834649a2620454fd5791f6ac5b9a3fa1f7",
+      "native_readback_sha256": "20cbc626858433e87180849e90ff1932ab4b8d057cfb304f31268ae058d7fc95",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1881": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1881",
+      "reply_sha256": "2275e89cab11a80d5165991d633f7ff0cfa35cf8712945228c32885b0292a078",
+      "receipt_sha256": "03ede87f19d2e547c8c315f9a22eae987720fc5e6329984a177983e402aeb6e3",
+      "usage": 3782,
+      "rating": "pick",
+      "note": "Bright differentiated stacked upper vents, framed dark panel and right offset receiver; well localized.",
+      "plane_sha256": "2e6988e721002b7e18d3cd2f25d0b1e02c49d7239e2201d9f0ddbf2f58d4f4a4",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6dfde0f6f388e08afd158bddbcf4576e1365b46bc9c845edd723e679a0fb866c",
+      "native_readback_sha256": "d251a61d2738ccce3668a05ba5d74935943eb01ce475a6b084eebd2dd530404d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1882": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1882",
+      "reply_sha256": "68ae69430e2f7442f27888185fe8ffbb0db884bc75e0d521a08d3d4168c8a411",
+      "receipt_sha256": "10c3d307fc951537ab9d58a68666a2b524b63a9a1916345fbd58e3e387d1d73a",
+      "usage": 4418,
+      "rating": "pick",
+      "note": "Large black 22x70 guarded opening beside independent lower catch and warm shoulder lamps.",
+      "plane_sha256": "ed1e57584db69f3e98d710cafe8b18e8d4a63c0d8ff5898a39aa72ae67f2a868",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c92f604265b25c7e241aebe8d2ba94b497f570cd9a7ebec794481f5309d679c7",
+      "native_readback_sha256": "f2522d67c2072a90baf4f21d22929541de6de9cc92d2de83ca926b133fea9928",
+      "guarded_interior": {
+        "rect_xywh": [
+          54,
+          68,
+          22,
+          70
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 22
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1540,
+          "bbox_xywh": [
+            54,
+            68,
+            22,
+            70
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 210,
+          "bbox_xywh": [
+            97,
+            111,
+            10,
+            21
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1750
+    },
+    "SK-T-1883": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1883",
+      "reply_sha256": "99b5c7007e92cedc96dbcfc810a003ed8c5c92bd166d430f34ddda3a72fe5c93",
+      "receipt_sha256": "993a39ec5722dff913f223c4d3c25348ca43c85631442338c142f0bf8f3b6baa",
+      "usage": 4405,
+      "rating": "pick",
+      "note": "Very slender cyan guide enclosed by warm orange/silver side column, block storage and upper practical lamp.",
+      "plane_sha256": "f0cd20bd3465f289c24f5530507adacb28353f54ef612417a912605c9a2b724d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c16a3fa77d76cebe792fa6806c0fa0c061f8b73873e5c1a6013f30496eb7bf11",
+      "native_readback_sha256": "b205db88e6fdc125fb88b961443914a8cce5fb7cea6ff18bd49453fba0447582",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1884": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1884",
+      "reply_sha256": "2c775f578bcdd330987d5cf9d72900e907b12690c2da1cd93b63d3d63249beeb",
+      "receipt_sha256": "a24ae0b679171bdeb7f402f7bccbcd044275b625bba2ff4a74805b9fc7733f4d",
+      "usage": 3820,
+      "rating": "pick",
+      "note": "Horizontal orange drive bar above cyan glazed slot and angled amber corner fittings; closed panel reads clearly.",
+      "plane_sha256": "11fb88efea54e72ac20f993f5925f9f1d58c50aebb921ead03e0fb0aea6f4d5a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c495b33579c111abdc5ad683817544ab11057d0216c4cab7c7d74e689416468f",
+      "native_readback_sha256": "edf7e006ce067387a5c3228e4156d2699c800524544eedac6ea316910e3b87f5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 14
+    },
+    "SK-T-1885": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1885",
+      "reply_sha256": "849bf28f874a6ed8cb6c093c570203433dad8c6bd2a1b0e663daa6303c77d9d3",
+      "receipt_sha256": "5b81164a8b9c19f64be823be03f570f94bfd37597bc94059fc1d554001fbb7a8",
+      "usage": 4530,
+      "rating": "pick",
+      "note": "Tall narrow 16x38 opening and distinct offset lower tray, wiring on deep graphite wall.",
+      "plane_sha256": "01e4b029e860ab1897162473bf537022d4c05adb65cb55f05d1eb70a6a49086f",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "09a57e22ec4dd27c1b27507e086cb61c358fbc879c782a5024cee378652afad8",
+      "native_readback_sha256": "c8a91b1e97637757ef11cb12a015e7d133fcb4e0437469496c44132ca245a36a",
+      "guarded_interior": {
+        "rect_xywh": [
+          56,
+          81,
+          16,
+          38
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 16
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 608,
+          "bbox_xywh": [
+            56,
+            81,
+            16,
+            38
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 272,
+          "bbox_xywh": [
+            52,
+            76,
+            24,
+            48
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 116,
+          "bbox_xywh": [
+            20,
+            136,
+            15,
+            18
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1066
+    },
+    "SK-T-1886": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1886",
+      "reply_sha256": "60cdf3b6ab6dd5f3881e7dbf49ef6b1ea77af826a1738fecfbc2b11d905f7e97",
+      "receipt_sha256": "ae8786c798f87fa5a8bcafa0b1ecdaa1c0d98dade338e2f65394055233aeb0f2",
+      "usage": 3816,
+      "rating": "pick",
+      "note": "Bright orange service spine surrounding shutter with protruding dual central slider and strong empty upper/lower bands.",
+      "plane_sha256": "ec94b0e993c0dba5077ae8e70c41cdd9031daa0a784877d0928e1569ab32cb97",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "01a61a43350aefb24bb0e11ee612a1be6a8a7a328edcea400a0cfd6de5c7791f",
+      "native_readback_sha256": "1ed28f4d4d8a37d9b9d6a72a6a4cda25b75f803de4dcc6b34eca0df44f1baa5f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1887": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1887",
+      "reply_sha256": "27e9e7b12dcbd65f6da6df8e672202c06e354086be27ceaf840a8a5824ae46c9",
+      "receipt_sha256": "0410a917ad1ca3e1ccb881de96a86eafa441ba4af961bd27244eebfbc12cbbf0",
+      "usage": 3560,
+      "rating": "pick",
+      "note": "Weathered silver compartment faces and contained orange rails flanking a dark rectangular tray; coherent vertical articulation.",
+      "plane_sha256": "f148def8fd7e524233cbed9644da43b93d7aca26515cc98fe9065bdb0aae12e7",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "48e03aa98ddb95d4a0c20710114bec75c8eeaa1faa58c4804aa3ca5bd762dbdd",
+      "native_readback_sha256": "d34dfab055907080ada1f32fede217582ac401bd29ef56ed34f6a1f605340d15",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1888": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1888",
+      "reply_sha256": "05980eca30b2469ef4d08e30b3f208498ade4af73637f3cdfc8b097a39501641",
+      "receipt_sha256": "bb2e6b7ecc89cd759d5b4225ecdd3c82dbb717a95939384b0b0ba25ae032e01b",
+      "usage": 3495,
+      "rating": "pick",
+      "note": "Strong capped vertical face with green and orange details, dark inset edge lines and lower vent.",
+      "plane_sha256": "673fb9993f8b464215fd5b83476b844e9e5d74fc2124f1f903f9896bdfe59289",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e4920ecde6ce414579d1b6d534bcd7d0a74dedebf4fe7977eb2061040593bf32",
+      "native_readback_sha256": "4e051b858e21bc21284268e86d67c5dc7447e47b324c3e416e444c5680f4e3bd",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1889": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1889",
+      "reply_sha256": "eefc35b33838e5f33a856e35ee894650d1e6fb35c5f5057e18c8e3e16ce50d72",
+      "receipt_sha256": "2affd3c584ef576a99f3d10a02bbf5639bc82ae8c047c0219eb4aa948ffcc58f",
+      "usage": 4108,
+      "rating": "pick",
+      "note": "Compact upper vent stack and 32x49 literal guarded opening; separate side channels with bright practical accents.",
+      "plane_sha256": "12c6119efaf2fa9f99b4a8324226c85cfc190f9ff8164a0f925b4b70c69ffda6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "eac10dc242ee5ba6e7066ccee7a8cc10478fa0b14f6b33dcce8b7653fe506b50",
+      "native_readback_sha256": "18315a87fe208edac20ad4bd5f8b3e21772ee11ea844b30683c9ac21d60911fd",
+      "guarded_interior": {
+        "rect_xywh": [
+          47,
+          91,
+          32,
+          49
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 32
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1568,
+          "bbox_xywh": [
+            47,
+            91,
+            32,
+            49
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1568
+    },
+    "SK-T-1890": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1890",
+      "reply_sha256": "dbf9790c2b3fade2c2641b12ce3e8025368d9c4c6f50e7108577c5dbbfa98623",
+      "receipt_sha256": "f6f665615d07c1652ac53795b5106ad2bd507d0bb2ebf7a8aae468982783287f",
+      "usage": 3856,
+      "rating": "parts",
+      "note": "Three nearby vertical conduits compete; prioritize isolated central cover and articulated side machinery over whole.",
+      "plane_sha256": "3feb3ca342a75b206c9af553cba5e519766bcdc7bd8b71e2634bcde54721537c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c3c5bc9c8197db17c689594ee8ab9273b450e7f3720c807f1cf629f481b3ea0b",
+      "native_readback_sha256": "c32dd1c324d392c16e454271bb335df2e9fa980d8c8c958df5ea81d3689dfc8d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1891": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1891",
+      "reply_sha256": "a9657e0fff759661b84c562aeff692b76a0367da98b079aa336204a408ae59ab",
+      "receipt_sha256": "709a1d0dc067a26cc4cfdf62565a45d76370cd55d25ba94fd6641ff9ad3389c6",
+      "usage": 3590,
+      "rating": "pick",
+      "note": "Slender glazed shutter with clear diagonal highlights and unusual stacked cyan service controls.",
+      "plane_sha256": "f0abc226c26ad6d2ecc5f5924e0bb5e5089f1c7b93d316d522362d539b470129",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "bacc159b0c3d5e2a307df0662ef2dac35cfb4951c36190a532c734798840018b",
+      "native_readback_sha256": "267d410e215d6c54738402dc19160dce6ea65553a32883dca01d63e3b926efa3",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1892": {
+      "family": "Shutter tray",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1892",
+      "reply_sha256": "bdba3481f5d2ea128d9f2fdf8307fd06ac2b5a8dcd47c00cfa609f01f667c39d",
+      "receipt_sha256": "7d2e143f1ea9f105a0c9c2a6db97f7108a12a5ed76b1cc95187a9f1977c8f061",
+      "usage": 3591,
+      "rating": "pick",
+      "note": "Balanced tall mechanical frame with separated upper opening, stepped sidewall and cyan slim channel.",
+      "plane_sha256": "794f6207d707d4d016481d7ba7d4311a646890f48d07de66ff707a2d189f5938",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ff85e3183548e119bac0d06b98c6b709031ec7915abe7148eae9b0bec4c33660",
+      "native_readback_sha256": "699f35ffeeb553d425de5c7cc6a667e69c1112cc832e1d93a47d53b2391d290f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1893": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1893",
+      "reply_sha256": "a56c2a490f6a7873a1f43c4602dcc7bc8aad192f9eeb1e21d7c40bc57219bd84",
+      "receipt_sha256": "7f62853e474e7bc1b9bcd209a7964f883c2c32c7178fac56566c2e5f46b1115e",
+      "usage": 4152,
+      "rating": "pick",
+      "note": "Wide 2:1 industrial section framed as left closed brace, center covered bay and separate right catch.",
+      "plane_sha256": "c43ed3ec8489cc878acca6c6a70e2631a588c8108f1d9c8ab3ca0daf73515ca4",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9442c4d34cf5d0c3738d9da1be848742ad9661e942bb4f2e1488e95188f4ea84",
+      "native_readback_sha256": "8a35a11b862511a036dd4d57312144b7c5e5ee46a430aef31e0f667c88d38a30",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1894": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1894",
+      "reply_sha256": "9e919eac7c30e65d5f0764fd3aca513753e2ac26e0755144bea2fa540ef6d119",
+      "receipt_sha256": "7c077401920d59e5298302dd5c4d8a8b38584b8cadbf49efe5d4b8d405bc988f",
+      "usage": 4076,
+      "rating": "pick",
+      "note": "Three distinct plated mechanisms on one continuous floor; warm orange rail and convincing removable central cover.",
+      "plane_sha256": "32a691278ac901e55714f35bc263eaf2132661dca6c2f4b4481d13aaa87e267d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "17733173ed2b37af86205aa15c4511c11d3d9a999961eeb8fb864201ec69ed38",
+      "native_readback_sha256": "2b11dc6ea2e7f4a449981bb2f4f291d9aab81f6c28b3e934cd8eccb76ffaf9fc",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1895": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1895",
+      "reply_sha256": "e0c585a5a07d6b368900832d218a404a4c06fa27c926d2321cde1c05af04c985",
+      "receipt_sha256": "71deb23d72d8b126fb7b90e72c808988c73e1813b250ba204f21687900b4f907",
+      "usage": 4051,
+      "rating": "pick",
+      "note": "Large wide central upper grille above dark brick-faced closure and separate narrow right module.",
+      "plane_sha256": "9992019f773126e51f8e0fe1b20e9c2a5c59f6887b3394526edb33482b1a5c25",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c71780afa9b60064d820122c44e83bfec998434312c9c082676ae1fe3270a7a4",
+      "native_readback_sha256": "fe9208664f0d93a74d4303d6afd2a3da34a589615cf85bdb663569293073e9eb",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1896": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1896",
+      "reply_sha256": "bd445a900c47402558c14cc6c3e43e48abe8ddb42bd086af0d2e87890757113b",
+      "receipt_sha256": "8cadf38875fe8e0cdbf8bcf880d185f8f31c3a7a365dd9e81d2c2dc494116264",
+      "usage": 4093,
+      "rating": "pick",
+      "note": "Distinct industrial wall panels, generous 37x23 guarded low pocket and wide orange-trimmed middle shutter.",
+      "plane_sha256": "32d9ba11c285b3fb4c0a4249f80e737f91b9f91bff0b591257faed07b6d831c8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "fddcd14ba6526d70776507ea663bafb5c2c1073211f852b7141bb774430c7c02",
+      "native_readback_sha256": "020cee1eeb454f2de4b0e7583bfb3b7ca42297a63033f6ce38d49fb0b6d047c8",
+      "guarded_interior": {
+        "rect_xywh": [
+          31,
+          94,
+          37,
+          23
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "31": 34,
+          "27": 3
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 927,
+          "bbox_xywh": [
+            29,
+            94,
+            41,
+            23
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 927
+    },
+    "SK-T-1897": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1897",
+      "reply_sha256": "6753041510ad03f2e3b40b820a030bd280864d37fcf920549728909111635ca3",
+      "receipt_sha256": "d8830959db9c21225be13a6613fc183c37b97669c9f04fc32e011c260e51e333",
+      "usage": 4999,
+      "rating": "pick",
+      "note": "Multiple unequal recessed compartments, actual suspended center tool silhouetted against dark vertical bay, no full aperture claimed.",
+      "plane_sha256": "cf91b35881b4048d88dcfce17a652050981d7837a14ceaf1fef9629a92c8abdc",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "30de45678efc9e2f9050d17c36bb662269dbe613f1c0a92930cb576cb85cc10d",
+      "native_readback_sha256": "3c7c74187fc791c0333dbaac4a9240b379940bc88170d228d570c085a5a16871",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1898": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1898",
+      "reply_sha256": "b31d9cac9ab16294402dca8db3ea553e82ec5907a9fbd2319e7f4622a00f33b4",
+      "receipt_sha256": "6ab038d7f65600e7c67c7a868d72be888e636f82b337c63067810eeb7611dbfe",
+      "usage": 4538,
+      "rating": "pick",
+      "note": "Wide glazed center cover, smaller left glass and separate pale right catch; broken diagonal prop detail adds character.",
+      "plane_sha256": "d248289444b86ae1ea5fd5eb7916f76ab95078a1bbc40ca31a80698a3f4d2ce0",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "09164003494a85b694268cde6a7b19bb02a4dcf3eaf59dba94502acc17eebfb9",
+      "native_readback_sha256": "86c94370ff586a90c068f80e736aca37f62bfbafbc73a7de7465de404391728d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1899": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1899",
+      "reply_sha256": "23d4ec7b7571c7704133f487da4defc038c7a906bd5b85b69bd4f071d7d9f15e",
+      "receipt_sha256": "f5303ea4663ff7cb60da16453349d0cb81c582cdaea6146ae4eef837ad199c87",
+      "usage": 4156,
+      "rating": "pick",
+      "note": "Dark triple service bay with two segmented glazed central shutters and warm corner rails.",
+      "plane_sha256": "fa1e04256d717380ff98e93f232cdd30634e7c3e799b053b4bad9413e91e114a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "b859009019a6c5d81201853264d41894122e0854cb3f59eb5b1de084c3e094a0",
+      "native_readback_sha256": "2197babea146660528fc5d6d425b8e051788d52dd77782551d49707a568fb27c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1900": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1900",
+      "reply_sha256": "e7f4e6a9f173f88d0d55bf2424fb6c84db70dbc751d26bccb7188db4477ea380",
+      "receipt_sha256": "7d9fa8f024dbd8d0a1d15667dc494e730239fa95e53b7a05a23504187ec30831",
+      "usage": 4151,
+      "rating": "pick",
+      "note": "Strong orange mechanical perimeter and clearly separate side controls on dark metal surround; broad center painted closed.",
+      "plane_sha256": "c51aa3ea0d633d4d967e97d948ab1a1543edc3779881da147c74eef24883160d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3e27d7d076d1b568ef664697a0b7d0b7d009c76e4c430f748b4194ab40819ad6",
+      "native_readback_sha256": "32bc1225263cccd52b16b82335d16f12b90317688ef4059605998e7f8a9d0379",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1901": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1901",
+      "reply_sha256": "70b4be35decac86b5f0d43286b96533fa98847d5181f92c5977f643993c516fb",
+      "receipt_sha256": "0e5c0fbf7f56b3fa723720060a152e68ff88bc7e5c13e2d4d2e254cc5a3964cc",
+      "usage": 4170,
+      "rating": "parts",
+      "note": "Very dense repeated grating covers and narrow broken-looking right recess; useful reusable rail and actuator parts but visually little opening.",
+      "plane_sha256": "18fd4b73b3e9981bfee7277a313991db062390eb79f25a3f69c020404121be28",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "2d9921129d1aca70184d4cc02bb8f52c101ab0f6cd47bc12972c92144501dd2c",
+      "native_readback_sha256": "c9d2961178c53410e303c38ec0a9b669cd4c663742dd202c685d7efda19a87b4",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1902": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1902",
+      "reply_sha256": "5b23cdecce087276463c95c22c2c04787c602e4b11db97c2b1bc276ef92e1dfb",
+      "receipt_sha256": "61a6f87c8ab5842f0c42c9f69df2b55fbd127eefd1a4c808b6630a36de44bbc1",
+      "usage": 3801,
+      "rating": "pick",
+      "note": "Coherent large square dark center shutter, bright edge support and separate closed sections; not literal air.",
+      "plane_sha256": "76447fdbe7641400bf0b1e84806925bc190dcc4b053a689531082f1d5a0521fc",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "80fc964c58f8a7477b853d6d1687b60bfaa870c30920e9104479576fbcb911e4",
+      "native_readback_sha256": "c699599a2c4be62c31495f35f766cdbdfab252319fe1e3f6b9dc780afbf322a2",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1903": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1903",
+      "reply_sha256": "8e0a0e553b9059d3f5f0bd4c6a993a97be201e836edcaaa319ea47ef3bec485b",
+      "receipt_sha256": "45128a601e6a9870a4d7ac8770c75006c5fa6aa01603433435893d03ba65811b",
+      "usage": 4543,
+      "rating": "pick",
+      "note": "Quiet wall with bright layered drive rail above dark center panel and distinct left slats.",
+      "plane_sha256": "bcd9789a4eb1bd82de11378564066a9ae0cb603c8ab2833aad7c40744eda386d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "b8fbaf3f2f9878ac21a9dca4b909f7cd80ecb7eee693159fdbf3e3ff3d73b13c",
+      "native_readback_sha256": "04c67c8f2857401ed1845ba024149ffc64e00fae6927f7ebc9a88e93802781e7",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1904": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1904",
+      "reply_sha256": "6c2aa977558be2235c58b22a8af756a97b3cc142bc9c5c89c357cee37a8a3a41",
+      "receipt_sha256": "541368fa3ede30f1a3a7fe7762f8568cc64ab50b7816bf1c573641c7a16c8507",
+      "usage": 5168,
+      "rating": "pick",
+      "note": "Bright laboratory modular stock with glazed large panel and side cyan assembly, warm corner accents.",
+      "plane_sha256": "f842f7f10752adbae43d546c4fd66608be8a8c0a5de0e6bb65448e87b87dc15a",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "705dcb37b1673cfeb66f88ea1d5c01a7c4b5a174e0547ea66a485d92da007746",
+      "native_readback_sha256": "5518ec7b907a630ae60da11e40701b8b1789d135640e20e916309d14d84cc42b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1905": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1905",
+      "reply_sha256": "6c6d862e4bafe82579bb9b65b2e53be0088c9e80d5fff3f4cce94ac0737d3f5f",
+      "receipt_sha256": "5a4e779b229b9449587890a23e4deafe05dc005fe397cc5fc832a59d1055bca3",
+      "usage": 4662,
+      "rating": "pick",
+      "note": "Beautiful broad 56x41 guarded actual aperture; dark sill and separate offset tray, two immediate floor positions empty.",
+      "plane_sha256": "4c57377d0f72cb9d074be99ce1792b9f96cead06e7a19a2e02957e511c5576df",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e4a890a48060cb1cba419fccd741f6c84e2431c5a12ba81d69f984de666cf4bf",
+      "native_readback_sha256": "8b22fb582b58163f0c819d9b7944a4ac12afc00cf5d11d03904f0266bffecc7b",
+      "guarded_interior": {
+        "rect_xywh": [
+          101,
+          60,
+          56,
+          41
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "0": 2,
+          "31": 54
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 2304,
+          "bbox_xywh": [
+            101,
+            58,
+            56,
+            45
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 138,
+          "bbox_xywh": [
+            28,
+            63,
+            16,
+            34
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2900
+    },
+    "SK-T-1906": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1906",
+      "reply_sha256": "a7f138d3ee22060fa8242bb3dc532bfbc6b5fe46c4e21e748094a08c40075640",
+      "receipt_sha256": "5f39af6b5236a77235ff4d2167e6545b261bccb5c57becb588ad5cf4f38d10bc",
+      "usage": 4564,
+      "rating": "parts",
+      "note": "Mostly white panels with minimal shape contrast; little closed central shutter is useful as parts.",
+      "plane_sha256": "92ba31db7e67f1b761efa41041545658cd511f1dc1e9c9b6a52ca769877ef0dd",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5465545a2dccdf8d327ee4380cffe88bc0eb8ec7f8a2c9c8633d55b4087220e8",
+      "native_readback_sha256": "6c25923984a0c0d7204aea934b77c818ad8e53597abd4c06639e2335b81bcf1d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 3264,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 888,
+          "bbox_xywh": [
+            97,
+            57,
+            56,
+            56
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 4230
+    },
+    "SK-T-1907": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1907",
+      "reply_sha256": "9326a885a7ebeef336a41d158d1b5b8817dfe11ca4dc7e865f718587040079ba",
+      "receipt_sha256": "bb0393b6a25bac3978df2188507642d9625dbb3411a41ff4d49a4c526b323156",
+      "usage": 3516,
+      "rating": "pick",
+      "note": "Recessed 35x29 true opening in bright surround, right-hand tray and left closed panel; two sill cells empty.",
+      "plane_sha256": "62ed3e95188a9413b290039596600fcf126c18ce9e8109c85919f2c1c9880419",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a94a3b8374cff19677741bd602b6c72d6b01b37996e24d6e47e71dd806eab3a3",
+      "native_readback_sha256": "51ea03525ddf0644ef0d1852b6043a829dc51d7c404aaa9f0918439354eabe76",
+      "guarded_interior": {
+        "rect_xywh": [
+          111,
+          72,
+          35,
+          29
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          0.94,
+          0.94,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "0": 2,
+          "27": 33
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 6806,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 1206,
+          "bbox_xywh": [
+            111,
+            65,
+            35,
+            42
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 501,
+          "bbox_xywh": [
+            106,
+            60,
+            45,
+            51
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 8513
+    },
+    "SK-T-1908": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1908",
+      "reply_sha256": "4101907f6755eaa4238e02e83d6267f52b08418a7dbddaba22d78e570d701291",
+      "receipt_sha256": "06f93df3012450e2035a532db87feb57b678c7cd44d5f127287b8284fc71463c",
+      "usage": 4692,
+      "rating": "pick",
+      "note": "Large dark pane with active-looking orange triangular plate and clearly separated off-center dropped detail.",
+      "plane_sha256": "b5cb230d0ccc53b685448976dfe1b342da464c62580f97a89566da69b3b9c467",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5a149a8bc4cdd36993269da0e936bf7e11f99a2a9c8508e3d23d15830f744bb0",
+      "native_readback_sha256": "7e3e8601f0b29ff821856e30479af37f1ad1006a27537080d1dd2471b53d583d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1909": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1909",
+      "reply_sha256": "ab687be9597c0ada41a98eb2c21f5a9551ac657455743323b7d265f02d2b87c9",
+      "receipt_sha256": "0ef2f42bbba5125ab9fb0e80467006398f7f6141848014630608604f251f6d3d",
+      "usage": 3861,
+      "rating": "pick",
+      "note": "Glazed broad shutter with distinct mint crown and diagonal side prop, secondary recess separated below.",
+      "plane_sha256": "925b2a6b421aff94b59832f208b60c68bb3109f58e0bdcf5472aee39a188eac2",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "788fbb6b5c274f01f650921af1cbb0a2126ccc7c0419ddd8baf37ddc94557900",
+      "native_readback_sha256": "c73e5265efb6152e8d29ff8d48ef361758f64eecf1ac5e484f0b9f042478ac50",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1910": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1910",
+      "reply_sha256": "9de400167b348f0444136a81683f0d0e9f96199840632e505dd27fbe83144dad",
+      "receipt_sha256": "7f41993de5f1b8499441e383222d6bb1db6e53db50edc9667549e5ccdce20d6e",
+      "usage": 4256,
+      "rating": "pick",
+      "note": "Continuous orange-pointed crown rail above contrasting closed white gridded panel and smaller lateral glazed compartments.",
+      "plane_sha256": "5cbd3b82b887be918ce5f8ea066136b47b7ce3b6be876b37723aac922e7de8bb",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "74d4cf9b3bba37b123ac97f6c801f970f39cdbc0844bc50f6744e69efa84db9f",
+      "native_readback_sha256": "a31887f345408c511b9027a163513cf4e7bf02e3bd0c35955d88781695172dfa",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1911": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1911",
+      "reply_sha256": "cbbbefa4773d9950dd96dda27f63bc6ecfaf78b3872666f54c5228850f61ae77",
+      "receipt_sha256": "32606115c537136d713e66540e66cd495515effca4b2a9e6e0234f3582ac09cd",
+      "usage": 4059,
+      "rating": "pick",
+      "note": "Bright lab-wide contrast and 35x29 guarded true opening edged in cyan, separate right tray.",
+      "plane_sha256": "fde74ff4c9a6f7be4fe9acc9b5fdb565c041825205ef742ec59231528ca78190",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "01e1137ca3e52e06b69023a506243a2f72d67fb78ca9f1656fc9430f1e89d587",
+      "native_readback_sha256": "c96d3588a8d94966a83b1f155c0dadc6517dd001b1df129587e6f311f899ad31",
+      "guarded_interior": {
+        "rect_xywh": [
+          105,
+          75,
+          35,
+          29
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "71": 35
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1015,
+          "bbox_xywh": [
+            105,
+            75,
+            35,
+            29
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1015
+    },
+    "SK-T-1912": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1912",
+      "reply_sha256": "ff8e22f5bf757db5b107c5724b5428ec344e660a869e057ceaf0b6ca5cc446d4",
+      "receipt_sha256": "39106aae6997d7996e73e7fbd57e00ba40484d721600c0bf13b9b27e6ffe0a0a",
+      "usage": 4121,
+      "rating": "pick",
+      "note": "Dark central 51x38 actual aperture framed between glazed left and cross-braced right; much of immediate sill absent.",
+      "plane_sha256": "5bc197a93ab046e2c15838e99f3fb174cb0803a444867c209b1b12c237581c0d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a1d42358104272d71b89741a68bcf880c094e696460915ca5826dcf7c3b66d3d",
+      "native_readback_sha256": "a71247aa8e55dd80c33fe61309e4ef25d9256b829b5088365dbb01b8d3c2752e",
+      "guarded_interior": {
+        "rect_xywh": [
+          97,
+          75,
+          51,
+          38
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          0.92,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "0": 23,
+          "70": 28
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 2159,
+          "bbox_xywh": [
+            97,
+            53,
+            51,
+            63
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2161
+    },
+    "SK-T-1913": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1913",
+      "reply_sha256": "f1950db73e4db354052efba0ecb03a78ef2fe043cc711d9a832dc1387b78335b",
+      "receipt_sha256": "c62f67a3f39aebda113e3eb37f6d664ddd0374ed809d04629fe6350e9905acd8",
+      "usage": 3811,
+      "rating": "pick",
+      "note": "Triple distinct glazed cover, angled left supports and cyan motor right; coherent clean laboratory junction.",
+      "plane_sha256": "a45130384acf69c648319318f3943ab6d020abbf0e60324e30e371b460da31e9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "87b2fa38bdddcd0758380ec17e1ec5daa0f1c1c37fccd928a9504a3d50d59c43",
+      "native_readback_sha256": "53eeae740ded1e95a73364151427c8faa40b62e234aa3322ee568efa2a081eb1",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1914": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1914",
+      "reply_sha256": "41ead7212fdaf758a6caafc8d37cf298dfa2470fd5198929234c0ac1c6495a28",
+      "receipt_sha256": "ea08d140bab5116cf211c53fba6b18354b2b3cc19c3d0d290eecf6365dd9c23b",
+      "usage": 4131,
+      "rating": "pick",
+      "note": "Three separate unequal bright lab mechanisms, layered warm actuator and turquoise highlights in dark trays.",
+      "plane_sha256": "ed54f1b20473729e840e604b5d291f5d61830ef2e40a36ff90f042764b703281",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "fac067b149f0002abd7a87d81ae5cce18c95a4e10ae37a3be0e5b9c1a07a849b",
+      "native_readback_sha256": "9b41a4f8c9453ed87054bc7da575d9957fb326e865604c45ea772bb0b4af14d9",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 64
+    },
+    "SK-T-1915": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1915",
+      "reply_sha256": "d81e9c1d6fd7d6bddf6a67c4fbd1d9b3d5e94c2c1870ccbb4871e2b88622f6fd",
+      "receipt_sha256": "10ccb073983631262bad42af111c9eab047318963fe0ea73756546ef90481387",
+      "usage": 4897,
+      "rating": "technical hold",
+      "hold_reason": "Use a material ID from the workbench paint palette.",
+      "operation_index": 56,
+      "operation_material": 170.0
+    },
+    "SK-T-1916": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1916",
+      "reply_sha256": "cf5c68fa22c63c6149199ca9c07778e9856611ed9243ab510660467d9dd5a900",
+      "receipt_sha256": "5e60f619e472e31032c7070a6cb704138cddd9e2c18df15867e8bb0e3304f11c",
+      "usage": 4751,
+      "rating": "pick",
+      "note": "Horizontal silver frames separate cyan machinery, central broad closed glazing and right ladder-like conduit.",
+      "plane_sha256": "ce5880fdead82c482e1576a305ba76ca3bcdad3ecacc9e6dced4a45e30c240b5",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "2f572cdc3f4d0677dbec6bd865d198910e455e8c01afaca7a8e500a3d40f9e63",
+      "native_readback_sha256": "7885f6399a8a74dd618bc034ed586e48d4a4e8ba6d64a7cb83d2ba62ec36d758",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1917": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1917",
+      "reply_sha256": "a5bfdb307c93d73594e5983d3c4ce0e84b2968ce5e75c4653ec302dfc697b7d6",
+      "receipt_sha256": "4cde7fa09e1b67ad10dec309ad62ca046346e198b79df61ed316dd39a73df9f6",
+      "usage": 4448,
+      "rating": "parts",
+      "note": "Grey repetitive face and minimal color contrast; middle dotted inset and asymmetrical right hatch useful separately.",
+      "plane_sha256": "0acc6419c6bac7d931a625b7edac7b40d23ae822412a7ffe14e0aed6af8f4a4e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ee77c88815408b4aca36cb0dc3e81a496f0439ed2b25f9124b99406b73941bba",
+      "native_readback_sha256": "c50c9e7be2d51ab041f4256467ec3aa906fd43fa466f22b14650042a3c25ad29",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1918": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1918",
+      "reply_sha256": "2d93095023a86a045b4d15a9b4175c90c74c73997895cdba04cd8cce20b3ea13",
+      "receipt_sha256": "2e363bc3a6cb96a91858e49e1e7629fc98b603599fffd5938160f0e6186184d8",
+      "usage": 4361,
+      "rating": "pick",
+      "note": "Very high-contrast broad slot and cyan side spacers, layered upper drive cap and distinct right service tray.",
+      "plane_sha256": "64c84be6dfdd7408ae201e74ecf98dda518b1f956b30ce6138d6ec6e0a8930d7",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ddeaa33a676d3b354098584f72aba0e87a6400e5df9bd00b3e14657298f5e7cc",
+      "native_readback_sha256": "351b48476bdd7c9731f23daab0d70c95ddf82beebc5df1c48ebe00b06d3173ad",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2224,
+          "bbox_xywh": [
+            101,
+            62,
+            57,
+            40
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2224
+    },
+    "SK-T-1919": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1919",
+      "reply_sha256": "6c85d98b35f003f99f4f41671af8de2c4d94aefd49813093cd267a0e1748e8a3",
+      "receipt_sha256": "51f72cfb5daeb1bf961137a06c389f0860b40ec71b465a29d64a68f56c9f8e5c",
+      "usage": 3796,
+      "rating": "pick",
+      "note": "Wide 56x45 true guarded aperture with uninterrupted ID114 sill; glazed side panels and orange corroded rails.",
+      "plane_sha256": "17aa387c69f7605b3b90e24d35359711940c28237ffcb0115364bce02534a462",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d8b7506b85b4ea119b814aa13958d4403118bdfacdafb7679829afcaff75f566",
+      "native_readback_sha256": "9c9b7ec7d1296c99f34afb489e110789c192731b1ad1e15a485d177b5bb204ab",
+      "guarded_interior": {
+        "rect_xywh": [
+          101,
+          47,
+          56,
+          45
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          0.98,
+          0.98
+        ],
+        "sill_immediate_material_counts": {
+          "114": 56
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 2618,
+          "bbox_xywh": [
+            96,
+            43,
+            66,
+            49
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2665
+    },
+    "SK-T-1920": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1920",
+      "reply_sha256": "24e55f5c4f65d65735f2dbbdcf1c69b2d903e5d5ad44f40af498509fb9642fde",
+      "receipt_sha256": "cd3b837bed6b5178f8f3c4aaa14d833697a1abbf7406841efbf476c5e8881e94",
+      "usage": 4430,
+      "rating": "pick",
+      "note": "Large central glazing with unconventional cyan side window and mechanical right catch; pleasing contrast and diagonal props.",
+      "plane_sha256": "24c63f7f824310cd3e7ac4ad28de591dda4cdbd4f7d31e529b39e8ae24dcb144",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "48423e11e266fac9fc63a3901404f4e41b00d52587dd203eb3d0f41a3dfe91fc",
+      "native_readback_sha256": "6e81f6f99a20f21348eea3b68068c8dac11dc58e9bbaca8e3f2fca5abf9fe32c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1921": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1921",
+      "reply_sha256": "f3abb1aada8e99489a0348a8d2209dc3d5fda537f2414e03bd43f80508dae309",
+      "receipt_sha256": "48da87d7ab7c2843a29d7e09a4f63c81d1d98eb425b0be43f78abb2794977eb1",
+      "usage": 4218,
+      "rating": "pick",
+      "note": "Very strong warm slatted horizontal support under central recessed shutter with suspended pale lower part, dense dark flank panels.",
+      "plane_sha256": "fac23ba28bd824153584faa91d253c5e15feab0935daabca409182965dbfe28e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "0cc7ab45a9b529a4e7c04b62723136cd3372ba6d86fe74ecbc4fb9844f6a5bc1",
+      "native_readback_sha256": "5d759dab66feeb2217ec1f391219c002f0d5f9de1da09ceebcf24c61ec1bd2a6",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 300,
+          "bbox_xywh": [
+            94,
+            60,
+            66,
+            43
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 300
+    },
+    "SK-T-1922": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1922",
+      "reply_sha256": "6b90a789774acc60759a17fe6f405a368cb3f1963194d990dfbfd6810271bcea",
+      "receipt_sha256": "098537b2cac34e21910a3715ebd9008b44224a9760c62c9f062cc3f3adccb57c",
+      "usage": 3921,
+      "rating": "parts",
+      "note": "Repetitive pale utility strips overwhelm narrow glazed center; excellent modular stacked tray texture but minimal whole-scene separation.",
+      "plane_sha256": "bd9327efef3cf4fb5c9ddf0fcf34d0fd9afbd874974a45e08f6dfaf25e8378b2",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "de077a7a495b753a1dc47d58a39cd2c085b088824809489d734886a91fe4b68e",
+      "native_readback_sha256": "ea552f1c07947c67079f6f2513456e800a2d97e74abab9b2c8aa6c841e1fce3e",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1923": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1923",
+      "reply_sha256": "88aa89a1cc601a8b76d3afbe4827b72040e4a9c623d86dea32b2ce02cbf102a4",
+      "receipt_sha256": "8914708018d4ec74b6cd598f7debaef7281e2db466f03c8730f4b56f17eb10ac",
+      "usage": 4077,
+      "rating": "pick",
+      "note": "Tall broad dark enclosure with overhead suspended actuator chain and small receiver; distinguish shadow paint from literal air.",
+      "plane_sha256": "92f3995f52811057aa4ecac85b66a95d276ec61ed19d51bc427cce94b44dcfa8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d98bc4c0e6fbc98d15657b8f2c113bd9313a0d15ddb06674c9f6973e1e54ed48",
+      "native_readback_sha256": "3248d4bc8ebc454d1913575ec8b00074764eb4c2329d9a745c0d3e8484ee20bb",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1924": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1924",
+      "reply_sha256": "56ca1e905e32f1436a07f09ba651aa548bf68f80b78c976677204e3573eca324",
+      "receipt_sha256": "536b63e87df0aa2ee05e2d10e6e2cbbd6f2223d9e3cb17cfe7306c281b961173",
+      "usage": 4082,
+      "rating": "pick",
+      "note": "Strong dark glacier-blue cover with left X-bracing and separate right control modules, warm contrast.",
+      "plane_sha256": "9a78a3e8191f7238e18249c4f624c6800385602230360d2d003378f1487bdec6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "18e61ac6106af2ac3cbda7c243f9592dfa1f1ea3d40ada98bb7cbf8283ee6c12",
+      "native_readback_sha256": "cf22c90de537205d53288008425fbc6cb2ff42f8e40b841c65fe27f1aa048d95",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1925": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1925",
+      "reply_sha256": "5c633ba10e15cd0ed04a4adad2e7fbc99dcd70db5f94431f6e2ec1d4e0d9049c",
+      "receipt_sha256": "77a93948a74998f60caf8ef87e05498b5f95def6534d4bb95c9d2f8f00c28e8f",
+      "usage": 4202,
+      "rating": "pick",
+      "note": "Three unequal deep bays with genuinely distinctive exposed central paired guide and cyan glass side strips.",
+      "plane_sha256": "b172a58861ea590bb286585cbc4522e6c0baa0cb59e09c6eca1e493f270b35e7",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c3ef917fc6aeb549a45b7e0a6e78b58af47769d141b43a2d018d830370636d17",
+      "native_readback_sha256": "af2b6e67c450fd285a3ede230f73fe032619b5f2c1ee93f3b42e1b3cbb4b4d70",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1926": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1926",
+      "reply_sha256": "4500aba907038450e7868165b74afcdc9279b0cc5546c8f3130736357b5a4575",
+      "receipt_sha256": "464022d26161070faaac19e90f748a2a8f02bb66efda9bf159b2ab56ef0f1680",
+      "usage": 3850,
+      "rating": "pick",
+      "note": "Wide dark center framed by twin smaller fixed glazed rail modules, continuous silver base.",
+      "plane_sha256": "c08b6c44762a1d9993a8f01d2226137482ae308490060b01f875535f119dfdf3",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "2ee59757988e389c5ab6832247ac01ebe0b48ba5aff17a60afd7eeafa9a0b6a1",
+      "native_readback_sha256": "200371b6ae24abd40527030de29e32dae4871e5400274c774f15012eabb3512d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1927": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1927",
+      "reply_sha256": "8a1fd345fb5ff0f620e5e9c1caca927a8db0cbb66ce5a250c32324b9bb78177b",
+      "receipt_sha256": "cb3d32a9a51c2f68f0f269941b979e2ed73505b55f31f00f6076f7a4fe0457e4",
+      "usage": 5066,
+      "rating": "pick",
+      "note": "Standout broad 99x57 guarded literal aperture beneath retracted slatted shutter, complete ID66 sill; right catch separated.",
+      "plane_sha256": "ca9f526788016682949f004e91a4d5ddd589948343b429a1d79473c41af48728",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "77d17fa45835b018fc513124eb94f705d6fd92f2c6c141f239999ab5c9cd0806",
+      "native_readback_sha256": "8ed55c964b2ec95aff8af17d609e4ab0399ed8dbe363d23b0950167d14c34a26",
+      "guarded_interior": {
+        "rect_xywh": [
+          56,
+          68,
+          99,
+          57
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          0.95,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "66": 99
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 5748,
+          "bbox_xywh": [
+            55,
+            56,
+            102,
+            69
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 5748
+    },
+    "SK-T-1928": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1928",
+      "reply_sha256": "1399443341951abc30f5e14c08c845f6d40bfcfcc0bf82f89ca9bce812d107b1",
+      "receipt_sha256": "7c5e9488d72aac7473d31963250aa76a1133f9c627bac6b7c7bbf57a1e6cc7b2",
+      "usage": 3975,
+      "rating": "technical hold",
+      "hold_reason": "budget_refused",
+      "operation_index": null
+    },
+    "SK-T-1929": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1929",
+      "reply_sha256": "a08c854d553ec66785442566166c8a1dfc7e8388b89f61d3d41b6d29bab76f52",
+      "receipt_sha256": "bb6b40b9abbe54b697b25ff7a88e041cac150ce4d94c13bfa03963206df97f16",
+      "usage": 4238,
+      "rating": "pick",
+      "note": "Three visually distinct bays with stacked cyan glass, broad shutter and separately outlined bottom receiver.",
+      "plane_sha256": "0f2d0c6e19585dc397acd131e1f847170c7a3000ddaea3d5942bda0ac9334c35",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f285fea9e130914748c7a9b14f207f104df52ad2540de79aeb184745f2d06f81",
+      "native_readback_sha256": "ce54a0f34d5496bdbe32376931bbac757c3a5fabc4c22920ec3f2becb772ae86",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 206,
+          "bbox_xywh": [
+            167,
+            54,
+            9,
+            65
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 195,
+          "bbox_xywh": [
+            109,
+            54,
+            3,
+            65
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 153,
+          "bbox_xywh": [
+            124,
+            107,
+            31,
+            13
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 554
+    },
+    "SK-T-1930": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1930",
+      "reply_sha256": "58a97db61008a5dc2ea422f7445b3d1bb1276c221042430f2c8eeaa77bc1581b",
+      "receipt_sha256": "b01ee8c3490aafb381dbbc430b1a23a8e5617cc8a6c0de296c6b845491b5261a",
+      "usage": 3810,
+      "rating": "pick",
+      "note": "Central suspended amber mechanism with bright steel lower catcher and two distinct lateral assemblies.",
+      "plane_sha256": "370a47aaf43be73d6df95cb1a9f5425f3f05609d6641b03bb19ed06896f166b6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9f8a4efc4cd2272cd0ceba3b6c3b9bb06102cf2bb7ed3d63dddc35ba72404c43",
+      "native_readback_sha256": "d38b4c0217b69e15bb68a62ee021567dab922b357a114a9418956d9b9a1af710",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1931": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1931",
+      "reply_sha256": "7cc12b7d26924c9f60df78cc272ee3e1a06c66318e7c0b6b19b0b4ff5a0dd1ca",
+      "receipt_sha256": "5342432c06871ff330edfa55dd95c803494b6e531f10380edce9bac9609080fa",
+      "usage": 4308,
+      "rating": "pick",
+      "note": "Central literal 53x58 guarded opening bounded by uneven utilities and isolated right compartment; continuous ID49 sill.",
+      "plane_sha256": "8773961f8ffd984872e0688a6f1d589e5638f9678ae9515636ca2f5d072156a5",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "84ec46cf24c4938ea6e33d67e9b1c4b0695ca75864db59d9bec2af77ed25d3dc",
+      "native_readback_sha256": "ef235b96425bfbd8c5232dc8e5c457fb2117842221ea8c683be1c9225d0fd172",
+      "guarded_interior": {
+        "rect_xywh": [
+          102,
+          62,
+          53,
+          58
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          0.92,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "49": 53
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 3131,
+          "bbox_xywh": [
+            102,
+            58,
+            53,
+            62
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 1627,
+          "bbox_xywh": [
+            195,
+            60,
+            34,
+            73
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 1192,
+          "bbox_xywh": [
+            29,
+            52,
+            35,
+            74
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 222,
+          "bbox_xywh": [
+            231,
+            96,
+            6,
+            37
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 6221
+    },
+    "SK-T-1932": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1932",
+      "reply_sha256": "84ec0f00ce7734f6a431e453a49527e4d876b3006f70f541ba750305647aa2f4",
+      "receipt_sha256": "59bef3d6e439df9c1536e6a9c10339a8097a245ecb09a45817b3c80cd51631bf",
+      "usage": 5019,
+      "rating": "parts",
+      "note": "Large almost featureless painted center and grey backing; localized rail and small dangling right tool reusable.",
+      "plane_sha256": "7d2562efb77c4d44e545fd3fd7d418cc713e96e183d6df15e9f74bdc0ab3bbf5",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5284014129d0c861af406b7ba4500d999b384b38b236c20c525eced154eb2493",
+      "native_readback_sha256": "65d32f37a25b4531b135b19d98907290dcc495eb0b045cd9cbe69b117d6ddf39",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1933": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1933",
+      "reply_sha256": "e9b054d63b7a3a77acc0effd2d8186e9592899d6361225707dc82dc6ffeb053c",
+      "receipt_sha256": "a635c075b36a7aecfcdbc6b70a6313ef800eb47527eb797550606b5f589cfc15",
+      "usage": 3923,
+      "rating": "pick",
+      "note": "Industrial dark cover bordered by warm red actuator rails with striking cyan right shutter array.",
+      "plane_sha256": "60082e9ef1339ddeede41284a71836a13d673eef6eaa73b5a1452cffe3e5fbe1",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "88e3442689577a492e99650d3c960d9a78855923447f53877cee2cb603777212",
+      "native_readback_sha256": "ec05d106efae80363d183489df075fe9ba4b066757ee3e4e652a567606c4ce4e",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1934": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1934",
+      "reply_sha256": "8a8ecc262fc60a8e2904c4b7d3f3727a848cce4332d5db5f66abc4fbfd6df326",
+      "receipt_sha256": "4152123f9e2c060594cc2f77287136335de02f4626f07f5f4ff20f108b1736b1",
+      "usage": 4090,
+      "rating": "pick",
+      "note": "Distinctive separated vertical openings and narrow center stem under silver lintel; warm base accents, white closed right panel.",
+      "plane_sha256": "74fde3985383562a94ec952becb1f1213367453353a800fee61eb59f98ba9a32",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3614a521891193d306c7b929973d0e2731a8c68b8dcb59507db39a016931773b",
+      "native_readback_sha256": "8702d75739a4c9983a94a1f9a974ead156b53589dde35a07694575cc8f5ff145",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1935": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1935",
+      "reply_sha256": "5a2f51a4d04357b3152861898276053de858c947066771d7e262c04ca896bb83",
+      "receipt_sha256": "0196279cd0b9515c9405cb51b4a3d5032b4ead836ad89d20d06df72463b3aec6",
+      "usage": 4408,
+      "rating": "pick",
+      "note": "Three differing mechanically legible bays, corroded spring left and central orange guides separate from right catch.",
+      "plane_sha256": "2187c32ea5eb88994508cd75843da2f457a5f76ff6101ec0740909b58359d18b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8cb85eea0ec934f604e157b359c05b9e11e3782e509165fb4fd1e8ca78405190",
+      "native_readback_sha256": "85af0bb76094c571e036f91cc8f051e3e95178c1d2df306d25bfb91965f506c0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1936": {
+      "family": "Shutter tray",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1936",
+      "reply_sha256": "a7fe3d61ef1a0e1280bc56bbbe108b1f362ff0f0f29fc2766fa8be29c5c0e67e",
+      "receipt_sha256": "7c83a0d7de46acfcccdc5c0711d21c421bc9771b2a9768f59d747a9be6c4e5b3",
+      "usage": 4060,
+      "rating": "pick",
+      "note": "Clear central dark recessed face, right-hand tall dark mechanism and quieter left green status fixtures in asymmetrical frame.",
+      "plane_sha256": "aa03b3a134b2e7eb1724c1f28ee5e6d28a611e8067d54d93a412f17024cf1543",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "73c6943e8923da352049c06eb043039c455fe7d19875b0b8490efd365fe8e8a0",
+      "native_readback_sha256": "5eaf4d5748da2a0f023eda18749a296b0eeb1bd15630cfa3e50c7913ba242778",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    }
+  }
+}

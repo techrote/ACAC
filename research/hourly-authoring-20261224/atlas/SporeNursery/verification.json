@@ -1,0 +1,251 @@
+{
+  "status": "native graphical spore settlement, timber germination, bounded colony and inert expiry verified",
+  "source": "8d24de345fb70859bb09fbfa2bc53853f54634f4",
+  "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+  "renderer": "NVIDIA GeForce GTX 1650 SUPER OpenGL 3.3 Compatibility",
+  "cases": {
+    "timber_spores": {
+      "authored_sha256": "96aeaeb4bd37ee4c6748ea26534c16b4aa0be6ce0ba33f928e73e34127a54522",
+      "case": "timber_spores",
+      "initial_and_reset_material_sha256": "7a61e3d321b921c79effd383053ac51d60dd36db53b3eb18bed90a9124f95311",
+      "rows": [
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "7a61e3d321b921c79effd383053ac51d60dd36db53b3eb18bed90a9124f95311",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 10,
+          "spore_above_bed": 10,
+          "spore_below_bed": 0,
+          "tick": 0,
+          "waste": 0,
+          "wood": 246
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "5e2b8df06d454aaa46617cc4319e0c5d890c8f9251c1e2ad9ba1818ebc55adaf",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 10,
+          "spore_above_bed": 10,
+          "spore_below_bed": 0,
+          "tick": 16,
+          "waste": 0,
+          "wood": 246
+        },
+        {
+          "colony_above_bed": 126,
+          "colony_below_bed": 0,
+          "material_sha256": "af45671dfbec6541e8c1b4758c8970f29382b767ae3c83ab2993388af8038046",
+          "mycelium": 126,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 64,
+          "waste": 0,
+          "wood": 246
+        },
+        {
+          "colony_above_bed": 130,
+          "colony_below_bed": 0,
+          "material_sha256": "9e09c369da6259f79d1e20702c3fa81f7507dbae3b52210fe66008dd0fb2ff3f",
+          "mycelium": 130,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 192,
+          "waste": 0,
+          "wood": 246
+        },
+        {
+          "colony_above_bed": 130,
+          "colony_below_bed": 0,
+          "material_sha256": "9e09c369da6259f79d1e20702c3fa81f7507dbae3b52210fe66008dd0fb2ff3f",
+          "mycelium": 130,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 512,
+          "waste": 0,
+          "wood": 246
+        }
+      ]
+    },
+    "wall_spores": {
+      "authored_sha256": "bdf875ab94927d8f98838b511d30ccab848a79f993276113a4e278d991af8ee6",
+      "case": "wall_spores",
+      "initial_and_reset_material_sha256": "3c142a2debe6c6d1d3623841d150614d67a22148304c78e6c1cb28c5618506c5",
+      "rows": [
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "3c142a2debe6c6d1d3623841d150614d67a22148304c78e6c1cb28c5618506c5",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 10,
+          "spore_above_bed": 10,
+          "spore_below_bed": 0,
+          "tick": 0,
+          "waste": 0,
+          "wood": 0
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "6d99877d805c7bbf8f429c048548d08a120ab0b2535357d7aaf5683dc313f171",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 10,
+          "spore_above_bed": 10,
+          "spore_below_bed": 0,
+          "tick": 16,
+          "waste": 0,
+          "wood": 0
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "2502c3aff59a5faf2aa4d358ed527267b1f01bd8b46fd49adb8f3a54b71a9f73",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 10,
+          "spore_above_bed": 10,
+          "spore_below_bed": 0,
+          "tick": 64,
+          "waste": 0,
+          "wood": 0
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "2502c3aff59a5faf2aa4d358ed527267b1f01bd8b46fd49adb8f3a54b71a9f73",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 10,
+          "spore_above_bed": 10,
+          "spore_below_bed": 0,
+          "tick": 192,
+          "waste": 0,
+          "wood": 0
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "6d0dd6a4ff768fb659982c78af754025fa70e29e849136fee540b6e5983ec9fe",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 512,
+          "waste": 10,
+          "wood": 0
+        }
+      ]
+    },
+    "timber_empty": {
+      "authored_sha256": "063497bf2507f187d4e671088fda9434eabb766f97102cdb739aa0068b33dbf8",
+      "case": "timber_empty",
+      "initial_and_reset_material_sha256": "07ee4682fc6eb1b627bf43493a160b7c948c1d47aa382fad983d894421ef7ec3",
+      "rows": [
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "07ee4682fc6eb1b627bf43493a160b7c948c1d47aa382fad983d894421ef7ec3",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 0,
+          "waste": 0,
+          "wood": 246
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "07ee4682fc6eb1b627bf43493a160b7c948c1d47aa382fad983d894421ef7ec3",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 16,
+          "waste": 0,
+          "wood": 246
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "07ee4682fc6eb1b627bf43493a160b7c948c1d47aa382fad983d894421ef7ec3",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 64,
+          "waste": 0,
+          "wood": 246
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "07ee4682fc6eb1b627bf43493a160b7c948c1d47aa382fad983d894421ef7ec3",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 192,
+          "waste": 0,
+          "wood": 246
+        },
+        {
+          "colony_above_bed": 0,
+          "colony_below_bed": 0,
+          "material_sha256": "07ee4682fc6eb1b627bf43493a160b7c948c1d47aa382fad983d894421ef7ec3",
+          "mycelium": 0,
+          "other_living": 0,
+          "spore": 0,
+          "spore_above_bed": 0,
+          "spore_below_bed": 0,
+          "tick": 512,
+          "waste": 0,
+          "wood": 246
+        }
+      ]
+    }
+  },
+  "frame_sha256": {
+    "timber_spores": {
+      "0": "73baf9a499bcde3d99606caeb38f25e70f3cb9854c9f31b012d6cc3f50c4ec7c",
+      "64": "9e599c43294d5bc4bc8ea4765b7edc6b59a64d7927a691a6605a91f1a5abd06f",
+      "192": "2bac28b1396659d9f8b18e8ffa13f1573fc7d143f1b98ca27ede8bdae688c2d5",
+      "512": "21b626c6982414ec242c5f6cbbb37755f526fcbe0d5f91f78d625f70960df4c2"
+    },
+    "wall_spores": {
+      "0": "f27030206e47338a3fb0424fb217ea5900b65ffc50eb95ce95f106198250b566",
+      "64": "ec6ff61ae2a2fbfb0c556774dfcf08968abb59c0ad982fa04585518140f1b5c2",
+      "192": "55236c12c58086fb2612dc41f3f29d55f1196d224559f0031c3ddd29367425a3",
+      "512": "de781f5237a68c37f62f254c6493ac54e18e00391c483e9d9e295a1d9d85345e"
+    },
+    "timber_empty": {
+      "0": "b75cede9a924df29e08b666290ebb07f4d8c17ab7990eaf9066c67c2d1ed2dc5",
+      "64": "be33a4a185b480ea7c50b0b94d7e9b5b1dd5e70280710fa1b759c05821b5fcfd",
+      "192": "e3e7c0c8baf2b9e414ade650b6a7623fd56b17521c3ea0ee3b3d1891ca3c63b4",
+      "512": "78989e99e5b35d0bd24c724eaf0a45f79c10cabd960d19ff811fb0e423f9a2f5"
+    }
+  },
+  "named_exact_resets": 3,
+  "native_sample_rows": 15,
+  "native_graphical_frames": 12,
+  "new_admitted_material_ids": [
+    155,
+    156
+  ]
+}

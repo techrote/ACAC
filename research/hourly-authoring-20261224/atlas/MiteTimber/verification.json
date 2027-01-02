@@ -1,0 +1,300 @@
+{
+  "renderer": "Native Workbench OpenGL Compatibility NVIDIA GTX 1650 SUPER, driver 616.92",
+  "godot": "4.7.stable.official.5b4e0cb0f",
+  "rapier": "2D 0.35.2",
+  "lease": "lease_start_utc=2027-01-01T02:42:36.7040341Z lease_end_utc=2027-01-01T02:43:15.2178898Z exit=0",
+  "receipts": [
+    {
+      "authored_sha256": "31e910c866c16955e17bfe679235244021e8292e7f1043c5963f53cb07b7596b",
+      "case": "mite_wood",
+      "initial_and_reset_material_sha256": "d4d4e9546f3b7f5ba9cfe308ff34a996c301a8008b1ede4d1cc60ac3277bcb3d",
+      "rows": [
+        {
+          "material_sha256": "d4d4e9546f3b7f5ba9cfe308ff34a996c301a8008b1ede4d1cc60ac3277bcb3d",
+          "mite": 1,
+          "mite_xy": [
+            [
+              243,
+              262
+            ]
+          ],
+          "stock_wall": 0,
+          "stock_wood": 20,
+          "tick": 0,
+          "wall": 95,
+          "wood": 20
+        },
+        {
+          "material_sha256": "15dba31a398917a81d2dd63f4d8b8ac26c96a204e0c8bf76981991e8254770ca",
+          "mite": 1,
+          "mite_xy": [
+            [
+              248,
+              262
+            ]
+          ],
+          "stock_wall": 0,
+          "stock_wood": 15,
+          "tick": 16,
+          "wall": 95,
+          "wood": 15
+        },
+        {
+          "material_sha256": "7ae9ef163334a8007f694254e93e387dfc7b1f0c8b917f3b089da8826a8ab2c5",
+          "mite": 1,
+          "mite_xy": [
+            [
+              278,
+              262
+            ]
+          ],
+          "stock_wall": 0,
+          "stock_wood": 0,
+          "tick": 64,
+          "wall": 95,
+          "wood": 0
+        },
+        {
+          "material_sha256": "fe834a20e5d015234427edf22deeda8701a9f04f08729842d4cebb69b350f31e",
+          "mite": 1,
+          "mite_xy": [
+            [
+              251,
+              262
+            ]
+          ],
+          "stock_wall": 0,
+          "stock_wood": 0,
+          "tick": 128,
+          "wall": 95,
+          "wood": 0
+        }
+      ]
+    },
+    {
+      "authored_sha256": "3cc45b7b8fd845313a873e48ab541da0fe5d1b9cab1a0d0dee2103cb37f19afb",
+      "case": "mite_wall",
+      "initial_and_reset_material_sha256": "fed960c4daf201d3164cf9b5be485717306c1153f7d552660fa069adfd42cfcd",
+      "rows": [
+        {
+          "material_sha256": "fed960c4daf201d3164cf9b5be485717306c1153f7d552660fa069adfd42cfcd",
+          "mite": 1,
+          "mite_xy": [
+            [
+              243,
+              262
+            ]
+          ],
+          "stock_wall": 20,
+          "stock_wood": 0,
+          "tick": 0,
+          "wall": 115,
+          "wood": 0
+        },
+        {
+          "material_sha256": "db209541eb420343c9745ecbb10493b6069aaa64d04c657fa400470cf078336b",
+          "mite": 1,
+          "mite_xy": [
+            [
+              237,
+              262
+            ]
+          ],
+          "stock_wall": 20,
+          "stock_wood": 0,
+          "tick": 16,
+          "wall": 115,
+          "wood": 0
+        },
+        {
+          "material_sha256": "56f534b9baedc302c1c9d25839c66a798394480ed472ba3b7ea56340dd7711a6",
+          "mite": 1,
+          "mite_xy": [
+            [
+              263,
+              261
+            ]
+          ],
+          "stock_wall": 20,
+          "stock_wood": 0,
+          "tick": 64,
+          "wall": 115,
+          "wood": 0
+        },
+        {
+          "material_sha256": "9df898afb0459a6520465b8d9a14c975526b544e6afe3e9218b07edca00882c1",
+          "mite": 1,
+          "mite_xy": [
+            [
+              234,
+              262
+            ]
+          ],
+          "stock_wall": 20,
+          "stock_wood": 0,
+          "tick": 128,
+          "wall": 115,
+          "wood": 0
+        }
+      ]
+    },
+    {
+      "authored_sha256": "b2cd666afebafc00ec4db48baf4a2e51976d5a04ebd5e21976bb67296bcad558",
+      "case": "wood_empty",
+      "initial_and_reset_material_sha256": "ec6a5fd1067b16126b68c95796398bb10dce9274140e07bad4a14fd5271b4983",
+      "rows": [
+        {
+          "material_sha256": "ec6a5fd1067b16126b68c95796398bb10dce9274140e07bad4a14fd5271b4983",
+          "mite": 0,
+          "mite_xy": [],
+          "stock_wall": 0,
+          "stock_wood": 20,
+          "tick": 0,
+          "wall": 95,
+          "wood": 20
+        },
+        {
+          "material_sha256": "ec6a5fd1067b16126b68c95796398bb10dce9274140e07bad4a14fd5271b4983",
+          "mite": 0,
+          "mite_xy": [],
+          "stock_wall": 0,
+          "stock_wood": 20,
+          "tick": 16,
+          "wall": 95,
+          "wood": 20
+        },
+        {
+          "material_sha256": "ec6a5fd1067b16126b68c95796398bb10dce9274140e07bad4a14fd5271b4983",
+          "mite": 0,
+          "mite_xy": [],
+          "stock_wall": 0,
+          "stock_wood": 20,
+          "tick": 64,
+          "wall": 95,
+          "wood": 20
+        },
+        {
+          "material_sha256": "ec6a5fd1067b16126b68c95796398bb10dce9274140e07bad4a14fd5271b4983",
+          "mite": 0,
+          "mite_xy": [],
+          "stock_wall": 0,
+          "stock_wood": 20,
+          "tick": 128,
+          "wall": 95,
+          "wood": 20
+        }
+      ]
+    }
+  ],
+  "frames": {
+    "mite_wood-t0000.png": {
+      "sha256": "6785863965ac059dfbd39ea75f21ccbb71531f297a61a1f425c0c80d9868d053",
+      "bytes": 80822,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "mite_wood-t0016.png": {
+      "sha256": "0bee4ea9599e8fb31abbf9819d5ae9ade005d3520a22c076cd0325771fdafe5a",
+      "bytes": 80679,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "mite_wood-t0064.png": {
+      "sha256": "ce2bb9f4b5af9860b41dc077784ef6fa0ff7e3d1d40a0e2e0533fa5aed67e6bf",
+      "bytes": 80586,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "mite_wood-t0128.png": {
+      "sha256": "6c985aeb59712942669530263f1c6133cbf950d7ba083bb8eb3c782d6b000f1d",
+      "bytes": 80424,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "mite_wall-t0000.png": {
+      "sha256": "fd850890754b6017aec0eab7cf5d07854b45cb04193f6d0e26e223e0226ab5b8",
+      "bytes": 80366,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "mite_wall-t0016.png": {
+      "sha256": "d8c65b580ccca3c57f21285a1782fe8047564edc960047a531b049536e6424c7",
+      "bytes": 80569,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "mite_wall-t0064.png": {
+      "sha256": "dca37a583447dfee8933975d846e63ade0458c0ff3dd762d72f5b45ca2dd32a5",
+      "bytes": 80679,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "mite_wall-t0128.png": {
+      "sha256": "2c52fb78dbd05529d15d2990b1f693381d64454a2d9b097c5af4d68df30c14f0",
+      "bytes": 80570,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "wood_empty-t0000.png": {
+      "sha256": "99ec9f20c3075ab254ee463cb66e68aa46a4256e73cdc786a437c8feb522228b",
+      "bytes": 80788,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "wood_empty-t0016.png": {
+      "sha256": "d7612e9ff1bd462c115468d07ed66a39850b9032d7e733953346e9d822598742",
+      "bytes": 80724,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "wood_empty-t0064.png": {
+      "sha256": "8752cce4470cdb89e3a46f6ea4c5ba98c12dd214c72c1f5b20daffc6bf362b94",
+      "bytes": 80716,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "wood_empty-t0128.png": {
+      "sha256": "2f1a757c50beb845d6b9271df237e969bea5cd5aec8b7b2a50f4b79b113987af",
+      "bytes": 80618,
+      "dimensions": [
+        1440,
+        900
+      ]
+    }
+  },
+  "status": "native_render_verified",
+  "case_count": 3,
+  "frames_count": 12,
+  "scope": "Fictional game simulation only; native graphical witness, not live player route or current Vulkan performance.",
+  "source": {
+    "prior_atlas_head": "165365b16ee4d576afbd73639650ab4fcc410567",
+    "package_commit": "cca90f792582099047a5809de7c142fdd81883b1",
+    "embedded_native_source_commit": "4a45d2381a54532edbcf67304cd76afaf795ad81",
+    "embedded_native_source_tree": "14436285883b55ee3358b162c730d48ef6ea3f0c",
+    "native_sha256": "4986bf6b1e39ce3829abd5a332409b93e9ead01b908b827555cda9bce8dc6496",
+    "godot_sha256": "d8055fb8c7e7f5010d7439ec69be051554055dae55a265f8647bd7301c34161c",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22"
+  }
+}

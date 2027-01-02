@@ -1,0 +1,121 @@
+[
+  {
+    "source_id": "service-loops-1226-terra-0451",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 38,
+        "floor_y": 39,
+        "clear_depth": 6,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 65,
+        "floor_y": 66,
+        "clear_depth": 6,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-0867",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 41,
+        "y1": 115,
+        "floor_y": 116,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": false
+      },
+      {
+        "side": "right",
+        "y0": 9,
+        "y1": 82,
+        "floor_y": 83,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": false
+      },
+      {
+        "side": "right",
+        "y0": 90,
+        "y1": 115,
+        "floor_y": 116,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": false
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-0890",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 69,
+        "floor_y": 70,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "left",
+        "y0": 73,
+        "y1": 98,
+        "floor_y": 99,
+        "clear_depth": 6,
+        "tag": "popening",
+        "at_top_border": false
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 69,
+        "floor_y": 70,
+        "clear_depth": 4,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 73,
+        "y1": 98,
+        "floor_y": 99,
+        "clear_depth": 6,
+        "tag": "popening",
+        "at_top_border": false
+      }
+    ]
+  },
+  {
+    "source_id": "service-loops-1226-terra-1839",
+    "openings": [
+      {
+        "side": "left",
+        "y0": 0,
+        "y1": 38,
+        "floor_y": 39,
+        "clear_depth": 5,
+        "tag": "popening",
+        "at_top_border": true
+      },
+      {
+        "side": "right",
+        "y0": 0,
+        "y1": 81,
+        "floor_y": 82,
+        "clear_depth": 5,
+        "tag": "popening",
+        "at_top_border": true
+      }
+    ]
+  }
+]

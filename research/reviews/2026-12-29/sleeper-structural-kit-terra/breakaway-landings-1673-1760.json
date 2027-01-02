@@ -1,0 +1,3310 @@
+{
+  "scope": "SK-T-1673..1760, Breakaway landing, 128x192 and 256x160",
+  "review_counts": {
+    "pick": 67,
+    "technical hold": 3,
+    "parts": 18
+  },
+  "token_receipt": {
+    "input_tokens": 33300,
+    "output_tokens": 345551,
+    "usage": 378851
+  },
+  "plan_sha256": "f9e5dce09a4e29ecb996fce92ddc119431386f6ccad4824cf3d2b5328c8e7636",
+  "done_sha256": "37e442382987fd94d1bfcb20663da09897cb55cc450a20bf859c0433845deee6",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "100600c29887d867fe988de9a6eeb9ce3ff1ba7560f290034b711c72c57f084e",
+    "recipe_sha256": "57b2eb51fd1d50072148f0a0912bf8285a2a195f4d48dabdea5c3a8cbd799388"
+  },
+  "aperture_method": "Largest guarded interior all-zero rectangle with four nearby frame-edge occupancies >=0.48 (up to 4 px away), min 12x15; screen-space donor evidence only; nonzero includes decorative materials and is not structural verification.",
+  "edge_method": "Side-band depth 4 literal Empty over at least 12 rows, not touching top/bottom, with immediately adjacent lower row occupancy reported. No walkthrough, paired fit or load proof.",
+  "rows": {
+    "SK-T-1673": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1673",
+      "reply_sha256": "d49433681a8ecb11683d11a90c861d6e184918c64c3a355b8b3d8a9183974431",
+      "receipt_sha256": "04be4d96e7729ed4f4228d0d5ae05ebcb387d9c6464298b465da9446cc1f98c8",
+      "usage": 3998,
+      "rating": "pick",
+      "note": "Strong layered dark steel service frame, warm banding and separated central sill; actual release not established.",
+      "plane_sha256": "f75884c7d898b316c6aa73d147c43690166eb9ea73d65da7a1421ec24b2438d8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "426a2e7a1ee6c52ba4b4035ab5e457caccedab546f6311e4a5084da27d845edd",
+      "native_readback_sha256": "015b8d6d1120b94d834a47b18daffe72633df830c6ef40a46f0b8dd8c9a68a36",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1674": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1674",
+      "reply_sha256": "cf1724c8eb00df759d08b75aff8e0d86303645bebf27cdcd0ebcdc0806ab82a0",
+      "receipt_sha256": "20971e88752c1fb8922e29150701c566c2c545dd8a8d6352f8b4cdc635d9b83f",
+      "usage": 4434,
+      "rating": "pick",
+      "note": "Offset shaft masonry and twin detailed landing braces give usable structural silhouette.",
+      "plane_sha256": "e6a1c0aae5e9966749e5b42017ecfd2874c9695b6267cb63b45b7ee28a285495",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "fe107d0624aa6b6f4d2ebf16b7b7a3c21ad494fc57237c75a4a9f1b1555381dc",
+      "native_readback_sha256": "d347ca19b24ef83bd86c22f27a3ad45b790365035cd887406f727108bbc9bcf5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1675": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1675",
+      "reply_sha256": "ea3ef1996d53e3f79c07242a2ba68c184601c7d4f31a96998a31a1760e5e1843",
+      "receipt_sha256": "b0a49865a5b1b2e111420599de09df9f7411607f49cfa92a6297ca4973515cb7",
+      "usage": 4987,
+      "rating": "pick",
+      "note": "Centrally mounted machinery and separate side platform, crisp metal frame and service void layering.",
+      "plane_sha256": "a1de4ce04d5fac0071075e1e8fa9d97fdb0b7854d888618fd12e939c751127b8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5be4a0c77877ef9153e738c7d6bf7896cafbab94c34899ab4625ba4e7522d3ae",
+      "native_readback_sha256": "93beb5ae996189afe4abf58d5a4b5ea2c4a4be52a5c2afcbcd76979ec97e0660",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 8
+    },
+    "SK-T-1676": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1676",
+      "reply_sha256": "98eafcbe986cfb94f51bd609677c63ba21bb1925bacd4f877e5c093b9446f7eb",
+      "receipt_sha256": "454457303bca2a66bfb5ac2877ee16c9110ab1053e37a7d70a48aba408f07bf6",
+      "usage": 3714,
+      "rating": "technical hold",
+      "hold_reason": "Disc outside canvas.",
+      "operation_index": 16,
+      "operation_material": 27.0
+    },
+    "SK-T-1677": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1677",
+      "reply_sha256": "e51b89987d633ee148dc1ea204a363b260ed260983841509b80f6f5b865c935a",
+      "receipt_sha256": "2892fa169118ba20b9885a1d434973318059398c944b6ec2eb7505ff03777d46",
+      "usage": 4567,
+      "rating": "pick",
+      "note": "Independent orange diagonal lower supports and stepped upper deck give distinct breakaway donor geometry.",
+      "plane_sha256": "c510e23cdbb8c9e0ad715e8ff5f47cb6d071f2340210fd58278cd62c12bcfd70",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a999560a4a3e4f8c00452e374c0afb82145e5443c76705a569e75cae9985e2d6",
+      "native_readback_sha256": "52be8a57a9e7276adcee5a3fabd55df7f71c677067602c0eb59cafb562a0c800",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1678": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1678",
+      "reply_sha256": "c38d591a7019b77b5dd69df366d40fcea37588245103b0479fd58e4977b42f4f",
+      "receipt_sha256": "92e9db71203b46a3fce3307484159cbc556fa12beaf315256a7ec70d0907b567",
+      "usage": 3860,
+      "rating": "parts",
+      "note": "Tall compact machine frame has useful vents and glazing but landing seam reads as panel detailing.",
+      "plane_sha256": "2ce8f952b39dfc278af3bda94ae18891474cc0fb73855b120b1d2ed29e6424db",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8c73a904c26cc98241521e9e7b83eee15ca7ea36ed6501b547e888db59d35367",
+      "native_readback_sha256": "61d354474359f4886aa474eeee101a99248a275665b1b1c9614b1c0e0ea44cac",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 60
+    },
+    "SK-T-1679": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1679",
+      "reply_sha256": "72230839897450d06d9d17576b0458e4393f7883e0c24536b640c3e231cc12d1",
+      "receipt_sha256": "45843c065c51b42e32f967a254b56762154c24de6faa4670015b2e187ddcfdb2",
+      "usage": 3671,
+      "rating": "pick",
+      "note": "Strong upper bracket and interrupted twin decks provide clear side elevation and sensible detachable module silhouette.",
+      "plane_sha256": "04f84a7d7547260c43d027c5dbda2193c7455a1c39af3ae548ab826538fc67f2",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f6c5c7dde8ee0f50cdc74e05c625293b6145e7e3725b6b5f4ce6f90395a67a0b",
+      "native_readback_sha256": "178a6bca5806b67e532ea448cf35b9a8caf39e50c7c8863ae301401fe0a6106a",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 116,
+          "bbox_xywh": [
+            73,
+            83,
+            6,
+            22
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 116
+    },
+    "SK-T-1680": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1680",
+      "reply_sha256": "0f84431f782782ca42d57550e890e19d0fa314bf65dce41df3e70d7ec447b795",
+      "receipt_sha256": "f4bed87750d721e867a38cfc7dcabf6de1b8232291c3836321fa83a4b6a788d7",
+      "usage": 4201,
+      "rating": "parts",
+      "note": "Tall repeated panel assembly and side lug are useful parts, the deck is visually crowded.",
+      "plane_sha256": "00b251f13549000eaa3225dbf4c86ab5b31b7d28a8443874f266f90cf9c9f6bb",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a309ccca4b34241977e7c24d1a7c981af9c038df6c8fe5903f7789a1871e7a10",
+      "native_readback_sha256": "30ce7fd6475e157d1176ff31d9e489cb83da685d97ba2897c0a22cd20f617e22",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 97
+    },
+    "SK-T-1681": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1681",
+      "reply_sha256": "de19970031a1f4613ec0eedeb725be0f25305aedd7b44c5a06ae77a3e070b414",
+      "receipt_sha256": "5135339c7727947fa0875def0b0a61b8d46768cac4c31c03ee899d21098a967c",
+      "usage": 3677,
+      "rating": "parts",
+      "note": "Symmetrical framed window and lower supports are a clean equipment motif rather than convincing landing.",
+      "plane_sha256": "a5dd90e203d641c8f8fb05524aadf2c42e104904ffe47abbae50a53eba3702b8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "08d326faa7f28028d677cf4bb7d14d29d636befda1d2a52ab0e0de0597f0f049",
+      "native_readback_sha256": "393b46ca9473c910bba07486fc992b05629da99da64a8746b28e975f59d97383",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 45
+    },
+    "SK-T-1682": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1682",
+      "reply_sha256": "ab4c052c87775ffa43c676f7016f058a373e180842bff4e91f7d0cd5280cb55e",
+      "receipt_sha256": "c0b38d0c84ae33bc9c9b6b3a68ca0e1bca0be18ea2b76f74deb83c94c0bfce6f",
+      "usage": 3768,
+      "rating": "pick",
+      "note": "Offset narrow maintenance bay, grating decks and diagonal supports produce clear industrial structure.",
+      "plane_sha256": "8b9427fdf873b9fff29eef6c53e6c732b69cc69f2dcfecd097763e0147dde4b7",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "da28c32325316c5392b59981164cb92c20a84c6edd68f4d77d97f93075f0d172",
+      "native_readback_sha256": "5c425bf25111c1ff0c4981e4ca65d267bfc67c091fd398f1602f661e3eabf035",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 60
+    },
+    "SK-T-1683": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1683",
+      "reply_sha256": "1d29d5a56ae95a811790e7ac24204508ebc47794a67b85961e705afdc3bee31c",
+      "receipt_sha256": "dce3a81d166ab42352f2fbb2510fa5b110694b702a7394d392c1868e0bf4bfc8",
+      "usage": 3615,
+      "rating": "parts",
+      "note": "Heavy grating cage and side panels good as texture parts; breakaway geometry not obvious.",
+      "plane_sha256": "4679ab9c1d6fb3fc274fd7b2cc7286853adc74c8c5a68dcf7c17ca5e3e20c059",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a9f5bb0656b17d697dfd108c515a98470803c0c8eb6624d0deb2cb06508e02ba",
+      "native_readback_sha256": "ddcbcc0be7a05c3420b0d49ea25ac8c1f920baccf4a37fe9d61db0324870ff77",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 64
+    },
+    "SK-T-1684": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1684",
+      "reply_sha256": "056780e478267048585b1562b3b0d55f52f34c00f46709662bdc4a3aa89a25ee",
+      "receipt_sha256": "9745d5db6a40dd485fb3ae7d40ad15b105b43dd6656d631e12df7a13a7166b83",
+      "usage": 4045,
+      "rating": "pick",
+      "note": "High-contrast tiled vertical module has separate adjacent shaft and distinctive mechanism below the middle deck.",
+      "plane_sha256": "ff38b4f1fd7f7005fc2bb72a410965f5b256ba8190c5d0fdf46264c96b68420d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "fe70d6280f1dfecdf00a199016738e4d1bd457d84cde2e8d913918456e980919",
+      "native_readback_sha256": "46176110b6a439813acca78501c9c5ae5eb93e5bd155780078ee0691efcf8955",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 5588,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 178,
+          "bbox_xywh": [
+            85,
+            148,
+            20,
+            18
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 122,
+          "bbox_xywh": [
+            95,
+            53,
+            10,
+            29
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 112,
+          "bbox_xywh": [
+            85,
+            133,
+            20,
+            14
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 102,
+          "bbox_xywh": [
+            85,
+            53,
+            6,
+            29
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 6406
+    },
+    "SK-T-1685": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1685",
+      "reply_sha256": "2c613316d0536f73e2110a9d2102a9a41ca66e5be336e8a36113d4bf1e4a6410",
+      "receipt_sha256": "9731684367a50fabfa63aceebae8ad94f806449cd09e04db3b9c72d10f63fb2e",
+      "usage": 3602,
+      "rating": "parts",
+      "note": "Useful narrow glass/service insert but stacked panel repetition dominates any landing.",
+      "plane_sha256": "cbfc042b3f4214b8be4c4214eb9f864cdb73b66d4c5a47aed194e7a67f526df1",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "52b3ff1159d99a1da5fe11d54e57dea713dd1dcf2f712607dcd4c3955e8c223f",
+      "native_readback_sha256": "1966f743376cde8fe02cffa40390d1457677528797218c1ca1254bf56e1d40ed",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 32
+    },
+    "SK-T-1686": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1686",
+      "reply_sha256": "83ab26de92dad343f40948191604dded1474ef158a08249188738820eebc5796",
+      "receipt_sha256": "145e1b20106b5a27efe2ab8daa9e2cb7add8d15efd09f642ebe898c3176e1ae3",
+      "usage": 4382,
+      "rating": "pick",
+      "note": "Jointed central module between tiled side walls, strong alternating shelf openings and mount hierarchy.",
+      "plane_sha256": "aa86047258cf9a3b0c55429d08dcb941305a8dca6534f1edc37ca72db7366202",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "63a478dd31f590e42aa282ae010b90e55616aa70deaa996ef6ef6f9cc5992d09",
+      "native_readback_sha256": "154ea84ee7b648a4cd38628d8af30c63ef80fd3238ad5f115fbf660e6cd25275",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 108,
+          "bbox_xywh": [
+            80,
+            94,
+            4,
+            27
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 108
+    },
+    "SK-T-1687": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1687",
+      "reply_sha256": "0f7f4d2bd7948c7d60cc8f4eea6b2e9958b3048ad172872631635f155316f77e",
+      "receipt_sha256": "bca21948115686d53419a0a6a839afd7b4c543b9aee4cc55dadd568b9ae39e75",
+      "usage": 4983,
+      "rating": "pick",
+      "note": "Separated orange-accented shelves and actual guarded interior 16x30 opening distinguish from wallpaper.",
+      "plane_sha256": "fb1e3b9d6e519376e5f01db65a7e390b373eb071ab53fbaee0701309dd64ec41",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "34b8e65498217c263d8049ff3266a3bbee5ba3b8561a894c57c58e513e46a046",
+      "native_readback_sha256": "5aa20221cde1b99eee7a78c1c8fe8dd0bd11c1434b573aa01f6ace2a1c29e00e",
+      "guarded_interior": {
+        "rect_xywh": [
+          41,
+          98,
+          16,
+          30
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "114": 16
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 530,
+          "bbox_xywh": [
+            40,
+            98,
+            18,
+            30
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 530
+    },
+    "SK-T-1688": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1688",
+      "reply_sha256": "3dd1f3dc7b50df00bf134169ec4d3e0e9f92a46bef08516fd7316d57a06d9a16",
+      "receipt_sha256": "e4de5c583e312218c6be018228462778e5343ae5f94de057d3e28d37a574a0eb",
+      "usage": 3786,
+      "rating": "pick",
+      "note": "Dark irregular mechanism framed by bright tiled walls, visibly articulated brace shapes and offset ledges.",
+      "plane_sha256": "6f68a62c0ce23b82ae40fe0b1b4926376b730d2896dd7aeff75a63db21758d5c",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4d48f880bc2d1f18642e3670353e40ae5fa9f3886175dea4f6a7f0b5420b7cd5",
+      "native_readback_sha256": "b053990a60fa76acaa1af191f4a8ff919bb6ed519d6ae6638126319bb2799558",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 342,
+          "bbox_xywh": [
+            22,
+            148,
+            64,
+            40
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 304,
+          "bbox_xywh": [
+            4,
+            19,
+            120,
+            59
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 963
+    },
+    "SK-T-1689": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1689",
+      "reply_sha256": "b9c3eabfd7e66b3ec1ad7582f492741dc10e0119fa564ca5b4521b8442a71acc",
+      "receipt_sha256": "1b6a65028de92e1810098c56b4ad828d0e9fdab122ff585a5b83f65d922320b9",
+      "usage": 4433,
+      "rating": "pick",
+      "note": "Strong cross-sectional wall framing and asymmetric deck attachment with contrasting dark shaft.",
+      "plane_sha256": "e47ded9f32c8718808912fe02b3d7a221718cd1cb9ef6563046a6257c9b3aef3",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "90bb4a3d1eb091dbb9cb70f6e34496bd802a0d55ae203f2fe7bdc903181b5d75",
+      "native_readback_sha256": "c177940858cabeeb488c34764f71ac39883d4eea76a6e63f522af1f9b663c3b3",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 343,
+          "bbox_xywh": [
+            59,
+            96,
+            20,
+            30
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 343
+    },
+    "SK-T-1690": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1690",
+      "reply_sha256": "e70b0392566f82dec94d1ed45b22ed85a3f7d24ffe741117a02541941d9153d9",
+      "receipt_sha256": "525ca646fb33f84ff490db90531554711ac0f8d4fbd49f9a2dda20f639b922e8",
+      "usage": 3377,
+      "rating": "parts",
+      "note": "Readable green instrument cabinet and stacked lower platform, more equipment donor than released landing.",
+      "plane_sha256": "0e3e60b2170b6c7ee8ccc2e3508ad9a5cdb0d96fd27e52768ac266f2968281b6",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "41d29f716a587e6211434a23d2d2d64aeb082309374fcb2fe1a12b39e9c35577",
+      "native_readback_sha256": "3538781ec32e52922d70621d897e75426b86da66bf54c84188d4936372540f8b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 90
+    },
+    "SK-T-1691": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1691",
+      "reply_sha256": "cd857d3a4815947a7dee2098f37afb58902aeff4dfb73e30f0aae9002b12347e",
+      "receipt_sha256": "e6a1b3fcddd8478dc6f6642d824c76c58f75ace9896c4856874a99a94a584ed1",
+      "usage": 4135,
+      "rating": "pick",
+      "note": "Tall dark shaft above teal diagonal feed shutters and crisp tile framing; useful varied bay.",
+      "plane_sha256": "f5bea2eb1ab775f6138ba86ecd0cfc0e5cbb62522e6233697e9d6647395b5a8d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "02384a69952018ed6539574c634bdfd7214e5e2f72433ac26a0bc354ab84eceb",
+      "native_readback_sha256": "e92ca0d07eecf950f58ef990078e6cbc4c4fa0e7c28e13e92d78e1c944dc5e4a",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1692": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1692",
+      "reply_sha256": "9fb9311863489b3165912f4798de20c4015825484bbc20c607c68bc5063baa0b",
+      "receipt_sha256": "3fd4257fc863932582c6d6d640ed2d1a89ad40e29aa1b050326e20fc932c2f82",
+      "usage": 5918,
+      "rating": "pick",
+      "note": "Large guarded 31x82 left shaft and offset central mechanical landing, strong open-volume contrast.",
+      "plane_sha256": "2b744fb0d97062d9581ee0bd599118efabcc0f7ee77ec9c6f65a07978d15264f",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "2245d0e37a490c96f0cd17089475fb491dcae0da899c7361f3fe273d13da576e",
+      "native_readback_sha256": "00f1c41c54153391651dbe91ec25f25ef0c8ca4fb5c77833b6b3aa50b99b8493",
+      "guarded_interior": {
+        "rect_xywh": [
+          9,
+          76,
+          31,
+          82
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "66": 31
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 2542,
+          "bbox_xywh": [
+            9,
+            76,
+            31,
+            82
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 376,
+          "bbox_xywh": [
+            50,
+            90,
+            8,
+            47
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 137,
+          "bbox_xywh": [
+            79,
+            92,
+            5,
+            43
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 3055
+    },
+    "SK-T-1693": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1693",
+      "reply_sha256": "7eaa38f82eb72cb68728c59f74cd43e2522110cf5eda3b5431a3fd19dfcf0d9b",
+      "receipt_sha256": "c72e3e12e3c64e06efeab1254f24c64fe0e463eb406e0fbd2046d714fd87aabf",
+      "usage": 3983,
+      "rating": "pick",
+      "note": "Narrow center shaft and interrupted white-grey shelves on both sides; clean separation.",
+      "plane_sha256": "7424501f6ca7f96a1c13a9812d4139b6c756c4424e8c6371d10b94687b8ffe4d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9824405b09d20934864fe5e73f55a7473886a7a3f21bda653224843977bd7a33",
+      "native_readback_sha256": "4fdf2f8eb6fe881ac0d915612ca2e5ee98ef15f251e33a4475ea0916c8134161",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2976,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 217,
+          "bbox_xywh": [
+            113,
+            96,
+            9,
+            33
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 3268
+    },
+    "SK-T-1694": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1694",
+      "reply_sha256": "acb984a9c122b973ce6d3859a543ed4d4f90b3124d4a5fde98b533549c9ec741",
+      "receipt_sha256": "09672d073d6980021edcb475342844097e415555923185cbcb67d6b1130c3003",
+      "usage": 3812,
+      "rating": "pick",
+      "note": "Paired containment bays flank a distinctive central orange vertical attachment and discrete decks.",
+      "plane_sha256": "ca4a1cd9726838f853e1d2b8b0a88fe6f59d733e4f1109a676212d5fd830fd7b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "cbde169c737ecc0e84961279ba40ba22a63779e9b191680774dc70f97486ca21",
+      "native_readback_sha256": "97b8a4c1af975f44cfd13234fe1bfccbcced4c0600fba2dbb49b6dbb8e1637a5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 80
+    },
+    "SK-T-1695": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1695",
+      "reply_sha256": "f008acedc3bd04cfe5e22a85dd2fb2591565fb5ea3f40ce30d203e25ab33ce62",
+      "receipt_sha256": "6083785a9f0cf9f3d63f4501c3d5e44c23c5875c17b45076a9ec5a853bbe262d",
+      "usage": 4328,
+      "rating": "pick",
+      "note": "Dense coherent metallic framing with contrasting cyan equipment and orange support seams; high-quality assembly.",
+      "plane_sha256": "bfafe67ee6a20059b43e8b13d4d47618590348f71a94fad87e146caacd2985b6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d6212c64123313624979320715093df360e671bfdcdb5ea7687a95c846e05889",
+      "native_readback_sha256": "ed100fdb2e2ef8b9de70c8b5e453be11aa6d05ea8305f2c76b56e1888d3d88b0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 136,
+          "bbox_xywh": [
+            95,
+            94,
+            6,
+            25
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 136
+    },
+    "SK-T-1696": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1696",
+      "reply_sha256": "80d9bdf8fca216adf2f533a8b8249b84d32a6f47adb5b0ca889a20d9c26a612d",
+      "receipt_sha256": "5615bf9904dcf4fc37c8ece026f726fdf382d2ede749790544a33a8d7287d3ca",
+      "usage": 4036,
+      "rating": "parts",
+      "note": "Clean dark blue pane and central platform motif, symmetrical background-heavy framing limits breakaway clarity.",
+      "plane_sha256": "62e3d8f9de6706aed4567527ea100594324c8efe724e104fedc52c562e75d241",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6304897ffc956454103ceeba820bd8789e1cce619fa60d8de693943fd51db496",
+      "native_readback_sha256": "bc9ca7966dbcf596bb8d51752c1336418f175b3b7e5d66ab5f4011f755d9385a",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 366,
+          "bbox_xywh": [
+            69,
+            106,
+            28,
+            68
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 364,
+          "bbox_xywh": [
+            71,
+            20,
+            26,
+            75
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 336,
+          "bbox_xywh": [
+            61,
+            106,
+            6,
+            62
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 310,
+          "bbox_xywh": [
+            35,
+            20,
+            22,
+            64
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 194,
+          "bbox_xywh": [
+            56,
+            41,
+            15,
+            36
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2151
+    },
+    "SK-T-1697": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1697",
+      "reply_sha256": "fbf9cbc6af54d1717230242a1bd83037ab62128cb0e2411dd3bdd70bce539d7d",
+      "receipt_sha256": "d61eb5b957bf55516f29931d81754eaed51f584f0430f680c26ecd4b415f8c04",
+      "usage": 5211,
+      "rating": "technical hold",
+      "hold_reason": "Use a material ID from the workbench paint palette.",
+      "operation_index": 49,
+      "operation_material": 85.0
+    },
+    "SK-T-1698": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1698",
+      "reply_sha256": "0c2df0159618576ffbe64d92906560d04ca690507281b4c27cdc64cc20e6f2c5",
+      "receipt_sha256": "2ce4b2ade7010bd1788be28064a15a6ec0fa909bab58fdf609c639dc338e1aa6",
+      "usage": 3975,
+      "rating": "pick",
+      "note": "Clear split central mechanical landing and dark slot above/below against worn masonry, useful focal assembly.",
+      "plane_sha256": "721bcacdf2f4de2b8cd4ad815e148e841ba033194c75c5cd40380e4f8d5966b3",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f8c9c0c693e189ae551aca43ce6cd17dcff1121be28c79efa1cf0e87b622664f",
+      "native_readback_sha256": "97d9548f3a10e7025ff704ddb53d3d2eb98356bea8219c037e184bb80514ffcf",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 273,
+          "bbox_xywh": [
+            64,
+            103,
+            10,
+            36
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 273
+    },
+    "SK-T-1699": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1699",
+      "reply_sha256": "5c45044e36d1bedffe93b6a4e0fb2e3ae4dadf874106f5bd5bcd9fb3e1a3f9aa",
+      "receipt_sha256": "8660b2ffe99ef916eaa0b62969a6535d10fb361970b2b9e4d33b33d2fcc1ac2c",
+      "usage": 3979,
+      "rating": "pick",
+      "note": "Offset steel shelves attached to distinct side column and teal service riser; good contrasting machinery island.",
+      "plane_sha256": "d42d767e6d8ca85235d66a2ff1db61abb60fb45e4a0515d79f6b8054a30f4d42",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "03fad64c06f65880fbe677cda59d2066b32cea42b4b785dd015c45288bccfa8e",
+      "native_readback_sha256": "cef998029b20c309ad440c5164d8724801c4c3f76c2d0859cc230ed506ca2b79",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1700": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1700",
+      "reply_sha256": "fa28b4fb3c88f8880da42ac3efb3091277cc6f42ed8ae173c17c0955c88136a2",
+      "receipt_sha256": "77cd2a557f084ee10e61966dc021804a449fc8a8e7e8a485ae36e049d9ca7a04",
+      "usage": 3916,
+      "rating": "pick",
+      "note": "Large glass window and tiered landing with diagonal orange brace and discrete central dark release seam.",
+      "plane_sha256": "285e393be75e2ce49d91d13f25b8b5383e4c972d65101e8a3ac25c50a71ee644",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4a8f805b3671e76010afe25eb93b5ccea137ce26790db58426552bdfa47115f3",
+      "native_readback_sha256": "d5c17885fac024380cf5e16c159ac31c7710a6705eb95db1e9df9b086e9566f0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 384,
+          "bbox_xywh": [
+            54,
+            31,
+            18,
+            43
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 208,
+          "bbox_xywh": [
+            97,
+            82,
+            6,
+            40
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 692
+    },
+    "SK-T-1701": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1701",
+      "reply_sha256": "f2ee018e53e10c3f5aa240ebf5326045b7dace75ba70a17ce460ac735022d2a5",
+      "receipt_sha256": "3c97c90ceedc65341eface86745b2068e2fa4888b33ff2f4133ca9cd9e737f8d",
+      "usage": 5083,
+      "rating": "pick",
+      "note": "Tall shaft with isolated central sill and asymmetrical support; credible side-elevation architectural kit.",
+      "plane_sha256": "2328fa4ef058b78c10c1d7ef8254fe4871554313b15bce01bdce611bab542f89",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e4ea69fe82d6febb8009912a98a005588176a9fb280be05500293df0ebd879fe",
+      "native_readback_sha256": "f93e05a47d5fc08d9c904341dbf44ae8a070e58ff65acc26a929e9fbc47c5e80",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 440,
+          "bbox_xywh": [
+            84,
+            84,
+            13,
+            52
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 440
+    },
+    "SK-T-1702": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1702",
+      "reply_sha256": "7e1a37aa5dc04e5bb0aca0aa7d5bb811344386144e3b9f5eefbca91d15b6baf7",
+      "receipt_sha256": "b556b06832e5e863f8c429725fc93ca6dbf0423c23becfa1e7bd7464255d1822",
+      "usage": 3944,
+      "rating": "pick",
+      "note": "Well-defined literal 34x51 internal aperture in four-sided metallic frame with contrasting rust and teal lower service belt.",
+      "plane_sha256": "141a75c7aa6fbbed5f0fb88360de944cc55a17efa3a1247c5560f2988eb96452",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "02a4173b8a318a4a69497b6cbdfaad0182bc825af55929a65383340d6f4f8f27",
+      "native_readback_sha256": "c4d5aa61c207502d6e8bd1598f4d31f85effcc6f00715f9f40fd7ded48f29a5b",
+      "guarded_interior": {
+        "rect_xywh": [
+          49,
+          53,
+          34,
+          51
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "114": 34
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1793,
+          "bbox_xywh": [
+            48,
+            53,
+            38,
+            51
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 179,
+          "bbox_xywh": [
+            92,
+            103,
+            10,
+            28
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2016
+    },
+    "SK-T-1703": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1703",
+      "reply_sha256": "a7c5109caddc4c0d75b5d71da4e647c7c38d5f37366a8c5b6efbb017311c6db2",
+      "receipt_sha256": "54100a98caa315c4cce3014e4d4b28873e5e0fd76811db87790df31c26f4c4df",
+      "usage": 4400,
+      "rating": "pick",
+      "note": "Stacked panels and distinctly interrupted central landing over U-shaped lower bay; strong frame separation.",
+      "plane_sha256": "090c9acf8f61b6d5ea677a779562fd4b621266a31d09b171ce19388aadf949e1",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3f4d4f38ebe4fbca1697fa1c8767a602e83da2cff718660a07746f3529084f2b",
+      "native_readback_sha256": "ad0a322312966685d53936e8c788c264dea3a8f9560debfe01135fc5586a1fb2",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 4575,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 145,
+          "bbox_xywh": [
+            79,
+            96,
+            5,
+            29
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 4720
+    },
+    "SK-T-1704": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1704",
+      "reply_sha256": "1b97142c69f2f791cc2093cc011e90b09b689ac29b57d8694ce1dad2d45a8a91",
+      "receipt_sha256": "9e4fa281196a59b2fe03045452063a9e8668237d51dde935bd584b3c65bbe2a6",
+      "usage": 3755,
+      "rating": "pick",
+      "note": "Central trussed sill and removable side attachment, contrasted large teal panes and very clear structural framing.",
+      "plane_sha256": "e8142c8a4af98f526b34e43a1dba23659936fdfa31ed76446c5580e191547e65",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "41ff6bcfbe48bb9bb6dc1078300176007a62e0b9da9f6968251437f1620213a8",
+      "native_readback_sha256": "f526293c879558f70695978bed09b931f1ff9a24b9c8f18a798f410103299816",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 5001,
+          "bbox_xywh": [
+            0,
+            0,
+            128,
+            192
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 5065
+    },
+    "SK-T-1705": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1705",
+      "reply_sha256": "65fa539cb72cfa5f4bfc49df09acd4bfd061bace01b3deec0171d4dc17394d45",
+      "receipt_sha256": "1e7ced55d045b198cac478227b9d4e2db5df04bd57ab3c23744d970cd7092de4",
+      "usage": 3899,
+      "rating": "parts",
+      "note": "Distinct compact horizontal instrument rails and side socket, but device-like enclosure rather than explicit landing.",
+      "plane_sha256": "e952986bfc1395ef8ff8a262a2a1e04aa7f0df7c18a24b12573c4a47584d8184",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "cbc0d31b16b3ac3ddb6529da91e9d455cd58abf4e1b589f160868ed27038d8a6",
+      "native_readback_sha256": "e320edaf012a6674bad392b78055e4bb88a48394531c2f16f2635f7de521cc1e",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1706": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1706",
+      "reply_sha256": "15110b81a9013c4ede57f6c2f917a162244bcb01c46a204a73007527e3222835",
+      "receipt_sha256": "c788d11efcbe5340d86e730863e8265c3773e471eb3e8a13d6607f9d1638cf71",
+      "usage": 4168,
+      "rating": "pick",
+      "note": "Four surrounding panel rooms and dominant center rail/vertical joint provide reusable structural intersection motifs.",
+      "plane_sha256": "699dc7b557ab96bcb226fb82de433896720a1bd62bf39cd4a156a1e63152ec66",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "da5fe82aa9bf4bb629fdf094010ad58adece05c8cb08d40b3b8b15957b6e8890",
+      "native_readback_sha256": "b44d28608642639148617fb132aed19d4282e380add04bf44f11563472297f2c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1707": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1707",
+      "reply_sha256": "72fd6272987fb1db985c7c4787f5b2643c13c54d3324fc9ef432a805ad0a3b33",
+      "receipt_sha256": "ea28e4ed1e2558e62dd32c042b056a949780a2669106863053b3fe4f06b3c9d8",
+      "usage": 4655,
+      "rating": "pick",
+      "note": "Fractured side-elevation attachment, diagonal trusses and guarded 19x48 aperture; strong asymmetrical service landing.",
+      "plane_sha256": "f38ef4e6e288944a75f48640242e1a162654ea42594ff20892c8b0a8f2672cd1",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "354fe2b199ef0d8bbeaddabe2470b8087abe1b3601a1076b97c5f26fdb6ed56f",
+      "native_readback_sha256": "3e4bc282ba125bb8102b729d36dee6c2abae413147ea94f04be7df99e26f99bd",
+      "guarded_interior": {
+        "rect_xywh": [
+          55,
+          48,
+          19,
+          48
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          0.84,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "58": 19
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1283,
+          "bbox_xywh": [
+            52,
+            13,
+            22,
+            83
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 672,
+          "bbox_xywh": [
+            52,
+            118,
+            22,
+            64
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 234,
+          "bbox_xywh": [
+            83,
+            94,
+            9,
+            26
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2189
+    },
+    "SK-T-1708": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1708",
+      "reply_sha256": "4d23717cc6cde7bf06e7cff6ae75d413afddd8d4c1b0e86cf019d1e4b46d436a",
+      "receipt_sha256": "a9de590ce67db0ddf6313443fa73d1259ba844e6d5c0eed54cc4474e3d6e1968",
+      "usage": 4794,
+      "rating": "parts",
+      "note": "Rich mechanical grills and copper panel joints but crowded central structure and less legible release.",
+      "plane_sha256": "3121691974bbd30c06bfb530629541b89fbad4da04f537112bc03fb63f58e147",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d0e249b6d95bc05011455406ca240e83cac853e6a3d5d9e0d46eb01165f62ce0",
+      "native_readback_sha256": "60f40d934dfac9dc6565f5877c5ea237383af5e903a3f39fb2018674e2aa5ad4",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1709": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1709",
+      "reply_sha256": "fa7abd3f8da3d60ce5faf5d988a919e87e7f57c483c52f37ac6ce145c9e56e30",
+      "receipt_sha256": "879165eed28861bbd952e88bcd16088a8f4ef7a2820e0214aba05f4da59078b6",
+      "usage": 4229,
+      "rating": "parts",
+      "note": "At original native scale plus-shaped fastener marks, disconnected side modules and angled brace; useful fractured parts, whole scene busy.",
+      "plane_sha256": "9dd9a4ad671a9bba255f96cf651aa8c2956436b7e95c91e0d006c95eaf975340",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c992f31e2e5ff573f0af97b300d1923c45229f2ab504d7078cd6eb40a8bf4000",
+      "native_readback_sha256": "e44033f59fda7334ecc7597ae9a0c2b2c4b030a3fbc9a433e68302e3a1e44d65",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 179,
+          "bbox_xywh": [
+            76,
+            99,
+            12,
+            21
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 136,
+          "bbox_xywh": [
+            76,
+            112,
+            12,
+            18
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 315
+    },
+    "SK-T-1710": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1710",
+      "reply_sha256": "a30041ac9e48cbda92a6907a05657c7688dc436b0d297114694915047efb68d9",
+      "receipt_sha256": "a1f1069542cb718fd3524e5b95ad42bb232bc201dff0016b88e2a296a33b3a16",
+      "usage": 4152,
+      "rating": "technical hold",
+      "hold_reason": "repeated key x0",
+      "operation_index": null
+    },
+    "SK-T-1711": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1711",
+      "reply_sha256": "13a87b3e34641850fd66514b39565b1bf20a07d216992b913573f7021dd19439",
+      "receipt_sha256": "54057cadbf80af4abfb13e332e95238dbf14c16da08872b2613a56d5a547a178",
+      "usage": 3388,
+      "rating": "pick",
+      "note": "Restrained dark service shaft with raised central support, strongly separated cabling and sill at center.",
+      "plane_sha256": "69793606f44653aea5b9d897800d6d93953e5a52d2ff8c9bff1340c6636a318c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "0c08c2d8cacca2f0797feae16d904a696b4d8c988e2424a627bfc34b002783de",
+      "native_readback_sha256": "4e784f7a357bf8a51a8c588a2714ac4b94cfa63dc37d5e5d80bde2c92b724608",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1712": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1712",
+      "reply_sha256": "6fe6c1d825f0a71dd50ed71dcd94ad1c5b333b716d534cdde95ca9a670641524",
+      "receipt_sha256": "b23ae9aff2618b177034edfa62f159fdedd9c107e3957626ee80709d10430bf1",
+      "usage": 3577,
+      "rating": "pick",
+      "note": "Distinct stacked cab-like assembly over crossbrace and true wide 54x16 guarded slot; useful horizontal recess.",
+      "plane_sha256": "6ba66ea7cd64a9a07744bcdd3233b58a88ea92141eeb05d4cdaa8d68be21714a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9c4565874e341eaf198edd0abd7643a28d26dcaee4c60d5be2cfe7d151cd7393",
+      "native_readback_sha256": "31d86c71da86392dae02882bf79191ba53213f4551cdd7080ee08f26c80bd3ab",
+      "guarded_interior": {
+        "rect_xywh": [
+          44,
+          70,
+          54,
+          16
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          0.83,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "13": 45,
+          "0": 9
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1529,
+          "bbox_xywh": [
+            44,
+            70,
+            54,
+            74
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 382,
+          "bbox_xywh": [
+            44,
+            65,
+            62,
+            67
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 155,
+          "bbox_xywh": [
+            23,
+            63,
+            2,
+            79
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 125,
+          "bbox_xywh": [
+            44,
+            125,
+            7,
+            19
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2719
+    },
+    "SK-T-1713": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1713",
+      "reply_sha256": "bb8f2bccb5c371c0a7d0409922730c220f3463e80671c0df78fa4d5b7cf6e2d4",
+      "receipt_sha256": "94bcaf6fd6f9b3876a81822d3c6ec74cb9d81df1cdb69e1e67347d88d123d699",
+      "usage": 3420,
+      "rating": "pick",
+      "note": "Tall steel riser, bright lower cabin, central seam and side landing/buttress; coherent contrast.",
+      "plane_sha256": "10ee8bae77f1a35403dba52b98df2d045ee228b0f543d0e39c32e04e1a64f862",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c62c9cd82c8ab0a979f19eed2a492841b9c3a6ad0ab92081550feb3c0596b871",
+      "native_readback_sha256": "c7c36955e186b912d41b1b7eab7eef30f24d86f223fb83beb8cf84f7c3f3f322",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 320,
+          "bbox_xywh": [
+            49,
+            46,
+            19,
+            65
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 100,
+          "bbox_xywh": [
+            86,
+            111,
+            8,
+            17
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 420
+    },
+    "SK-T-1714": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1714",
+      "reply_sha256": "b3daeface4e213e9135fc5d0487b7f3ed73ee339fe1e0b13f939d24aa5f25bae",
+      "receipt_sha256": "e3dcfeaccdd37828051038bc0821ee9d29fb541c8aa207aa14a905f13fe52c7a",
+      "usage": 5122,
+      "rating": "pick",
+      "note": "Left overhanging cantilever and distinct right bracket; huge left edge run is exterior gutter, not passage.",
+      "plane_sha256": "19e00af39b179a27f8a99aa81df1431bb873306803ff7b79c35a1f70978c3a2b",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1475c4a66b8e63e0ebd322e8ffbb854afde9b2ee912235850eadf6cc685063fa",
+      "native_readback_sha256": "34f0bf719391ffd0d125cf456b39a455f123362066bff73bc1eb94ef7697aaff",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2709,
+          "bbox_xywh": [
+            0,
+            12,
+            18,
+            168
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 306,
+          "bbox_xywh": [
+            21,
+            86,
+            9,
+            34
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [
+          {
+            "y0": 12,
+            "y1_inclusive": 179,
+            "nonzero_at_y1_next": 4
+          }
+        ],
+        "right": []
+      },
+      "empty_count": 3156,
+      "edge_run_sills": {
+        "left": [
+          {
+            "y0": 12,
+            "y1": 179,
+            "seat_material_ids": [
+              27,
+              27,
+              27,
+              27
+            ]
+          }
+        ],
+        "right": []
+      }
+    },
+    "SK-T-1715": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1715",
+      "reply_sha256": "61fe48c4d97baed7076195ebc6580d8c83fb55b7671e8b2cd49835c1b6d2cfcf",
+      "receipt_sha256": "643105b97dc020a86835d9239c576e6b69d5631014b17ea047d61ffbb42e4a9d",
+      "usage": 4153,
+      "rating": "pick",
+      "note": "Concrete diagonal X supports and large unequal adjacent bays provide good distinct architectural structure.",
+      "plane_sha256": "e2d281325b31dbc9eb29af5f9938c3267d78dbe9cbb961394bbf749633f49143",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "2cf8bc87c231fb27acd01481b3e42e99e6e90c6d53c22256248c750e5fbc2824",
+      "native_readback_sha256": "20e296a06ca1dc4a3f42d6aa8d49354ee5e559e24ab34fe0d77fa7b456866864",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1716": {
+      "family": "Breakaway landing",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1716",
+      "reply_sha256": "f203cc6c6207f4200c6c15648dc7968997f6653968e5cc14b70095d4340915f7",
+      "receipt_sha256": "adbb2b369b2f86c83effe09bdb67719cfc2f338a9803305dc3ef06926c72ae61",
+      "usage": 4434,
+      "rating": "pick",
+      "note": "Narrow tower bay with strong independent central platform and lower triangular bracing; dark side voids.",
+      "plane_sha256": "2abc315d165b21a8dbd0dcf8d8b180c1a797f1040da12f81bf56cc2baacdf649",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "68a42a9e403422fd10b77d1b22b9c1e35d90bb931bbad3919ecd2da6cda7ea57",
+      "native_readback_sha256": "4ff9612094e422b0a87a4fde16359293959059793662367f20c01e8517879ce3",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 996,
+          "bbox_xywh": [
+            16,
+            62,
+            19,
+            83
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 864,
+          "bbox_xywh": [
+            94,
+            62,
+            12,
+            83
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1963
+    },
+    "SK-T-1717": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1717",
+      "reply_sha256": "2f178360a338f0102afef4cf2bd37288be4d414f85e3e3d94afb46a600afec6d",
+      "receipt_sha256": "0fb799929128f64b2d4368eca0f706f87320241bd1087c450f74b3f417cde6ed",
+      "usage": 4130,
+      "rating": "pick",
+      "note": "Long service landing with discontinuity and warm industrial side panels; useful horizontally joined stock.",
+      "plane_sha256": "bb6b03787f2a077a7f060148e7bf8c6f5ee11350e819b365ef261722e6d2daa7",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f66e43752ebff7530e92e635399355fbae0e698a8102e73c4f40942adc7280c1",
+      "native_readback_sha256": "32e71fac2ce4d152114abd9f27bf6850017b2915643584893544a8e82eddc731",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 142,
+          "bbox_xywh": [
+            165,
+            78,
+            10,
+            31
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 142
+    },
+    "SK-T-1718": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1718",
+      "reply_sha256": "f0e2e6a818796abca467917279cf8156e66c0684dbc0c6678ed5edf4ad3b164c",
+      "receipt_sha256": "d1f8bd73307839a01390651029b829cb914c8b50fca802332cb6d8047de801e3",
+      "usage": 4469,
+      "rating": "parts",
+      "note": "Readable suspended equipment and central short join but sparse upper void with disconnected fixtures.",
+      "plane_sha256": "ce1d060bc4b1f6ffabc04c0c90c7a410e59e8c54665f90f1b46601812026f681",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e1efa32a6bbc1fa76370599cbfc9e60513e20ad74fe001966ce07f1a21e53461",
+      "native_readback_sha256": "e176335c387d6990bd96a44c07bae9a5a71ad632611040e6957c9653b506a542",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1719": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1719",
+      "reply_sha256": "a0f5abeb48c83dad0230fa965a0224a07ed17e992399c60f55b59c2996b3a1d7",
+      "receipt_sha256": "062d0dce9c4ee2865c3dfae5c0a9567d40fe5b0c7b279d44cf992bacc2ae1bb6",
+      "usage": 3987,
+      "rating": "pick",
+      "note": "Wide three-bay metallic structure and rhythm of orange task accents, breakaway landing segments distinctly framed.",
+      "plane_sha256": "f18deba6a51955ccde300dc78943bc3ae092dd783246fb4236d2bc96edd14060",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4af2548d12543aa74c38787da88a2f048f2d28b8536eab8eb77016a459b36548",
+      "native_readback_sha256": "d256d37a36716e113dbc13237ffc4297e2a854b62c215af5cdaed70f7ff0bf85",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1720": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1720",
+      "reply_sha256": "2acfab1afb5d237c5ecc83cf6f58a3fd39587739c05097235917aa500fa427a1",
+      "receipt_sha256": "70487d4cb7245775ae2eb42c3a32e39377d857490384d40e917adee85ac12399",
+      "usage": 4523,
+      "rating": "pick",
+      "note": "Wide service deck with deep diagonal support and distinct vertical join, guarded 13x26 interior opening.",
+      "plane_sha256": "1fd584705f62b4688be72ee6a520bb0a43a860f8270f7978e39cc5226d41929c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1dbba5f4edcb044cc52e90078446ec59b7816a948eb59c7f47b92f0362fcb541",
+      "native_readback_sha256": "63a9a15460bb50c4601a638f41f60852e6b9f29dd0f6a99e1797be3cb3817324",
+      "guarded_interior": {
+        "rect_xywh": [
+          176,
+          94,
+          13,
+          26
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 13
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 338,
+          "bbox_xywh": [
+            176,
+            94,
+            13,
+            26
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 338
+    },
+    "SK-T-1721": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1721",
+      "reply_sha256": "8d350f5ef0f2c85e23e783fb9bfb4911b023a5fa6be163e034336d190322056e",
+      "receipt_sha256": "59742f7295d551fafb58b96accc62c85232d05a6f034f6e5af7e315d5949eae9",
+      "usage": 4643,
+      "rating": "parts",
+      "note": "Sparse outline of a wide beam, lower truss donor useful but repetitive large dark panels and weak upper finish.",
+      "plane_sha256": "ea4e90083a4147444c361864061c1c6c3b213e8a9511081456ebad94bb563320",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "b33ad4e6ee7c3b3a9c7cf032e05e036108e0058e0204d95ace4174a0c2420a4c",
+      "native_readback_sha256": "b1be00fd227e83854540f922b5cd9285240f897f5dcf564da887ad93767f03f8",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 207,
+          "bbox_xywh": [
+            129,
+            77,
+            13,
+            28
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 208
+    },
+    "SK-T-1722": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1722",
+      "reply_sha256": "9ae11f7fcfc716737fd7d2e29a0b315a1d735d2bbecffba49214c1ce63a8dc4b",
+      "receipt_sha256": "2ef33278089ec3516883d1bb29192805f67225835921232f8aaae47a2beff4de",
+      "usage": 4975,
+      "rating": "pick",
+      "note": "Distinct right-side work tray and tiered left service spaces, strong contrast and credible asymmetry.",
+      "plane_sha256": "0cae260644befc1c8b2d05190d42d587846ce8a26129f901fcdd575d7a1316b2",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7437ba39118f1b8e34a358d7ad1b00cac23471d57fd265a6d653449d047b5bf4",
+      "native_readback_sha256": "e155886b5ed731302eeb591659078ee6c5c09823ec8e13b4be0594e13fffe2f3",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1723": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1723",
+      "reply_sha256": "a94aa900436fcef51eb621a646f3520ae6a12defd8dedd61d24805659ebf8726",
+      "receipt_sha256": "a4cd6399c43e0a1b21df7c9f4569ce0136dc4f93976ab63e9220a6f4abec8dc5",
+      "usage": 4854,
+      "rating": "pick",
+      "note": "Two weighted assemblies in shared steel frame and separated lower decks, useful horizontal breakaway donor.",
+      "plane_sha256": "f1c8e045a43d20855eeb4cc100f596e8b9abfb880ff2f54245310216012b58c7",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "41f284cc7c2560b50d7231f792afd61aa610c1668c15c0718b187b6808a2ee15",
+      "native_readback_sha256": "1dd531adc85f14cd9f2a0256a6823d670929493ddfa36989d37b953150823f82",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1724": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1724",
+      "reply_sha256": "26b441c629a474633456affbea33fcd32ae2046e49a15dd5c6cf2904b0ee7812",
+      "receipt_sha256": "7b4db6b19aa3f403d8d1b01cbee68ec77e01b544cd8efd821f713cfc517ae067",
+      "usage": 4648,
+      "rating": "parts",
+      "note": "Warm large instrument enclosure and lower sill, but enclosed panels dominate over breakaway geometry.",
+      "plane_sha256": "b64a77488592753350f37540ac3d807ba0d22dd114db67eef151eafe02d43b0c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "0cfea7da9eb6f6c83d8c0ad42c009f8e15a477c49c78f89cdfd2e62a28567ecd",
+      "native_readback_sha256": "7d9675ec51437b475fabed058412622089a029fad031311b49bbe2cb173e0b50",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1725": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1725",
+      "reply_sha256": "fd63572ff5355a408c385f44ae00a4bb0d724ad0ffd8e6bcd893378496840b49",
+      "receipt_sha256": "01d1ef8a29c15d8287de22b1436f45e2ed4c5fad01911affe8c697abba64654f",
+      "usage": 4694,
+      "rating": "pick",
+      "note": "Wide train-service wall and contrasting lower tray with clear orange release region and separate right platform.",
+      "plane_sha256": "ffc4a55c1d515c18a4725ac2863eca5ba1eeb53e05de3e1abe2cbe259d8be047",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "214acb8eb551ea11e2f1f15a867a6afcb20b866a55d8a267033b211715acb936",
+      "native_readback_sha256": "bc924b99aa683e9f2f92bd4c7e764f61b4987a9a23bc86fa4472b8e127e0be27",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1726": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1726",
+      "reply_sha256": "4a21861b67dbc67849cdd1e24129e8ab5e2a12d953196ecafdb171b672479c7d",
+      "receipt_sha256": "4df80e8dbc857425e4a147da574fb96ccb59e1dd876c8ba17e2ef6c7b1b0774a",
+      "usage": 5044,
+      "rating": "pick",
+      "note": "Spacious structural bay, distinct stepped beam and multiple diagonal supports; usable landing silhouette.",
+      "plane_sha256": "b3c80784bb29fc1ae7ffad477cb5160319597d51d3a94725a4498646ffa2bb2b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "87399f992e480e8548a1c551c89cbe1365ff6f414109fff3f56899c84e36ec22",
+      "native_readback_sha256": "61f5c0ce257cc20433cfd0d3ab6afd0bda2db86560c54458056e93c55c48168f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1727": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1727",
+      "reply_sha256": "39647eafb33a1a267a7df60ec1885407563d42b806e07435454c032c7e64d48b",
+      "receipt_sha256": "ed17f2b6d48fdaa5bf2d0dd45abf53b4e6c7c1cba4163da8038fb6cdd97c4c6d",
+      "usage": 4214,
+      "rating": "pick",
+      "note": "Bold diamond bracing and strongly separated right void with orange interface; high clarity and distinct stock.",
+      "plane_sha256": "7d0eb4d33681dc1ebd42f1e40bddec4adac44a7b0e2736ecb7028a83d32e2e3b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "028e913d6c1577e25c0b656be982c433b467fcc828da0fe7aa169541e259d9ac",
+      "native_readback_sha256": "b4795d26843c73a8c0f32d9649530aeebbe30041b1d9e8c8130af51eba91d2f8",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 326,
+          "bbox_xywh": [
+            157,
+            105,
+            15,
+            27
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 326
+    },
+    "SK-T-1728": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1728",
+      "reply_sha256": "4743f7b58fdceb9a8ec14b3558ae40cd7823df6457e0d58d00890e231facb7e8",
+      "receipt_sha256": "ba7626806ee2c91f60a28e335c303a8f3eb021fe7c0d26a5daa14f30ee77ca80",
+      "usage": 4676,
+      "rating": "pick",
+      "note": "White service deck and hanging cyan components over a dark shaft, actual guarded 35x18 interior slot and clear center joints.",
+      "plane_sha256": "5ea36fc2039cef859adab9c7077a7349814ec298b260190221e9f70420bcd360",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d55122113260a5203f3e04f0a731a08d21709c2fe839f88110313d98ef68e53d",
+      "native_readback_sha256": "3c5b31d613c047c009562aaf76d5e1101c827ec4ba44c39cabf48e4d045e049c",
+      "guarded_interior": {
+        "rect_xywh": [
+          67,
+          106,
+          35,
+          18
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          0.91,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 32,
+          "0": 3
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 5936,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 2126,
+          "bbox_xywh": [
+            68,
+            52,
+            127,
+            50
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 1086,
+          "bbox_xywh": [
+            67,
+            106,
+            64,
+            40
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 546,
+          "bbox_xywh": [
+            116,
+            66,
+            21,
+            31
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 501,
+          "bbox_xywh": [
+            89,
+            66,
+            21,
+            31
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 11100
+    },
+    "SK-T-1729": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1729",
+      "reply_sha256": "e0095acb33a0448846284f26e084f3f1be1d2d79bc41b95ae526333e17de62cb",
+      "receipt_sha256": "226a2db11ba89d166a98b85fad6ec9a248843d391c9aa2f7a4f449ee04bb04e0",
+      "usage": 4075,
+      "rating": "pick",
+      "note": "Bright tiled bay framing and dark open space below, offset landing segments and grating read clearly.",
+      "plane_sha256": "c111a5a8e889d51fb02cd5937b214e5c014b7dc22cd7feb7ede6945eff0ccb3f",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3c9d9d46a6e181e669e6e116b5e6ff1a2a78566a088d5e09296f483659df23f9",
+      "native_readback_sha256": "b7cd2f872616a65009738d671de07a5426d4807150526f3acf70a2decfdf2baf",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1730": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1730",
+      "reply_sha256": "42fad05780c5d6cb223ff2a731891f57fca3daadf0e61590cba7d3d1e50a3373",
+      "receipt_sha256": "86555d8f0a4824d20b653e8c373a7fe93f5be86b8e374cd22fcc2ca042933b0f",
+      "usage": 4810,
+      "rating": "parts",
+      "note": "Bright glazing row and useful fracture-like lower contour, but weak intact landing definition.",
+      "plane_sha256": "f5704186e3ef1862640f679ec1123bdadaf3dd68326195007c821d90bdfb591d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "0aed297ed3fe84113aae3912adf8a7cffe04bd6dac13dade95f83d4525aaf54f",
+      "native_readback_sha256": "85ae14814b4929e04c5944e5091f6f59642bba3d91df049a3d6630ec7cb2f3cd",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1731": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1731",
+      "reply_sha256": "c5b07d911d2a6fe96a66828c8725a4e4b6e7b9594917513fd0bcf896cf9592c1",
+      "receipt_sha256": "c64f258f8b679450f033b7ec0e59ef261adcadff7d14e20b713d507da245013e",
+      "usage": 4714,
+      "rating": "pick",
+      "note": "Wide windowed hall, two separated deck supports with genuine 27x23 guarded internal opening and good metal contrast.",
+      "plane_sha256": "1814c588479646a839bbfa5ab5181563b7158d8a2cac7b0b1423dc21d9c8d173",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "18b35eda51db85b4001d8bd7734299f0db1245984d9ef94b7cbdb40f366e59ac",
+      "native_readback_sha256": "2a37a41116058433e188bb88c9af3621f9bead02690be87546b278319244bef6",
+      "guarded_interior": {
+        "rect_xywh": [
+          116,
+          99,
+          27,
+          23
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 27
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 630,
+          "bbox_xywh": [
+            114,
+            99,
+            30,
+            23
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 630
+    },
+    "SK-T-1732": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1732",
+      "reply_sha256": "210d9cbedcec502034be4ce582ce54e7031da5d937d876a8cc38c3b51f585645",
+      "receipt_sha256": "42eb080a379b1c38db3c882d8eb0197845f20e82bb4a8832fa89c61bf554e50e",
+      "usage": 4818,
+      "rating": "pick",
+      "note": "Dark duct bay framed by tiles and articulated diagonal support, distinct short side landing.",
+      "plane_sha256": "89701d634b22283b5a43a3342eba2f7306fcc4dad9c4f73d03f5239979d027fe",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8ee0b09f29f43c834a2714a9aa949cc147018709dfb344067ebb21d4fd22e255",
+      "native_readback_sha256": "f143960d194d0b4454e521da71a4634349c38172cad988a6457b515fadc2cd80",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 6400,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 186,
+          "bbox_xywh": [
+            153,
+            72,
+            11,
+            23
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 6586
+    },
+    "SK-T-1733": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1733",
+      "reply_sha256": "d1e3a571e761490e6ee975bce65c0adf67cdf4880c0620dc17089a41b03fc064",
+      "receipt_sha256": "9560eb867aba53623980c48a46231722a4309938f55b3f3a2d8e87259d83d4ef",
+      "usage": 4253,
+      "rating": "pick",
+      "note": "Four bright panels over a dark recessed landing, contrasting seams and broken-looking diagonal lower fixture.",
+      "plane_sha256": "69c90a0e21041189b10efd68e09de0e355bebb3112a4d3a1b1f0268502143f97",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c5636ac0befb46473a61fb4d60863932dacd056263ccd7af2ee0f4fa55cbb66b",
+      "native_readback_sha256": "edf22aec0b7b29d5e76cca2cfa03012477062818451daab5b096599a9169347b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 196,
+          "bbox_xywh": [
+            164,
+            93,
+            11,
+            23
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 194,
+          "bbox_xywh": [
+            99,
+            90,
+            28,
+            7
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 108,
+          "bbox_xywh": [
+            108,
+            73,
+            9,
+            12
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 498
+    },
+    "SK-T-1734": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1734",
+      "reply_sha256": "dff5921ef974f922a0995cff344e0c136340e99ef5d38199d1d22d666a0bbddf",
+      "receipt_sha256": "d163ae0139603aa9c9ff1cd4ccd8522a33f38326b02d5e16034d55bec2efe09f",
+      "usage": 3951,
+      "rating": "pick",
+      "note": "Clear inner grating levels, separate right return, coherent warm interface and contrasting tile architecture.",
+      "plane_sha256": "da4ae08aca1660e3bdbf239529256be61ff4d08165e89cbd3635e3f01e0b6c2a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d11ba30768de44ccdb96f78031ab5eb7acbae8a98329d18e7b6156d0a2bea2c9",
+      "native_readback_sha256": "5d1da2f43caa2576c91c80de4e9abb32875cc73f61917fc94c936c40b8577a7f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 173,
+          "bbox_xywh": [
+            137,
+            95,
+            6,
+            30
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 173
+    },
+    "SK-T-1735": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1735",
+      "reply_sha256": "7f36e71a3ac1b3811df3ae6f57ec7cc18efcd72f5372a97ac984b9b2f8fd3e96",
+      "receipt_sha256": "b3c3e87cbfa36f622b4833a07537eb0ef45d441f7d9f9227fe464b2d22bb936f",
+      "usage": 4220,
+      "rating": "pick",
+      "note": "Distinct angular diagonal trusses in centered dark bay next to asymmetric green service arrays, high-value parts and whole scene.",
+      "plane_sha256": "3e8f9df2151e99d9192a30ae356670c344159c4260c522e8c63a51252158d976",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "b1721d4b6c78168c9215bc9c86f3581aa290431b1f440456a0a78013c2345a1b",
+      "native_readback_sha256": "1691836a40588b1cffb2a97a68b5cf79364f11ae1af91f84bc32b4477d830ce4",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1736": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1736",
+      "reply_sha256": "7663b572c8dbee114533598df8ccd41192546feac77114db96f0847897d1ad83",
+      "receipt_sha256": "4ac88a4db4d10c40a2b30018431bbbda268464fa14e069d809204a494f9a0fc5",
+      "usage": 3857,
+      "rating": "pick",
+      "note": "Good broad tiled office/service assembly over split braced decks; guarded 15x25 interior aperture.",
+      "plane_sha256": "cb84d9bf51036a7e68bc9dec56a11035b4bd6502aab04948bd414ea14e8723d9",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "bc253d45d40d7eba8cc35d243b905caeee84185b884225f04ce9913fd416b8cd",
+      "native_readback_sha256": "b0a7aacc418465260b9fb28e84c586b1e51bd74b2ad6eccb487cdec92a731b75",
+      "guarded_interior": {
+        "rect_xywh": [
+          140,
+          113,
+          15,
+          25
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          0.6,
+          0.6,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "72": 2,
+          "29": 3,
+          "27": 4,
+          "0": 6
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 3584,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            14
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 453,
+          "bbox_xywh": [
+            140,
+            104,
+            15,
+            38
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 4037
+    },
+    "SK-T-1737": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1737",
+      "reply_sha256": "d10b06434759f23dfc5e95a96c5945b971bbf88d3cc9a5543119b6b14a558414",
+      "receipt_sha256": "840ad2d81edf907ad9f5e03b1f28e439e08a4c49ddd71654671b6eec7916e516",
+      "usage": 4091,
+      "rating": "parts",
+      "note": "Readably repeated tiled panels and orange seam, but continuous flat lower rail is rather generic.",
+      "plane_sha256": "cd2db382fa92eb541058cf9aa1823afc871d4c328c1e2adee98e5ec4febd7c30",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "cb94724d11a257621b8941a432407ccd6dfd3ed2dcf5d54e75cd08bbb08138e7",
+      "native_readback_sha256": "109bb3f5366229cc18cb36fb264ced6c58c6e54ece2899b85e111c94842a26eb",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1738": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1738",
+      "reply_sha256": "b3423ed82efb702a06dde54292500d176976e9ba9c61a8c0657a833de40aa72b",
+      "receipt_sha256": "38f5b5e5450b31138ca5c2cac611b930abd8792839b0efd066359d7aef31e69c",
+      "usage": 3879,
+      "rating": "pick",
+      "note": "Bright white horizontal landing with positive breakaway seam under dark panes, clear support hierarchy.",
+      "plane_sha256": "6f4c6c29a7a87792b8a88f1507bc6c2dd7b7a2bd892243ef2e2e5f8b2c49dbdb",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ff38d4f5dfabe51f82f10f5b3f343c94e7132656850f01526fc0fd563be7a45e",
+      "native_readback_sha256": "094a236c9ef16f5d72c208199b60ec641e417ab302da3945e8cd19635b24cf0f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1739": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1739",
+      "reply_sha256": "4a33ad8638b366232ed6892ced062a335da731e75de23e3f7e42f002fae03b2d",
+      "receipt_sha256": "e02863c452bdcd8bf888c8013d3c011ef5d805d9b2f0b439271a1a9f99e51f60",
+      "usage": 4506,
+      "rating": "parts",
+      "note": "Low asymmetric machinery and wall glazing provide useful parts, but central assembly appears partly floated and upper wall broad.",
+      "plane_sha256": "74b34a14e96f0d6214248cee9bfad6d4f9722f44626f41068c91e2a3bb6950db",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7c14951ff6deccd97147cef8cd873268e036c08ab0067afaca6234975549c1cd",
+      "native_readback_sha256": "bf218645ca7cdb544413bf6c0a4676ae697bc4d92a3287c6e66e719970017853",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1740": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1740",
+      "reply_sha256": "5ad00b275a08411d8967f9ac377bf3711d89a4eac5f82c7940725535460eb7d8",
+      "receipt_sha256": "d47be9befa8a00f1f9e60ed6b240b73f087ab18940fdc3d42bba2aed501680bd",
+      "usage": 4643,
+      "rating": "pick",
+      "note": "Strong tall white X-braced assembly and interrupted low deck across dark glass/concrete, excellent distinctive reusable stock.",
+      "plane_sha256": "82b345d3821502de2184fb39b5a1ab5348efcb68a4217015679cb3e895e46d87",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "414b4f97d60689f827f72f295a06e952b718c440c080ae437d78d85cc369e7b8",
+      "native_readback_sha256": "40defaa49636b59ae9698b7ca1b86bacba4969fd4e0ecad2b41f67694783301b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1741": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1741",
+      "reply_sha256": "71f132798d981620c534309397b31d07d53bd634206e474fe91b0507dc410d76",
+      "receipt_sha256": "e19774d831e056588ca0c64faef33c3e44c76c115967ea1881b1e8c0576eabfb",
+      "usage": 4569,
+      "rating": "pick",
+      "note": "Asymmetric service door with bright glass panels, dual exposed sill and dark joining seam.",
+      "plane_sha256": "6389204f2f9a3ad143d04858ae63a10f9c310f98896408d4dcf727a613fad248",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6130245a64f621ffe000e7e89498a0f4169da3fab77651002ba2d685da05bde8",
+      "native_readback_sha256": "0192fd34406ea3930423dcd5f20527a363030ed7abbe48622ec62b91033060db",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 136,
+          "bbox_xywh": [
+            144,
+            87,
+            8,
+            17
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 143
+    },
+    "SK-T-1742": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1742",
+      "reply_sha256": "89b4614110851bd9db9e42f498d6f836e86b9f81cf063c0f1d68cad205173518",
+      "receipt_sha256": "510f215e26b1909efb8b8d59333abb6f0c8d42e2743b05d03cc906cecdb5e8a2",
+      "usage": 4702,
+      "rating": "pick",
+      "note": "Wide service structure with contrasting split deck and orange diagonal braces; actual guarded 16x29 internal gap.",
+      "plane_sha256": "32d3d7630077add0ca8fd461f871b661ccf63e906f532fe9ef72336cc1793b12",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "34a24cd1cdf242a2c40bb51005936a8829e66daa4adda37bbb5d57ec046505d0",
+      "native_readback_sha256": "6a60bebaaba9f00e39b5d786e13109b4a0667fa7b8aec1e104da42984e916db7",
+      "guarded_interior": {
+        "rect_xywh": [
+          164,
+          84,
+          16,
+          29
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "49": 16
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 464,
+          "bbox_xywh": [
+            164,
+            84,
+            16,
+            29
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 464
+    },
+    "SK-T-1743": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1743",
+      "reply_sha256": "7133751dede544974fbe4b87becec67661103b91e7532065c0a5af2b230a16b7",
+      "receipt_sha256": "3918e89b34636b59b9ad4f2511101bc2a91041fac7537d56d5e9da89159d0d2d",
+      "usage": 4082,
+      "rating": "pick",
+      "note": "High-quality cyan and steel pane framing, orange deck split and distinct trussed side landing; guarded internal 12x17 slot.",
+      "plane_sha256": "6d7b15fd9ae872cf81d21ffb94464bb31db975c4b6560fb8fcdf498531c43477",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "09ee3012c07cf64e24c2674d5a1276d8c6e36738e9c0337024e903c2a56b09e1",
+      "native_readback_sha256": "b264834a292c5edd009e6967b0fb5b0c053af7a43db9c6d2d0cdd40042ee3668",
+      "guarded_interior": {
+        "rect_xywh": [
+          160,
+          81,
+          12,
+          17
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          0.83,
+          0.83,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "29": 7,
+          "27": 3,
+          "0": 2
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 296,
+          "bbox_xywh": [
+            160,
+            60,
+            12,
+            63
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 296
+    },
+    "SK-T-1744": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1744",
+      "reply_sha256": "012390c82a46218e3fa03462fbf8822bd963d5f52b59e419df36324d4a1751e6",
+      "receipt_sha256": "d71f9e7e7755b144e9404f8c3d097ab8d8bf491dfd0b9c71b68a969e8c6b22b9",
+      "usage": 4274,
+      "rating": "pick",
+      "note": "Clean metallic scaffold surrounding central instrument and differentiated lower deck, crisp seam.",
+      "plane_sha256": "97305fafb532f013a20d25203030febc3e0b210ef56acf5f17d908061269e36f",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "132f04a66eed6d6ed5187d99d8407c1b7674747ca4f556039624cda25a8f5248",
+      "native_readback_sha256": "efbe78dbb59bec89bbc845df6ec88cdc8491a8f734c543cf9e09cc9979a21a92",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 210,
+          "bbox_xywh": [
+            137,
+            87,
+            12,
+            22
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 210
+    },
+    "SK-T-1745": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1745",
+      "reply_sha256": "e6cff7bc7fbea3ba419011da663184dd1b43e4e48bac50fba371724727f8a903",
+      "receipt_sha256": "b84a5c890a58bb6b7c39280d7dfb87b88ae1e5479d32048563d054ebe260c55b",
+      "usage": 4275,
+      "rating": "pick",
+      "note": "Striking long suspended shelf with multiple white triangular braces and separate right bracket, very clear structural donor.",
+      "plane_sha256": "8a4eaeccdcbcebd984fe511912e142a86ea79031bdb9fb41f95e7b97599d133b",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a7cd62d20a9981c14303b09e71819925ef7e2b52e81eca092945e9c1fcedb1d9",
+      "native_readback_sha256": "77b5cc400f1adc344e16a271fdf37779c406abfc8838e9cd68ccc5ada97fa22d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 225,
+          "bbox_xywh": [
+            172,
+            84,
+            9,
+            25
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 225
+    },
+    "SK-T-1746": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1746",
+      "reply_sha256": "2452dbd3261c614e67e615ef67dfe0941da1b6273346cd0675ff2051e0ed3bce",
+      "receipt_sha256": "4a7724250853033a45399df5db4aa9f907f54288d15adfee634eb9b108e1e72b",
+      "usage": 4275,
+      "rating": "parts",
+      "note": "Large centered dark region looks clear but need literal plane proof; useful ribbed side arrays and sill, weak separate landing.",
+      "plane_sha256": "8be784f4015120e280eedc8fea19a996d1cb417d410a04143678ca7774edfe16",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1f30af102b444148aeb877ef4e11890b57048f4acda3696235ec054c582536ee",
+      "native_readback_sha256": "ac5ad023b159d7c47743f998bb1d9d046d97ce7a6049f84c39d5223f7577542f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1747": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1747",
+      "reply_sha256": "2022a86c31c2978c96c171dc17f36b4a9552db8981e14e1315eab74f3602c9c4",
+      "receipt_sha256": "6daffd23fff383d3d5ead351dcd549e5c45780f1597c499f872ae22cf7d2f545",
+      "usage": 4404,
+      "rating": "parts",
+      "note": "Repeating brick facade and thin split lower walkway, useful long horizontal strip but limited joint detail.",
+      "plane_sha256": "72dfa1a79ff0f7397c61a5b1732a5555921a32a6689877c1b37e8b543da62320",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6c67bb466e717caf3f555e3f34a9d392c3ec8de69cdfb580c65c5e489c4d7654",
+      "native_readback_sha256": "f3d652ad3704dd7c6b76c205ec811caa55829eea9237535c02220dd5223bccf7",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 151,
+          "bbox_xywh": [
+            101,
+            99,
+            11,
+            26
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 151
+    },
+    "SK-T-1748": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1748",
+      "reply_sha256": "517ff17926de42894cb1cd92bea42361810d5a5641b5cf55a717605fc9db3bf6",
+      "receipt_sha256": "3bb8c445ec59ba2f56d2040bd7440e54b4ef61551b888189cd89d888e529414d",
+      "usage": 4194,
+      "rating": "pick",
+      "note": "Solid tile setting and separated suspended platforms with angle bracing, nice compact bright side glazing.",
+      "plane_sha256": "650d6bff4771977be22375d65eacc770709b84747b9e99fb659b3e9131ef8c63",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "90405584dd8d1bfc1dd3fce84e9116a8a066b6142b13e72a504fe95b534d82bf",
+      "native_readback_sha256": "b40714d3412fbd7d6afafad65e4cf58501d682dcdc7534ed0b5dc0313d343190",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 50
+    },
+    "SK-T-1749": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1749",
+      "reply_sha256": "13c9ef309ffe7a3801efe1e6e28db1b416e50248c23b809cc81e1855250647de",
+      "receipt_sha256": "0f6205d0336c8f2f60f8e524f7ebfa57ea4c9f447e7e0060eae28748608ff690",
+      "usage": 4188,
+      "rating": "pick",
+      "note": "Unusually deep multi-layered scaffold on left and distinct vertical right-side attachment; coherent whole mechanical scene.",
+      "plane_sha256": "a3eff4883082c5b351049c1aee14ee9b05c0e3c2a08949ffe10ed1b32363f280",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "da535fb6a737c8fa5e00d4cd436992d31a26e8788dc1182db6250867c2bb4acb",
+      "native_readback_sha256": "26fd35c980aaa576e000618303abe42bf6906832d0c7bc45a63f44c02f385081",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 5336,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 273,
+          "bbox_xywh": [
+            151,
+            98,
+            11,
+            30
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 5609
+    },
+    "SK-T-1750": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1750",
+      "reply_sha256": "6702dc42efd8f592a6537d4806427fd13173296a34051c0b31a1e9409178ee89",
+      "receipt_sha256": "38e0ec6d533defb7ab986b64a76a4445e98c730f5411a29b2df61dcc06481222",
+      "usage": 4328,
+      "rating": "pick",
+      "note": "Sparse dark service bays with light fixtures and strongly defined central breakaway shelf; separate low right receiver.",
+      "plane_sha256": "3b2dd10ebf011de26d6bff17f39522458a25bddc1ed68fc211ab0bc41826bee6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8fbd57c53e90e0587ddbe6ed7a0d556420dec0ef86a0375e2a4a4e3ea26f7672",
+      "native_readback_sha256": "44fca7a17be5870a09bb0e0b3019414fcdc532fe0c90db1a4069f7540eb99c29",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 423,
+          "bbox_xywh": [
+            143,
+            92,
+            17,
+            35
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 423
+    },
+    "SK-T-1751": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1751",
+      "reply_sha256": "cf7bc3d9f22f1c8b04ad3334355a43fe331684776c790231d01177fcc551d882",
+      "receipt_sha256": "8e54de13a5f59d7932f878e26acab37fd5939e67d7ed1bf42b1fa8ad7abf897f",
+      "usage": 4799,
+      "rating": "pick",
+      "note": "Strong irregular roof trussing and stepped lower platforms, distinct silhouettes and warm task points.",
+      "plane_sha256": "9e364846217e42d6e157cfaf6f138cc3192bb9cfcd8699f9ec5be752d6f476ad",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ed30e7895857289f25aebd547b92abd9beca5d2400adb27b1b1f2fdad883a0bd",
+      "native_readback_sha256": "c8031ad0326d420014cc8f5cb6d7b9ea94369ff7adf0b43e1f04f0a46f379358",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1752": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1752",
+      "reply_sha256": "405ff9f2b9cd19ec94e6877706289638d5989811001f6a56e1343253f265eae9",
+      "receipt_sha256": "d8a33f5e8e2e1d409d4a04ffff2b336b17e09b26a8e33c5a5e557e5d1ee79a7d",
+      "usage": 4466,
+      "rating": "pick",
+      "note": "Contrasting dark blue window matrix and coherent chunky split shelf with real distinct central black separation.",
+      "plane_sha256": "ecf2f361efec825d39d6a62c210d1d96cb3cda7fe5403efb557a73b272061037",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "35d1220b1e6f97ab441e7c6fb559d3e119d122b9263ff3e474c732c2bf85844e",
+      "native_readback_sha256": "921b7242576ae0481b128e4ec7f7bc2b4c3fc180fb3ae596c64de2baf92e0ae0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 797,
+          "bbox_xywh": [
+            158,
+            91,
+            17,
+            55
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 797
+    },
+    "SK-T-1753": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1753",
+      "reply_sha256": "fedaae5cfd3883ea89325287b7bcb5b9d903e0a4016a57a1dcd1b23c0424acc0",
+      "receipt_sha256": "1c1f5d4bf2ba99921891862765b816cd7acf2d6b540d6bbca8911dbe809582d5",
+      "usage": 4411,
+      "rating": "pick",
+      "note": "Tall service bays and hanging warm components with stepped floor/sill silhouette, useful vertical void rhythm.",
+      "plane_sha256": "353a9720927e11d9ab27c848585fd1e07b062c8d2c2015408ae8a0cc0b7e239f",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5e03124f9d41112dc0a51e620d32474e207f85f9ced56f5bf241ad8635bedf6b",
+      "native_readback_sha256": "637f2b6d470f6be2f0e01cbaaf46dfd4c4044ce2259a7d98d77d39027bddca68",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1754": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1754",
+      "reply_sha256": "126daa5fd1ea7f799311580b38c6c1d8d767333fceeb560c819546ccc65841c2",
+      "receipt_sha256": "ed8233f0ec908ee28f6427f86a8cc9987189e5519b0de342f17f232eebc5e2e9",
+      "usage": 4206,
+      "rating": "pick",
+      "note": "White landing and lower angled braces in open-volume composition, guarded 13x26 local opening and release seam.",
+      "plane_sha256": "fdc8e2853083efca5b4bb8d730f7319d84ccb4069855f895600332fc7b0cdc29",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "dd9afc1296cd54b6ede4c9bf68456437dd06019424032aaf72e988679b2a7a19",
+      "native_readback_sha256": "a535ec7a26748fd82b063f06e6a88e0e77172c67257fa7ea597daf91d358660f",
+      "guarded_interior": {
+        "rect_xywh": [
+          152,
+          82,
+          13,
+          26
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 13
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 340,
+          "bbox_xywh": [
+            152,
+            82,
+            15,
+            26
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 340
+    },
+    "SK-T-1755": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1755",
+      "reply_sha256": "ae83e78d44c39f9c94b47f25762857ae1c86d4f5ac8e0017c74502733af8f36b",
+      "receipt_sha256": "14879bbfbcf30dad34ca99f38ddb08070926d7bf7dc4d5bd9996f9a49734b811",
+      "usage": 4732,
+      "rating": "pick",
+      "note": "Raised long sill on recognizable triangular foot and orange release joint; useful dark industrial deck.",
+      "plane_sha256": "b9159c0eb85876bf9f3922aab971850c042fbe3b00a2a722abbb307b3edc35bf",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a5a1ddbbc9ef63f306cf8c14f7f17d00df13faedc7c099ff86c064714971e998",
+      "native_readback_sha256": "80ab3317b5e6031f2d67ed9c2afeff0c34bfb5d5817643e750db55df4bc94705",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1756": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1756",
+      "reply_sha256": "81dd724bb67138e6b126963e07326049cf77a594205a58fa4a3ce7a0e5143a60",
+      "receipt_sha256": "908d26901dea41eb2f64416955458ec04bdbb0d25f640af2836f1b26bf0d11ac",
+      "usage": 3936,
+      "rating": "pick",
+      "note": "Long framed industrial bay with discrete upper fixture and offset lower bracing; well-defined two-segment landing.",
+      "plane_sha256": "5249468aeaf0804fdfe7721a97061ccd857c6846e610dcb8b123fa382c3025dd",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "117a649d9652bd8ee70b15fce38a1968e4e2e730cc9709a3437023be8530a34c",
+      "native_readback_sha256": "87dce2b98e71bcaab7b8bbfd0250284721601d82bb72470e21f1d15f168e21a9",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1757": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1757",
+      "reply_sha256": "5246a854bae7b37f798172f2f764710ea1ac47d4a86bc8848738ec1d843dfc03",
+      "receipt_sha256": "5a227e71fad2358feb378e77ebac3fea07ffa41132618457ea06f011c8f2bc24",
+      "usage": 4366,
+      "rating": "pick",
+      "note": "Excellent wide metallic glazed wall above separated rail/landing assembly; clean asymmetry and contrast.",
+      "plane_sha256": "eb287106f24d4949891aedf5ead15715cd94e943cc31874070558a0d7adc7233",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "29ff60b0f6b7fe2f56e3a6d340e6e8657b8c34ce46300a973d0ccfc5390c2405",
+      "native_readback_sha256": "37e46d9b7edfefdb76d2c91da07b3ca7fdd9e936fe47323782f852e3e0b21b88",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 90
+    },
+    "SK-T-1758": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1758",
+      "reply_sha256": "b2e8220bb548d8d318cf9729ca221db789a3e5c9098ace385c4c7cefa721d3cb",
+      "receipt_sha256": "d3615a9a8f9f0c9a0157e12a93799976b188cb161a0d9ec2b92ef68d8631fd84",
+      "usage": 4917,
+      "rating": "pick",
+      "note": "Strong broad braced shelf terminating at distinct dark gap and side receiving ledge; counted left run is exterior gutter not portal.",
+      "plane_sha256": "3c988926efacd11d2ee87af1e092871fbddb84f7390b3a6b7ed0a41d52a685cb",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3515d39b5220cd2ac9b4fc5398f5dd169eeafac5da4b74ab2c3f2a0f69ed6296",
+      "native_readback_sha256": "34aafec97d8a133f91cd0cf02f17b14021b7ca9b34fbebe71cb34e44a86e3b29",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 2759,
+          "bbox_xywh": [
+            0,
+            17,
+            31,
+            115
+          ],
+          "canvas_edge": true
+        },
+        {
+          "zeros": 1658,
+          "bbox_xywh": [
+            159,
+            77,
+            75,
+            57
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 842,
+          "bbox_xywh": [
+            86,
+            113,
+            56,
+            19
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 252,
+          "bbox_xywh": [
+            138,
+            113,
+            24,
+            19
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 251,
+          "bbox_xywh": [
+            52,
+            107,
+            24,
+            25
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [
+          {
+            "y0": 17,
+            "y1_inclusive": 129,
+            "nonzero_at_y1_next": 1
+          }
+        ],
+        "right": []
+      },
+      "empty_count": 6471,
+      "edge_run_sills": {
+        "left": [
+          {
+            "y0": 17,
+            "y1": 129,
+            "seat_material_ids": [
+              0,
+              0,
+              0,
+              27
+            ]
+          }
+        ],
+        "right": []
+      }
+    },
+    "SK-T-1759": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1759",
+      "reply_sha256": "cb55e66fedf7c2aec999ca4ac90238611bc5ada56467c7ba412f96119da0093d",
+      "receipt_sha256": "f0dd505e9e63c494111282c71c4895568561c929899e1abb6d232044c2a764fe",
+      "usage": 4580,
+      "rating": "pick",
+      "note": "Recessed wide steel work bay with distinct cantilever brackets and separate stepped right landing.",
+      "plane_sha256": "f617c931cdecbd9465f54a6d8b84b4f46fca4c0a157e28897f48ee251b975ecc",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "eef67768606506bc71684d39ba0706a697d9e2ea8d87e56b539a84d4aa0b9825",
+      "native_readback_sha256": "b64357d49ecc8328ca2ac5c2347ee06c6fea5764a3086276495eefbb1bda192f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 285,
+          "bbox_xywh": [
+            159,
+            94,
+            15,
+            26
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 285
+    },
+    "SK-T-1760": {
+      "family": "Breakaway landing",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1760",
+      "reply_sha256": "7996ff277f069260f9e95de2c5be831ba0c92a90265ecc75d696787de602af28",
+      "receipt_sha256": "daee709457da058afbe575ef5c2b09cc7d064d305e1993cf1def68d3687b3104",
+      "usage": 4907,
+      "rating": "pick",
+      "note": "Warm service cabinet beside long braced shelf, smaller right anchor, convincing distinct structural kit.",
+      "plane_sha256": "272b93dc445b67ba014595cb114a748a803f832cd98d92b484517fff82e24e04",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f4b8d7fbee279b16953af2dc756a7279987be8e6500ab9e6c59e901d272c28d1",
+      "native_readback_sha256": "d12a36328a85fa927bc4a88430cfc49ba39cc8f6c94596409c337279ce39199a",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    }
+  }
+}

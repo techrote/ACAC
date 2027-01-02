@@ -1,0 +1,18 @@
+[
+  {
+    "label": "GlassLadder",
+    "file": "GlassLadder.u16",
+    "material": 120,
+    "reference_count": 1400,
+    "count_water": 1224,
+    "sha256": "49bfc6417e5d805947f718624f46bb0cf0234b3f14949c1f9fe7e31bde47f608"
+  },
+  {
+    "label": "TileLadder",
+    "file": "TileLadder.u16",
+    "material": 70,
+    "reference_count": 1400,
+    "count_water": 1224,
+    "sha256": "d77557c2153554115b660e7520c8961378305a247d531584b5a23029e7670715"
+  }
+]

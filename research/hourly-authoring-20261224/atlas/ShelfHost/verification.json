@@ -1,0 +1,182 @@
+{
+  "extent": [
+    512,
+    512
+  ],
+  "crop": [
+    206,
+    270,
+    123,
+    170
+  ],
+  "ticks": [
+    0,
+    128,
+    512,
+    1536
+  ],
+  "fixture_adapter": "Workbench 047a8d743f8f",
+  "renderer": "GTX 1650 SUPER Compatibility",
+  "native_captures": 12,
+  "exact_graphical_headless_crop": true,
+  "exact_material_reset": true,
+  "cases": {
+    "DeadwoodContact": {
+      "fungus": [
+        1,
+        2334,
+        2651,
+        2651
+      ],
+      "wood": [
+        5120,
+        3408,
+        3335,
+        3271
+      ],
+      "nano_waste": [
+        0,
+        183,
+        233,
+        278
+      ],
+      "bounds": [
+        [
+          256,
+          399,
+          256,
+          399
+        ],
+        [
+          223,
+          283,
+          269,
+          403
+        ],
+        [
+          215,
+          283,
+          269,
+          403
+        ],
+        [
+          215,
+          283,
+          269,
+          403
+        ]
+      ],
+      "whole_plane_reset_sha256": "8af2c46e34e3ebddd316775942c12ab2f4bc7c317064053ad79e01f7fe80b3db",
+      "crop_sha256": [
+        "8bc570558e597bc96ba099628a4a9e0b2889d8dc57cf091e13052861a8f2e08e",
+        "d3084c9481c04f38451154e790e4585a1ed72d547f3d10ea1e08d919f4d8b910",
+        "1fbb2275601807e705bc76fd86721165bea62b91ffcc696c95732ab1c3a5c2bf",
+        "423d8cd429174f403175ca4131b23b2a631c1e75a9dbf3fec4128307807cfaff"
+      ],
+      "frame_sha256": [
+        "11da6aa71f5bf50e7314349a52dec41d4da485ec68c75cef0e989c53bb557fd8",
+        "c884e384d532577f11f166a6dfba08a8d4eed341648e00637477a88da9b13ac1",
+        "636801e0f3c2c038d2c49594f0ecd5c019af3a3fbaee0cec02f905d7bc148b22",
+        "ff9979d6e7c363dc661cd2394974939fc560c73ccc853d1f74368e4b82064578"
+      ]
+    },
+    "WallContact": {
+      "fungus": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "wood": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nano_waste": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        [
+          256,
+          399,
+          256,
+          399
+        ],
+        [
+          243,
+          395,
+          256,
+          402
+        ],
+        [
+          243,
+          395,
+          256,
+          402
+        ],
+        [
+          243,
+          395,
+          256,
+          402
+        ]
+      ],
+      "whole_plane_reset_sha256": "3a1c407dd0a82bd0004a4725fcb1734c289c086d204f6325e75421dda0afdd78",
+      "crop_sha256": [
+        "f24424546905072568aced7910c6e654cff9706dd13ee1e57fe936ef1b436b2c",
+        "4d6fb22a4ad1e15cd732302fdf66b169b25ad93554dcf0c9a66cc83e2a9379cd",
+        "4d6fb22a4ad1e15cd732302fdf66b169b25ad93554dcf0c9a66cc83e2a9379cd",
+        "4d6fb22a4ad1e15cd732302fdf66b169b25ad93554dcf0c9a66cc83e2a9379cd"
+      ],
+      "frame_sha256": [
+        "b278639527ef9be8a25904e77bf1e047907180f644f1f7c81e40606e02ebc9a5",
+        "73e4ed660dd7e64d08d8e00a0ae979f846e3d2e51e6d50ea06537859e776e3e8",
+        "991a21b9d0ef1e9422b2bd7de98537367209faf95533d556faaed11e6776ed3f",
+        "a2e3a5291adb0d2004c6d70f84011be516244294f29b9e332996de2b7c9065cf"
+      ]
+    },
+    "DeadwoodUnseeded": {
+      "fungus": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "wood": [
+        5120,
+        5120,
+        5120,
+        5120
+      ],
+      "nano_waste": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "whole_plane_reset_sha256": "0cda52bec1ad464f936e6133a4e8531996c42254d5f42ffade98246e5db83431",
+      "crop_sha256": [
+        "fb13e68595b9a02885c5f650e0638c4906081d66405630a689d928d570e6973c",
+        "fb13e68595b9a02885c5f650e0638c4906081d66405630a689d928d570e6973c",
+        "fb13e68595b9a02885c5f650e0638c4906081d66405630a689d928d570e6973c",
+        "fb13e68595b9a02885c5f650e0638c4906081d66405630a689d928d570e6973c"
+      ],
+      "frame_sha256": [
+        "d98ec4f45744861971ad85a8f55992cbffb68737619d56ce24beea03373627e2",
+        "ba0a9ac6a269cbd3e1206444f724296512d47766cc4535f87b37adc8f33e3bee",
+        "db4a5058732d5d542e9360a90929d54e08be83f250ceac75ff0c7acad913bb3c",
+        "2a3a56621c4ee594d5e985c296863ab26bdb74de5ed3b77326abe013dc057971"
+      ]
+    }
+  }
+}

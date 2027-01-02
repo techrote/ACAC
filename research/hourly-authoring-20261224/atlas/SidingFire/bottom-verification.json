@@ -1,0 +1,756 @@
+{
+  "source": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 OpenGL Compatibility / GTX 1650 SUPER",
+  "extent": [
+    512,
+    512
+  ],
+  "matched_cases": [
+    {
+      "initial_full_material_sha256": "a892b7272874117ae30d3d468981f310ea5a3697b92045cc8698a489345aa653",
+      "input_sha256": "f9d6a9345e69756b846c8045eed1a86646d1ecfce7026cecc80f035105a4bf28",
+      "label": "CardboardCold",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "77b1d5220d3a617c8d0ba0f568274f43922b469e619fd8fd41341ba4d958c264",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "93": 384
+          },
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "77b1d5220d3a617c8d0ba0f568274f43922b469e619fd8fd41341ba4d958c264",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "93": 384
+          },
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "77b1d5220d3a617c8d0ba0f568274f43922b469e619fd8fd41341ba4d958c264",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "93": 384
+          },
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "77b1d5220d3a617c8d0ba0f568274f43922b469e619fd8fd41341ba4d958c264",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "93": 384
+          },
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "77b1d5220d3a617c8d0ba0f568274f43922b469e619fd8fd41341ba4d958c264",
+        "fire_above_specimen": 0,
+        "hist": {
+          "1": 483,
+          "93": 384
+        },
+        "tick": 0
+      },
+      "reset_full_material_sha256": "a892b7272874117ae30d3d468981f310ea5a3697b92045cc8698a489345aa653",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "bd34f5f283704a66cc27c9732e3f20189f724f8531f74c21403cfce01ae60281"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "afa7a0921a103c29b32c830e2c5377999697474682e561634b7aca790ffe4feb"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "1cbe3d7e28fa3ac0dcb225ed66c76c6859981d345b7066d37486d0344f655e3f"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "91bb6d6d294602f108c0b2a6b549a535613484ae2f3c4097dddd9e81bbd93aa2"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "dfcf58bc2bccc82055649878336622ae792c1d687e3c8811e4fdb643b5ef6d05",
+      "input_sha256": "4a02cc1c329e631293c5e67d5303734f42a18fd832c2780821be05f6075bff41",
+      "label": "CardboardFire",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "b9bee5a6185ccd9f97e8860f62d3d1206f3be6303cbd105d18aaf52f7de73863",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "93": 384
+          },
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "52b2fb211914807a3f95733f83d9eddb3d923d6469a9903792cdd3459d60f4b6",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "93": 384
+          },
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "741c0b1863a31341d13018154b9043718da69343d31cedfa90574548037d1846",
+          "fire_above_specimen": 1,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "93": 384
+          },
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "0199864b579ea4f1650aac4484a7a5129c0986f8fd453d7edd9c4674b657df8d",
+          "fire_above_specimen": 27,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "93": 384
+          },
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "b9bee5a6185ccd9f97e8860f62d3d1206f3be6303cbd105d18aaf52f7de73863",
+        "fire_above_specimen": 0,
+        "hist": {
+          "1": 483,
+          "6": 160,
+          "93": 384
+        },
+        "tick": 0
+      },
+      "reset_full_material_sha256": "dfcf58bc2bccc82055649878336622ae792c1d687e3c8811e4fdb643b5ef6d05",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "8d87656ed460aed5a6a56efc9edc7d7b198530689984c3807a2cd34419e9b5cc"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "737a79d0c69681c0dfee6c10cddd184c5ddab4f4f60b87e8e36ac841be1b23d2"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "be51af72e1d0bc0c5e13a65daae6ea35cbc49640b4dc73a5e6f0280911d09541"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "59febc0b3dac63cc7a6144f1bc720d2243c592c1f05d37dc3dea38780b4a3980"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "c51a1da03300d867606e8b615c93581521d164212d8de810f34b10311dcd352d",
+      "input_sha256": "be5284fbe348961e438ce11192aca25b444ff26939324fc4643eda880ec222e2",
+      "label": "CedarCold",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "3265ceb3cdcad697ade9f58b51f14a7ac9cc74a91899e0b89cf5ffca19d4eb06",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "89": 384
+          },
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "3265ceb3cdcad697ade9f58b51f14a7ac9cc74a91899e0b89cf5ffca19d4eb06",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "89": 384
+          },
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "3265ceb3cdcad697ade9f58b51f14a7ac9cc74a91899e0b89cf5ffca19d4eb06",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "89": 384
+          },
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "3265ceb3cdcad697ade9f58b51f14a7ac9cc74a91899e0b89cf5ffca19d4eb06",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "89": 384
+          },
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "3265ceb3cdcad697ade9f58b51f14a7ac9cc74a91899e0b89cf5ffca19d4eb06",
+        "fire_above_specimen": 0,
+        "hist": {
+          "1": 483,
+          "89": 384
+        },
+        "tick": 0
+      },
+      "reset_full_material_sha256": "c51a1da03300d867606e8b615c93581521d164212d8de810f34b10311dcd352d",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "4cb6442e41d503e0ad171aa5e2e207b6abceca01f8397665782358c1ae8965cf"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "7d784be7fad4736c1b409e84b81bf4f8964fa6b4deea6be6512b3d39f45cbe70"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "1c63822e9fd413d0f2cc7c3b79f09b380fb13a372ef6e7054ab67cc5d2357144"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "dc91b2d2ee72f2dca21475a6d3fd917e76aca6df518e8b5297a660d4112e7cd2"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "4bf04a1347a06527bdca31959295ce1c9baa51012ce6d5526c78fe7e81ee94f5",
+      "input_sha256": "aca0a3e01441d35c814c877cc0bf94ec5f8a4ec8828bd509830440f78860e938",
+      "label": "CedarFire",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "cb739622ca357bd8c3dd40af74f4549f190f7c8b8f37da9e07b011ddf2415c92",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "89": 384
+          },
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "51593679e189428ab4004673df73c54daf862e29d6acf56413abeec506255828",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "89": 384
+          },
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "3a46baee848b986ec24630678c90cda1411223eb91d625a8a9ae76fdf0639910",
+          "fire_above_specimen": 1,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "89": 384
+          },
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "47a46c0d6175aa60cf8d2997941c4e4b66012f4a251d30054140414038c7f59b",
+          "fire_above_specimen": 27,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "89": 384
+          },
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "cb739622ca357bd8c3dd40af74f4549f190f7c8b8f37da9e07b011ddf2415c92",
+        "fire_above_specimen": 0,
+        "hist": {
+          "1": 483,
+          "6": 160,
+          "89": 384
+        },
+        "tick": 0
+      },
+      "reset_full_material_sha256": "4bf04a1347a06527bdca31959295ce1c9baa51012ce6d5526c78fe7e81ee94f5",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "876535d7f3800e7e1b0c3ecee530e45592eda8e85f8cd29ef53d15e2c88aa194"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "803a47576a0cfac1e4be530aa612af21524fc48e1bf33e9223f2180c0f87a220"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "b2de45743dc955ceb30bc149821a541e3201a68faa7f9d85f2f0ace3fc4b332a"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "c3ae32527430c373e3abd2f151aeeaf5ca458f2af399ce0d347cdf7c9d7a78f0"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "a9e3b7a9964c17f8515c1dd50e3936d83f9b544b7dc4614f4b10d507180d69ec",
+      "input_sha256": "c2b77e34dc12c4579e50ccf0d544aaf35231bd7191fc98fb5bed62a831a215b0",
+      "label": "WoodControlCold",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "174e44aee3f38cabb46bf19bad36fa27ee2a6c7124ff3e413a933a346cdaf1a6",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "7": 384
+          },
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "174e44aee3f38cabb46bf19bad36fa27ee2a6c7124ff3e413a933a346cdaf1a6",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "7": 384
+          },
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "174e44aee3f38cabb46bf19bad36fa27ee2a6c7124ff3e413a933a346cdaf1a6",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "7": 384
+          },
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "174e44aee3f38cabb46bf19bad36fa27ee2a6c7124ff3e413a933a346cdaf1a6",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "7": 384
+          },
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "174e44aee3f38cabb46bf19bad36fa27ee2a6c7124ff3e413a933a346cdaf1a6",
+        "fire_above_specimen": 0,
+        "hist": {
+          "1": 483,
+          "7": 384
+        },
+        "tick": 0
+      },
+      "reset_full_material_sha256": "a9e3b7a9964c17f8515c1dd50e3936d83f9b544b7dc4614f4b10d507180d69ec",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "6423218dd5ce6dcc59f608361da36805ce5b215b4303be17964534ca20794053"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "33b7bf8a2585c6eb70c012e80377fb55efcc9162860bddd5316453d2d6ba1ab5"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "c89107a17d0da02fa942146f6155d91d620bfda18acf1db6656efcbfea7b8af8"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "a3775e2d96f8d31a043a017d05eee03c048ce41e3bd6328c4c1300700b639334"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "4e1b36e86403eb3d3c83e519068dbc4a553470827930e459590490c1c9cc745a",
+      "input_sha256": "6d0bab9cdf8c17b7daa492a7a3a7252d5917e4a152eea02d8d968527591a8129",
+      "label": "WoodControlFire",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "b80bc979fee8fb455877c2617803fadef85f16b4ea3681870d3afa0bbb24dff3",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "7": 384
+          },
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "459d25b769839d463bc92c84639e48aa8cc8f5feabe9d47f6d3ed214ce2a58e2",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "7": 384
+          },
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "eb96c051164c17809732e0e309934510922d2aec13f7242e612b7eafc344fbc4",
+          "fire_above_specimen": 1,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "7": 384
+          },
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "ed55354566ead7e6785bdfe59ef358f8813fbf44badb84b3faaa797a00893980",
+          "fire_above_specimen": 27,
+          "hist": {
+            "1": 483,
+            "6": 160,
+            "7": 384
+          },
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "b80bc979fee8fb455877c2617803fadef85f16b4ea3681870d3afa0bbb24dff3",
+        "fire_above_specimen": 0,
+        "hist": {
+          "1": 483,
+          "6": 160,
+          "7": 384
+        },
+        "tick": 0
+      },
+      "reset_full_material_sha256": "4e1b36e86403eb3d3c83e519068dbc4a553470827930e459590490c1c9cc745a",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "166ab5e6478a0b54ee1f1085faeec3b07db84dc578b2763e2dec5c5dfd4a370c"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "d781b26bf1d28f38dcac5cbc64bad08e8cfb28fb3b25599bea7659e7b13cb6f9"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "6e91ee0bb224c4b7be313137f14b1ab5c9144f48a362e74313ac930f9fd3923b"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "08214aa192ca91de78ca5b75a39d321969bd4cf4615fed976ba14cd689fe7ccd"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "01c5b66a59f8822d140c413ba0c826d98ae2dbcd67648296851ee3631920f204",
+      "input_sha256": "645ebfcb2660894b4f4acabdbf3f2fbada9dd2a22499d1c3fb9dfc8f698fbc46",
+      "label": "WallControlCold",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "496f469177bbbc362e8be117e4154a8206993d1a649a4285a6b54b2c50427b96",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 867
+          },
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "496f469177bbbc362e8be117e4154a8206993d1a649a4285a6b54b2c50427b96",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 867
+          },
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "496f469177bbbc362e8be117e4154a8206993d1a649a4285a6b54b2c50427b96",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 867
+          },
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "496f469177bbbc362e8be117e4154a8206993d1a649a4285a6b54b2c50427b96",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 867
+          },
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "496f469177bbbc362e8be117e4154a8206993d1a649a4285a6b54b2c50427b96",
+        "fire_above_specimen": 0,
+        "hist": {
+          "1": 867
+        },
+        "tick": 0
+      },
+      "reset_full_material_sha256": "01c5b66a59f8822d140c413ba0c826d98ae2dbcd67648296851ee3631920f204",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "b323022267160c144aaecd9198e3febfac5e6473cc49710cefbb83a3a908c777"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "4087287e7ab38da460e936eb96a141d7d6a65d6c8f913a04f0de182ee4d72b20"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "c700cb08359eaa7760451c8fe8461b2f784a1b724b4e5ed2b14ecd8da3ac76c8"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "93f8e8051de1586a0997bc73f5db189262a87fdf1131606a88034ddb246bb5d3"
+        }
+      ]
+    },
+    {
+      "initial_full_material_sha256": "dd68f8fa1bb13802b6edf1fe32e9dbd3b3c42a2db4de56516ea9f089899f14e9",
+      "input_sha256": "bee501629d8a91e70c95c970601abc750fa831deb3e6d332ee123af3cfc6dd85",
+      "label": "WallControlFire",
+      "reads": [
+        {
+          "count": 384,
+          "crop_sha256": "2f605b7eb0f568ec20ba50f5c1e29ced80ed6096ff12c105a887c10b7d8aa25c",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 867,
+            "6": 160
+          },
+          "tick": 0
+        },
+        {
+          "count": 384,
+          "crop_sha256": "7a1238af866b207b79e92586c3a9a52964857471c01b3a9e5eee90acaa0489d9",
+          "fire_above_specimen": 0,
+          "hist": {
+            "1": 867,
+            "6": 160
+          },
+          "tick": 8
+        },
+        {
+          "count": 384,
+          "crop_sha256": "432b2d9e862d5475d0f5974672e8da77eb2d5bbb2a7883ff10113f70ac918091",
+          "fire_above_specimen": 1,
+          "hist": {
+            "1": 867,
+            "6": 160
+          },
+          "tick": 32
+        },
+        {
+          "count": 384,
+          "crop_sha256": "067cdcf07b9912ecadf7ff479d0a086206771787d4b3870d9a5c0ef6ba6f93d3",
+          "fire_above_specimen": 27,
+          "hist": {
+            "1": 867,
+            "6": 160
+          },
+          "tick": 96
+        }
+      ],
+      "reset": {
+        "count": 384,
+        "crop_sha256": "2f605b7eb0f568ec20ba50f5c1e29ced80ed6096ff12c105a887c10b7d8aa25c",
+        "fire_above_specimen": 0,
+        "hist": {
+          "1": 867,
+          "6": 160
+        },
+        "tick": 0
+      },
+      "reset_full_material_sha256": "dd68f8fa1bb13802b6edf1fe32e9dbd3b3c42a2db4de56516ea9f089899f14e9",
+      "frames": [
+        {
+          "tick": 0,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "bb8764c0ac37e6e3bc8e42bc38c4db0fe4284c59f58108e093176726d499588e"
+        },
+        {
+          "tick": 8,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "3b33bc3921cb4d8567708b52e837ea0a9729f00894e88eff6f0beac328649f03"
+        },
+        {
+          "tick": 32,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "15e512a54050ea12878e4ff2a8467ec0ddc4819cc8c5163a08fad7168bd31900"
+        },
+        {
+          "tick": 96,
+          "size": [
+            1440,
+            900
+          ],
+          "sha256": "dd27e1412cee71c849f620543b61333c2148e79776933a2ef3822b0ca9847e19"
+        }
+      ]
+    }
+  ]
+}

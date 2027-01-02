@@ -1,0 +1,18 @@
+[
+  {
+    "label": "WoodFireChase",
+    "file": "WoodFireChase.u16",
+    "material": 7,
+    "reference_count": 3008,
+    "count_water": 0,
+    "sha256": "8bc00de157e8f18db4badb53924a64b0c3bd524ed10b419ed15ea50280cc2adc"
+  },
+  {
+    "label": "CedarFireChase",
+    "file": "CedarFireChase.u16",
+    "material": 89,
+    "reference_count": 3008,
+    "count_water": 0,
+    "sha256": "7c3ff97f69f0dba8c6e0037908d9e9fb1d59eb43cddf71ef402144ce401dae91"
+  }
+]

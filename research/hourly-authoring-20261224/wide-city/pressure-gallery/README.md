@@ -1,0 +1,6 @@
+# Pressure Gallery
+The old west wall at Intake Overlook is now a through opening. Keep walking through the roofed overlook to descend a seven-cell-per-step grade to a lower pump gallery. Turn on the dry gallery floor and climb back through the same opening. The prior overlook remains a usable turnback; this is an optional continuation, not a relocated spawn or a new actor mechanic.
+
+Rebuild atop the pinned wide Play plane and six-actor roster using Basin Transfer and Intake Overlook. Set SUTURE_DECK_RECIPE to the Transfer input, SUTURE_DECK_VARIANT=1, WIDE_INTAKE_OVERLOOK to the exact sibling overlook.json, and WIDE_PRESSURE_GALLERY to gallery.json. The script validates the raw Transfer Play digest and exact Intake Overlook recipe digest before applying the gallery. For a matched negative comparison, unset WIDE_PRESSURE_GALLERY while keeping Intake Overlook enabled. The test fixture starts Acrobat #4 on the old approach at (3242,282), not inside either room. In manual mode use A/Left from that approach and D/Right to return. No jump or boost required.
+
+The recipe is setup edits rather than a raw map. It does not change live builds, input mechanics, or the earlier route recipe. Water, vehicles, and a full end-to-end traverse of all Wide City rooms are not qualified by this fixture.

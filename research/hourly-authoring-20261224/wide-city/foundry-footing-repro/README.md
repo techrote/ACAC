@@ -1,0 +1,9 @@
+# Foundry return: intact deck, missing installed rectangles
+
+Blocked route experiment, not a new playable milestone. This does not replace the eastbound Foundry Service Passage or change the accepted map. Keep the existing Suture crossing.
+
+Apply the scoped rectangles in variant-deltas.json after the adjacent foundry-service-passage recipe. Start Acrobat instance 4 at (6018,313), in the six-actor setup with the existing Drifter berth. Use normal Workbench action input, east after 12 idle ticks, reverse immediately on grounded arrival at x6658. No jumps or teleportation. Archive the ordinary camera/settings along with the parent; the geometry proof is not a claim about the foreground view or human play.
+
+At t24, the installed hard-surface packet (zero pending chunks) contains a continuous y323–330 steel deck between the sampled columns. At t590, 615 and 645 there are no installed packet rectangles at y325 across all seven sampled columns, also with zero pending chunks, while the native material snapshots still show steel at all eleven sampled columns at y323, 326 and 329. The actor descends from y315 on the return through y324 and y352 before stalling around (6312,381). Sample the physics bridge's installed chunk packet by scanning the x/y/w/h tuples after its chunk offset table; sample the full native material snapshots independently. The receipt deliberately does not infer actual collider state from an unrelated direct-space query. It establishes a collider-packet/material divergence at these locations, not the cause of that divergence.
+
+The second variant fills the core to y386 beneath the deck. Both variants reach the eastern end at t405, but neither gets home; the deeper fill only changes where the actor stalls. Do not spend the next pass on another variation of this floor. Either isolate when native rectangle coverage disappears, or author a distinct aerial return rather than calling the failed westbound walk playable.

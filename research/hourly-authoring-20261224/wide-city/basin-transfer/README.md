@@ -1,0 +1,7 @@
+# Basin Transfer
+
+The Acrobat can walk from the Sediment Vault lower bay across the pressure basin to the west observation shelf, then walk back. Start in the glass gallery, go west along Basin Gantry, cross under the feed machinery, and walk up the suspended span past the motorboat berth to the west switchboard. Reverse at the shelf for a return to the gallery. The bridge clears the berth rather than pinning the boat or extending a pier through its channel.
+
+Rebuild the sibling Basin Gantry recipe first. Run `python make.py ARCHIVED_PLAY_U16 GANTRY_RECIPE OUTPUT_TRANSFER_JSON`. The generator verifies the pinned Play plane and Gantry hashes before adding the span. This archive contains the editable addition generator, native replay, and scoped receipts, not the baseline map. The workbench fixture retains all six actors; it removes the old lookout stop and conflicting stray pegs, lifts three west-shelf signals and cuts a continuous headroom envelope beneath them, trims the underside of the bowl wall, and brings its last spill ledge up seven pixels for headroom. The initial basin water and submerged hull are not repainted.
+
+Use the same pinned Workbench, raw Play data, and environment as Basin Gantry with this folder's `roundtrip.gd` and generated recipe. In manual mode, hold A/Left to cross and D/Right to return. The final two replays cleared the span by walking both ways; neither used jump, boost, teleportation, or pilot switching. The two-way crossing is the gameplay claim, not independent motorboat navigation or unchanged fluid dynamics.

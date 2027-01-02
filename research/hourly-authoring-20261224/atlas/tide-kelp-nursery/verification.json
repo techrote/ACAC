@@ -1,0 +1,382 @@
+{
+  "input_sha256": "a61be2fa720aadff6b1479c636b3d493b87db5712bee31e51b62c7fd5a4ad3ba",
+  "initial_full_material_sha256": "ed12aa3adea4d1f10c05788691cbcb8dbb71db8729fc37d9bc88b401c9929e61",
+  "reset_full_material_sha256": "ed12aa3adea4d1f10c05788691cbcb8dbb71db8729fc37d9bc88b401c9929e61",
+  "reads": [
+    {
+      "brine": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "caps": [
+        0,
+        0,
+        45,
+        45
+      ],
+      "count": 12,
+      "crop_sha256": "3391664f7992d31c60fc7fa3b7bba1dc0eba6265d21c306f1625d956f3217ee1",
+      "highest_kelp_y": [
+        268,
+        268,
+        268,
+        268
+      ],
+      "kelp": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "tick": 0,
+      "water": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "water_cells": 4914
+    },
+    {
+      "brine": [
+        0,
+        435,
+        0,
+        0
+      ],
+      "caps": [
+        0,
+        0,
+        45,
+        45
+      ],
+      "count": 13,
+      "crop_sha256": "ce732099ada4e558441b04622c3deadc24497429b7628c223f8341471c1176d6",
+      "highest_kelp_y": [
+        268,
+        268,
+        268,
+        268
+      ],
+      "kelp": [
+        4,
+        3,
+        3,
+        3
+      ],
+      "tick": 32,
+      "water": [
+        1719,
+        0,
+        0,
+        0
+      ],
+      "water_cells": 5457
+    },
+    {
+      "brine": [
+        0,
+        915,
+        0,
+        0
+      ],
+      "caps": [
+        0,
+        0,
+        45,
+        45
+      ],
+      "count": 21,
+      "crop_sha256": "bc8e3f9d920c87890aec337a429055ff7f4e19bddb580f41b8fb1f74d0a83ff5",
+      "highest_kelp_y": [
+        264,
+        268,
+        268,
+        268
+      ],
+      "kelp": [
+        11,
+        4,
+        3,
+        3
+      ],
+      "tick": 64,
+      "water": [
+        1815,
+        0,
+        0,
+        0
+      ],
+      "water_cells": 5209
+    },
+    {
+      "brine": [
+        0,
+        1360,
+        0,
+        0
+      ],
+      "caps": [
+        0,
+        0,
+        45,
+        0
+      ],
+      "count": 34,
+      "crop_sha256": "1d0a4f4128931fc32a1e82751c78aecbe1fb003fd442e8161f3de8d579f3cfe9",
+      "highest_kelp_y": [
+        260,
+        268,
+        268,
+        268
+      ],
+      "kelp": [
+        24,
+        4,
+        3,
+        3
+      ],
+      "tick": 96,
+      "water": [
+        1780,
+        0,
+        0,
+        1732
+      ],
+      "water_cells": 5714
+    },
+    {
+      "brine": [
+        0,
+        1583,
+        0,
+        0
+      ],
+      "caps": [
+        0,
+        0,
+        45,
+        0
+      ],
+      "count": 91,
+      "crop_sha256": "a52fe30c7bd7e13138ecea0488e8de669157333efbdbdae1d6649c1cf2281182",
+      "highest_kelp_y": [
+        246,
+        268,
+        268,
+        262
+      ],
+      "kelp": [
+        63,
+        4,
+        3,
+        21
+      ],
+      "tick": 144,
+      "water": [
+        1697,
+        0,
+        0,
+        1768
+      ],
+      "water_cells": 5242
+    },
+    {
+      "brine": [
+        0,
+        1626,
+        0,
+        0
+      ],
+      "caps": [
+        0,
+        0,
+        45,
+        0
+      ],
+      "count": 287,
+      "crop_sha256": "08fe3633cd79094d0fcc7275d6aee54bba7d545a846e132fc4f32c986e1f21d9",
+      "highest_kelp_y": [
+        222,
+        242,
+        268,
+        239
+      ],
+      "kelp": [
+        149,
+        54,
+        3,
+        81
+      ],
+      "tick": 224,
+      "water": [
+        1701,
+        0,
+        0,
+        1697
+      ],
+      "water_cells": 5162
+    },
+    {
+      "brine": [
+        0,
+        1636,
+        0,
+        0
+      ],
+      "caps": [
+        0,
+        0,
+        45,
+        0
+      ],
+      "count": 519,
+      "crop_sha256": "1a682743e01ccc59c8b9495ba20c656a9a3787254bffb6ed9e60fe39d00f63bd",
+      "highest_kelp_y": [
+        201,
+        217,
+        268,
+        214
+      ],
+      "kelp": [
+        225,
+        115,
+        3,
+        176
+      ],
+      "tick": 320,
+      "water": [
+        1697,
+        0,
+        0,
+        1700
+      ],
+      "water_cells": 5161
+    }
+  ],
+  "releases": [
+    {
+      "after": {
+        "brine": [
+          0,
+          915,
+          0,
+          0
+        ],
+        "caps": [
+          0,
+          0,
+          45,
+          0
+        ],
+        "count": 21,
+        "crop_sha256": "3c25b4806f75167fcfeac755680c13467bb0264b4ea58611e81bcf7b07cbd3a9",
+        "highest_kelp_y": [
+          264,
+          268,
+          268,
+          268
+        ],
+        "kelp": [
+          11,
+          4,
+          3,
+          3
+        ],
+        "tick": 64,
+        "water": [
+          1815,
+          0,
+          0,
+          0
+        ],
+        "water_cells": 5209
+      },
+      "before": {
+        "brine": [
+          0,
+          915,
+          0,
+          0
+        ],
+        "caps": [
+          0,
+          0,
+          45,
+          45
+        ],
+        "count": 21,
+        "crop_sha256": "bc8e3f9d920c87890aec337a429055ff7f4e19bddb580f41b8fb1f74d0a83ff5",
+        "highest_kelp_y": [
+          264,
+          268,
+          268,
+          268
+        ],
+        "kelp": [
+          11,
+          4,
+          3,
+          3
+        ],
+        "tick": 64,
+        "water": [
+          1815,
+          0,
+          0,
+          0
+        ],
+        "water_cells": 5209
+      },
+      "edit_cells": 45,
+      "tick": 64
+    }
+  ],
+  "reset": {
+    "brine": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "caps": [
+      0,
+      0,
+      45,
+      45
+    ],
+    "count": 12,
+    "crop_sha256": "3391664f7992d31c60fc7fa3b7bba1dc0eba6265d21c306f1625d956f3217ee1",
+    "highest_kelp_y": [
+      268,
+      268,
+      268,
+      268
+    ],
+    "kelp": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "tick": 0,
+    "water": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "water_cells": 4914
+  },
+  "pinned_app": "047a8d743f8f362712f8b4ebbdf8de6c606a5ba2",
+  "renderer": "Godot 4.7 Classic / GTX 1650 SUPER",
+  "frames": {
+    "TideKelpNursery-t00.png": "97efcd7bbf3aafe3878ea47ea35477aeeede2b507bd65b6c082b9356d58ffc09",
+    "TideKelpNursery-t144.png": "ae46c1a268c92ffa3cec945c5b94e5db7f56d8f97ca730bef9cdbf46f87fc64a",
+    "TideKelpNursery-t320.png": "4374f727d5aebe470eb3d6f54c8bd1eb6806edecaf5159ad49bd9c3f3855573e",
+    "TideKelpNursery-t64.png": "84ea1c2796a423ecf3a91f9b45b272a9a40bc68a41c33106c302749265e292ef"
+  },
+  "claim": "Occupied material cells, not biomass or liquid volume. No growth claim outside the staged fixture."
+}

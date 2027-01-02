@@ -1,0 +1,3099 @@
+{
+  "scope": "SK-T-1321..1408, Isolated brace, 128x192 and 256x160",
+  "review_counts": {
+    "pick": 72,
+    "parts": 13,
+    "technical hold": 3
+  },
+  "token_receipt": {
+    "input_tokens": 33652,
+    "output_tokens": 339384,
+    "usage": 373036
+  },
+  "plan_sha256": "f9e5dce09a4e29ecb996fce92ddc119431386f6ccad4824cf3d2b5328c8e7636",
+  "done_sha256": "37e442382987fd94d1bfcb20663da09897cb55cc450a20bf859c0433845deee6",
+  "renderer_pins": {
+    "native_source_commit": "7adacc8ca9d87f133f12cd40f6d6af0c6464c2a0",
+    "native_sha256": "7b1401437b74aebcba87acc744371931ef6c8fe18bc338d57e9ac178de8c44a0",
+    "engine_sha256": "b2ca888d5115a6cedee564764a2ee494a625f2ec2edbabd010fe33c9a88a6bf8",
+    "rapier_sha256": "8643a3178a1eb6ff66e298f4792d6b0db0811e0a7b5f6c4c277fc578b1bffd22",
+    "engine_version": "4.7.stable.official.5b4e0cb0f",
+    "capture_driver": "OpenGL 3 Compatibility / isolated, unswitched Windows desktop",
+    "capture_script_sha256": "100600c29887d867fe988de9a6eeb9ce3ff1ba7560f290034b711c72c57f084e",
+    "recipe_sha256": "57b2eb51fd1d50072148f0a0912bf8285a2a195f4d48dabdea5c3a8cbd799388"
+  },
+  "aperture_method": "Largest guarded interior all-zero rectangle with four nearby frame-edge occupancies >=0.48 (up to 4 px away), min 12x15; screen-space donor evidence only; nonzero includes decorative materials and is not structural verification.",
+  "edge_method": "Side-band depth 4 literal Empty over at least 12 rows, not touching top/bottom, with immediately adjacent lower row occupancy reported. No walkthrough, paired fit or load proof.",
+  "rows": {
+    "SK-T-1321": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1321",
+      "reply_sha256": "6910b470baa6cfeb7630a439311ae28e72100654271091106fe422b7a21db7fc",
+      "receipt_sha256": "680aa77a0e7b4645a0acaa5628c1cbaca0eee2834296d9338c7829c1d39e5777",
+      "usage": 4057,
+      "rating": "pick",
+      "note": "Bright boxed cantilever and clearly separated copper-edged receiver plate; underlying dark brick remains occupied.",
+      "plane_sha256": "8d2285da895cf9f7ceee3b288b72bdcdddf439c797019a49452bdfe1cad72657",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "b4177fd4d3846fec58622dddb49bda6354fd86445fb86b43b1aebe0982c85bd5",
+      "native_readback_sha256": "822f8c04ad7896f7019dc9dca3c275b94597e01c552bbba30bcc303aaf520052",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1322": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1322",
+      "reply_sha256": "5751195cbf740368cfa399efc858210a092b941debaa88624f5ccfabdc02fc9d",
+      "receipt_sha256": "f825f92b3411a742e6bffa9d9c9877f90eafefbfbf071785186ff2be3a0ad904",
+      "usage": 4350,
+      "rating": "pick",
+      "note": "Layered white bridge shoulders and detached right-hand switch assembly read distinctly against the brick service deck.",
+      "plane_sha256": "4995af374fdce77a89355071fe41891a7757d86e5ff805547cbea58f6253e3c9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "60540444f88c4627976d3d6b1b5ac0fb15508596c86436ab6df165cf838dd86d",
+      "native_readback_sha256": "a004863997fb3d35d350c20687f5056ac53ca5309084dadab73ffcbdb329af67",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1323": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1323",
+      "reply_sha256": "d4c0cc87d98d9ed041f57ad8c5ec6ddeab9e2a46296518e43ee145093a00cefb",
+      "receipt_sha256": "9a702af0b6e0b284336041b4ce0c10c95679e68e8d4f55b995b26c7c910aa7f2",
+      "usage": 3888,
+      "rating": "pick",
+      "note": "Oxide-clamped short square cantilever and detached pale bracket balance the asymmetric wall.",
+      "plane_sha256": "7e425845db2d68a72665f654a780cf2b79ca2de7a8b0246f8960f6f2ae92800e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a2c51b84ff58218d70b7a2b0d444f41100270ddc5bcb418cac24d5979f590339",
+      "native_readback_sha256": "ac3ee449910989fed508e346ff9bb53607a2cf2fc8116547330ca8afd157f111",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1324": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1324",
+      "reply_sha256": "84209426c5cb9bb74e178e6846aa5dc20cbe186f20a54a36edbc82a05618b981",
+      "receipt_sha256": "cfb72b52c8a44af4c325d8db267ecf57c0e4b351f5d931213135d39fc83b17a7",
+      "usage": 3963,
+      "rating": "pick",
+      "note": "Inset octagonal ring with genuine 12x40 guarded void and separated side coupling; lower deck remains intact.",
+      "plane_sha256": "f3ec554abe11963f1fe02eadd3cb15425b3f836c858acf55e8de35dd0ccde31c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "313366bf031e05c4670a33e1d9ba2f33d34d4d18a6ef21d35d7c32bf99936d33",
+      "native_readback_sha256": "15aac1a323c42f1f386c6350b48f556a1fa98b97602e8337be514c3b99f54739",
+      "guarded_interior": {
+        "rect_xywh": [
+          56,
+          78,
+          12,
+          40
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "58": 12
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 612,
+          "bbox_xywh": [
+            54,
+            78,
+            16,
+            40
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 700
+    },
+    "SK-T-1325": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1325",
+      "reply_sha256": "d037b65cd509130d2ff6563330e82996a1930154f998c28c9df7a5f105cc34e3",
+      "receipt_sha256": "29274bf484bdb0f48848325f85ab43c5266943150f81ba224bdbfdf249403851",
+      "usage": 4447,
+      "rating": "parts",
+      "note": "Tall pipe and structural wall strata are useful but surrounding busy vertical hardware obscures which piece is detached.",
+      "plane_sha256": "2a4db906071ec590b9f3b1715b35b64118b40fb4fa1bdf7ddf80d49e1899d819",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c3fc4c30f3db92fff9503adc53de1d4d9e7d72634fd2e03f0dadf6c951ff3be3",
+      "native_readback_sha256": "19f760972fe0489b2cfcd54a94dfcd65e3485c6885af8f3de377b70db00329ca",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1326": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1326",
+      "reply_sha256": "ada0c0fbfece2fabca641e797075861cfda2fb03889e6439d5c8ca75b5dd13bc",
+      "receipt_sha256": "401bf7f7c04e43c252d6eed3605d2c8c35cac3ef3cf59ca3dc04a07da54d5544",
+      "usage": 4294,
+      "rating": "pick",
+      "note": "Restrained left-mounted silver web and individually outlined right receiver in a weathered hull cavity.",
+      "plane_sha256": "9725ebbf369ddfcf86fa7a4837ecf817ca55036fa72c9ccf635f81d427567759",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "30af875131069fa48cfee54afc6dfb75863cea84dbc1afae85fe913a6e8b1798",
+      "native_readback_sha256": "40ddbfb9507d628af11de622f69583bf2a4b7c1f32bee67db537f5557e80b528",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 329,
+          "bbox_xywh": [
+            94,
+            83,
+            7,
+            47
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 180,
+          "bbox_xywh": [
+            62,
+            32,
+            5,
+            36
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 156,
+          "bbox_xywh": [
+            62,
+            87,
+            4,
+            39
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 710
+    },
+    "SK-T-1327": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1327",
+      "reply_sha256": "10d448ca7447115d12f78f8923f6cdc1d4edaa9fb91a6553695f326618a7fda7",
+      "receipt_sha256": "70c4c9ab1ac80235c89caf03c410df0f752685162e58d18938e6bf57ed998962",
+      "usage": 4987,
+      "rating": "pick",
+      "note": "Two stacked open silhouette bays and narrow joining rung; 29x27 guarded void, no traversability assertion.",
+      "plane_sha256": "00f20790a236962f9999fa6437df090bd5bfbceea623cf2db57612cb6ee0b50f",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6fe597998bb68d9aae15b30b9aaa178b25f286fe5eda693f7f8f137b0d4a3de9",
+      "native_readback_sha256": "2a41dd082e13006098eee3caf461f853d83a72c8b7c5ed624068231667e4c470",
+      "guarded_interior": {
+        "rect_xywh": [
+          45,
+          65,
+          29,
+          27
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "0": 27,
+          "27": 2
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 837,
+          "bbox_xywh": [
+            45,
+            65,
+            29,
+            29
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 750,
+          "bbox_xywh": [
+            45,
+            115,
+            29,
+            26
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1588
+    },
+    "SK-T-1328": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1328",
+      "reply_sha256": "802ae80adb5131bd06b0aa2d0721dfa25092446f3fc4116b377cf01ae86223c2",
+      "receipt_sha256": "055bc70699ea0d6c1ed8083fff532da28e80a307979d970e72a2a251b8b66e62",
+      "usage": 3854,
+      "rating": "pick",
+      "note": "Bronze ribbed side plate and diagonal lower web frame a detached segmented right grille.",
+      "plane_sha256": "525ea5f27f5f4157d894b4661d6fa5173f9f1024599bad15142ee4ed8a93af2a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "f15898511dde2105f51394b3c48a45f1c217104fa901c6c50eca3b772cc1f601",
+      "native_readback_sha256": "12f23c4fa06e025044326edb300e2733e8d9c1ca98ae40e7c63472d84f52a24b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1329": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1329",
+      "reply_sha256": "40e1c337071d3594d6f6e2a9674045ca36e83dec3f613427dc574b69b0928a80",
+      "receipt_sha256": "f4f244a6fc786a1e8363be14fe39fc3ce61501bff7dffc3c67348f5fda0d0102",
+      "usage": 4900,
+      "rating": "pick",
+      "note": "Mirror-like right hull anchoring and narrow offset pale free-end rail, clear dark visual separation.",
+      "plane_sha256": "f0ab88ea069403065a99ea35ed28cd0917efae82de0d6db05d52f8b6829bbab6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "aa71765abdc3f4e2998eb3a14d86ba82f2ee117523177badeac4844b59f2a456",
+      "native_readback_sha256": "379fc848cb7f980bfeffe3241cfd53fb56072432ec969abcd727a151d9746f2f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1330": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1330",
+      "reply_sha256": "bebf782e41809a5b651d4ac9bd8131a25b5be58ece544748e08e87041fbe2d1c",
+      "receipt_sha256": "d7e1a3ed1caae045e7e4343c8ab94e491aaa8e839ff8a3c665e921e04cd7573d",
+      "usage": 4021,
+      "rating": "pick",
+      "note": "Neat orange sill behind a broad gray bearing surround and separately finished cyan side vent.",
+      "plane_sha256": "91638b53f4adb273a5f9581b5c2339160e37a56f94868ae0b92d8f5b982cf8ca",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "fc918d1dc16b2493ebc3f28b9f7d8260153cd1c2adab4c5f424a7b4175be9cb9",
+      "native_readback_sha256": "198a026e09b8cbecc87b3f855f27b9fd5d110cd92d2bfa43636f51e6b8aeebfc",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1331": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1331",
+      "reply_sha256": "1adb385cdaf31dd9df3cb5c509a6c63885c22f7c71c215de919998015b762517",
+      "receipt_sha256": "5ea6371a2e72a4561cff8df46536158c7a3f7acd878399f193a74bfd3704edc4",
+      "usage": 3969,
+      "rating": "parts",
+      "note": "Detailed orange-white terminal hardware useful as parts; symmetric closed bracket succession reads more panel than isolated structure.",
+      "plane_sha256": "c9b3fa8af00f030e983defd06ab3b5e3d6e0c532c13cd27b8e512fa36d64ef75",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "07b4aa43df7b043cea85d6e1ecbfa3912378c701007e6e75b74b64f2919542ed",
+      "native_readback_sha256": "a15edc92da9933cb41925c4e1e28a9d719ed6f7da1586afbb03ab460ff764b45",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 146,
+          "bbox_xywh": [
+            55,
+            68,
+            8,
+            61
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 146
+    },
+    "SK-T-1332": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1332",
+      "reply_sha256": "eb35374fb1a249c281e6ce157e379313d396d8611793c8de8bd0579e962f4c3d",
+      "receipt_sha256": "76fd046a8d3f479e3d8759e7a96454c8244354c296aa561a95a76ac6e01a8978",
+      "usage": 3765,
+      "rating": "pick",
+      "note": "Bright porcelain-paneled environment, clear boxed support with dark offset between it and the separate sliver of terminal.",
+      "plane_sha256": "d508e4bfe0d19beed766b9549069c156b82a0fd832365752cc4670001c437662",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d6a017885f8c9f4e94f7b129944d4043c72a2f687cf40415e3e39c84dd05f792",
+      "native_readback_sha256": "6ee0459aebcdfbe38adf1f5654ce3a85a7d379958413a07c744edabe103209af",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 671,
+          "bbox_xywh": [
+            91,
+            67,
+            11,
+            61
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 195,
+          "bbox_xywh": [
+            47,
+            78,
+            5,
+            39
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 941
+    },
+    "SK-T-1333": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1333",
+      "reply_sha256": "e3b3a9a558ae0cf34521c2b1f41b732ac5db4c68819b37f2b759612b1442e0ad",
+      "receipt_sha256": "5216508f38088cd5fe3ba0dbe0b61c0db0bf012706083f624b08bb2549f657f2",
+      "usage": 3808,
+      "rating": "parts",
+      "note": "Dense clean cladding grid and vertically aligned conduits are useful, central mechanical shape compressed into an ornate insert.",
+      "plane_sha256": "67a283565f99cbede4c067ee1d342233d462031808e8f40ef04abda7921fdaf4",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "980c192059ff4e17b8658e73c044855f0febe0e91fa1bba82009c95dad2a2bc8",
+      "native_readback_sha256": "e883655b56605d7c47bd0917e69c06cf7f4cbb1ec11f939ae223a588d3836323",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1334": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1334",
+      "reply_sha256": "4a15e60b7fef8e7075b37fe9ea1c6a01c28f68a220a22cd44c521ba5500abc93",
+      "receipt_sha256": "b4dbc6102cb096837cda500d65aafff21f89f267aa4995ce8ec36cf936d84500",
+      "usage": 4098,
+      "rating": "pick",
+      "note": "Chamfered central brace extending from textured hull face terminates before narrow dark vertical conduit.",
+      "plane_sha256": "c239c8fde8d720fcede8e8c1bc806e85b509fa1fbe01449870f7f4b23874a8f6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d612f572cae97ee43550bed224f69fc4d19d76a96d1735adfa1f3db764176997",
+      "native_readback_sha256": "7777368c11014ddad14ae5fa5602efcbe38bb0c2b5d4a20ad3317db6e14af0b9",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 372,
+          "bbox_xywh": [
+            86,
+            66,
+            6,
+            62
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 742
+    },
+    "SK-T-1335": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1335",
+      "reply_sha256": "17d2256f5998fd23ad1b9241a963f82817dadfcb2121185a2483be4604fc10f2",
+      "receipt_sha256": "d1108b7ddfd32e490795f648c8deb902045f0a41dabea19e90a8224d681a41f4",
+      "usage": 4308,
+      "rating": "pick",
+      "note": "White boxed web with real 13x39 guarded interior and distinctly separate rust-green receiver; clean deck cladding.",
+      "plane_sha256": "b9e5ec3d42ee2e92fda6aa50cdc79c9a55a3f9960070cf6e8dfc993deef0caac",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d654a96229a970be6f2e7e4bc0f8151d5850b0292e726ecdd3f65487ab8f4f43",
+      "native_readback_sha256": "4402158cc8f965ff4f6b0e6154a4faed733f627abf7b6c5f017c3ff1c8e42544",
+      "guarded_interior": {
+        "rect_xywh": [
+          84,
+          80,
+          13,
+          39
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 5,
+          "49": 4,
+          "70": 4
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 507,
+          "bbox_xywh": [
+            84,
+            80,
+            13,
+            39
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 136,
+          "bbox_xywh": [
+            43,
+            44,
+            8,
+            17
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 136,
+          "bbox_xywh": [
+            43,
+            137,
+            8,
+            17
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 126,
+          "bbox_xywh": [
+            64,
+            93,
+            9,
+            14
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 905
+    },
+    "SK-T-1336": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1336",
+      "reply_sha256": "5053335e21e97160f0187f2bf85187269aa68855d494cf1f91a449361bde0c21",
+      "receipt_sha256": "e54f6faf5c30b66bfb6c804caa938244daa9f36fb6e4c78d2a58ba774d53058d",
+      "usage": 4347,
+      "rating": "pick",
+      "note": "Inset cyan glazing and off-centre copper-edged knuckle cut a recognizable industrial profile into bright wall.",
+      "plane_sha256": "77fdc7750ee4981aee64eda332c6edd429f38fbb8e74ec96d4694ff408780656",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d40c2be25f913785044ef11e993aec17f69961f0f99046fe1f1b67cd70736b13",
+      "native_readback_sha256": "55e9b7055489e8c17e74d7ece2e20ef7c5ba14096ab09554e28ec854aba3a4bd",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 104,
+          "bbox_xywh": [
+            66,
+            86,
+            4,
+            29
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 104
+    },
+    "SK-T-1337": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1337",
+      "reply_sha256": "7b00af7758f2531b803acfed742c74454c7ddffbb7e368047377e85b3c56bd44",
+      "receipt_sha256": "ca87b244aadb87af67366c764cab8b00d3a292aec2c07e7953ed0afeaf9f78a6",
+      "usage": 3539,
+      "rating": "pick",
+      "note": "Split glazed white suite with oxidized left-mounted grate and detached small actuator body; restrained color.",
+      "plane_sha256": "56fe3b459951211e3252a12c075a2c2591b533f04bd01a9fcaf4b2452996921a",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "cbb44043e4e3aeed58454430049f1c5481d230f9a5fac42f7dc5f277c69c0971",
+      "native_readback_sha256": "93b71ebddb87ac7456d96b08be884a0f3bb05fd9be6a194c7d2789c252fd8588",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1338": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1338",
+      "reply_sha256": "5e35510f8148ac77747c5301da2a6eea493fd7419779a8ac27c05ce151c8b593",
+      "receipt_sha256": "ca7cfe282efdfb603f6fdb7bf83cabfa5d99fec8fb2cece2fe661f8134a229bf",
+      "usage": 3343,
+      "rating": "pick",
+      "note": "Horizontal silver service shelf and small separate right-hand clamp framed by bright ceiling and base wall.",
+      "plane_sha256": "e17181795927301b891f4329fa504dd462151260fe70ccc8204c97409fce1c88",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d7a6022338d18076db4f3f438730a6f75d57bb8c9d3e07239d8e9577f8a64cf2",
+      "native_readback_sha256": "437ef468bb5a59cca277e5a5840d4bde8ee4e6b40c3d015f0c1c5900ae746a68",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1339": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1339",
+      "reply_sha256": "fe37241f9a038718397828414e106aa84fb384806cc66fcb2ee710ed1ba3d2f8",
+      "receipt_sha256": "04b5ce5067cb1eeef393c36c44541e746451abfbe626fb926669957b23f2e145",
+      "usage": 5139,
+      "rating": "pick",
+      "note": "Dark service channel between tile walls, cyan slit windows, distinctive detached vertical receiver panel.",
+      "plane_sha256": "78f74c9386eccec6a4353b5469e049801c97c986302d6e5a1dcb0ab3608b340a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a6ffac64d96265617f8f1c0d11321079d7e5edc6a5cbc6f7a5f4e2d08451900f",
+      "native_readback_sha256": "6f7f3add76f6de9617d3c7c217317817b9590a9b7248e499032f8dccb9ebfa66",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1340": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1340",
+      "reply_sha256": "d80e5f5a845378ab6457ede85c338003c71e8f30c7d9e2c8a6d2f1057e8de6f1",
+      "receipt_sha256": "19afdb2013b031b68ba9f7b0cf216948bc4810c05ec7d0a9a058230453832f16",
+      "usage": 4237,
+      "rating": "pick",
+      "note": "Right-supported industrial box between twin cyan glazing bays. Left-side channel has 12x29 guarded clear pocket; not a continuous passage.",
+      "plane_sha256": "a16e6792d04fa2c236fb41816a46e0f9c4be022f93db92f53abad6fb39b31fbc",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a0d85e45c6189ec7de25452da74f0c5b3c6daea2a9c18ba401508af97e631e16",
+      "native_readback_sha256": "8463003eb7287048276fb42b9797232ee29440f98045de828af58335e628f364",
+      "guarded_interior": {
+        "rect_xywh": [
+          16,
+          57,
+          12,
+          29
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "66": 12
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1253,
+          "bbox_xywh": [
+            39,
+            62,
+            45,
+            68
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 348,
+          "bbox_xywh": [
+            16,
+            57,
+            12,
+            29
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 348,
+          "bbox_xywh": [
+            16,
+            88,
+            12,
+            29
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 324,
+          "bbox_xywh": [
+            16,
+            119,
+            12,
+            27
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 250,
+          "bbox_xywh": [
+            63,
+            117,
+            21,
+            13
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2894
+    },
+    "SK-T-1341": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1341",
+      "reply_sha256": "85601849aa4dfae786c9d7f0f4cb473dfb9a9862e4b4dbbada21a5fd0c15ceb0",
+      "receipt_sha256": "b914ba4bf50c49b1ddf80ed2f5250e79b5acd83d7cb9e43d352fce6b0244f46a",
+      "usage": 3494,
+      "rating": "parts",
+      "note": "Strong concentric silver bezel and teal inserts useful as a hatch surround; free-end relationship not apparent.",
+      "plane_sha256": "971a4f21da5d37da5bfa6c34f8d8676571cebc1613668c35b4cc47a4b0f592b3",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7a4a5090708604a1655c942e87e88f8b31e2238058f10a62b6c2149494491720",
+      "native_readback_sha256": "04f1456135e9679f7b8f5277249eed27ccecf6bb0bdacc8ae3bc3a720304f562",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 184,
+          "bbox_xywh": [
+            104,
+            75,
+            4,
+            46
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 184
+    },
+    "SK-T-1342": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1342",
+      "reply_sha256": "ae67c6376cb1a28c7b13d4b573bd00b19e68bed373a69f358951a5381ec5b4af",
+      "receipt_sha256": "723ac57b4bdd6595b03dff3f710e0d55569fd1a4b1a083316b82c0fe93f9faa1",
+      "usage": 4029,
+      "rating": "pick",
+      "note": "Asymmetric tiled right face and split slotted terminal, pale crossweb over weathered orange bearing plate clearly distinguishable.",
+      "plane_sha256": "5acb5e1b5617fbc1ab48e3181b067895ce2a7fc217ebe6f4f051024e597d09f8",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a4d195962aa873dd2542c5c19eb34ed32cf954ca5bad7ac3c938794ba215df39",
+      "native_readback_sha256": "2532366528fa8df40635a252d15a131bab01b06625bc9dd059d870d52c7eef8e",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 264,
+          "bbox_xywh": [
+            60,
+            75,
+            6,
+            44
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 264
+    },
+    "SK-T-1343": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1343",
+      "reply_sha256": "2b1be541509382a61883cbf8c2e0bb09452bd299836d74aca10c54399c921b14",
+      "receipt_sha256": "555e6209958851e62c62243291fde3d5ca3e8e91db714262a7a70a26d4488f0a",
+      "usage": 4095,
+      "rating": "parts",
+      "note": "Detailed isolated square equipment bezel with separate upright trim on a closed masonry wall.",
+      "plane_sha256": "8eb2f7fd51395f08e4b7ffafd5416ac9034cf5a692aa3367c405d12cfeb10826",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ad9ba619871529938bb1e1e6251d2fe85e6df531227ebee8d4246081f345720a",
+      "native_readback_sha256": "015b3d0aa94aa9aaf310213aa123e984488ed70def9689579138c573a1422c8c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1344": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1344",
+      "reply_sha256": "bb45dd62a0fb21c15db1869a868eed9aa6624436c453e7c6a41c34139c5016a4",
+      "receipt_sha256": "2d19905b33907fced7fbb5d449bb455981e65e8b16ba447eb49344b8d6ad9895",
+      "usage": 3833,
+      "rating": "pick",
+      "note": "Pale tapered structural web, dark inset and isolated right rail against layered stone; spare oxidized accents.",
+      "plane_sha256": "30b6726b99a26d2d48ebdc12a39407e93cbe6b2cd8e1ad9976e2bb95866d18cb",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "feccee6889a9beebc9480126756e0793ee12651f57dcf58af85f3442c10d6779",
+      "native_readback_sha256": "3d7e6d67f707976713da9e52e100fa5a5283ef6be5bba05d86424adf98c6252f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 553,
+          "bbox_xywh": [
+            88,
+            42,
+            9,
+            102
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 694
+    },
+    "SK-T-1345": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1345",
+      "reply_sha256": "e0cf8e77de68fd4e66b63f94e3343f8c38191fcfbb37260e3984cf2bd60f1936",
+      "receipt_sha256": "5c128c8b7901202f0669e7a017b704847299a4c9e15b6c2c2a034221a04c4c76",
+      "usage": 4210,
+      "rating": "pick",
+      "note": "Orange anchored keyway and pale segmented tension web give an identifiable separation from the right-side upright.",
+      "plane_sha256": "0ae0bf0181e08a28086c912b90ec29b55c86efff15c4c60babf3713c85303eb6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "83aca85c0791ee5eb74acc91820ff6d7bf6617360de9b7160672e270a8055d9c",
+      "native_readback_sha256": "7ec732a87c8d38ac1ffdb8243958ebe5b843bcba4022964fcc864b273e68ab52",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1346": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1346",
+      "reply_sha256": "b21770b82b65cb5421464aeebc2f65ea236a1a6d3f4428e1702929664ba5fdac",
+      "receipt_sha256": "fe2e2822cb3cac364c959bc6f525f0b544a983a4c531c63eaca15ea7825e64c9",
+      "usage": 3640,
+      "rating": "pick",
+      "note": "Silver twin rails frame a recessed vertical opening with a separately finished receiver; blue diagonal backing makes depth legible.",
+      "plane_sha256": "d43b4c458793aa2c9d581d1ebf5cee5b65838ed0274a8beedb1074e7724b6f47",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3bdafb29f5143a11ecb4022cd4a7d87a1186dd52337cb44c221dc60b0480e923",
+      "native_readback_sha256": "d996433fde4926c456db69f11fd487f8f32ac4a9b5c80a296620b911c1803f45",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 863,
+          "bbox_xywh": [
+            82,
+            63,
+            15,
+            71
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 258,
+          "bbox_xywh": [
+            59,
+            77,
+            6,
+            43
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1121
+    },
+    "SK-T-1347": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1347",
+      "reply_sha256": "01318bff9f352327ce6e8b1cc503071d811a81ee320a2087856354f4c5bab192",
+      "receipt_sha256": "a8ec0e5268077f24b78d7380b166391b098b8b1e1c993b90688c1619f3b36f65",
+      "usage": 3807,
+      "rating": "pick",
+      "note": "Chunky stepped beam projects from a rust-speckled hull and stops short of a fine upright rail.",
+      "plane_sha256": "da925bd1110bcd00af104cfad71013c33c940a25cb57347fb2c34020130e419e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4aad9dbb0613c22713b852b03f96c95d413e73247ced5d815b54ba207346ddff",
+      "native_readback_sha256": "9f7a1a9b6cd9de5e5f8c3a81d90397434e45b0b2bc476fa3c38762890c191605",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 491,
+          "bbox_xywh": [
+            70,
+            63,
+            10,
+            65
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 437,
+          "bbox_xywh": [
+            58,
+            41,
+            33,
+            95
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1012
+    },
+    "SK-T-1348": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1348",
+      "reply_sha256": "55a65ca6f6414c76f157fc01ada454a98291e31226424af0da4f8ef20b8384e1",
+      "receipt_sha256": "04f59108f832f86f44a03eb71e2997f984d8e914c3b914cf7cff39100c879718",
+      "usage": 4535,
+      "rating": "pick",
+      "note": "Narrow white column anchors a clean V-shaped cross-brace; separately boxed terminal against subtle diagonal glazing.",
+      "plane_sha256": "be6377f90a6ee806e331df7d5cff0b74c787a18fb3b8c0c0ed91a29cbe1574c5",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "95d38e2b6481f732c75d4eea76b944fcf34d992c1f49963bcf25d35bebfb5087",
+      "native_readback_sha256": "594cccb3c7d3ee728c6ee7144e3a9d2ae013eb91d1da229584a8711889db2adb",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1349": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1349",
+      "reply_sha256": "25378cc8d3e03d6ece58ff62ec280d03a164ab77c0befe967f1a3bc499a5f8a5",
+      "receipt_sha256": "cf10efb1dea022ea72261f0f1035a09a957365ca6de68f550e6e76428c728172",
+      "usage": 4252,
+      "rating": "pick",
+      "note": "Large pale hull panel and beveled dark central rail terminate before a segmented side coupling; sparse weathering.",
+      "plane_sha256": "a662d4cbc5fce823cce154dc45b568c1ad7b37502a382d3e838aa3eb5ac6bc56",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "151853e18d0419190d62c11431bc378c2c3330ee931f68034897c2167ca76bf4",
+      "native_readback_sha256": "5d9ececd4b40026fb7dad9c4d57144def81778edcbe713019c6bfce678457cf7",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 900,
+          "bbox_xywh": [
+            63,
+            65,
+            15,
+            67
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 566,
+          "bbox_xywh": [
+            87,
+            54,
+            9,
+            90
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1466
+    },
+    "SK-T-1350": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1350",
+      "reply_sha256": "30f8e1e45a6d4d38129a740396456c46370b332c61bd040bb922610f9feaf46f",
+      "receipt_sha256": "4c85bbe866cd3fd24e8e3e50bf58c60edbb49c747c39adad170a4d3600e69d16",
+      "usage": 3652,
+      "rating": "pick",
+      "note": "Tapered silver nose projects into broad dark service volume, ends ahead of a thin detached section against slate-gray room surround.",
+      "plane_sha256": "94dbd7589bb9c107a88e091dc64150669bd67382acaf16fa93c26293e31f7515",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6f0fca41b449dd6587f2300d1c4114113329f8f3a0bc8e4a77df3b65f164194e",
+      "native_readback_sha256": "864d4dd70685be8f7c11d68247b9d36ff7b8c1e6b3cc56f0344bde8561a88483",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1351": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1351",
+      "reply_sha256": "51779d46e94fba93e7a330659b1571979f04db39fedcefe42bb632f4216a9032",
+      "receipt_sha256": "a0c8a253de335ee3b08e8c596bc204706d3923aa9ac787d2f8122a0bbd7a9aae",
+      "usage": 3759,
+      "rating": "technical hold",
+      "hold_reason": "Use a material ID from the workbench paint palette.",
+      "operation_index": 107,
+      "operation_material": 155.0
+    },
+    "SK-T-1352": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1352",
+      "reply_sha256": "8cd4340f5c804bb7e3a4e256bd07f045aa567014dc2e11157ca489cd27f708da",
+      "receipt_sha256": "2c1115bbd786ebaa5ff5faa1d3b797a85c5ec7c8d738a8d867a9388a9ce915df",
+      "usage": 3624,
+      "rating": "parts",
+      "note": "Tall window-like hatch and layered steel-grating jambs useful as wall detail, distinct cantilever shape is lost in near-parallel edges.",
+      "plane_sha256": "7531fd20c688a5d44a7f709b69f9858f2378b5e1d100ce6ff2e28f6a82d2de5c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e6ef7bbd0d2bcbc88a2a62fafa6aa0d8c1b91a73e0212bc189daafffd4aabe27",
+      "native_readback_sha256": "ceab85e429af84e824fcdb07384e00fb7dc8fc087a4f596704ecfd8cc8b29cb9",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 284,
+          "bbox_xywh": [
+            48,
+            70,
+            17,
+            58
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 164,
+          "bbox_xywh": [
+            85,
+            64,
+            7,
+            67
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 526
+    },
+    "SK-T-1353": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1353",
+      "reply_sha256": "f9cd0548fb4b11b375263d3954747d9945286f95aaa47f7d92da62055c350e2d",
+      "receipt_sha256": "096f97b4391936186017d3e89f36e252e97540f3acf647a66bbdea14b04cef91",
+      "usage": 4022,
+      "rating": "pick",
+      "note": "Staggered diagonal-strut mechanism between slotted wall panel and standalone right coupling on dark glazing.",
+      "plane_sha256": "b3a8af5f07dfae6e7115b4af7c8570bef223b486d3d9a9cdbdc0b3a20f5e69e4",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "47f20c4a00e5d6f8d69cea7bcf4125339f9a7a1694643b7d950156960b9b72b0",
+      "native_readback_sha256": "5a517ecc3ab4fb44e808786815d910180e5eb84e46e0bda24cf2a299d620ab90",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 240,
+          "bbox_xywh": [
+            87,
+            66,
+            5,
+            48
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 240
+    },
+    "SK-T-1354": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1354",
+      "reply_sha256": "857e83bb851b6ee453d523fbe89b306151a4088ab16f1d8d324cfdd60ab2e825",
+      "receipt_sha256": "7d6c52bb646859b88d865bb66a7c3c8ce7744fff210a4340fb106d2c5c83d1f0",
+      "usage": 4511,
+      "rating": "pick",
+      "note": "Substantial left-mounted bracing faces a separately plated right fixture, dark vertical graphite slot in between; appears recessed, not literal open passage.",
+      "plane_sha256": "c8e66607cbd939ed8cf7c61e9adad5f5ac6dc837c7cdf2dc7b825b57f5f5c81c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e3a55e2890bc2fd7ec2234c83be44d19f02af032f5dfed1d53257f0032084611",
+      "native_readback_sha256": "cd0bc21ccdaefc6090b25c1db24a7a727f6e4fa95c5efe1bb5d5ff820c71325a",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 336,
+          "bbox_xywh": [
+            55,
+            64,
+            12,
+            76
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 101,
+          "bbox_xywh": [
+            91,
+            76,
+            7,
+            53
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 478
+    },
+    "SK-T-1355": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1355",
+      "reply_sha256": "3aa59d0cc6cafbda5e6ae095245e1ee134d27e0501101892a464c79fb873fda9",
+      "receipt_sha256": "c9df02761203818e0e66223ebf769c130f5e9ccb7f83d9a76e5fc7985b36336e",
+      "usage": 3853,
+      "rating": "pick",
+      "note": "Thin X-web centrally framed between weathered steel and distinct orange-rimmed floating end.",
+      "plane_sha256": "119873f71dd59403eb37efb4d5e7b5f12c10e5b47c1f3800d24c95321311906c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7dadae3c1532b6ba49a3fec2fcc60c5f70f7b43c252b1da20b3c359b7d2e8c91",
+      "native_readback_sha256": "77ddf9f8cb41983ab6b7b21acd53a9cb691601193f2fa897b237e0bfe35e0bb1",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1356": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1356",
+      "reply_sha256": "c2d8b1c5d0475f348b3a6fad0016d6e570f28d9321a05e6efcba95b97c5a5fad",
+      "receipt_sha256": "e78aa0f6d31eefe461eeb34e36cb4cd0865bde5ae8e1ae473f41152cd068b8fc",
+      "usage": 4660,
+      "rating": "pick",
+      "note": "Vertical twin dark slots divided by articulated diagonal web, 15x45 guarded interior on mostly slate sill.",
+      "plane_sha256": "08e38205417e6c6307e13e77dcc8f3f4f9e4575c851fb04f35ca8b6ac121f340",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9928f6294572677a590961a961eb9bcaceb4ba89f63a58889b6b481eca6ee7ed",
+      "native_readback_sha256": "0c6a417f54de00079a47e0415084c68279fdaa20d57312bd35e9888fd180577b",
+      "guarded_interior": {
+        "rect_xywh": [
+          52,
+          42,
+          15,
+          45
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 1,
+          "49": 14
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 675,
+          "bbox_xywh": [
+            52,
+            42,
+            15,
+            45
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 600,
+          "bbox_xywh": [
+            52,
+            124,
+            15,
+            40
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 148,
+          "bbox_xywh": [
+            49,
+            98,
+            20,
+            15
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1509
+    },
+    "SK-T-1357": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1357",
+      "reply_sha256": "b72bb9b4007647e2c514d216de913a0a25fbc4d8a9fc43b352fc7c193b7aa0d1",
+      "receipt_sha256": "4d1b180386e388bfb5fc16599296916512ba660ed11c26293932f61f5dcc9118",
+      "usage": 3399,
+      "rating": "pick",
+      "note": "Rust-edged left housing with bright blue-green grilles and offset dark actual 13x36 clear rectangle; immediate sill has six empty cells, not floor proof.",
+      "plane_sha256": "85000d4a373f1a9efd64163cc0a1c52e6829490747adfc7979f239264c6bfbc6",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8a34f6cfc4e82d97daaef00683052797804040c921a80929e7289c03c59677e0",
+      "native_readback_sha256": "7d696f21b5e08994dbff8851d0a2a9b9b6d5fc1e63bf7a60635bb8941f3ff97f",
+      "guarded_interior": {
+        "rect_xywh": [
+          75,
+          83,
+          13,
+          36
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "0": 6,
+          "13": 7
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 610,
+          "bbox_xywh": [
+            72,
+            82,
+            18,
+            38
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 610
+    },
+    "SK-T-1358": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1358",
+      "reply_sha256": "5b94caaeec06dfab03218767defe1f7d8a2f8fdc72fd874103ad86326ce8e6e4",
+      "receipt_sha256": "cc3137bfa8a880e809dfb859e8e1140d29563db5c21eb31a608a7e5f64777d0c",
+      "usage": 3954,
+      "rating": "pick",
+      "note": "Tall left structural stack and smaller projecting cantilever; tiny separately framed lower-right fixture in sparse negative space provides clear visual hierarchy.",
+      "plane_sha256": "195b03a373bf3443d37b0730d79cc51bc259d97472e9be6139bf85a43f499ab0",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3f6e7c6629b7ba8fbf282232b9c41b673cd97d98278a36e96f37893a79ef7b28",
+      "native_readback_sha256": "7b02e036721ff55fbf7b72f36bd42fc592b70229ebe5baddec4774e8e30250db",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 135,
+          "bbox_xywh": [
+            49,
+            42,
+            5,
+            27
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 225
+    },
+    "SK-T-1359": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1359",
+      "reply_sha256": "9d40f3e4aaf9f2d22053ac374cd72cbf6b712942595182dc791dc1701a5afda0",
+      "receipt_sha256": "1caca21613a126c7a4d10e45bf7a24ecfca466041fffc6bc87323b543cd61b79",
+      "usage": 5020,
+      "rating": "pick",
+      "note": "Twin cool-square windows separated by long pale triangular brackets; literal 17x21 guarded void seated on glass, not walking stock.",
+      "plane_sha256": "8a3bfb6447a7127f7a110d27a4a4d8559386eb9543b14e9c7ce415dff326bc13",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1ac02739a289df8c1e9e147b7f4602a5e57c298c104be1bc7a71c826ca39781a",
+      "native_readback_sha256": "d488a7000c19c1be947246aef27b0bb83c0516e019eca9945e11028b62e42b58",
+      "guarded_interior": {
+        "rect_xywh": [
+          53,
+          41,
+          17,
+          21
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "35": 17
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 357,
+          "bbox_xywh": [
+            53,
+            41,
+            17,
+            21
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 306,
+          "bbox_xywh": [
+            53,
+            141,
+            17,
+            18
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 207,
+          "bbox_xywh": [
+            94,
+            82,
+            5,
+            45
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 184,
+          "bbox_xywh": [
+            51,
+            83,
+            23,
+            8
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 161,
+          "bbox_xywh": [
+            51,
+            114,
+            23,
+            7
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1290
+    },
+    "SK-T-1360": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1360",
+      "reply_sha256": "573762d392bc7e16a8da8d4f9fc2ad686218f016bb81ba922ba571154e0b9581",
+      "receipt_sha256": "6f192f05e895d3239bca6b1d9fa28410fa6612f678056a57bb128547bc169834",
+      "usage": 4107,
+      "rating": "pick",
+      "note": "Elaborate narrow transfer assembly with diagonal lower shoulders, bright paired orange side details and a detached vent.",
+      "plane_sha256": "00aad89d2a911932de5fd6ac33cb0c753c38bc3be6cf3e6f9433122861902699",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "449af8053b30201faa871916477e6941e888d25f7b6df0281d9b1ac56806f05b",
+      "native_readback_sha256": "a7d84d1ce67cad9c9255626b4ea47640007d6e9f48570dc6140304729ca078a4",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 246,
+          "bbox_xywh": [
+            82,
+            78,
+            5,
+            54
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 408
+    },
+    "SK-T-1361": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1361",
+      "reply_sha256": "1aba7793a60830b0129c11c9fdc316f0337f05ee1edc2ec5535e0cd9a96ef228",
+      "receipt_sha256": "746e24f9ce535d0b7f8a448df19e9ce4c4790165b949605a59353d30c855f557",
+      "usage": 4150,
+      "rating": "parts",
+      "note": "Cell-like stepped box and cyan glass terminals make a useful machinery panel; surrounding dark diagonal panes visually dominate.",
+      "plane_sha256": "1b980dbfd8c4d2dd3378cf0ceb635e3a38931efcd7a27cc3183936187e3323b9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "04f784bdca3e4b43c81a91b28130d2ce7e437880b9b396345bfeb9dbc700092a",
+      "native_readback_sha256": "7546ce50f1351a7d77fa038cac0f3a1e02a442c8c3b26e2715838251e05e5788",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 210,
+          "bbox_xywh": [
+            100,
+            93,
+            7,
+            30
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 210
+    },
+    "SK-T-1362": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1362",
+      "reply_sha256": "3e8933a60627e18c4478a7028bfa4069d0c6d1a54c96be592eefeddc8594e1b7",
+      "receipt_sha256": "54701a542cdafe6f29a9d5b56e1018a4dfc70433c7315d85a6d6051aedac7a13",
+      "usage": 4216,
+      "rating": "pick",
+      "note": "Severe dark vertical recess with pale angular central assembly and thin separate tall metal receiver.",
+      "plane_sha256": "390e677297682835fb6b44b402b1864a1668247b9fbe8fed2ee3ed155cdb2f9e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "6e777317c0e87165a8a1395a9489414768422bafbe377aef19529a35fc1d6b10",
+      "native_readback_sha256": "2bb6d3b04e6a06eac818c6343d39136c59b2e13c9aa85f81932229e06048158a",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 448,
+          "bbox_xywh": [
+            39,
+            77,
+            8,
+            56
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 448
+    },
+    "SK-T-1363": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1363",
+      "reply_sha256": "ddf960df702b585d6818a4334327ac16811f49c4e4f2384b9ab6b228944ccc3f",
+      "receipt_sha256": "f7b419abb58b7a3058c6676e95fbc0f555027f616a1d989528cf99efc90cd0de",
+      "usage": 4353,
+      "rating": "pick",
+      "note": "Stacked dark diagonally glazed panels enclose a clear central X-web and isolated slotted projection; layered frame discipline.",
+      "plane_sha256": "2c0b628c33d4c0e08390511cfaca57659b5f95617136a9c3c9d531be28d7691d",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "9b8dd5582995456d3e93bc3bf3a5cc83b3fbd4f96bd051eb541081b8f4b6142c",
+      "native_readback_sha256": "ce739bbad748372e2d1a33b96b7640990bb328e05d8080a25f49adafb1210b11",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1364": {
+      "family": "Isolated brace",
+      "width": 128,
+      "height": 192,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1364",
+      "reply_sha256": "d6a7e14b1b8b297c9d9ab1cbf2ec3baeef72fa0093a991b6ac298a626a6937e5",
+      "receipt_sha256": "03ab9588b081bf77fdb8df45d3e30759cc1056b2b18dc9418cc5711a12e76317",
+      "usage": 4456,
+      "rating": "pick",
+      "note": "Bold white zigzag diagonal web divides upper and lower graphite panels; separately rust-edged right pendant fits machinery.",
+      "plane_sha256": "d553ddaa33aefbf3d2cb7943467d7e2af22e3d05d370b295480697807080164a",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1793dde3ff939e4719aefc809d0a46c85b98a1a0ec0f69b1ac92ca908e79837d",
+      "native_readback_sha256": "1f6d1f136a06235bf6b9bd18122f23ec065e4152266ba55c0c6358b9446d28a5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 286,
+          "bbox_xywh": [
+            95,
+            77,
+            6,
+            49
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 179,
+          "bbox_xywh": [
+            53,
+            25,
+            14,
+            45
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 152,
+          "bbox_xywh": [
+            53,
+            133,
+            14,
+            36
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 147,
+          "bbox_xywh": [
+            91,
+            77,
+            3,
+            49
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 764
+    },
+    "SK-T-1365": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1365",
+      "reply_sha256": "688989c7c12241482b9eda8cd30352f594d1a604868fc1fd7ff392dc4e7e5aba",
+      "receipt_sha256": "f6b32d43120dd919f8e2755b61620e6ceea8533a6f2d6a95610c9d9ab954ead7",
+      "usage": 4954,
+      "rating": "pick",
+      "note": "Industrial long tapered cantilever visibly anchored on left plated pier, correctly separated short receiver and next column; reusable strong geometry despite occupied backing.",
+      "plane_sha256": "1aaec334768bdee357809e9c7a52fb59e7871b6ebfef68d55054f258333ee149",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ccad2d2603d97ef202cd9d72d91adbd740e0e46aefe1d459a66bd93479b10f26",
+      "native_readback_sha256": "bd6b672d68b5856b90cab1a703e655686764f472bd260d7248837baeb4f4b4ce",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1366": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1366",
+      "reply_sha256": "72268bc69ad1c755c2605481c1c4360827d5c4a28961c8651a116a8f88c88c12",
+      "receipt_sha256": "1e97a4aa7b6b7be9dafce665dd9f2cebe0407b997686363e957db27e803dd257",
+      "usage": 4758,
+      "rating": "pick",
+      "note": "Long bright triangulated truss with enclosed dark-glass panels ends before two offset bolted brackets; excellent bridge side profile, not actual empty opening.",
+      "plane_sha256": "e1742f19efdf49b317c874ed5ff400bd1769fcbc45a8fc210c21b754f70ecd46",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3c592f0c78ae7c11b8b4a95d7ef8b11504b4350bab5739e49edabe5377faf5c5",
+      "native_readback_sha256": "0fe4802105382d1ba8295886de0b09240ee51dd96d75d69f7480b1d3c499d20c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1367": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1367",
+      "reply_sha256": "21cd7ad27c652fcb5d6c18bf444cf007c779976747b44e07aec326c453f9c210",
+      "receipt_sha256": "bb50b7e7f75050d69b408e7e893ad470bc69ce238b9bc18bfba399922fa13966",
+      "usage": 4298,
+      "rating": "pick",
+      "note": "Large anchored X-web and extending stem finish at distinct pale coupling before separate cyan-green wall panel; strong asymmetric design.",
+      "plane_sha256": "9c678e6446cba05ad5d267ae9c5cd62081b66456d9bafe41f2d117bfa80de9f2",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "17a9347bb89baddeaa7704d66c3bdf0d502af02c5197fcd475804eb659fe2797",
+      "native_readback_sha256": "3b6f4161c8908c4b860ee5359588cdc3d1a9d814d5395e2f9c16949ea4255d6b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1368": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1368",
+      "reply_sha256": "672325704d050ca2e5315b85ade2bc0b1d07f77f7763c4bda58568e2e7c0b8e7",
+      "receipt_sha256": "ba306987519d41a4476b4d2840de91ac43a54745dec4f4c4380e1b89afafdb6c",
+      "usage": 4201,
+      "rating": "technical hold",
+      "hold_reason": "Expecting value: line 1 column 8075 (char 8074)",
+      "operation_index": null
+    },
+    "SK-T-1369": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1369",
+      "reply_sha256": "a6f19a22048fdf30e0a03af1eb25a503d85cfdfe57110db475f0e464c0175a7f",
+      "receipt_sha256": "86d19c3b524558df1fc420e32f0a27fd0f04064dadd67af7471ee0dd861cca34",
+      "usage": 4321,
+      "rating": "pick",
+      "note": "Diagonal perforated brace below a broken cap and floating oxide/white loose pieces; usable damage storytelling, visible gaps not quantified as paths.",
+      "plane_sha256": "d5a62307ece0fc02cf2276d66dcb869f1d9b319492ce1d365a494441ea1f6415",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8794a4042224f248831e7ac25c21745f7ddae88a04ae453b011729c6c327a2a6",
+      "native_readback_sha256": "0fc705ed273a0b8eb8f8d16b13da841b5f80573b5b96a50f1ed24eb0f76174a8",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1370": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1370",
+      "reply_sha256": "88949bfd7de5c05cc0c35ae53633222eba1ef896e16c37d3a2e9cde867b27f70",
+      "receipt_sha256": "b1e404aa06a95ab37fbc5b9bce321c738af175ab42280574bedef54560688174",
+      "usage": 4870,
+      "rating": "pick",
+      "note": "Broad grating shelf and U-shaped hung fixtures on central column; detached right coupling reads as a discrete mechanism; room backing remains painted.",
+      "plane_sha256": "57bc37a25598cc5d1c956175a107255e46f636497bebb730fab5aa312c82d3ae",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d41b3171ade2a962d3dd5dc24fb33dab60824d344fbc46a9b4540bb30defdcbe",
+      "native_readback_sha256": "8848ea060903e772b751a1bca0d24b27922ad15529ad53cde44faf80d13379a1",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1371": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1371",
+      "reply_sha256": "332d3b3aaff468f4fc6eb3b804ed94392e7415295d01459cb0c46c7a7edfbfc8",
+      "receipt_sha256": "ae6b8fa7687ac572a5af5a3f0e36035962a75450ad00d24dfdec561bfbc80d86",
+      "usage": 5434,
+      "rating": "pick",
+      "note": "Strong straight silver cantilever supported from left by diagonal under-web, separate square stop and actual dark negative bays; layered lower deck.",
+      "plane_sha256": "6908b6ac39cdecd43c392ebf886e1abbef6ca33db8de35cfc251c9ac4a4c7087",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8f0b49b21ee6593d5f7914996c663082168be99d4d4a944939b51469d9597bcf",
+      "native_readback_sha256": "90517799ebea325b11eebad8bd7955df2efc496713c71a92cfd0cbebdb24b974",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 736,
+          "bbox_xywh": [
+            71,
+            50,
+            86,
+            10
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 707,
+          "bbox_xywh": [
+            74,
+            79,
+            75,
+            30
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 347,
+          "bbox_xywh": [
+            59,
+            81,
+            27,
+            26
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 201,
+          "bbox_xywh": [
+            149,
+            84,
+            8,
+            26
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 175,
+          "bbox_xywh": [
+            159,
+            55,
+            6,
+            34
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 2291
+    },
+    "SK-T-1372": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1372",
+      "reply_sha256": "b4bd56155fcd7cab1851bc484931d4f4662569a45398ef248e4ffbe40f941f01",
+      "receipt_sha256": "83f4c232af44b783a772d6d3778b551c411ec0ad6876e2cde4f48b9e4da21317",
+      "usage": 4230,
+      "rating": "pick",
+      "note": "Sloping segmented arm visibly terminates within tall charcoal-mortared chamber before right housing; intentionally unfinished appearance.",
+      "plane_sha256": "77c03ea2629f0c8050344f5233ee5ded2c440961e12a9e0c90679b105f391bba",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "eb482bf74f8462f957a4b7ec0875c151af8401cd61445c37f6a61a5512d83eef",
+      "native_readback_sha256": "2a7f53b70279b1dad675f5c8826e97e6dbe3e4915331e19d7d6cdb9e554be290",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1373": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1373",
+      "reply_sha256": "350911a38754d57c04df08f327c82b3c17402299be0403147f62751dfd3b2690",
+      "receipt_sha256": "433cce2a6ff9dad3efc5fad45da9befaadc6723cb9c0166cd3d5ff7001afcc72",
+      "usage": 5101,
+      "rating": "pick",
+      "note": "Pale horizontal lever over triangular trussed lower web terminates visibly beside detached gridded rack.",
+      "plane_sha256": "f7767ba1da804f8c6a1d2bbf8de8ce566176a8d939609f75008116a165483886",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ca10307b056b27bc02b6c0c4b490b7b0c8c5ad80b5d7c9ad1812f74c8f9dda0b",
+      "native_readback_sha256": "e1fdc1976848f56586d977a43d0f51e13ef248c3070d0803477925c6071fce7b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1374": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1374",
+      "reply_sha256": "2089a491d16329772ba207b4b0b06483671506bb73af2e9a897b00eead813e52",
+      "receipt_sha256": "c2e3e40a038f459e0e49bf13b290f8059c1cd6186c059d94aab97fc80092c98f",
+      "usage": 4194,
+      "rating": "pick",
+      "note": "Sharp V and broad crown bordered by steel-clad bays; adjacent independent segmented white terminal has strong visual cut.",
+      "plane_sha256": "28328dde1643a82b1c2f9d9f5c4f806e97a7d24f1d4b14717dcbb1508ff65c03",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "06979e9dc89d088f029234d46d03fcaaae6f84a74ae605883bf5eb92fb8ef463",
+      "native_readback_sha256": "b2b59312aaf6f93d82cf3036f2cc848ed7758f6de020cc1bf9f17c472c8d223c",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1375": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1375",
+      "reply_sha256": "3d211e78e3821e141b81891941a0509ebe03dc1be04992491897f611a3ab9846",
+      "receipt_sha256": "13a397df754b040100bba4b71d0bda4950595b4b7cbc68c69f52032f4e3699f8",
+      "usage": 4400,
+      "rating": "pick",
+      "note": "Long dark tapered strut from grime-streaked wall transitions into pale capped end; distinct neighboring grate.",
+      "plane_sha256": "81421cffb7682212ec6edcd790bd168ac2d84ea7321e447f2c60e61d7d5f3778",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "63709a55ca66984c4c690346f0460854a9c7bf1d32b4fbd265a0dd1eb123d5fa",
+      "native_readback_sha256": "113dd596603278e7355fda1cab3a89b38a47d14e47e70f6883637a53a85a2f88",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1376": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1376",
+      "reply_sha256": "ee408eaf4ba9ae7213e60e73a8fd5d93f407a02a28f2bf2b28c6909e1bd955f6",
+      "receipt_sha256": "2c67b35e204d3f9701fd283bd8a79858a895d9e32168d0d298d86b2b841a78c6",
+      "usage": 4493,
+      "rating": "parts",
+      "note": "Very clean bright tiled background and symmetrical boxed twin windows usable for modular machinery, small free-end silhouette poorly distinguished.",
+      "plane_sha256": "4a630174b2b4b8069eda927a1982f36d15a24670b4c1a72201f3d700a77c01c8",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1be6044561196720dbed0cb02270fdde97b57d1199c2b973b66de7a6ed780e8e",
+      "native_readback_sha256": "d83b0385cbfc4735ddcd8640db621d056f34dba7d626dc2e70724bf7caad9d26",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1377": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1377",
+      "reply_sha256": "b09d28acea844d3ed798b969cb56c014f76904047aaa6641c2560f338c2300f8",
+      "receipt_sha256": "bce1a9cab7f4537b2459a5d2c254c7b6cc1dc78f7f2013519ea2dd1d1cd4c2bf",
+      "usage": 4225,
+      "rating": "pick",
+      "note": "Excellent slim articulated open-looking truss on orange anchor, literal dark gap to separately fixed far plate; bright terraced cladding and emerald containment glazing define the context.",
+      "plane_sha256": "584917642c4abe22f6c9e3551730695888983b89bb89eddb43d66a1432ace8e6",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "8628e93c27166fb8a9eaf9df7d45676a8d2f79a1ecac6653f175a4325685e210",
+      "native_readback_sha256": "beb98b4eaea069b56683c03ac1f4ff493af33aa22035d7842c36ecf1f56a4c5b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 278,
+          "bbox_xywh": [
+            169,
+            66,
+            8,
+            40
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 278
+    },
+    "SK-T-1378": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1378",
+      "reply_sha256": "39990cd7368df00fdac1e4b9bd6d0670b1f44f8e5e1365171534df00fe07bd13",
+      "receipt_sha256": "3ee3c5c6eecb2117f434ef96771c38eee1a05fa8ca3723402092227cfda4e392",
+      "usage": 4514,
+      "rating": "parts",
+      "note": "Busy repeated white-and-cyan modular trim with gridded supporting wall; strong usable detail but closely spaced housings flatten isolated structural hierarchy.",
+      "plane_sha256": "f06603c4dc4c2f742ca5815132f551f842fd9e8a4e193fd06ea2ad49def2e15c",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "7f04fe65da8b7034530d461c7b4f41911ee94df70b89941eb908154404022df7",
+      "native_readback_sha256": "d5718f9b999f46bd62c60af96f69de9732e092168cba36951fc6d47185e97282",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 7242,
+          "bbox_xywh": [
+            0,
+            0,
+            256,
+            160
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 7242
+    },
+    "SK-T-1379": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1379",
+      "reply_sha256": "5bd7e0782993a9caf7fcfcf8d31b9d2690c51600b1664a073a7b229a4d914fd7",
+      "receipt_sha256": "ded3010e27232bbabe258da4ca33fd7165c1a5ab7b804d9680b2ddb11e729550",
+      "usage": 4939,
+      "rating": "pick",
+      "note": "Heavy silver framed bearing body and detached bolted right pad, true 25x32 guarded interior sits on contiguous slate; clean green/cyan tile aesthetic.",
+      "plane_sha256": "a08cc2b7e3aad202d6d9b07dca2a93003b227d8dc2644c0d756287f6e8c5ccb3",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "777faf0decd82870dada07aa409c79796d87c8226985d085b38a147d7dfeed05",
+      "native_readback_sha256": "f2f5db7eda9436f81c9c05f06e65166c877f3dd95c4880d2c231dd8337345d85",
+      "guarded_interior": {
+        "rect_xywh": [
+          92,
+          56,
+          25,
+          32
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "49": 25
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 800,
+          "bbox_xywh": [
+            92,
+            56,
+            25,
+            32
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 433,
+          "bbox_xywh": [
+            133,
+            61,
+            17,
+            28
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 1233
+    },
+    "SK-T-1380": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1380",
+      "reply_sha256": "694d51245156802e00520082a5ccf33b07fd68403c37c36e5773bffb4fbfa15e",
+      "receipt_sha256": "8224bdd64c72801caf04feea154092a583945e409b57263270b8aca09ae02308",
+      "usage": 4027,
+      "rating": "pick",
+      "note": "Distinct low paired diagonal legs set beneath horizontal arm; ceiling glazing and detached right fixture make a credible machinery bay.",
+      "plane_sha256": "ac0f4d04a1d2d2107c9a3faba2403ea252cfc150b6ab138605501537a47983e4",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d2cee192a229fdaae19f96c05cb1610d367f45ad4b78dd72e38e240a0202824e",
+      "native_readback_sha256": "d0dc01b44affd891e21c551523dc3a93c079dd25444e95812c4ddc2c20a99e7b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1381": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1381",
+      "reply_sha256": "1bac9f64fc4ee63ff4b432b662c68cb7faa156fb394ad02fa98de5e11d24957d",
+      "receipt_sha256": "ac4e6477af28d4e530cbcce8baa810f5451133264b784bc0f9bf56d1854adc06",
+      "usage": 5264,
+      "rating": "pick",
+      "note": "Oxide hinge and silver braces form clear panel around blue diagonal glazing, deliberately finished separated right-end insert.",
+      "plane_sha256": "3f40a876dcdb1782f3d8b7542827b1b30254783536880949a458d66a97db6713",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c9ac1cd90818a42d15d12c01b83132eeceb5c5aab3ba20b63bcc523604bf1154",
+      "native_readback_sha256": "ef4cae51fce510b63b0e9df73cf9423b5c4cdec9624275606173cb0b59eff391",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1382": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1382",
+      "reply_sha256": "960a23701ac4b891bca92b34e6c0c53a07f45a5b561a1dec0af251ff6e01e6ac",
+      "receipt_sha256": "6ef057b0c0c12906f16414e24fe02045fe4522f4c6a28a887dde56be07c4a9dc",
+      "usage": 5137,
+      "rating": "pick",
+      "note": "Bright white and cyan panel frames a low V-shaped web and isolated vertical terminal; restrained and useful color palette.",
+      "plane_sha256": "486b3db191b998caf979b2a8c7d8f350bdbab7a44f1b62ede6d73263c2d58d2d",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ccdb3238009b945529381e82573540b419407f480be354c179e3c4674ea8da5f",
+      "native_readback_sha256": "e543ca8684ab2960312ee51e7792834c9418343e7aeb93cd4b08d4bf3da89b95",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1383": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1383",
+      "reply_sha256": "fc4ffb38a3ef4256a261a063e2397f0526f732b1e779dc09be27406e5f0bd452",
+      "receipt_sha256": "cad2391dd2ba06b2a10871834af66b667fede8b4eeefccf03ec3fed3f3317e5a",
+      "usage": 3863,
+      "rating": "pick",
+      "note": "Angular white bracing in dark teal panel ends before pale square coupler on clean ceramic cladding; strong material contrast.",
+      "plane_sha256": "a4ce2689ee2c4934e18cccf016fb05f468d62190ba2bbdbfc32c7a81413b871a",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "10573cc4229b5baa4a48d20be64a28f641678e4690f33ea34fa2fa25592b713a",
+      "native_readback_sha256": "6356a9096713644be2119134e2e30a3fb8bb3ff9c8b2c3503a007b3998e1008f",
+      "guarded_interior": null,
+      "empty_regions_ge100": [
+        {
+          "zeros": 217,
+          "bbox_xywh": [
+            151,
+            68,
+            7,
+            31
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 217
+    },
+    "SK-T-1384": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1384",
+      "reply_sha256": "337fe38542da6120d55889a667e512e8734ff6c8470f25b64c02891ccddb06db",
+      "receipt_sha256": "83f9a8a9de70f96da3eb0d3e71f288140928d089b3a223a0ef9c6e7930bf6d7d",
+      "usage": 3763,
+      "rating": "pick",
+      "note": "Triangle hanging beneath rust-edged mantle with separate mounting columns and twin green panes to right.",
+      "plane_sha256": "daad8c6f7599d63b9bbf43f590152422d0720da60ef9b13d472715a64aabe9af",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a7ef2c90ef241dc2896d1bd4366d08c35441142ad7244530f61a8bc2d8fc6b2f",
+      "native_readback_sha256": "40454be23ce5a7cc52deb18e43c8487f831b45cd0482a725976fdb8b3d2033d9",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1385": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1385",
+      "reply_sha256": "450a5cf8aa030c6ba33c36eb7e12ce338f3fc84984448788c265cb6558686b4a",
+      "receipt_sha256": "bb4907c82aa0991c8eab7f6f7afc23e771e58e7d9e878598a470d64858129cb4",
+      "usage": 4019,
+      "rating": "parts",
+      "note": "Extremely crisp pale symmetrical bezel and paired cyan insert windows useful as a sealed hatch module, not convincing isolated brace.",
+      "plane_sha256": "0a11d476373308618efeef8688749580301c3c9b78d79cdcd5787bb17aebd2c0",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "e9fc0118f3afc573ccee5454edf8adc562f3a190f05825565554f21c5e06d201",
+      "native_readback_sha256": "7db8ff9b571d413e13631cfd7c3ba852e5edceccd31e921935b66d33bd879c85",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1386": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1386",
+      "reply_sha256": "bfba35774cca4c05c69e2acece1f62825fe30262f1b3a6265a721422c0680935",
+      "receipt_sha256": "eff2980ca97e9fa98426d14ef4023f4e32c5cc7527f5ff456a3e7c41c329705a",
+      "usage": 4057,
+      "rating": "pick",
+      "note": "Layered white-edged equipment surround and dark square module between banked side glazing, separately finished terminal.",
+      "plane_sha256": "0813459865cfe38c2f56554334172c45ade419f9a1e3bc5c2cba3546ea493c39",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "0857eb701b1490c326072c9f360ce4e87393cfb42ac3fd0123480dbde2242f70",
+      "native_readback_sha256": "a98b4f74895dd2953e3cdd0d0e1c60eecb7447130bc27860430e532907f270b3",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 39
+    },
+    "SK-T-1387": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1387",
+      "reply_sha256": "5e0ed831bb7b942b5a328052a17090010452e934cd79f21643d037675dae2119",
+      "receipt_sha256": "9463291537dc0dd672bca5746c0f054b2abf85b07ae952078c736fa58f2fdf41",
+      "usage": 3643,
+      "rating": "pick",
+      "note": "Thick tapered diagonal strut on left pier reaches toward pale orange-bolted near-right fixture; raised lower graphite deck contextualizes it.",
+      "plane_sha256": "9125effef2c545bbcff0bd25e743cb9475ee4f2b4333f2060d6952bbf237d164",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "beb07c256be0d56c610dae605b48262bc8c347e1b9a463c796a54abad43b4d73",
+      "native_readback_sha256": "43ae1217439e0dfd755b500d59c5eb258d647c9bdce90eaee7f69a5803256b44",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1388": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1388",
+      "reply_sha256": "0663349ec00fd14507821bd0f27d49aec05e9317d1a4649ebb38b6f93748a2fc",
+      "receipt_sha256": "044118e184de27c522b6eab20c4cbdd4d960dda2dc45141c5a63c70342d043dc",
+      "usage": 4546,
+      "rating": "pick",
+      "note": "Elaborate broad boxed X-web and offset detached frame strongly readable on concrete and oxide deck strata.",
+      "plane_sha256": "c0caf2aa9c542f22d0294f6321ad127af3f226b50d2784ddba4c0a41e4e005d9",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "b6c5dc064983ede8caecc9f0148f320830a282db5601381a421ed39e947875ac",
+      "native_readback_sha256": "6cf6b16fd5556c09b4efd32a2f0871fc2177680f8503e49aebc10313b93f8650",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1389": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1389",
+      "reply_sha256": "96c124f88598feea83e7b06db62a7e77b8edea3d415cfc9362670a1a7f8157e0",
+      "receipt_sha256": "2ed90b3d618143da3b57c8eaa36eb8db3ec2391baa6f7a3ecd301a2c9fcfc8e2",
+      "usage": 4537,
+      "rating": "pick",
+      "note": "Dark tapered cantilever on white-edged shaft, separate right coupling in rich restrained diagonal blue glazing.",
+      "plane_sha256": "83244965a1203b088e054950033f32677c39aee5bdd709051c88a1ff52d8e931",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "be377ded4a03ff9fba45eb80616fcc4f7b60ab105020649432610443986bb9f0",
+      "native_readback_sha256": "b50ac127e8d983d03a21880cbdcb9ec002ef25b51fe32f2885e5a9772d8a8c55",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1390": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1390",
+      "reply_sha256": "f18bd576e853b8d73d9697ee3627299a62cb2d687ed3967328db544f1e7e0738",
+      "receipt_sha256": "a87b9ef337047fd1a2e87b5e8a45af1e67e9a86d757b8f5d1cf02363ec0c2ecb",
+      "usage": 4147,
+      "rating": "pick",
+      "note": "Low repeated panel articulations and distinct separated bolted right piece; true guarded 24x36 opening on all Reinforced Concrete sill.",
+      "plane_sha256": "a8f085287286c11b99d91b2da05781044aa7edfab8720bab59f1a186d57a40b3",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3d886aee8ab815e03f152f49fe4478288fa17753014f56c0778f6be0bf6c9d2a",
+      "native_readback_sha256": "b7b4b1ba6a9ab314695da52abdcd77ba9abbca3329f650dec7276473b625ecfd",
+      "guarded_interior": {
+        "rect_xywh": [
+          133,
+          64,
+          24,
+          36
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "58": 24
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 864,
+          "bbox_xywh": [
+            133,
+            64,
+            24,
+            36
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 864
+    },
+    "SK-T-1391": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1391",
+      "reply_sha256": "e605b9cf44856510ced66b245e5811a676426d624d57348e42764412f3baed5d",
+      "receipt_sha256": "0d24f34b80c96528a9622678e68164926ffcd2b2708d96ac70ac41ba94571976",
+      "usage": 4082,
+      "rating": "parts",
+      "note": "Attractive nearly continuous pale plate and vertical slots, little clear separation among densely aligned bracket shapes.",
+      "plane_sha256": "c88f13530a9f8ad538228777551c06de06af9a053d2a67150e8fffff641085cb",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "02c6c32052da3ecc0877a656ea1df2bf069c2ae6eacd61444bcaa11d5794355b",
+      "native_readback_sha256": "c9ad0d3aa7ba4f712a994786680da286c986725a40e1d03e9247bbbfd55dc3c5",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1392": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1392",
+      "reply_sha256": "5afb678acc505f026080b014b469b0cdd4c4e791220b51830c83ce1c59fd1efa",
+      "receipt_sha256": "ab3356301611df5952a55610b329680ae437698f59f417ed0221a4e8d7d14601",
+      "usage": 4197,
+      "rating": "pick",
+      "note": "Long top row of diagonal blue glazing over double service ledges; offset rusted angled support with detached right insert.",
+      "plane_sha256": "15ff9db5fdfb6ee81708f3ea657f9058a5233d4554d8a967b70442cff58f5f56",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5c91f0cbb558cffbdcff5db3db83b9aa9876e9961bbdb8f72d237468adc64f0b",
+      "native_readback_sha256": "09e56e0a8b70b355af5d06dc7eb7bf2cef927cfc05e4413a06652a0cdb5bfab4",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1393": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1393",
+      "reply_sha256": "083a3caaebcf02d4b6b9905e5beebacaa6a3872ee0db85ec41e0ebd60386fc06",
+      "receipt_sha256": "3867636b56bc8eba040ebe244d0e74234032229734d2080e71a64f30142be16a",
+      "usage": 4570,
+      "rating": "pick",
+      "note": "Heavy white telescoping beam with separately finished blunt off-white end, diagonal legs and long lower span; superior industrial depth without perspective.",
+      "plane_sha256": "ea341d6456f894b430d6dcc053b32b8a309f4c1f3e345e60f1f50b0e22b6ac80",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "67b69f3fdfafefc920d8939743e9669e597ca30ed9aa9c05ff7d1cb528250ef9",
+      "native_readback_sha256": "5c143b184234a3900e7e1352e1e61946dbbc7265852f7dde9eb759dae24d9d6d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1394": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1394",
+      "reply_sha256": "7ebdf7354b740d1e3805f2b8adc7b9038f03b0bb58021bf492f1fc8db0c6d10a",
+      "receipt_sha256": "1aeb29da62c18272e0ff3ad28a710f7f696b0060b4efa87380fefade0747381c",
+      "usage": 4694,
+      "rating": "parts",
+      "note": "Large green-edged central cell and pale side bracing useful as containment frame; middle is backed paint, not a true open slot.",
+      "plane_sha256": "69a219eb50e71d7fdc2cd9db33bc746e3254b6265b31cf491bd8eca3fe679592",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ecb2b53158113e3f1102fe3dc556ec44a618bbc68a1f9cd962b8da44cc04a743",
+      "native_readback_sha256": "974f03768d67979a457982d161fcdade0dd019fc773230423fb86e76c728a26b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1395": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1395",
+      "reply_sha256": "d3aa46dd37d4144b4e93c634bbb80802bfd54b03758f1708bd7bf7d63e253c8e",
+      "receipt_sha256": "a50b2c6de358fba8ed228697d974a3ab024b2f6c21a4caa123fea53556f9879c",
+      "usage": 4280,
+      "rating": "pick",
+      "note": "Heavy pale crown over a three-part suspended bracing rack with dark diagonal backing and separate upright right end.",
+      "plane_sha256": "291b4d95fd46f9ec05afc5388c9f3d98984eada81b1501fccee56c0d6d35d966",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "4d1fbc17e828662412adb17380dd039d133f4ad30c05b27479a8bd948826efd4",
+      "native_readback_sha256": "24463057601de1abcfb9288e0293f2b963a1ba9977714fa840c476aaef72bf72",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1396": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1396",
+      "reply_sha256": "427c5d14adc3b05a9e9c11ee5c8af2b4fc314e8684d7952bacc8b2394cd957ce",
+      "receipt_sha256": "09ed7f71d13ff4a556d145f970a1dafe3a5dab75db90463e3655a5ed595a1600",
+      "usage": 3949,
+      "rating": "pick",
+      "note": "Articulated branching pale arm anchored to an equipment bank and stopping before distinctly framed terminal; particularly reusable claw-like brace silhouette.",
+      "plane_sha256": "f45ec6a556a03ea3167e601860208ee6538eb888eebe0e2e82143b442e9e8826",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "1c7068102ce3d22a1d2da443135a127d5aa8246b28920da6853007cca7011b8e",
+      "native_readback_sha256": "6c6c5aa6fac89f7faa4f8d6085ac15d6fa891837ea445b1c09b5e98d98d227cb",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1397": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1397",
+      "reply_sha256": "cd8a8319180d791af5110b7ff0ab4af8ba458acda9bfb4f198aec3af0053c226",
+      "receipt_sha256": "4f4d336be1395cba897fa49a8d09e7ff4426a1880aefd42fcde8d5e6ddcaee5c",
+      "usage": 4038,
+      "rating": "pick",
+      "note": "Series of machined tapering beam shoulders separated by a narrow dark channel, coherent bright machinery in blue diagonal glazing.",
+      "plane_sha256": "74e60951d562267d92c8be3880e5cc32eb4c288351591187b6f721ce97fbf5b2",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "c75ac06c064d1cc17e92a1634d79d4c9eeebb9b8ce8e66c8ecafa1c79d9e884b",
+      "native_readback_sha256": "1c6db496a9bd3c36e572a6d7836f3c5458664f33b9806929cea93ff1eb3090a2",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1398": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "intact in everyday service, with a firm sill and visibly replaceable skin",
+      "source_id": "SK-T-1398",
+      "reply_sha256": "b22366cdb4b93a779c3dbe4691d6be69a03fa7e91cee143ace9c734b83329f73",
+      "receipt_sha256": "488b377c61adcd3b43e407f85cc65e2106fe3b47da058466dbea18a944506aa1",
+      "usage": 4547,
+      "rating": "parts",
+      "note": "Bank of densely segmented white rectangular lockers with separate right device, useful machinery modules but no obvious bearing-web direction.",
+      "plane_sha256": "f57c7b360f9cdfd7c13f9339f6678d95f4b2680b262c63d738a106b82d750566",
+      "normalizations": [
+        "missing closing array delimiter; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "bbbf6967b7cf068be81529824daabc85284372ccdd938b231ac8eaa8139b5bbe",
+      "native_readback_sha256": "dc0efd61d0158fe4938b5027464b5617aac61e4bfbfdd5760d1a3e2cc158f47d",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1399": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "intact but stripped of cosmetics: show the skeleton and where covers would attach",
+      "source_id": "SK-T-1399",
+      "reply_sha256": "6da0842c81fc4b4604c13d1e71f173ecb169d3c69aa6b05bea861a6a954d1473",
+      "receipt_sha256": "f45877677ad1c81ef94e48a72794e0b54222204f8250c76023a1c179191a2dbc",
+      "usage": 3725,
+      "rating": "pick",
+      "note": "Tapered bright bolted stub terminates before rectangular pale grille; warm vertical pipe and cool side panes create strong layered industrial contrast.",
+      "plane_sha256": "932571fc73f82534c99c2a456ba5b477c27ecfdb7eb6445a965605413f4eed7e",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "dbdb766abce9abb5c5284c4cbc46ec59b9acb1224426ba17d368f5c2aa881aaa",
+      "native_readback_sha256": "006693ab684f9d75a6f803a4b6fdcbf77d34be8afa9d3ecf833e18902fd635cc",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1400": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one clear crack at the removable joint without severing it, surrounding bay intact",
+      "source_id": "SK-T-1400",
+      "reply_sha256": "dad088a6bf03510d9772ffda2fa9ac68e903f0a4821cc5a0d5e41d5e26122bc5",
+      "receipt_sha256": "31725ff32c101b165c792b36c558d8b3095299573bef1890f1ed42f6e61f1bca",
+      "usage": 4496,
+      "rating": "pick",
+      "note": "Split central slotted web anchored on textured orange wall and separate diagonal framed panel, convincing industrial modular assembly.",
+      "plane_sha256": "a136b1fc359e2b1fcdd0074cf653f63bd82e913e4bc7f2a9fd19ffadd355bbd2",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "3335332c7fc4d7f84ac73663e40fd896e87610b6679cff3d770d1fb14d00bb7a",
+      "native_readback_sha256": "c2002934e8031e559a320d641d0b6b56288292f6eb89f8f1ebff1e1c0182076b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1401": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed removable panel leaving a real empty patch, both intended supports intact",
+      "source_id": "SK-T-1401",
+      "reply_sha256": "a4b4295c063b79b889541fc35aee8e63dadc3e6a358e2fe7174b7466f285695a",
+      "receipt_sha256": "4e908361e228203ac07aa8d7bdf3a074dd9af8649d0d755c675767b4843be28d",
+      "usage": 4180,
+      "rating": "pick",
+      "note": "Sparse dark service hall with narrow grating cantilever and discrete opposite-side coupling; true 14x35 guarded gap between on Coal sill, no route or loading claim.",
+      "plane_sha256": "560afa119f060ab7d2fe5239d71de05ee7a57d89da18229ae3547a87a9b414b9",
+      "normalizations": [
+        "extra closing brace after complete array; operations unchanged",
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "a6c12ee5257784e81661f1444470a126f315cfd96f249524fbbd7a50a87e6add",
+      "native_readback_sha256": "f15873b7d6b481e0787a4158fc591fec332ed69ed35acaeafb607822eb00981b",
+      "guarded_interior": {
+        "rect_xywh": [
+          166,
+          69,
+          14,
+          35
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 14
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 498,
+          "bbox_xywh": [
+            164,
+            69,
+            18,
+            35
+          ],
+          "canvas_edge": false
+        }
+      ],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 582
+    },
+    "SK-T-1402": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "one severed primary connection, displaced piece below to show what remains attached; nothing floats",
+      "source_id": "SK-T-1402",
+      "reply_sha256": "abc1c90cf0aa39780fb07b347e0aaefc471bfe343438d43387320b0e2bf363e8",
+      "receipt_sha256": "4bdd7543fb000eba75a1d25764da5ed2126a0ccfadcbcbf55d39782ece53cde9",
+      "usage": 3966,
+      "rating": "pick",
+      "note": "Uneven bay assignment of diagonal trusses and teal glazing; separate orange-edged terminal and lower detached fixture on slate-dark backdrop.",
+      "plane_sha256": "2d87ed7d8a9403ad54716cd8e74db642585ed8a0838a8af92544edd8063da419",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ad9db73fa8f6657232b1c18af782662066076d671bc1f0e534c8533f6295f8db",
+      "native_readback_sha256": "69f3547400dedcd953a370a01e83cc8e39645ab4cb51d674df1d2fd471e9524b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1403": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "room in repairs: temporary side prop and an isolated original seat with visible clearance",
+      "source_id": "SK-T-1403",
+      "reply_sha256": "38afb83f26fe5153c591cf47757c1177b5e17f97a4217d6cd9557ee39a81c962",
+      "receipt_sha256": "dc1c04a78d9b5116fb319fb5039a144a1ac645602d140ad296a8144d02800f44",
+      "usage": 4221,
+      "rating": "technical hold",
+      "hold_reason": "budget_refused",
+      "operation_index": null
+    },
+    "SK-T-1404": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "compact low-headroom fit, put service utilities along the crown outside the visible aperture",
+      "source_id": "SK-T-1404",
+      "reply_sha256": "7916bb006a428e298b00a0dd739bc2e4bcc0009991d4a09b5121329142d15ce6",
+      "receipt_sha256": "326ca48f803a14e9ba233a71c0a7699a8354f5bd591c6ed36f9d21fe51f78608",
+      "usage": 4431,
+      "rating": "pick",
+      "note": "Long sloping crossed brace in horizontal machinery room, separated smaller matching fixture with rust accents, reusable low profile.",
+      "plane_sha256": "3b92b014be795cb1410b76854618e071ce4d8ae591f3a996d86a7eab9cfa81c5",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "d0c5bad41409cf789a8ce690488109ec3469c0cb0c10299e35a923c2bab76d3c",
+      "native_readback_sha256": "4a2b77d8e1297f9f814dff70c78f65c6eed3c805917ba90676dc6a5629d3b4fd",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1405": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "taller opening with a retained sill and visible knee or frame shoulder, not a scaled crop",
+      "source_id": "SK-T-1405",
+      "reply_sha256": "b233c749bc8f0fd24c38e6c8e2589223c2424ee52acb611165a2cfdf155bf25a",
+      "receipt_sha256": "8a097ab194f1863a7319cdb3ac80680b3d13004dff49c6c6f2ff974f2a4fe754",
+      "usage": 4123,
+      "rating": "pick",
+      "note": "Prominent left-rooted diagonal hinged lever silhouette and separate small pad; second angled assembly in adjacent bay makes a strong alternate donor.",
+      "plane_sha256": "1647e618cd4c393f90fc9115e81182e4f02181e1501364897f6577bf1597c7f0",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "58ac1be03619e60c41009f16b802ccb38fc4c226d8335e2897504bc53087c7ef",
+      "native_readback_sha256": "dd1cff151241a23ca664186c9ace2974a7b65613a4e2afb752210184616f5080",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1406": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "left access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1406",
+      "reply_sha256": "577bafcb1150413509a29fec93993d88fc8e7905adfc528005691370a4d5fead",
+      "receipt_sha256": "2d906d1aec68842380de929a3546785f79aa7d4e0af0bed4db01f5c8c9c4d6cb",
+      "usage": 4173,
+      "rating": "pick",
+      "note": "Clean structural division between bright twin diagonal assemblies; literal 16x97 guarded vertical gap with mixed coal/slate sill, one 42-row left-edge strip is peripheral not paired opening.",
+      "plane_sha256": "8dc657dd0af451b3f8b1bcfd4cd7d37598aa295f257ec90037f9258a323a4ca0",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "5eb19f9e46daed11f244691dd8bde51e012b790fb88e28b8a9766ae7cd4ab411",
+      "native_readback_sha256": "b130c891dc64004e0ac374571eea12ebb0b9699929d7186494b3573624a2afb8",
+      "guarded_interior": {
+        "rect_xywh": [
+          159,
+          34,
+          16,
+          97
+        ],
+        "nonzero_neighbors_top_sill_left_right": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "sill_immediate_material_counts": {
+          "27": 6,
+          "49": 10
+        }
+      },
+      "empty_regions_ge100": [
+        {
+          "zeros": 1552,
+          "bbox_xywh": [
+            159,
+            34,
+            16,
+            97
+          ],
+          "canvas_edge": false
+        },
+        {
+          "zeros": 924,
+          "bbox_xywh": [
+            0,
+            67,
+            22,
+            42
+          ],
+          "canvas_edge": true
+        }
+      ],
+      "edge4": {
+        "left": [
+          {
+            "y0": 67,
+            "y1_inclusive": 108,
+            "nonzero_at_y1_next": 4
+          }
+        ],
+        "right": []
+      },
+      "empty_count": 2476,
+      "edge_run_sills": {
+        "left": [
+          {
+            "y0": 67,
+            "y1": 108,
+            "seat_material_ids": [
+              27,
+              27,
+              27,
+              27
+            ]
+          }
+        ],
+        "right": []
+      }
+    },
+    "SK-T-1407": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "right access open, opposite end a clearly closed brace or bulkhead",
+      "source_id": "SK-T-1407",
+      "reply_sha256": "e1f511e7f4cc8a578d942007f4a45dc072ed7276e83b23602841ba0a1ea72b93",
+      "receipt_sha256": "855e7ca682d75de478c97cc7320dc9c337d6ac40ffcf4dba2f41f5345cd5d458",
+      "usage": 4307,
+      "rating": "pick",
+      "note": "Large twin-X brace in silver heavy frame with orange supports and truly separate narrow receiver panel; sparse graphite backdrop preserves the structural intent.",
+      "plane_sha256": "ddbb9491f02da1f2409ecd0edf12234cca869039c9fca22af25fc74734a74560",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "659e0b8e98e0373ea9a2a64d6be02330181d08e5a0973ac46e9f2fc0502483e2",
+      "native_readback_sha256": "dc3abef24cdd90eccfb3291c40dc62782d0713d515a9e8214be6a00ff9eb40f0",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    },
+    "SK-T-1408": {
+      "family": "Isolated brace",
+      "width": 256,
+      "height": 160,
+      "variant": "a brighter localized practical light shows the exact cut line on an otherwise dark shell",
+      "source_id": "SK-T-1408",
+      "reply_sha256": "5f1d3d3ed22748525d5a62eed0360fe764a20706d7b09bc57f16b6e9f2dee3b8",
+      "receipt_sha256": "1f6ef097988b2d47fe40c5c708b37a598b8dcab360a3135f19d9cb392027d0ab",
+      "usage": 4177,
+      "rating": "pick",
+      "note": "Broad heavy boxed left cantilever with blue panel band and separately faced chamfered cap; contrasting rust shelving completes a credible machine cavity.",
+      "plane_sha256": "52b8e0b8b207a6bbdab16833a9d4ed91283435f2bf34780d0c6ca16b487a4afe",
+      "normalizations": [
+        "op-to-shape field alias"
+      ],
+      "native_png_sha256": "ec47851cc7b7f706385e36fad9d957d408d6ddb567c3f29fa7c3f15e6b6184aa",
+      "native_readback_sha256": "92e1c1d9ad1b1ad65a54acbf8dafc5336b461dceaf65165d0eb0313532faec7b",
+      "guarded_interior": null,
+      "empty_regions_ge100": [],
+      "edge4": {
+        "left": [],
+        "right": []
+      },
+      "empty_count": 0
+    }
+  }
+}

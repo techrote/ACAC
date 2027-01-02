@@ -1,0 +1,473 @@
+batch,id,width,height,native_frame_sha256,visual_review
+20261223-scenes-run,astra-priority-2212-113,128,128,36814ef42ec01384af3e8fa473fa9f315c334955af128289d5ac67ca5f891ded,pick
+20261223-scenes-run,astra-priority-2212-114,128,128,06fd620601488a8f349bc0381d4d8d7a66d8b76d8e16ad86a476e1c842c28ba9,pick
+20261223-scenes-run,astra-priority-2212-115,128,128,4f08249c10b91f71ec8c9c86f9c57026196d2d9f6cd986d3c07398d7c49cf0e5,situational
+20261223-scenes-run,astra-priority-2212-116,128,128,8552593ba58d1f11f879481bc058a47ad71674a2ba41f43a6c011c67d51ce2ce,pick
+20261223-scenes-run,astra-priority-2212-117,128,128,ad85caece416f8a2a4cff0385db4a702b4668afb0c3ac708f678b5ae56c5809d,pick
+20261223-scenes-run,astra-priority-2212-118,128,128,937a8db081dcd34f4ed9da08ddd8b72255567bb7ada48c17a7f857a3ca9b48bf,pick
+20261223-scenes-run,astra-priority-2212-119,128,128,72efa5c1fd3059851dd2bf2f0cb684c09d8d7664426cc812425353a3653def5d,situational
+20261223-scenes-run,astra-priority-2212-120,128,128,5a97b740f42e65d471cfb993fa290297d9108f19ea169a12c0e0d0a83edae957,pick
+20261223-scenes-run,astra-priority-2212-121,128,128,58c48aa9a61ac6833e0f0c9667f351eabc9eb7303c4e32c303856899224b88df,pick
+20261223-scenes-run,astra-priority-2212-122,128,128,42c0a4c8e0bf842ac0e0df19b7db31daa7dff4dbe2c7d76dca03d8a75b80f142,situational
+20261223-scenes-run,astra-priority-2212-123,128,128,93ad0c80a1f193475d65d41d6b4372084d97c3019880e407f58016a16b9178b9,hold
+20261223-scenes-run,astra-priority-2212-124,128,128,9daca99db399b7bbdad570c2decac413a9294cf6dbe59b6a30d630fa0a795aaf,pick
+20261223-scenes-run,astra-priority-2212-125,128,128,6da97fd2701042b36a07fc5fea42b2070f54d54a08720d97e8fb10f882c75927,pick
+20261223-scenes-run,astra-priority-2212-126,128,128,bd9da625a8b757e64121d80d7da58b5bc6198aca0ae0c6902abf02c8e760da15,situational
+20261223-scenes-run,astra-priority-2212-141,128,128,6bf12fb0690839b4c67d7c50ac605032d5220f51d5f1be4f44e136c1bb4c21dc,pick
+20261223-scenes-run,astra-priority-2212-142,128,128,8e0587c5607aaf79bac193543d4827c256ef692b74e55523d015a2124320ef4e,pick
+20261223-scenes-run,astra-priority-2212-143,128,128,c7a99f9bfb0c22c459e0da6971f34fd23a1b378089e865bbe35095aba416fa39,situational
+20261223-scenes-run,astra-priority-2212-144,128,128,83dab11e5aa39606c0e9ab539a7ac9c2fdcfe250bce511c9548d12198c62a801,situational
+20261223-scenes-run,astra-priority-2212-145,128,128,17c309cb9b8b2cb24484c3ea387b3fa563aaeeb7be27ccc68aa86172140bf30a,pick
+20261223-scenes-run,astra-priority-2212-146,128,128,2fead0688bf6093fccb6d8d73b7308d7580910e4b73a223008bd215ea28a480d,situational
+20261223-scenes-run,astra-priority-2212-147,128,128,313a68961fd7bbbf08c4240f1839cd2910d5785ad684989a2ab4a11baf093da6,pick
+20261223-scenes-run,astra-priority-2212-148,128,128,621f39ff267ddabbac70497647b0fe3ddf2aa4e54438566e5920183e2d7ecc25,situational
+20261223-scenes-run,astra-priority-2212-149,128,128,ec522212755b1e44141886d200cb314705f99aa1a8fda50db43f21d8dcf2dbc4,situational
+20261223-scenes-run,astra-priority-2212-150,128,128,930a405b45f0bf03abb8d5b0ae657a49d73f750c02663067d59fa8e81f5b91c7,situational
+20261223-scenes-run,astra-priority-2212-151,128,128,3171633bb17c66b27b3bf1737eb52e356d3ba0fa388a367e0a17aafbe66fb06e,pick
+20261223-scenes-run,astra-priority-2212-152,128,128,a078193114bb54358ba8bb9698f68cdc29b682464029837961c0c1f88a420dfe,hold
+20261223-scenes-run,astra-priority-2212-153,128,128,9a5185ecb8ca1b1453521c643805d458f5cf2c6dcf54653131af62b29b5875b3,pick
+20261223-scenes-run,astra-priority-2212-154,128,128,8f49e1864dcd9f74799e415bc2b44988d366c9034db8828d2081c618f91d731d,situational
+20261223-scenes-run,astra-priority-2212-169,128,128,796865076c7bdff2e35899f8a0b10e21d5772c80ccd2948085f3bd8c66738e75,pick
+20261223-scenes-run,astra-priority-2212-170,128,128,35a5411cda34f9b20498b45c98893f1bdce1e61b7a7a020f9a9f5f9f195fd5f3,situational
+20261223-scenes-run,astra-priority-2212-171,128,128,d995657e011246861df6963466abd75f535e13c7ffadcc7b1cf09ca9d1754950,pick
+20261223-scenes-run,astra-priority-2212-172,128,128,a6e063847bf93babf5d829998534670f97e0bca631b982df8b6b7b8a0756b74e,situational
+20261223-scenes-run,astra-priority-2212-173,128,128,a1f76e16ab06fe9524534cdb5b02027f912dfbdc86a33bffd2c7e653aea6407f,pick
+20261223-scenes-run,astra-priority-2212-174,128,128,1fcfea2081029de75047a6c97553d5866bb0741c6abddd2ec5482db361c16fc4,situational
+20261223-scenes-run,astra-priority-2212-175,128,128,e51e1915a2b2b957a50577c8b80215534adcdeabb53455b904d24e7add723c93,situational
+20261223-scenes-run,astra-priority-2212-176,128,128,b4482c069c125436fc41bef3c43bbe69d3a59be8be415d82167924ad843d8df9,situational
+20261223-scenes-run,astra-priority-2212-177,128,128,1b20b14670ef6a103a84eac7cbe457a1760796815bfd65a8c0baae53f6d75d81,situational
+20261223-scenes-run,astra-priority-2212-178,128,128,133ab68df9d370a6450caf4a5cf2ce7cea7114a10248fece2fa1881b4534bf64,situational
+20261223-scenes-run,astra-priority-2212-179,128,128,fbbf35474bcbee54f7de01e12e0b6bbae53290bda16bcaca48eb380cb237876a,hold
+20261223-scenes-run,astra-priority-2212-180,128,128,d93cc523b912befbbf20b774026b9a4b242bae1f5a66a89fe0f711028b604c8b,situational
+20261223-scenes-run,astra-priority-2212-181,128,128,93560095a89af3a3a199b57f0614bd20b2ef92819c674c64cc58d820fe27fbb0,situational
+20261223-scenes-run,astra-priority-2212-182,128,128,252176ce95ef49ae507dec612b3b81d9b66ca5166f154ef982ead3e9bbfd140d,pick
+20261223-scenes-run,astra-priority-2212-197,128,128,70446cb43de3eb6fde67831731aefd97f04ada0b0f7c5e7dbcd5145fef0a5c5b,hold
+20261223-scenes-run,astra-priority-2212-198,128,128,9d8d2c1e99eed5e6346d0fb1a9c1b9c497b4c5361e239049fc704daf273bd593,situational
+20261223-scenes-run,astra-priority-2212-199,128,128,bac7a7add501ee681a67544e1b4ab0d6a2e13ca628975aede5e36ed1e3565af0,pick
+20261223-scenes-run,astra-priority-2212-200,128,128,d20ddadb4ad601e074de3b1b22dc5c244ad1fb493b3bf64e3b47cea6796a09bc,pick
+20261223-scenes-run,astra-priority-2212-201,128,128,02f135b8957438d13fef13b4f00134b5e0663511a37aab549c6d32925f391b36,situational
+20261223-scenes-run,astra-priority-2212-202,128,128,e7e6f7de28c9243017dd700c1369fb8f4cf9efd6537a6681ce4f809b8f342810,situational
+20261223-scenes-run,astra-priority-2212-203,128,128,eb02e187baa6c2036d6247eaa0d8eb8d5be63eb00c01195614495232ab4c85aa,situational
+20261223-scenes-run,astra-priority-2212-204,128,128,8928fba08faac8d9d885432733820264a830cdb7336be228c99eee15f959a0ab,hold
+20261223-scenes-run,astra-priority-2212-205,128,128,7c28dbe01542de2c0b732f2f5db39a74e9f5cdcd63830c847e1f5d6c9981a93d,hold
+20261223-scenes-run,astra-priority-2212-206,128,128,9832027ea046265d34c1d4e689992be938b8c3bc0195660b3d514b7b2f2d0fdf,situational
+20261223-scenes-run,astra-priority-2212-207,128,128,7811a46ec23c50b4e7175ecd6d47345cf08d9985db2ed81a10a1a1cd488ff4c0,pick
+20261223-scenes-run,astra-priority-2212-208,128,128,6e01a714feaf4d46bd5ae1b2ff61b764c0fbfa06e096f42628529de7b67fb353,hold
+20261223-scenes-run,astra-priority-2212-209,128,128,12e6539a23d501b2a67a3613bfc07776741c059dcc3df1ec73eaa068e7082082,situational
+20261223-scenes-run,astra-priority-2212-210,128,128,fb944fe672d07739c91165583f462dc684c6cb1bea11280a73eb1007bea122d8,situational
+20261223-scenes-run,astra-priority-2212-127,192,192,b6a6a5842202c05c474b56f5fc4be43249180040a45d0494f2a2f726399d7fdf,pick
+20261223-scenes-run,astra-priority-2212-128,192,192,a04c5fe63156c66c7cc15576a63d3b1ad8b3fd87271a82edbb01416777b7ad64,situational
+20261223-scenes-run,astra-priority-2212-129,192,192,d5cb22834bcac4b2acdbe6b496ecfe8256f2bec2a0272e7e144078d6ed819045,pick
+20261223-scenes-run,astra-priority-2212-130,192,192,e20973c4cefdef3af8a4fd6816432350dcec266738675370c0e47d9d8d525700,situational
+20261223-scenes-run,astra-priority-2212-131,192,192,4be4b42c57f518dbd50c0925607edcb99affa55ab30484d149a341c0156e1504,pick
+20261223-scenes-run,astra-priority-2212-132,192,192,499a5969f0d759aedee191ac81cc52b7e31214853430e715c4c5e771c25481e9,pick
+20261223-scenes-run,astra-priority-2212-133,192,192,92362bcea5c290e0330fb3961bd1bf23d948b0077d059868c4a3590b80ec4584,pick
+20261223-scenes-run,astra-priority-2212-134,192,192,0920209a995ff85063a9040180e090853d3d960f92563532be76e0d63fd7e01e,situational
+20261223-scenes-run,astra-priority-2212-135,192,192,9e0c89027812a91e7f1cae9cccf1c73de3c96ad9a36e6c4fe0daa4cdf65a5c75,pick
+20261223-scenes-run,astra-priority-2212-136,192,192,0749f49b94cd3221b6971f2fd1d32528d280541ada532f7540d218aae46299b2,pick
+20261223-scenes-run,astra-priority-2212-137,192,192,e82c65028bdc5af3706d9cafc658199443dcbb7115e1e683f9b1e6f54a21d758,situational
+20261223-scenes-run,astra-priority-2212-138,192,192,9d4620e65a8c5a21feb14c97fe976a31dbb725f047660f99af4bb99b93edc2c5,hold
+20261223-scenes-run,astra-priority-2212-139,192,192,34f3067342c3c7aba30b6fc8d8b218e26ac5ea53519abd9117fcbea20861b87d,pick
+20261223-scenes-run,astra-priority-2212-140,192,192,cc2ecc3b4cdcb80620422c27a9ad0a80ed7ef0534a7396895c5a5d653585416d,pick
+20261223-scenes-run,astra-priority-2212-155,192,192,2c888ca7bdf13fa86b65510121f4caeecd1f332f4d6d2a845fc1f005912096e4,situational
+20261223-scenes-run,astra-priority-2212-156,192,192,ffbde6bbe23dbe3807fe04456e295f47dcbf06e7b8f5a6ba408d4eac01718580,pick
+20261223-scenes-run,astra-priority-2212-157,192,192,23aa4fa3c4a58d8812ea0a9916f4945668e7a0c6b477ea1200f647bb57eb570b,pick
+20261223-scenes-run,astra-priority-2212-158,192,192,ccbb9264e31cc094ce2a19bdc3bd8e0e86dfb22dd93f4e0319eb530c50feb002,pick
+20261223-scenes-run,astra-priority-2212-159,192,192,4b23e2466fa985562ba3b13e97ddf3c6a2a74374f845b939ab972f3599099652,pick
+20261223-scenes-run,astra-priority-2212-160,192,192,4117b244fe338192e42171bfa53c5afc68bb04f90f790fa9a11ca9e948b47cbe,pick
+20261223-scenes-run,astra-priority-2212-161,192,192,6acfefcf6b9c1695bc7d11a89d407c49949793c1e1ae912fc88622f7508a4944,pick
+20261223-scenes-run,astra-priority-2212-162,192,192,e71dd2e9ee6efa0a595eecc74e565c2a5cf9b1b9ab71dc27e8d637125791556a,pick
+20261223-scenes-run,astra-priority-2212-163,192,192,6cd104810ed160a7794a422733c9079c2590f6a746fa3819bec47006b38ef61a,pick
+20261223-scenes-run,astra-priority-2212-164,192,192,e7746ee0d2955f2d451aa7be696db2bd91ce7c705a0d3c871b4b9fd289149ba7,pick
+20261223-scenes-run,astra-priority-2212-165,192,192,cce2485ba4d8241f39409bb226336d23aec59423102122894f99fd13ef77acfa,situational
+20261223-scenes-run,astra-priority-2212-166,192,192,62c6df9e5cdd9706321885de5b5ff10ee0f55aaa6df2dad61139a66f35672e30,pick
+20261223-scenes-run,astra-priority-2212-167,192,192,c14de4034bf56a4f73b0bff4e60a86b7d668adb8d31a14928e58996f30bdd57b,pick
+20261223-scenes-run,astra-priority-2212-168,192,192,345c89ca5d3dbd7069efa19e7efe79d7c6cd7692f9d3cc159b2d74adf75313de,situational
+20261223-scenes-run,astra-priority-2212-183,192,192,7e4af5c1d884e6c268d9ffe9b7eaed65c3002cb6232e74f07104f292f8488255,pick
+20261223-scenes-run,astra-priority-2212-184,192,192,9542f680f520cbf36338382a1a3b438936d4852e07e589f4d5ed3598ed7124ad,pick
+20261223-scenes-run,astra-priority-2212-185,192,192,67e03f8da0628c557df1e37135186a96b13eac0364e00c59f6d224422f191c19,pick
+20261223-scenes-run,astra-priority-2212-186,192,192,6f3f05a6ce4bf414d2850d7ecdc289332449d6aa3fcda1043e2b3dc9a82fb15d,pick
+20261223-scenes-run,astra-priority-2212-187,192,192,088f047f3fcb2325c32f21e983061accf8cdd6c98e6dbbb3653a785df33cc953,pick
+20261223-scenes-run,astra-priority-2212-188,192,192,1a8b9f24f2c07a5fb9139cb112cae67bab90549a064feb9fbbdab5b47a28c86a,pick
+20261223-scenes-run,astra-priority-2212-190,192,192,bf1ee63c577406bf862c84787adac04bd9c92114f7181aa9916e10727c53344c,pick
+20261223-scenes-run,astra-priority-2212-191,192,192,26ebaa3ccdbd8f38a4c191df1215b448cc9b2ffe4eed85f05b09723da9c062a0,pick
+20261223-scenes-run,astra-priority-2212-192,192,192,5064db5f39807772c632e1a348b2480c8bc7979b1524ea2e5cec3a6db0804bee,pick
+20261223-scenes-run,astra-priority-2212-193,192,192,dcb2ebe835e1e2ff5fac95fccdf8041a898b32c4ea0141ccea01b9424411a32f,pick
+20261223-scenes-run,astra-priority-2212-194,192,192,88633d9d8f187a4ada391b85f3b8502b2afe92fef4e45f74c999e4b8ffbbcf12,pick
+20261223-scenes-run,astra-priority-2212-195,192,192,390a297eef5f06d98c92a3c97d8e9614dc7dce3f4fdd3a83efa3dd1ab4072536,pick
+20261223-scenes-run,astra-priority-2212-196,192,192,88ace9ddc5ba5ec59e280ef54b8bd4e68c1a239b649128f2b8c0a170e96c6313,pick
+20261223-scenes-run,astra-priority-2212-211,192,192,609eeaabc1d6ce14cf019d4c1e7d54265832582de4f18a64a96e547295765907,situational
+20261223-scenes-run,astra-priority-2212-212,192,192,cc583eb2c371c5dd159b2e382c7c869f0ed9de6de0cdb6e9ea1884343d6479ed,pick
+20261223-scenes-run,astra-priority-2212-213,192,192,b7acf075336482b66cb3f72d49da1a02e7e069627e9ccf7b31544c7603186334,pick
+20261223-scenes-run,astra-priority-2212-214,192,192,11c8acca3c3ce233d25e8767e7db2e12d69ee41966de70e50dbd972d48b81375,situational
+20261223-scenes-run,astra-priority-2212-215,192,192,bc2df30d4c8b7938fc8a139f5ef5d0248aa4a81166377b550d98cf5101776746,pick
+20261223-scenes-run,astra-priority-2212-216,192,192,1f52b7d02bcee1e3ae60bf557f1b31e6e660cea3cfe82670aee1a18bb554a11c,pick
+20261223-scenes-run,astra-priority-2212-217,192,192,c7a0eeffc00151f99271d23b70962ea82e1ac661a649eb998be7bc0ddf68783c,pick
+20261223-scenes-run,astra-priority-2212-218,192,192,aa50b2a9edee05f839e95af93a037ce4d7d2bf744ab45e8ef037cacb8aea4076,pick
+20261223-scenes-run,astra-priority-2212-219,192,192,5131b2deb99f590a3742f3afbcfb654151fde1a982631428c3e769139e0385e4,pick
+20261223-scenes-run,astra-priority-2212-220,192,192,1e175dee3ad94fcda9369156434cef4839821e3dfdbcd1c41b07a84aff3ae1c2,pick
+20261223-scenes-run,astra-priority-2212-221,192,192,58aae9fd5ee4cc4d345bf2e2e06dfcb5eebb1b71635a795d15beb0181dc3cc2f,situational
+20261223-scenes-run,astra-priority-2212-222,192,192,b6f49d60afe424a8912b41f358370c6d87bbf216118161a4a97a5a15c9dfa49b,pick
+20261223-scenes-run,astra-priority-2212-223,192,192,aadb85eb02cc51bc7fc0a475d9a2e577fc8e21a56d4ad04f6c882818dcd1ab6e,pick
+20261223-scenes-run,astra-priority-2212-224,192,192,9851cabf7f7631a0284386682075420aebd3de35fd3c1b8d75b66a93314a0b94,pick
+20261223-terra-side-elevation-spread,side-elevation-001,128,128,dcbb4d2135fb8407d281d0f64d1032c4d4f889ff3310e7672eea08ba7dbd80b1,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-002,128,128,ce5597137565c349f2194c3ee7df0316d0f8bae318dee4be36b11c43af22e079,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-025,128,128,08ec4259d0519302791f0cfe253f07a58f51fbb71925a49ee3eaf053e0c8f3da,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-026,128,128,908f1c7898e5147ef7e20cbd3f6589c752a51ea3c6e24409c2f73d3f9898261f,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-103,128,128,c64a352a652198c93f1fcc5e50bef898e6820f1a4c525c22fc3516a5ac5d4a79,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-104,128,128,7b773b62aaf49223ace1e72ea35e44026a5b2b5f6192d5cab5a25a008099db99,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-127,128,128,846eabe41b54608c1419dc4d59a960b93ba79cc851f19ebb47a7aacae222a71b,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-128,128,128,780635245747f6a35b467dd89cc7e006f08f050feecd66ad2d8e93afb949d05e,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-205,128,128,253e7becf8b367a8e5659873e86c184e19b6044dc62eb94f656283a26c0caa34,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-206,128,128,0f0f4a308d288c5218bea74bb8bc520e065c4fabd21ed6b3efb9eb7d93943e41,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-307,128,128,77313903365f360238b381b6b077e1fd2560420df5ea5a770e27dcc157189375,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-308,128,128,fb45d5ff80b963ee9023fc30f4ede418cf62a7f55205ab9648190697f75651c3,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-009,192,192,9e1490bd00391efb95ec219172484316d1e3d2f322a6248a7052f6f8aa8e11d3,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-010,192,192,00f5b890ee7dc8d155cdcdaaad8c21086967da9e972229982179d6e810864104,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-111,192,192,228508f9948355cf7fbd58e40501d11f4439c721aa4859e21529e50abab561b2,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-112,192,192,dabf5b6467fbdcd49cb64d2f58c250e07ea8f8e560a727a0204a0767e2c038e4,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-214,192,192,594454e4b65877e71a119e255e7cc221c030fde743f073669820f3b09fb1c367,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-291,192,192,7d30ce084cfdc2578e488b6294f2b34e7e8cfe452fb4a2ba9ef7b82ebe363f8f,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-292,192,192,9bafea387edc50d7299add6186cdbd9227a3cf767c4810a6e59a08feae8c7b20,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-315,192,192,1f2fa2105b08917348d7fd1a6af2d15ca756493f8fc145733f0774b6f0706ff5,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-316,192,192,f87071a92aa11396cc7c947e34f7a04d5aea994e14665eaf9efc978c32eda7f7,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-017,256,256,82c9b0c5cc7f26f4c409d35dfd640d25f88232d7a4ffae97872812cb479de53e,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-018,256,256,8c1460e0490f73c8495c65200f55ab70e82179b77a1e5f2591ededb1f0a1965a,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-119,256,256,1a647288c4e0067dfd87d73dbadc8e5fd1530147e31ae848b185cf9c1f952e6b,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-120,256,256,b040a32f8cdbbd426b457ef03e07d4d1cb492e9312519881587108b78a7f2aa5,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-197,256,256,31505ad51f1b210958cf0986edb36e4ca5560fdbe571fbbf7365494ee53d029f,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-198,256,256,18742328bc5a6f99d65264fcd56e4e1195f2ba5763dbfaa730d43838f6def943,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-221,256,256,c83d24181b2902590e6919425cfe8a59dd3682bd611b1b68543edbf10a88e4f4,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-222,256,256,04f053a593befd5fdc38ac2fc5b493a082565735e927cd93d8ef911a99e1ed53,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-299,256,256,ff4bcc4f52fc1a6fe0a2c35aa122f4c7bd32d75a8c6820d79ca1c130dc8400d6,native capture; no individual verdict recorded here
+20261223-terra-side-elevation-spread,side-elevation-300,256,256,3f2d2f39178f231fbd73717aa9501fb9f51d178b42be90cb74c6cecf58ff9f0e,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-025,64,16,bc462223b65d27893d7b56dd065e8373b557a07ef9597de04a02d7ac32fadcee,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-030,16,64,92131c304006ecda52a5a0bf82c61ed0e727650f1dc4eab399f1c8b2e81982a5,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-091,64,16,7640b226e6ea76d1740b66048211c6de417bd62df11f38816a55f379cf743ea3,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-096,16,64,97c2c5465d8bda5087df9dca2c3dc1dad9b183818242daefd91001af46b33ba3,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-015,63,21,793749088888c3db948b82ca1b4a018652e006a82e66a00ab5ce43182894bbd2,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-020,21,63,85d9cf059a364af961a3d0514bc76dd3df7fc955eef723607b5392f3c51cf199,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-081,63,21,bd69bbe46473971c62d69f2393e3c4552097f18488caa41f9e0144bc1f44452a,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-086,21,63,063cbe369f161a4a057aa97db7b22c6dd32eccd98b18cd7d183187e984859864,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-005,64,32,cb0cda45a53e44b09e26339268b405e118fd7223b401a77c242e572aa7fe0bd9,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-010,32,64,73c1c2c9f08b8d8e0deb706207870381d91b51890aaf0d0cbaf567d1509fb4d7,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-111,64,32,7849bcf6a3a34ea6d3eb57615889870696eeb2e9297c8ec1e3858f52fb4578ed,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-116,32,64,a230997f7590fd1fa067ea9ff8f4d5bcb049565b0d69ad2b420a939519f327b7,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-024,96,24,4bf2f75d9d2b34a71fbd29bf523a8fff17ed63c387b741b4c84340e4ac5476f0,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-029,24,96,e18b4e223ef22004ba56a5d17103602559983ba65beb808be2e3f63f283c750f,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-090,96,24,845b4411a5894c50026da55746206a6851cea775824ed687b475ba1a888cb5f6,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-095,24,96,4c997c13c08d9178a3c9bdd2ec6d33203ca48e92632b2820b70e19481f596ec9,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-014,96,32,58913fdfc4dba2d179d1c68486cac57d2ae3e9f045097198c60da18b393ce585,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-019,32,96,59a7be475a192d5f1883c963de7cad5e807cb8c5a5bfef77191c2ce822545384,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-035,64,48,810c022eec8ce34a93aac3a938a98b6c5acbe998921c94c2be6e9dd151bd1e08,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-040,48,64,17b0bf08d06a44a4a3877a80b63fd38e3e7bef4432523f8ad70033b34ffbb76d,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-085,32,96,86bf3ae5cca0903ce6b3e973029c37fb61dbfe294202f9bc9df609061caac088,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-101,64,48,22d11021017ab3b1fd2d19051b6b6e10cf74179e120daa9593833c2a7462d830,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-106,48,64,5aaebd16a2440c48166ca3a84c1f66c3a5c9c6ad42c8aa2a06f6606b4e2c7a80,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-120,96,32,50cba4c14c32a3b9593c7967473363e2f4528a453ff34f63954d85c613365026,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-023,128,32,52e329f545d8bdb761af981c1a1cf8b7d8c7d538f7cff4e86e66ba6836f6d0cd,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-028,32,128,3900e7dc8adc850a5fa36fa382ee60c32b4181e60b23d96110584c2ef67d965a,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-089,128,32,1d22295966418d0c216c95a415a54c2d43290d4bceaf6e96e1ab2ddab00b1760,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-094,32,128,6b5f2ce71016e6d4aa8dc5b1081b8dd9b55e95973ac809995081084d9e136f5d,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-004,96,48,480d55fda8e94fe13a8157895f4108b361d0b67ab019aea9b5307dca69c51a98,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-009,48,96,36058fbfbf30cdb1a4c22a50ab9451622df4c0dfde58307f89ca5dee627939d8,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-110,96,48,abb0af1f7ad5d12a953a05cf70872e2f976e9c748ee5361b1332369b82111d76,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-115,48,96,3a20f8783425bf08c0dca7fd3edab03eac03d8647f6c678eed1ae90c0f55971a,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-013,126,42,44b5e7122d74e79b0f18cec6505acf2ac747e452b8ad69871bb6ab970ba7d409,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-018,42,126,ffe49f350f28bbbfa1656f1392a6dce9a4e1f77ad5a4539ddf64680636a5878b,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-084,42,126,c0fc7b9cf52c45b095173bb747a0ad3f2498277b111cfad1d2afe0702dd7d6ac,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-119,126,42,2f0eec8ce67361ad14c4d343bcac2056f6cb8b39bf659a60fd6bc06d949c3098,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-034,96,72,11f0833d8f6fb4b0c2dcec336b08fceb9e5cc8f1385287a0329b2c9153f4f8f5,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-039,72,96,ab7dd32cc85e1add8e8c79ed8e3022d22df1c1b7335c353e974754e3cbcfeb43,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-100,96,72,dec01356cffad083a505141457ad76edebc83390c1e659c1a861841428837cd6,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-105,72,96,fbec565c0bed9db511a3fc24083bc334cc005e00f899dee3c15169c4f707b352,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-003,128,64,c49a19c344276245fda7f5e6462ffb95a8dfa21ee2cc90160f5ab907612bc2cf,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-008,64,128,1eaf8e22f15cb3fa3e6458016de9477490ee9fb9ed42b57406441f97e93cba9f,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-109,128,64,432c30ee249a966e0189a5958a045eddc010560e24438bee61dca5e176f82e1d,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-114,64,128,7027d9285a5dc04e15072620f3b04559500f477f4b954db50cee5c16d245356d,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-022,192,48,1d2eb37b442764395e939b2b4f1e9f5d69cf6e50cc408b583d167d07ca74f8b5,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-027,48,192,f186e74590fb13e956e98b7a708ecedb25d14e9c0c54fc2bfc951574b50d7b10,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-088,192,48,37a6e0d2107858a06963a755af159430f426c1d7cac4f27e25960bd666b7a3f9,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-093,48,192,f1b8436627777dfd9e72f00c3a654b63608683cc62a33818cf53801313484dd6,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-012,192,64,279a813fe985e1abef9cf2cd3336242b9039d369ca608f8b1cee58cd16ab9db1,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-017,64,192,20e2a12a4749b62309467ae30dafa1575f0eb76543ddaf80ebc6375727b1c7ae,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-033,128,96,af936c2c76ddff1b17a027726030e9c9704e8eb98e36c85e11046a7fb67e3be8,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-038,96,128,ddb74e1033e26ffbd1add500927a7231172c44ba42e7598557240d35b736f18e,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-083,64,192,9082b03d7d3b5cc5f997aac53639cb7c8a26f9e58f7445897cd0b19bf050c661,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-099,128,96,4c91dab18d75f20955479f6310375534bf3ad1edd3f727c3dbf66994e775aed1,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-104,96,128,822296d7b52bbc401c5ca8cc5882cec7415c842bc7ddd1dc88feb1584366348e,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-118,192,64,19f92d3a6c566bce36e5c08ec6e665ef80374f3b3ac46a5b9ec10b61c3448ff7,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-021,256,64,b9645bbe9e00b00f9b29492ddfd48b1d971a816f118a9fd1c5f30c8d69fbb401,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-026,64,256,35b24a126fde83e7df044d608c51cc182afdc2b18cc763494ac6be12908ee65f,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-087,256,64,75a8ae7e0956bc62a9a18f0e407794a158163aea9e7e1b133d73c31a7170518e,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-092,64,256,28ad1a54e88354ca5b5573515df9e87e1613e55f3063b0cc8a0f322a700afb6e,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-002,192,96,c16bcff79d05def8695611339ba0925d0ba542b75f7828590bfcb3e4e0be22eb,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-007,96,192,f4e5c2e70f514f3c501ac7aba46ae12113125946fbcfc625c2dc47e286bdfcf8,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-108,192,96,3b15384e8ba5d50217fac33b714bcada1b285829a7edd6c3248c5f141795abc3,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-113,96,192,54975dc97c3cd5be6303d17d194fce39fcdcc9e0467c7017e2d6bddf1b56e253,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-011,255,85,51e3dc841ed19dc5fb673f8f0158ab9c5937d35935362997317d06580130f1b8,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-016,85,255,58d9b7e9d5aba9bd605eee2dfad6599c610ef0581410673b8cbfbae1da1d17c8,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-082,85,255,6440a2f42611ba0ac5c3b2b1f69ad64ac0a865e67801f9d1fd4ab6f4d43ec6d8,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-117,255,85,d49dcfdfa44df48a15a72479dac9a92c1c12b413da317f53e224878b8c2505ad,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-032,192,144,c9e4b68812936bbb7f0a5e8f3637e8c25e81d69c6881869e47545dfd5aae639d,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-037,144,192,b5a40cc5096c05f4080a4a35fbc05d29faf4e06e69366856253afb7d9053202c,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-098,192,144,adf2117a3e661d66628a7f5df4cdb504fa89178ff2bbb9924bbf669bacb26df2,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-103,144,192,421341b6a0690f1a5d1c15f07d78e97871fbdda727de25583de36adad39eefc2,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-001,256,128,0bd189be567665a6a91097d5396245291877586db5f6d12d6d6c3fba0c4188b0,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-006,128,256,58f3cc3de680677e279845535152c231732c872955cdf9fca5078c853d11ea7d,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-107,256,128,a437535b4dcb18c12fbf0252558616dfa77a59a36a4451ca8cd144bf5aef974b,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-112,128,256,251fca14622821d2224e4f76a3d8da2cd604a3ff24fe1469614bdfae1e34e244,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-031,256,192,4c2683ef9e67da3460a831fff47a9033af24387036499fc9d9939911348531f1,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-036,192,256,f5bbef37fc702b0ce108a4b3dd8a23cbc8152b5db0834b2123c02659a666fdd1,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-097,256,192,0c8357b799c49f3379f1e708d3abaada280523f049aa71f1b761291fa4eaedf3,native capture; no individual verdict recorded here
+20261223-terra-ratio-64-256,terra-compact-102,192,256,e8646d467edf2fa40724c3daf571bbfd65cf755085cefb9fe680b4638cb6969c,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-011,768,192,a23e68d672349ae2666a11dd597c7ab3a4180bd73b20d7a58db8c22c3d8a1ee9,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-013,192,768,8ff81624526c379764ddcdd995e2dbab942cc765e12df7eb43aaa1caa1fc72cf,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-045,768,192,e789de49d4339e3392ba659473e3d8980097303895021944cbe5615c7a93fbf7,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-047,192,768,d93f736c29fceed38dcb9dd89c13fc9bdabb0dcf83b5d7e7d6e2a30df37e3f0d,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-007,768,256,64401a85976328f2bf06bc4cb3a1b04ccc013e21061e86327587db2ec2490282,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-009,256,768,19eb9e54773b4b0c0c0239de49fc27d91b841ec6fefa323ec4205e065e208bd6,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-041,768,256,2727f13e698cee65515cdc935ea3a6f91527ded5dc3e5ce9e7a9518f51abf1f5,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-043,256,768,8a8edb5e8508da688434fa72dc67206576ef88c74eb20342f45f9c9765caee14,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-012,1024,256,e40e171c76466325be41bf16bcbab5aaede3734e97206f932fd4259031e59515,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-046,1024,256,be633fa9d6768d2f069363abbee104c08c03b02d9c6c6bb9ab1763279e66ac15,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-048,256,1024,61f6548343d620a491acfbd24c4bb8409596ca133f10b542ad51f7d6dcf2d8ba,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-003,768,384,1f4362c6eec514fb342d39464de570ca41da5970c3c222da7544fb9ee396c3a4,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-005,384,768,84caa8468c7a06cf18b9119d6264aa113a9b5c76a775f9e6f6e8c565762ba914,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-057,768,384,f8df95c269f130c8c790be9bf027c5390dda2d52cfd053a229ae632e4c9b0465,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-059,384,768,ea8d5a639fcb970d7c7cecdf5360f157f39fd43bec85a039d0d00a9c9d5534af,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-015,640,480,b3d14b31a8b17d669a17f7f5242d69490140e922b1b136fbbc932428cbdf0889,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-016,480,640,07258325d36766c37c9b123830815c1e0a878d8a2e8af944e2d6cb56485b7434,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-049,640,480,fce1af5857cd7ae3ce760acc7ee4fcfebf97379d664420c3dd6913503f60ea7d,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-050,480,640,8141ec786209c41dda0abb0a42e102b29498be1854c6e96142e4dc9147355b72,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-008,1023,341,7dfbdfae8a28add24ddf16940d107d4bc2dd78bc1d7dcc0090eff6fd2d195859,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-010,341,1023,4fefe5ec91aa3f5c4dd93062a95d256415d68803a96b5697b2855a4a1729322c,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-042,1023,341,6366a97e8aeb615b4f926020e0b926dfc88edbe48a762eb506d160d878659f2d,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-044,341,1023,1671cb30aa430375f6cacf57121ea1aad915f251ea3240f2c324c6bd362cce13,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-017,800,600,96272f0082975aadd1271e3399b7c5892fd6a277a7fb8e78d28dbe6a56a82cfc,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-018,600,800,c0262e388f2f49f34fe7603202d9990effcf2b8a5a500b4df8eb8cf1f7798535,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-051,800,600,2b4e69d2bd953ef71e62297ca01daa8469c6cc941c361bfaa70f7427d0ddb9ba,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-052,600,800,2388e13dacd4550445c9f6ab64862f8f923979783525e6e04bd650222d3cd024,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-004,1024,512,1e9d21f4af5fc7430894b757612f79331a2d9ad4a703fb6e916aa1c631ba8391,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-006,512,1024,a4cc15c17cff2969a40ee80093597d1035986e57080fcacc2af524b6f4b7d623,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-058,1024,512,4041dc4568ee4422e0b264502651db544fec755af0362086185831b81ed5175b,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-060,512,1024,145779a32bbbdbc3ab54393864011aaa2d31f8f67d2793516fd52e18e9c02f17,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-001,768,768,a9c9feb0c50cd3ea2ab453f1ea8c5530113530d6c283569bea0abca5080d4309,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-055,768,768,e9f323ef766ec7ac5945d36ada796540034ef6fea29c76ed82088d4d7f85afb8,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-019,1024,768,4169b42e5c27ab56bac3ef6065fd7c5adea92d5cbd91757308c2d9d7f4622673,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-020,768,1024,818c1dc6d962b4dc4444751dffd90bd99ee5397121dcf0a20e6cb3076a44c85b,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-053,1024,768,a1a70bb69602d77a397e5d29c8d0e40ad215dc448f361da767ddc9f4c5c43580,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-054,768,1024,4019927a2b4981151049b39017ee5937f7e8dc31d0dd53605b8626c15ab37484,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-002,1024,1024,1ab3c7ff6464ca9067b8c62516de5844f3ce2dd71012a214a45ee6735bf420c4,native capture; no individual verdict recorded here
+20261223-terra-ratio-768-1024,terra-xl-056,1024,1024,3aa28c769cfe68f2fdf30df66ee3b596cd5b8a4434fa20620fedbb780f2718ea,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0097,128,32,f1a4f7d4e5baf1a3f8dd2e503f98a29f9efcbe1bd834bac76060866c7758023b,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0361,32,128,64e552bc71488d0cdd2ddd885aac1e1705a53278dea220340f43dccdb7aba2f8,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0001,128,64,0d026da7d8aa38ecefa302c718c16d2cd0795a45beb795368540ac220d418b1d,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0057,128,64,7ac3c1f9d8d714ae9bb35426cf0b6fc0788339d99203fc496547e504b45449ad,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0117,128,64,1f5ab86f36be973b7ce6ee077bc73fc110d209bb7ff6af6fe19705560675a3c9,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0141,128,64,80e5d4a8473641c81876a1f14f324b818b61d7846cb85065b677f3762803a023,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0513,128,64,8e679d289a60e768bbfe03cc503d52cca13a7837e2d37e0b8db19eb709eb1b2d,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0569,128,64,749d960b7152d5d0eae6cb19ecdac8a5e6e2e5671853b515eef4ceb27267d273,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0613,128,64,77df0dc51de722cb5d41898cea107000a8365f522f551e20fc811938106d49c4,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0146,96,128,7ce6209d74401d702c045c2aba40396f066d02d46e2f04cb7e00a8061470ff58,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0154,96,128,28239267ab9438d615c5d48517c429f4807219466618d4c48ff5db53aa46d81d,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0198,96,128,959127844041ead518e17d469ae2ff514a7ceebdd5b7d07a1ee1fd9e4b568bc6,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0206,96,128,794affdef9f6841a333d3805c45c3e3cda7c2f7ca85b3fd5043ebac440f2746d,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0642,96,128,3110028eef9f71e09b1af94c2f68feeb15451f8a8f4b187586b1b55c8611520e,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0650,96,128,f9211ac022913b5367595bebe16814663b2acd5d3cfe244a1babd160805cb33d,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0694,96,128,97909287b97e4474066d1f01ddafbaff17f3ac7d030c4034177531794c30974a,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0229,256,64,9dd9f3d9cad0a1f4403d970611040bf12e34562576f8c6bcbbf1303e8a1b3e04,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0384,256,128,654dfbe25ff11c3758c7ec9974b56db86052f66eeea3d2e901d82d256c496363,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0772,256,128,70df0c0f8fee76d8daf31df3138874bb20ac9a778f29c69fd948b4c59419b2cc,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0816,256,128,c221c14f3c0c916137ef1f21696ec5efaec30eeb8124218bb35c8aaadbc6a2b0,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0908,256,128,54bb59779e5c96126bccf1d462d0b1438aba1d8b06faf619e80f0c677e5ae408,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0972,256,128,f34d031195c302b97881fd2dd3e8f4dc08938829dff96a1fdb7fcf4e55465c20,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-1000,256,128,ad16d56338cb28cf845a4507b8670cf15e5b7cf12160734737184aecd9d53c88,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0035,256,192,4408e99b79fbbcdf8dfbb0171a34e05216924a19f382b832d8a493682d272680,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0039,256,192,a2e0a29b54993a1801f168cec578c2b66d7802421984becbf8569f140c2714cc,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0043,256,192,418949ef6cbd391b2f16f9b66895cd8149e95b4555f2b3e76d869b8f4b16f42d,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0047,256,192,04351dc9f32ec5486d231e9f2aaf9ae13ba371cfe1978ce6ee5b1ad2bfd0dc79,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0551,256,192,d2d4fd095e058d47762b2d62881aa1cc3c297c1e5409c802234d43b368741934,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0555,256,192,655723724b9507ae8407ceb556f37f35174630fdcb06f4f9e4f637b0c5c08d36,native capture; no individual verdict recorded here
+20261223-terra-cyber-industrial-districts,cyber-district-0559,256,192,44821de8b587838ebc5a739a7d5e203a97234d1d23e794d3a8f7527247079924,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-070,384,192,be5861d8a21abfd2f577606362a488c0827708fbaa3e9787b7edd909c9a780b8,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-071,384,192,20bd422406e20dc215e314215f5ea408cd98cd2f2e5312101fe74f97e3f25ec8,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-091,384,192,d85029023cc8cb901e1149ec474500a590e9a8f8bfeb0e825395678f1baf4641,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-134,192,384,6c882917b262afb5ba049fa6a1ad98fcbe46c21c83fa393a42b5b9e0652eb257,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-135,192,384,8237eb9850ff9b426c2782dcb76f2f5e3bfa93a47575c67172c48e2a2b38b607,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-137,192,384,4f4ae02fef12da3f9c9fb19e808cd83a93245e9eeb508160bf348685b1464d84,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-155,192,384,42ea456b5df114b8cb2c3231a6fc7f4c1784d946fa2059d0a008c89120b5dae6,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-102,512,256,0a2ae7dc2dcdc6e2779aa59d2546758786859585e2c80fffc230308707189200,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-103,512,256,06c085ae4a540242e30e59da2f0b6fde635695ab8fde37659a02db359022b46d,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-105,512,256,913c87d79e885d24ff6c0dc5af6fc589fb85dbefe65f9a6e669c6af103e13ad9,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-123,512,256,372464086f4042e6497c760da480b837d027580bd92f6f000a3cf2a1145965fe,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-166,256,512,5ab92c2e46a6d25faa424f43b04757ae9c31151b7fd46e0d726f7cff60617adf,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-169,256,512,83bae2c6cd908c60b30bb9031f5e1c27893cf1c16d7cdcffacb2dbab85ac6d10,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-187,256,512,5755e3598702d2b031763b58fe4cd307bd9695875bddc998a1b64a3a7e12574e,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-006,384,384,82385c7ad00210796deebb2b48388a880c87b8136a641223031d5ec616677366,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-007,384,384,cbabf0aecf7710bfc5dc9ce809f358478a21d8132282d676559fe6f1fa8df522,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-009,384,384,5a97950d354bb211551c9e282f4dbd006ac13064c470aa5142f1478382bed6ab,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-027,384,384,12dc40a86d381501723fa7ebff3e1cdc3b7baae3e6a0247fb15601cdffabfda8,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-038,512,512,ed4c74057e99103c797c884b884c6787fca35c2d57c1718b43436209f55ab97d,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-039,512,512,7986b1261f1e3293fc7d75624c2da8d9bb34f98c6735a41c4c71e09ad4d973eb,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-041,512,512,9ea2b2037685925cd5fadabbda214ab2fe0b4360ba2b7b0fa7d4141d131f1118,native capture; no individual verdict recorded here
+20261223-terra-scene-format-study-v2,terra-format-059,512,512,a8ebbd4f7c1ace47c80c6f12a6d034fa00eaf53ce36e77aa63b328dc98164fd7,native capture; no individual verdict recorded here
+20261223-underdeck-astra-scenes,underdeck-2312-scene-001,128,128,6041b94097f156ad5bbdef69d6bbdfb38c18b1ffe6630516802f373f444ffb63,native capture; no individual verdict recorded here
+20261223-underdeck-astra-scenes,underdeck-2312-scene-002,128,128,e89da3f7a34988cdef2ece829c49b50717b26696a87d500cb0ebc2b46af5deaa,native capture; no individual verdict recorded here
+20261223-underdeck-astra-scenes,underdeck-2312-scene-003,128,128,7ddd466596518b26f192707e4c8cb8fb9e09d1f8c50b8e391c6470138325cf89,native capture; no individual verdict recorded here
+20261223-underdeck-astra-scenes,underdeck-2312-scene-004,128,128,54c908ad9b6cb5a9413d28f5621ec0d00dff9271d2d9dd6ef496073927fd1864,native capture; no individual verdict recorded here
+20261223-underdeck-astra-scenes,underdeck-2312-scene-005,128,128,ba6cf8a13e84ed60224e71535fb2b6dffe8af21de1369f83c11181a5f83623e1,native capture; no individual verdict recorded here
+20261223-underdeck-astra-scenes,underdeck-2312-scene-006,128,128,23c3ce62edc373ef803cfb479d6cc75624554888108624662eeae75ae076c442,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-001,128,128,8af96d08c9782846fc511b207829f6bc725dd92d996219edc04274ebd6a1e5a3,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-002,128,128,7d1041862c78ae6850776f2277ed6630bf7c602fb789c3553a56ff3f17bda2e1,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-003,128,128,f26b73a88e64e70c5f9d948c1940cc36bcf9525b585f30fc909932a146b8667b,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-004,128,128,868457beb6defd718d7a7223e09f5d7878c94ece8f69cbf878d260db9d510546,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-005,128,128,9d52ef0c3192b6c3338414492e4d6415b66b8e75eca34d49a9e73b25dd2aefa8,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-006,128,128,134a171875b717734f5c858265d1c84fc620e7241b7b94e542342fa2534e51b3,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-001,128,128,c59c6e40765454a17ee8b72cdc682e42ea89ed64d2e2479591d1a50b0f2a5ef5,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-002,128,128,d3ec9fed0604043a92e37dfe9c4dcd3f37d9579da25947db73e57db9f43a72d5,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-003,128,128,8cc89fe139bb8bd4f2171e18ef2167c1271a6a5cf78cc4a86eaf535c83a406ba,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-004,128,128,0da9cd3d69e825316cf1cb9251006a9dbe4a22027ae4385d2d3a73580929c1a2,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-005,128,128,7d348c5d567c69d86a0d6878ca6994e018992d2f8fe9060e867a8942eae5989d,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-006,128,128,754bea289d2f76e3f32c837f25bdfcade3dde71a9dfc0806f93deb0fb2020ce6,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-007,192,192,b943e82f6274e489525c35c45e35e0572f29d65f66f50ea183b8b30b0695513b,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-008,192,192,dd514b2dd108f1d390338f02d2025a78afd534f5732bee58c77322bc2c9903ba,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-009,192,192,cfd23adc873823401713b866bc6fc2f1f2dfa4a8bb1cf548d9966b8a58889cd1,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-010,192,192,83e7ff4ad975ffbb4b9d36f15a8571c6fafac8398ce7f297d5dab78e2a50d4de,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-011,192,192,fc49c66568a9a2185b92ad362ba9787c83beb2ddc5204bb82105bdfff1122e8e,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-scene-012,192,192,9403ababe5c7480069c9142a8d22d09ce775eac108ffec8e55073292b95d349e,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-007,192,192,5a8acbafcc93f508d244e4c8c115e88a980b47a365f80df27656f2b9c9d29730,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-008,192,192,e65959f61d37a0e34154a19b20a04198b5e5c59e44318d521bb5ce3506eff397,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-009,192,192,fc773badcf0e7bd6703aaa0bffb83d5a60b5ff22a45e1f0d9ba12203df424c0e,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-010,192,192,f2e426918b772e88d970c2314603af7a05b15a881adfcd9b48abd6d49abd2803,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-011,192,192,0abd3c59237a4acdd32e91bdd826b70a600c9d39aa31fcfde8da325a4a133dfa,native capture; no individual verdict recorded here
+20261223-underdeck-terra-scenes,underdeck-2312-terra-scene-012,192,192,bf04aa53b46e104fba454a8a8d0cd940e6b8be65dddce7eb8f614412b8c9a2fb,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0004,64,128,0d36b6a884260dca531f6cef38a70226d534492be5bc9187a1337b718d5d43b9,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0019,64,128,0cd6c7e03dafd37eba481d86ba4adbca0be30fec7a2503df94e6bb03359682f4,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0034,64,128,40d2d212c6890aa4317dc9440872da5d62915e60084b9df9607de22897f742db,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0156,64,128,43f130151a7ea3e6d40ad441b80d6d9f6bd88af6c21a79400cc17342337a60d3,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0315,64,128,9005187f0be84c753c4a92fa1c88f907c17d4828b1ac7dafb42f4a30994a771d,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0476,64,128,7cc3b489663ef29da35de9c883f020556652c9732c714c6b7489da218b4e8765,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0117,128,256,dcd0fa5737c07bdaacd24e16fb230cb1c2b8f8c5aa01ecba6801679bd7b0a99c,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0118,128,256,ec131c66e3a9610320bb2fb29174d8a70ef6be6af494f6fd3bb03c4a93cad4b6,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0401,128,256,0b37573d6877d33fbad9b46a8c8024019759d2b2d650524815bc71ac2b44dda7,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0402,128,256,9cee7e1923f4b6cd01767f866acd7d630e4a342018eea7ff21697093fc2e7648,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0001,384,192,718a3eb751f64716a7573944b49c5ddba9b06d05f1acc58497d7caa846b468d1,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0003,192,384,0b91d8aa96ff759e3dec60492b4fa0815c100067d8117cad20680b7a4a2e609d,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0013,384,192,8518d7d64b65fe146644fa29e13412a95930988adccb47114184632248f61d33,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0016,384,192,3f140a51c2e868672678ebb5723caeb9c6aa56896962de4f40f86120b681031f,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0018,192,384,b29e6cd2176b00bbd477fe7188c9bf76d1cbd4328648c6204420862d9abd6d30,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0028,384,192,344f4baea92c5745adb8073af2e39d552e58a6597683591fa38a2abd717257b4,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0031,384,192,4dfc7c20ad0b320e6632ccc9c72c9f18b2dbcda6aec6cdce1f40789da99e7ce9,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0033,192,384,8f95f6202bdd916fe25931b9f68bcf5ff170b0bf876c1fe8045404fb1a695ee9,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0043,384,192,4da844a0a2d92079b5a901fc01f460889d8c5d57ee30a01cc3c0be33b2f97764,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0005,384,192,44f0f7caf4981ad632406cc39e444096d84eb75d8a02b964fd2fba1090ef0da8,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0006,384,192,7decfb5249843c8fc2bbc7d2071012e40ccdbaff971f717f16afdec942e92b99,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0017,384,192,5ec0a5172326314e5e68eb2c339ff8921b43253420ed1173d2e86328531c2f1e,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0107,192,384,d2318b402570a3b9ae4f697a07fd0069cacdc95b3197860f3dd452cc1d6dfffc,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0178,384,192,52ba5f63881781cba9c9ddc8572b5f6e0e9b86b97a9d6a808ae419ee41b26536,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0284,192,384,a977bd88ed4b988f682e7320ba6a28b94a7709e84dc83819626698dd00dfb5ce,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0337,384,192,ad125f6184641c552514bfb20226d636b39570f38099b8f7c3a3e1daf708da17,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0338,384,192,e1dc55f0866abf174e97a75ceeba7be922bbb846e9862c74ecef43d8cd70892c,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0427,192,384,5df91e4518334fd75c7b8017772ea3b6bd8e4bcf457c37cf7dd824ef4685786e,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0002,512,256,4b804326253a9f5d8c6df263835085282cea1126a02aad509a7f5e97c190eb4e,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0014,512,256,a2c36da81eead2340e30fdff0c74cdf0d8a77e066f4e4aa0fe8608f252fc72e1,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0017,512,256,068245b4a57105977931828af8c26f879c658f8c88238d6edc4338c80c6600d2,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0029,512,256,f8aa67e21b8e4f67ad19b4f6afbb3a26b9501b5124a894c1dd9a708491ab7789,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0032,512,256,bdb51652d320efd6aceab90f041aafccafb38b73dd73a25ae9cc9caeea83ee66,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-astra-0044,512,256,db769130c5bd3be998912d32360ed7a67e9ac45896b8774398cb2b86f1b87854,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0061,512,256,93dd00573422865c4b5667b08cc0bbc3b509507046d1d198f7c3ca3f81d13b1a,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0171,512,256,59f34ba76191970a3291b8ba680138377abb60be95aa39dd6e87f5a990f92573,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0172,512,256,a613a1bef3438b5fb2a93408620b751f7a3b3c3f5a2880328a1c0cdc857477c5,native capture; no individual verdict recorded here
+20261223-three-routes-review,three-routes-terra-0381,512,256,7b62240d8cb36a4cb253c9fa4e2ddd54c133e5648a7d14bf3ace26ef02745627,native capture; no individual verdict recorded here
+20261223-late-astra-review,late-astra-connectors-01,384,192,0974afffed31fda39d9a8bc3df09553791af7b4ddd7ad9b6205b81284172c002,situational
+20261223-late-astra-review,late-astra-connectors-02,192,384,96ad8f3cb12ea0ecaf856273901aa25380de20228dfc41b9359edeed07c0188e,pick
+20261223-late-astra-review,late-astra-connectors-03,384,192,ce5b57b3c55de4d13681da273261e97e667f47ac250d68741c4e6139699f80c1,situational
+20261223-late-astra-review,late-astra-connectors-04,384,192,9271d21de139bb9d965adc714e0cf6c6fffa2545482cc6879af582ac7eb52e24,pick
+20261223-late-astra-review,late-astra-connectors-06,384,192,2f2314bd2a6185f88ef3e3b82b3844e6abaeb3516c285d02f3770cc2cef2b89a,pick
+20261223-late-astra-review,late-astra-connectors-07,384,192,49dc8d4f021e6b9d2fcfc45ef4079674b87f5f90c28727429d9c524beac0173b,hold
+20261223-late-astra-review,late-astra-connectors-08,192,384,30af7222d4e69e174a86170606038524492ad99ef99dbae92d9e90587c7b94e9,situational
+20261223-late-astra-review,late-astra-connectors-09,384,192,9c29ba4bdae7b1703c3aa153551a20b8748dba37a1d7bd2c7d4d1d2dcf08cca9,situational
+20261223-late-astra-review,late-astra-connectors-10,384,192,282630f238a03e3e94e1254c5a95f342c410049516dba80a26fd4e4cf86f1393,pick
+20261223-late-astra-review,late-astra-connectors-11,192,384,1fbbfe1d412a79c6b11861cfe99feaa550e003d9bc7f2fad11f242a7a310460a,pick
+20261223-late-astra-review,late-astra-connectors-12,384,192,bcbbe9d593c3ea6baba71de220dd62879b6e4cba428c08bdce516ec98f4a4729,situational
+20261223-late-astra-review,late-astra-connectors-13,384,192,bc634cad447369592e367232f52714ea6c3aac120bb172e74a8709bb7cb92f20,hold
+20261223-late-astra-review,late-astra-connectors-14,192,384,c2f61e96faa5673792ee8151f8bd289ae9e0f16e4a7d327101e43af57752eb3e,situational
+20261223-late-astra-review,late-astra-connectors-15,384,192,4cb47671fbf7482c616c8be824864dbe36880a4a771324c92e68f625cec52351,pick
+20261223-late-astra-review,late-astra-connectors-16,384,192,42dbf40ab9650eeb43c8dd3a514280e772125f4a1e7597aefea74277aa16983f,pick
+20261223-late-astra-review,late-astra-final-01,384,192,5fe2f7501586c51c9e2b449202c12b60817f3fa100559d0a5edd56c64372caf1,situational
+20261223-late-astra-review,late-astra-final-02,384,192,1cd8fa5c2a7a705d0b3582762896d50aea1ad760b9262439491e4e9ccce53664,situational
+20261223-late-astra-review,late-astra-final-03,192,384,9082498b2f38d0b132e504d16a3e8d4da8d202a264958ba6282762837657d38a,hold
+20261223-late-astra-review,late-astra-final-04,384,192,15002ff18e7d033523b8cad774c8bb76038679c3c3ceb1392352536ac5c6d12b,situational
+20261223-late-astra-review,late-astra-final-05,384,192,5f65b25df49f683e492bb610b4216eb5a6c535d26c606c003c335f79cfe5f229,hold
+20261223-late-astra-review,late-astra-final-06,192,384,06bc7db23ac59e4889c5b027d4ff9378c5b3348ee8d9f5acff1670063841ce7d,pick
+20261223-late-astra-review,late-astra-final-07,384,192,bf7f6880d95c6c65d580ee17cfdebe8179a33916072933bd3c6c286faabc7eb9,pick
+20261223-late-astra-review,late-astra-final-08,384,192,5723391484016214d49edde801ef74bedf6ec562e6934777a2c2bd34d4b8fde8,situational
+20261223-late-astra-review,late-astra-final-09,192,384,2da320220eece80fd1a33ac83c6726418751f664faa371920efffc222241ef8a,hold
+20261223-late-astra-review,late-astra-final-10,384,192,9a8fcb46cc1c20e1f56e5b738167e72c419ad31cc7877fe77943c9c13dfb5512,pick
+20261223-late-astra-review,late-astra-final-11,384,192,6d3b2629fccdf3a2416946773e29b893f95661a2814190aed94c608d58e91b9f,situational
+20261224-joinable-astra-review,crossing-astra-0061,128,32,780be93fea243b6b0955a02678797ef844b4a5cef9a651abbb5c02ea68106ba1,hold
+20261224-joinable-astra-review,crossing-astra-0063,128,32,ccd5c0aaba2a2b8cbaad4acfc27bfec7786db053ccb302aa194d5edff942190b,hold
+20261224-joinable-astra-review,crossing-astra-0062,256,64,e2cbcda75b11e9cb13ce00ba594ab681f891144972a36b0602d5c4db29bc6ceb,pick
+20261224-joinable-astra-review,crossing-astra-0064,256,64,3d55d7b83c4a65d06c663e720ac288a3c73e2782069a5860de2aa80b46a88674,hold
+20261224-joinable-astra-review,crossing-astra-0057,128,256,a6eac86bf8dcb4f6144d7fd32cdf04151fe65956429d6a4e6f89c5a8405e4404,pick
+20261224-joinable-astra-review,crossing-astra-0059,128,256,fb2d6a2ead8c3cdaec8bce10454c001604978ad739123fec3859a48fa633fac1,situational
+20261224-joinable-astra-review,crossing-astra-0058,192,256,967d111f16bc534f3924909442519d524349609a3e2645ba60ca494849fb4767,pick
+20261224-joinable-astra-review,crossing-astra-0060,192,256,0c2ba597ee8121289a42b30ed6496e075512fbe06569fe4345d53789e305613e,pick
+20261224-joinable-astra-review,crossing-astra-0001,384,192,0fdcea7c129461e11850c68e5e4c632a83915c06c290b56a2a58014a7b66076c,pick
+20261224-joinable-astra-review,crossing-astra-0002,384,192,c0cd8499135a460270e1d08fdb3d5c55d85a317ccc8f09f651ea1bc6e08d67be,pick
+20261224-joinable-astra-review,crossing-astra-0004,192,384,a56be63e08d72cbef7537107c5264b48d1b8d97bc8b662481f4ec987cf1309f1,pick
+20261224-joinable-astra-review,crossing-astra-0005,384,192,810f6a90ebfaf49c2492b8663eb80f34e3d0046d1fe2d199577ca2005b62487b,pick
+20261224-joinable-astra-review,crossing-astra-0006,384,192,509776573ec87ac434dda5d6a6a2c23624053fe03987cc71658cf4860e092c67,situational
+20261224-joinable-astra-review,crossing-astra-0007,384,192,c41ab414f176c4c9b4bcbceb5defe8a26f2db9aafadf3532d8dc4c86049955d8,situational
+20261224-joinable-astra-review,crossing-astra-0008,384,192,5e765819f3a0c34a18d62f3f00cd1cdb901b0c9ac846c63fec4b7caa92ed33ce,pick
+20261224-joinable-astra-review,crossing-astra-0010,192,384,c2df8dbf981a94fb7398d5b7d1301bdbdaa4fc725e658f116ba5d17bc5227e44,pick
+20261224-joinable-astra-review,crossing-astra-0011,384,192,a08ede2b2d11f02f5f5907b40ed5435c4e86f6528f131cd4bbc6591cffc30585,pick
+20261224-joinable-astra-review,crossing-astra-0012,384,192,fac69b48409d6e50c38a51716715fbabfc3379e34e5d9c1b949988717e4950ff,situational
+20261224-joinable-astra-review,crossing-astra-0013,384,192,504d55cabaa09d63b8bcd77b73a33e130e0e8e76e33dd8dba047adb5013934bd,situational
+20261224-joinable-astra-review,crossing-astra-0014,384,192,3286a114ecddc5b9d8e248a53fbc0faf97225af40ee631ab23444e856fa73a60,pick
+20261224-joinable-astra-review,crossing-astra-0016,192,384,60ff15d54d349f0e95c7a284fc9bc03c54af69eafb5c361e378a2485e91d9799,pick
+20261224-joinable-astra-review,crossing-astra-0017,384,192,512050bdb231cb0be40f4cced5f8a849489d34983b4f8839d288d765a7b350de,situational
+20261224-joinable-astra-review,crossing-astra-0018,384,192,1a63c4ecbd764a45fab1cf19c8d289efa5894ddde853aaff45b866f66de028a1,pick
+20261224-joinable-astra-review,crossing-astra-0019,384,192,666399e3da60acd6c285874a368ad28408ad1135b311beb37a92f50e385e88e2,situational
+20261224-joinable-astra-review,crossing-astra-0020,384,192,e3dbe229c79834fff6a1c814dfc41548e74b6fec9e31a11cc87a25bfc33151cc,pick
+20261224-joinable-astra-review,crossing-astra-0022,192,384,05f37cb643e9727ac5ca4751b58fa4af59a9da849c2db833310024c846009d72,situational
+20261224-joinable-astra-review,crossing-astra-0023,384,192,fadb48230fe3c5ce9cae1ce9c5ce36bfa774e875a26907c296e1d64c42112227,pick
+20261224-joinable-astra-review,crossing-astra-0024,384,192,660f0ab22433b6ad6d7bd6af57aff0b69a7c0bd86718395f96fabfe2ab3c3989,situational
+20261224-joinable-astra-review,crossing-astra-0025,384,192,0ebf8c54bcba6041c63c231f12c2eb51216dd38ce8f0d94c2e93c930318a8114,situational
+20261224-joinable-astra-review,crossing-astra-0026,384,192,9167dc2718b642011cb2345bef1516ef4e3b12bd97751820e21381fe147af0ec,pick
+20261224-joinable-astra-review,crossing-astra-0028,192,384,32764c43eec10b459d5e0abdff744ecedb279397ab6e04894908a66cfc1e7f8f,pick
+20261224-joinable-astra-review,crossing-astra-0029,384,192,d61499a54432b54987d095ef8b58f4549e7f6d7f34af49a1f63cbd2c373d9d23,situational
+20261224-joinable-astra-review,crossing-astra-0030,384,192,9524b09fe1415824a7eebecdd6be79e0c295cf44cd205bf6f999d9d20bc1021f,situational
+20261224-joinable-astra-review,crossing-astra-0031,384,192,81dfc2598dac87dd80772b35cbb8bcd4c4e83e9a0e73a3b5ba65fe6fbc8d665b,situational
+20261224-joinable-astra-review,crossing-astra-0032,384,192,9b4aaf6fb2f54a28a4793bda17a3a4152cda89ba12df4aadb8c566de3bb50cb0,situational
+20261224-joinable-astra-review,crossing-astra-0034,192,384,fa1725777da2143dd296fbd2640428655a34f342e33eadce5ccc295515028821,pick
+20261224-joinable-astra-review,crossing-astra-0035,384,192,91e7e59a82e39d59342087c5f858c5214cba09e37e6b0211cf41638fa47fef05,pick
+20261224-joinable-astra-review,crossing-astra-0036,384,192,ea47485b31987eb72e90105412dc946951946e0fb3427d2aff83a525537897fb,situational
+20261224-joinable-astra-review,crossing-astra-0037,384,192,70562d0be2a8fea6fcf0f458353a3223effaa18b72d3bd906822e4a1a9e1b80c,pick
+20261224-joinable-astra-review,crossing-astra-0038,384,192,52f975aaa88faa35eac90c65092e00fac786e82f21d3b6e43b1a10c234ea32fe,situational
+20261224-joinable-astra-review,crossing-astra-0039,192,384,0133ca1928541acafd9ee96afaf9520511c90fdf07270b2b9cd8169d2b8666b5,situational
+20261224-joinable-astra-review,crossing-astra-0040,384,192,bc5e78087fc59956f8cc058bc9e367cc8ef55633923909fe48cc19cd634405dd,pick
+20261224-joinable-astra-review,crossing-astra-0041,384,192,c3d99dbab3441addf7fcf1dcfda66bf2e9ee5e698179ed6668c79f1073999860,pick
+20261224-joinable-astra-review,crossing-astra-0042,384,192,4a966e6a7f378882452f66e67b35f6000a97052efc8d3f02278d7cc98028e1f4,pick
+20261224-joinable-astra-review,crossing-astra-0043,192,384,57c7eb83e3bf6dd507749d2c1632f69b9db9137fdcc5825137b53e0ee8443f45,situational
+20261224-joinable-astra-review,crossing-astra-0044,384,192,0120780267bd1086cfceccd65adb6173ec6f30aed6e4ba3a44464153c9a51833,pick
+20261224-joinable-astra-review,crossing-astra-0045,384,192,9c214968226c65d430c0f26f5493feecaa5eb5b8edabc0c92b112f7ecdc01f45,situational
+20261224-joinable-astra-review,crossing-astra-0046,384,192,e90468a809fa0294215a4076b63916cb63e49ef730f131d6be26d25e157ed979,pick
+20261224-joinable-astra-review,crossing-astra-0047,192,384,3d69a5827e9ab69f083e030eaabbc6150a63a665aa831e6347d9a5cdd642f89b,situational
+20261224-joinable-astra-review,crossing-astra-0048,384,192,bb4c55a7fe5c9b967f68dacd4f96ec036633878efee8b3c299c4fb952da9e282,situational
+20261224-joinable-astra-review,crossing-astra-0049,384,192,14b9e8059af837755a92069d2e7a6ee0ca8509b6d22ec71b2dd69898443d9f7f,situational
+20261224-joinable-astra-review,crossing-astra-0050,384,192,e01620b3fa5ce149dc2082e8d5a3a54f9dfb80b5ff5d7ab6c1752c06392bb57e,pick
+20261224-joinable-astra-review,crossing-astra-0051,192,384,b5c0ca2ebf305304db0a2dfd3b677a3d013769530dfdc9ece80d7cc4c456001e,pick
+20261224-joinable-astra-review,crossing-astra-0052,384,192,5433babf78e0e10f7f1766eb843da53569c8874ae392fddbf0c604654c1d653a,situational
+20261224-joinable-astra-review,crossing-astra-0053,384,192,61b3026bb1f075b7911fe8884ce4599b82637a1c1a150939d25250baf258c651,hold
+20261224-joinable-astra-review,crossing-astra-0055,384,192,e770b7be86bd2a268d9704f63608ce599aa49456fb9f4fb70ed43b721b98a480,pick
+20261224-joinable-astra-review,crossing-astra-0054,512,256,b4de33b030557bfdc6c7b3569d2089c13fb111b8695218ce4fd7d6e12a9373d5,situational
+20261224-joinable-astra-review,crossing-astra-0056,512,256,bda6f24b6db3b7d75a9e37eac2f28b81d6a8600275f70d1f1bbf68a6d40d1a88,situational
+20261224-joinable-astra-review,crossing-astra-0003,384,384,f7a909aade99d836e8aeb975bf8b0ff4d99a92b3d901a9405bcbf6b5236c8719,situational
+20261224-joinable-astra-review,crossing-astra-0009,384,384,07343346009cdfc1216e9ef772422a34461aac3104f674fa6b330b7f26243ce6,situational
+20261224-joinable-astra-review,crossing-astra-0015,384,384,79ef9e5b1bafd82facd3bac9f85e9c2c4ab330dc9f20834fcd8d190e1ba30edc,situational
+20261224-joinable-astra-review,crossing-astra-0021,384,384,911a153d2c9d3a528dff4bbcce3b54924c4878cf006198832dbe1b1c24637283,pick
+20261224-joinable-astra-review,crossing-astra-0027,384,384,52921b87033b2179d08e11a8fa6440397e8744e42c9383eb66587012a431c74e,situational
+20261224-joinable-astra-review,crossing-astra-0033,384,384,fba8821d46d65135a49969936d6637118db8c9efac6b5aeab29991cfe6c0fa85,pick
+single-shape-alias,late-astra-connectors-05,192,384,cb6e0b41accbca0a7924a53a53bb138b53196acdfba066d358560b4a11d7176f,situational

@@ -1,0 +1,2689 @@
+{
+  "source_baseline": "99a6e61cbfdb48e1791b1c85b5880beddc2a4b4b",
+  "native_windows_dll_sha256": "2ec0125d1b861655e391c9e75f7edeebac981959dd9e56a5ebb9123f2e6d0447",
+  "render_backend": "Godot 4.7.stable 5b4e0cb0f OpenGL Compatibility / GTX 1650 SUPER",
+  "fixtures": {
+    "narrow": {
+      "label": "SwellClayDryDrain",
+      "input_sha256": "a36737e141c5f6bdfccfe805dd10bedf34cdbc08e10bc2d4ba29a5a297df9485",
+      "initial_full_material_sha256": "5f219ea29a202f2276a768a3260fc63e56258f79d40a1910a58f8d40498fed7b",
+      "reset_full_material_sha256": "5f219ea29a202f2276a768a3260fc63e56258f79d40a1910a58f8d40498fed7b",
+      "reads": [
+        {
+          "clay": [
+            25,
+            25,
+            25
+          ],
+          "crop_sha256": "952e11b9415b4eacb4a06118191a19a955535779257e2a15985df73789663380",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            97,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            0,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            0,
+            0,
+            0
+          ],
+          "tick": 0,
+          "water": [
+            8,
+            8,
+            0
+          ],
+          "water_in_feed": [
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "3cd95ca3820b8e8a759708a8d27f3357ec719afdfea2977f3d612489c6287c1d",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            74,
+            74,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 48,
+          "water": [
+            9,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "d4fe364456baa9360ab0cb736f4d9275ccbe69d844645b42cbe95c568a7f3378",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            74,
+            74,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 320,
+          "water": [
+            9,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "42fbba67c071092733ad84497873b5d49a8d642015d714ecf2442a9a862b8282",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            7
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            73
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 640,
+          "water": [
+            143,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            1,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "8eebc56460b1f5111f7370d304f47c06c3b7cfe39580f0cb9c3ae5c7e16c19f8",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            17
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            87
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 1600,
+          "water": [
+            143,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            1,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "7833bbd38d1b5073b2963e6442c323c1e6635c0f620af795fa9a1df56f61d106",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            18
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 2352,
+          "water": [
+            143,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            1,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "19d76d2c3d98a009eadc687e40f12162d4ddd62104b037f80c31e78eeba112fe",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            16
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 2560,
+          "water": [
+            143,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            1,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "e75fe70c18f35762278900661a3b0cf101cb9b806f0d5597039dba6178b62d30",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            17
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 3000,
+          "water": [
+            143,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            1,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "13d537780010194feb9542997024d6f4a7e62ceb45ac39fb726ad2ddae5d0762",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            14
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 4000,
+          "water": [
+            143,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            1,
+            9,
+            0
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "after": {
+            "clay": [
+              0,
+              0,
+              25
+            ],
+            "crop_sha256": "ae58177327e6e2e4c5499dce6f7004372d99caa8e274d92837651751e680c3fc",
+            "oil": [
+              70,
+              70,
+              70
+            ],
+            "oil_received": [
+              0,
+              0,
+              0
+            ],
+            "opening_clay": [
+              0,
+              0,
+              0
+            ],
+            "opening_empty": [
+              74,
+              74,
+              97
+            ],
+            "opening_swollen": [
+              23,
+              23,
+              0
+            ],
+            "opening_water": [
+              0,
+              0,
+              0
+            ],
+            "swollen": [
+              48,
+              48,
+              0
+            ],
+            "tick": 320,
+            "water": [
+              9,
+              9,
+              0
+            ],
+            "water_in_feed": [
+              9,
+              9,
+              0
+            ]
+          },
+          "erased_count": 17,
+          "tick": 320
+        }
+      ],
+      "graphics_exact_parity": false
+    },
+    "wide": {
+      "label": "SwellClayDryDrainWide",
+      "input_sha256": "a36737e141c5f6bdfccfe805dd10bedf34cdbc08e10bc2d4ba29a5a297df9485",
+      "initial_full_material_sha256": "5f219ea29a202f2276a768a3260fc63e56258f79d40a1910a58f8d40498fed7b",
+      "reset_full_material_sha256": "5f219ea29a202f2276a768a3260fc63e56258f79d40a1910a58f8d40498fed7b",
+      "reads": [
+        {
+          "clay": [
+            25,
+            25,
+            25
+          ],
+          "crop_sha256": "952e11b9415b4eacb4a06118191a19a955535779257e2a15985df73789663380",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            97,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            0,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            0,
+            0,
+            0
+          ],
+          "tick": 0,
+          "water": [
+            8,
+            8,
+            0
+          ],
+          "water_in_feed": [
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "3cd95ca3820b8e8a759708a8d27f3357ec719afdfea2977f3d612489c6287c1d",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            74,
+            74,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 48,
+          "water": [
+            9,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "d4fe364456baa9360ab0cb736f4d9275ccbe69d844645b42cbe95c568a7f3378",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            74,
+            74,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 320,
+          "water": [
+            9,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "11cc58d3149647f2a47bca8eff6d77e283481a05480fed60349ad18efd7b0922",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            7
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            73
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 640,
+          "water": [
+            142,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "crop_sha256": "1d21a3c72eaca5e32a1d64f4044a7830b602171457c6c8ef940aeb38fb5d72b8",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            17
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            87
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 1600,
+          "water": [
+            142,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "crop_sha256": "9fe0271c93be75ed5174044b125b47e63bc4c747babaec016f4c3603f161a5e3",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            18
+          ],
+          "opening_clay": [
+            23,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 2352,
+          "water": [
+            142,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            46,
+            0,
+            25
+          ],
+          "crop_sha256": "518fb6b585cf0a08f7db03406321648752988ebbfe62b7ebaab588ef28ca789d",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            16
+          ],
+          "opening_clay": [
+            22,
+            0,
+            0
+          ],
+          "opening_empty": [
+            55,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            4,
+            48,
+            0
+          ],
+          "tick": 2560,
+          "water": [
+            142,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            46,
+            0,
+            25
+          ],
+          "crop_sha256": "c0afe76a22aa66d6da7b99b1eabafa42c14dd777402254125578ffa2ac413778",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            17
+          ],
+          "opening_clay": [
+            22,
+            0,
+            0
+          ],
+          "opening_empty": [
+            55,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            4,
+            48,
+            0
+          ],
+          "tick": 3000,
+          "water": [
+            142,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            46,
+            0,
+            25
+          ],
+          "crop_sha256": "b6162203cdbe5f3e9a98f835555741346c735686bff5be5676026ec58f856381",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            14
+          ],
+          "opening_clay": [
+            22,
+            0,
+            0
+          ],
+          "opening_empty": [
+            55,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            4,
+            48,
+            0
+          ],
+          "tick": 4000,
+          "water": [
+            142,
+            9,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "after": {
+            "clay": [
+              0,
+              0,
+              25
+            ],
+            "crop_sha256": "729dd30cd88f7df8f2257308c8edb09b7ddd5a2407386c8ebf3091359145f8d3",
+            "oil": [
+              70,
+              70,
+              70
+            ],
+            "oil_received": [
+              0,
+              0,
+              0
+            ],
+            "opening_clay": [
+              0,
+              0,
+              0
+            ],
+            "opening_empty": [
+              74,
+              74,
+              97
+            ],
+            "opening_swollen": [
+              23,
+              23,
+              0
+            ],
+            "opening_water": [
+              0,
+              0,
+              0
+            ],
+            "swollen": [
+              48,
+              48,
+              0
+            ],
+            "tick": 320,
+            "water": [
+              9,
+              9,
+              0
+            ],
+            "water_in_feed": [
+              9,
+              9,
+              0
+            ]
+          },
+          "erased_count": 18,
+          "tick": 320
+        }
+      ],
+      "graphics_exact_parity": true,
+      "capture_hashes": {
+        "0": {
+          "sha256": "790f17c3d38f298154daa18d1aca1b459ec858bbdaaa2971fe8b32e0fda1de3e",
+          "size_bytes": 112421,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "320": {
+          "sha256": "bc0142af74b90a353a875bb987f2a6ed800ef186024ef9d28b80aa006c5a5c21",
+          "size_bytes": 112610,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "640": {
+          "sha256": "af5bb2c55a3990dcd19ac6f7414c8ef50db0a2a5f76c8921817bf10fd7ce0d93",
+          "size_bytes": 113331,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "2560": {
+          "sha256": "5d257ea5b4dca686286154f50485f45b64e99edd088deea6a24d0c2f94a6071c",
+          "size_bytes": 112631,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "4000": {
+          "sha256": "71f2debb5c6eace6df54fa6ee07cdffb51f8c435efac63faffaf1073c51fc170",
+          "size_bytes": 113113,
+          "dimensions": [
+            1440,
+            900
+          ]
+        }
+      }
+    },
+    "sluice": {
+      "label": "SwellClayDrySluice",
+      "input_sha256": "cf464a94570d6b5653504f3eea91addd71a0921548477f80edb88ebf36cb3e30",
+      "initial_full_material_sha256": "9d0cf2308694f9cd9e1ca8de08e58136d94d7414fed68e25def286ba83f7d3e5",
+      "reset_full_material_sha256": "9d0cf2308694f9cd9e1ca8de08e58136d94d7414fed68e25def286ba83f7d3e5",
+      "reads": [
+        {
+          "clay": [
+            25,
+            25,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "e9bef6ffe52a44ee22ab40b0c43bfd33cea1ca83179b195bc90bf36f75c7bc73",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            97,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            0,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            0,
+            0,
+            0
+          ],
+          "tick": 0,
+          "water": [
+            8,
+            8,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "c3319ed51ec15983a199c596135772122cdb5fa11a2e86ccdb665eed7467445c",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            74,
+            74,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 48,
+          "water": [
+            9,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "4d99286a8a77e5596403a2ba3b9eb4798f2e60675695e8a03cac7853bc03a7ca",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            74,
+            74,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 320,
+          "water": [
+            9,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "312123328917da4f4c0f903a05cec169965e49c5ad5c2c734b38e1bff2c9a05d",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            7
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            73
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 640,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            24
+          ],
+          "crop_sha256": "1c2784679898b1fdf2a38cb27d66d4034f28007c87db627530f5a11d46974cdf",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            5
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 1600,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "clay_catch": [
+            47,
+            0,
+            24
+          ],
+          "crop_sha256": "0b1f23ea40798b6ef1a3e2195ea66ad61d6b4b064e5570d9442d3fa994f44fb7",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            0,
+            0,
+            7
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            87,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 2352,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "clay_catch": [
+            47,
+            0,
+            24
+          ],
+          "crop_sha256": "e5762eb548783087f2dadb68c78e057a1249bd746cde8698c177e02efe3fc332",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            1,
+            0,
+            7
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 2560,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "clay_catch": [
+            47,
+            0,
+            24
+          ],
+          "crop_sha256": "575d4cf0e952cb4d3071940670ffe8db58bdf74da06a614f6fcb60b7d8990394",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            1,
+            0,
+            5
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 3000,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "clay_catch": [
+            47,
+            0,
+            24
+          ],
+          "crop_sha256": "c8732bf97335192e42693b47faa089b3353455135d0b9f6032eda4c28714bbb7",
+          "oil": [
+            70,
+            70,
+            70
+          ],
+          "oil_received": [
+            1,
+            0,
+            5
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 4000,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "after": {
+            "clay": [
+              0,
+              0,
+              25
+            ],
+            "clay_catch": [
+              0,
+              0,
+              0
+            ],
+            "crop_sha256": "54e40949c3b2eef3d297563d22b07b7efca1bede14baf7c9c88ed4497aa21794",
+            "oil": [
+              70,
+              70,
+              70
+            ],
+            "oil_received": [
+              0,
+              0,
+              0
+            ],
+            "opening_clay": [
+              0,
+              0,
+              0
+            ],
+            "opening_empty": [
+              74,
+              74,
+              97
+            ],
+            "opening_swollen": [
+              23,
+              23,
+              0
+            ],
+            "opening_water": [
+              0,
+              0,
+              0
+            ],
+            "swollen": [
+              48,
+              48,
+              0
+            ],
+            "tick": 320,
+            "water": [
+              9,
+              9,
+              0
+            ],
+            "water_catch": [
+              0,
+              0,
+              0
+            ],
+            "water_in_feed": [
+              9,
+              9,
+              0
+            ]
+          },
+          "erased_count": 18,
+          "tick": 320
+        },
+        {
+          "after": {
+            "clay": [
+              0,
+              0,
+              25
+            ],
+            "clay_catch": [
+              0,
+              0,
+              0
+            ],
+            "crop_sha256": "5daa6f51659652a4dfc1e831984e3391059d48e45f51830b29793a65ed964f84",
+            "oil": [
+              70,
+              70,
+              70
+            ],
+            "oil_received": [
+              0,
+              0,
+              7
+            ],
+            "opening_clay": [
+              0,
+              0,
+              0
+            ],
+            "opening_empty": [
+              54,
+              55,
+              73
+            ],
+            "opening_swollen": [
+              23,
+              23,
+              0
+            ],
+            "opening_water": [
+              0,
+              0,
+              0
+            ],
+            "swollen": [
+              48,
+              48,
+              0
+            ],
+            "tick": 640,
+            "water": [
+              75,
+              9,
+              0
+            ],
+            "water_catch": [
+              0,
+              0,
+              0
+            ],
+            "water_in_feed": [
+              0,
+              9,
+              0
+            ]
+          },
+          "erased_count": 144,
+          "tick": 640
+        }
+      ],
+      "graphics_exact_parity": true,
+      "capture_hashes": {
+        "0": {
+          "sha256": "a2c201520ba9df4c11f50c01ea20a68bd88b3527a25dc361cf20837cdcfd170a",
+          "size_bytes": 112679,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "320": {
+          "sha256": "4f4fcccdafc99d309d78b37b6cb3b0c2edf4e33c8a70c11cccf40914a2e22f6b",
+          "size_bytes": 113479,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "640": {
+          "sha256": "3864dba81c2feb36caddad546b9ac0c13624feec66719a318586e4dfffc56c4e",
+          "size_bytes": 113117,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "2560": {
+          "sha256": "935f5c321a37bc5a7bea8bc529ced7894123ba0d5ec28007248a7d1ad4c7244a",
+          "size_bytes": 113403,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "4000": {
+          "sha256": "24c1698568d50b4e067fd9c8968594baa5fdfb9fec6b6c76e2ce17451e81e9f8",
+          "size_bytes": 112840,
+          "dimensions": [
+            1440,
+            900
+          ]
+        }
+      }
+    },
+    "high": {
+      "label": "SwellClayDrySluiceHigh",
+      "input_sha256": "6ca3e14c448f14b6857f7ff801c161a0af1c10ee43dd09ccb2b5338abd456407",
+      "initial_full_material_sha256": "e98af03cfc1449173a291c26147f8eec15244a78b7a659275b0ad7667b3fda34",
+      "reset_full_material_sha256": "e98af03cfc1449173a291c26147f8eec15244a78b7a659275b0ad7667b3fda34",
+      "reads": [
+        {
+          "clay": [
+            25,
+            25,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "44723191d005c8f4c643c4eb38c5c94e573c167000ad8c48282a7c98b1c2a77a",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            97,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            0,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            0,
+            0,
+            0
+          ],
+          "tick": 0,
+          "water": [
+            8,
+            8,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "a2395ca116eac6517946cadcd9d4bd4c91f8a51ff71b22b90627397e3cd5157e",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            74,
+            74,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 48,
+          "water": [
+            9,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "055eb3a855a140371e7731bdbadc241013a3c48b2f683e923472494cbb978ed7",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            0,
+            0,
+            0
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            74,
+            74,
+            97
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 320,
+          "water": [
+            9,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            9,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            0
+          ],
+          "crop_sha256": "f317cf168b6a4786b8f2fe889ee8e387826946f24f45faa734eb84a42303cc01",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            0,
+            0,
+            13
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            26
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 640,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            0,
+            0,
+            25
+          ],
+          "clay_catch": [
+            0,
+            0,
+            24
+          ],
+          "crop_sha256": "370fb616d00975b0e2cd3fdee696633f831061bbf5f1dea0facd33554e006b14",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            0,
+            0,
+            20
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            54,
+            55,
+            93
+          ],
+          "opening_swollen": [
+            23,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            48,
+            48,
+            0
+          ],
+          "tick": 1600,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "clay_catch": [
+            47,
+            0,
+            24
+          ],
+          "crop_sha256": "d4f2fd396b39eaec094783bbc136e77c74210f9dbb8a48b8b6f91598f5c8c5bd",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            1,
+            0,
+            18
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            48,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 2352,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "clay_catch": [
+            47,
+            0,
+            24
+          ],
+          "crop_sha256": "4a0d8301949406ec023eef9faa227e9ee6eae27e54c6586b262887ee37040a9f",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            3,
+            0,
+            17
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            90,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 2560,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "clay_catch": [
+            47,
+            0,
+            24
+          ],
+          "crop_sha256": "73a1877bfb1f69432502537cddad666da4703de192d09974c4b776794f56653d",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            21,
+            0,
+            18
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 3000,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "clay": [
+            47,
+            0,
+            25
+          ],
+          "clay_catch": [
+            47,
+            0,
+            24
+          ],
+          "crop_sha256": "0750fba58e2ad930a65c57f161173928206d575a5d0bc01876536d4b58ec2840",
+          "oil": [
+            140,
+            140,
+            140
+          ],
+          "oil_received": [
+            21,
+            0,
+            17
+          ],
+          "opening_clay": [
+            0,
+            0,
+            0
+          ],
+          "opening_empty": [
+            97,
+            55,
+            97
+          ],
+          "opening_swollen": [
+            0,
+            23,
+            0
+          ],
+          "opening_water": [
+            0,
+            0,
+            0
+          ],
+          "swollen": [
+            1,
+            48,
+            0
+          ],
+          "tick": 4000,
+          "water": [
+            75,
+            9,
+            0
+          ],
+          "water_catch": [
+            0,
+            0,
+            0
+          ],
+          "water_in_feed": [
+            0,
+            9,
+            0
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "after": {
+            "clay": [
+              0,
+              0,
+              25
+            ],
+            "clay_catch": [
+              0,
+              0,
+              0
+            ],
+            "crop_sha256": "ccaa9075201f5de6583c2650e07ff77d10c259397985d16a19f1100b8bd9d7ff",
+            "oil": [
+              140,
+              140,
+              140
+            ],
+            "oil_received": [
+              0,
+              0,
+              0
+            ],
+            "opening_clay": [
+              0,
+              0,
+              0
+            ],
+            "opening_empty": [
+              74,
+              74,
+              97
+            ],
+            "opening_swollen": [
+              23,
+              23,
+              0
+            ],
+            "opening_water": [
+              0,
+              0,
+              0
+            ],
+            "swollen": [
+              48,
+              48,
+              0
+            ],
+            "tick": 320,
+            "water": [
+              9,
+              9,
+              0
+            ],
+            "water_catch": [
+              0,
+              0,
+              0
+            ],
+            "water_in_feed": [
+              9,
+              9,
+              0
+            ]
+          },
+          "erased_count": 18,
+          "tick": 320
+        },
+        {
+          "after": {
+            "clay": [
+              0,
+              0,
+              25
+            ],
+            "clay_catch": [
+              0,
+              0,
+              0
+            ],
+            "crop_sha256": "89eb8be9d1b30943c7be28622eed28d926b1069f84f2c6a783590c5e21faff30",
+            "oil": [
+              140,
+              140,
+              140
+            ],
+            "oil_received": [
+              0,
+              0,
+              13
+            ],
+            "opening_clay": [
+              0,
+              0,
+              0
+            ],
+            "opening_empty": [
+              54,
+              55,
+              26
+            ],
+            "opening_swollen": [
+              23,
+              23,
+              0
+            ],
+            "opening_water": [
+              0,
+              0,
+              0
+            ],
+            "swollen": [
+              48,
+              48,
+              0
+            ],
+            "tick": 640,
+            "water": [
+              75,
+              9,
+              0
+            ],
+            "water_catch": [
+              0,
+              0,
+              0
+            ],
+            "water_in_feed": [
+              0,
+              9,
+              0
+            ]
+          },
+          "erased_count": 144,
+          "tick": 640
+        }
+      ],
+      "graphics_exact_parity": true,
+      "capture_hashes": {
+        "0": {
+          "sha256": "481646fa9048d19ab777cbfb559821dfc96731b3e084a4a5da784815d376ef62",
+          "size_bytes": 113876,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "320": {
+          "sha256": "b52e9731318a0784df646264b1dd211792c8b5d6c940b7a61ad637e7eb4bcbdf",
+          "size_bytes": 114522,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "640": {
+          "sha256": "51e3f88638c6ca98e1f90186e7a9e960b7e7fb49e5d6dea91834f8ff9d3679cd",
+          "size_bytes": 113612,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "2560": {
+          "sha256": "15950d42fcce95bbf241cd99a4df0d277cfc0894f1f25bc5f157de7ae684f119",
+          "size_bytes": 113439,
+          "dimensions": [
+            1440,
+            900
+          ]
+        },
+        "4000": {
+          "sha256": "0f134ee89abeee6bfecd0fc61bd95a3e95cb62ccf7aaca38875e4c3db6cce5ef",
+          "size_bytes": 114271,
+          "dimensions": [
+            1440,
+            900
+          ]
+        }
+      }
+    }
+  }
+}

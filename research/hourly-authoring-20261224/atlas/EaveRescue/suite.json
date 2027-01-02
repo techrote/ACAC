@@ -1,0 +1,82 @@
+[
+  {
+    "label": "OakRescue",
+    "file": "OakRescue.u16",
+    "material": 46,
+    "reference_count": 5800,
+    "count_water": 10400,
+    "plugs": [
+      [
+        19,
+        223,
+        18,
+        3
+      ],
+      [
+        141,
+        223,
+        18,
+        3
+      ],
+      [
+        263,
+        223,
+        18,
+        3
+      ],
+      [
+        385,
+        223,
+        18,
+        3
+      ]
+    ],
+    "releases": [
+      0,
+      48,
+      144,
+      -1
+    ],
+    "sha256": "e6cb0ff42c84f9622522bdfb556500ca91e54b407b9dd92a2c677c0b1a2a584c"
+  },
+  {
+    "label": "ThatchRescue",
+    "file": "ThatchRescue.u16",
+    "material": 47,
+    "reference_count": 5800,
+    "count_water": 10400,
+    "plugs": [
+      [
+        19,
+        223,
+        18,
+        3
+      ],
+      [
+        141,
+        223,
+        18,
+        3
+      ],
+      [
+        263,
+        223,
+        18,
+        3
+      ],
+      [
+        385,
+        223,
+        18,
+        3
+      ]
+    ],
+    "releases": [
+      0,
+      48,
+      144,
+      -1
+    ],
+    "sha256": "6286460ee33a7a946bb31a2970e5411fc5918e80f230972902d87bbd62766bc4"
+  }
+]
